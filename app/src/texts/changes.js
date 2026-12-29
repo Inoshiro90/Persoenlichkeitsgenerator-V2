@@ -4,6 +4,8 @@ export const CHANGES = [
     'Beim Drucken der Spielkarte bleibt der dunkle Modus stehen.',
     'Alle Bereiche sind auf- und zugeklappt gleich breit: drei nebeneinander auf dem Desktop, zwei auf dem Tablet, einer auf dem Smartphone.',
     'Die lange Beschreibung zeigt zuerst das Adjektiv, dann die mittlere Beschreibung und darunter, was die Figur selbst sagt.',
+    'Aufgeklappte Bereiche einer Reihe sind gleich hoch.',
+    '„Anderer Satz“ hat ein Symbol.',
   ] },
   { version: '0.7.0', date: '29.12.2026', points: [
     'Alles zu einer Figur steht auf einer Seite: Kurzporträt, Eigenschaften, Erzähltexte und Notizen.',

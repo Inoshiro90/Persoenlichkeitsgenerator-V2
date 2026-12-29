@@ -40,6 +40,12 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'li
       if (wide === 720 || wide === 1200) await audit(page, `breite-${wide}`);
     }
     await page.setViewportSize({ width, height });
+    if (device === 'desktop') {
+      await unfold(page, 'die Werte');
+      const [first, second, closed] = await page.evaluate(() => [...document.querySelector('.areas:has(.trait)').children].slice(0, 3).map(p => p.offsetHeight));
+      assert.ok(first === second && closed < 200, `offene gleich hoch, geschlossene bleiben klein: ${first}, ${second}, ${closed}`);
+      await page.locator('.area:visible').getByText('die Werte').click();
+    }
     await press(page, 'Fairness sperren');
     await page.getByText('164 Würfel · 9 gesperrt').waitFor();
     await page.waitForFunction(() => document.activeElement.dataset.key === 'lock H2');   // der Fokus bleibt auf dem Knopf

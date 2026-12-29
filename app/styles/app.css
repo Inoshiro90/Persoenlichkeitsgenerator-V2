@@ -90,6 +90,8 @@ m3e-dialog .stack { padding-top: 8px; }   /* sonst schneidet der Dialog die Besc
 .cards { display: grid; align-items: start; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); }
 /* Ein Bereich ist immer 4 Spalten breit, auf und zu: Smartphone 4 Spalten, Tablet 8, Desktop 12 */
 .areas { grid-template-columns: minmax(0, 1fr); align-items: start; }
+/* Aufgeklappte einer Reihe sind gleich hoch. Der Baustein selbst wächst nicht mit, deshalb färbt der Rahmen den Rest */
+.areas > [open] { align-self: stretch; border-radius: 16px; background: var(--md-sys-color-secondary-container); }
 @media (min-width: 720px) { .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }   /* darunter brechen die Würfelnamen mitten im Wort */
 @media (min-width: 1200px) { .areas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 

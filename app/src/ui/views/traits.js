@@ -76,7 +76,7 @@ export function traitsTab(figure) {
       descriptionLines(text, textLength).map(line => h('p', {}, line)),
       textLength === 'long' && sentenceCount(method.version, trait.id, result.level) > 1 && h('m3e-button', {
         'data-key': `sentence ${trait.id}`, 'aria-label': t('figure.sentenceFor', { name: trait.name }), onclick: act(() => chooseSentence(trait, result.level)),
-      }, t('figure.sentence')),
+      }, h('span', { slot: 'icon' }, icon('replace')), t('figure.sentence')),
       disclosure(openDice, `dice ${trait.id}`, t('figure.dice', { name: trait.name }), () => dice(result)));
   }
 
