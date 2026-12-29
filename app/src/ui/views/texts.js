@@ -9,7 +9,7 @@ import { describe } from '../../domain/methods.js';
 import { getRules } from '../../domain/narrative.js';
 import { getSettings } from '../../infrastructure/settings.js';
 import { h } from '../dom.js';
-import { act, ask, card, choice, disclosure, formatDate, levelButton } from '../parts.js';
+import { act, areaGrid, ask, card, choice, disclosure, formatDate, levelButton } from '../parts.js';
 
 const PAIRS_MAX = 10;
 
@@ -111,6 +111,6 @@ export function textsTab(figure) {
 
   return { paint, content: [
     card(t('analyse.title'), h('p', {}, t('analyse.hint')), summary, choice('evidence')),
-    h('div', { class: 'areas' }, panels.map(p => p.panel)),
+    areaGrid(panels.map(p => p.panel)),
     h('div', { class: 'cards' }, card(t('analyse.links'), linkBox), card(t('analyse.sortedTitle'), sorted), card(t('analyse.logTitle'), log))] };
 }

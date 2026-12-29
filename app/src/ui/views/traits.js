@@ -8,7 +8,7 @@ import { describe, descriptionLines, sentenceCount } from '../../domain/methods.
 import { getSettings, setSetting } from '../../infrastructure/settings.js';
 import { h } from '../dom.js';
 import { icon } from '../icons.js';
-import { act, ask, button, card, choice, combine, disclosure, levelButton } from '../parts.js';
+import { act, areaGrid, ask, button, card, choice, combine, disclosure, levelButton } from '../parts.js';
 
 export function traitsTab(figure) {
   const { method, names, signal, save } = figure, { instruments } = figure.current.character;
@@ -77,7 +77,7 @@ export function traitsTab(figure) {
       levelButton(t('figure.level', { level: t(`level.${result.level}`), sum: result.sum }), signal),
       h('p', {}, h('strong', {}, text.short)),
       descriptionLines(text, textLength).map(line => h('p', {}, line)),
-      textLength === 'long' && sentenceCount(method.version, trait.id, result.level) > 1 && h('m3e-button', {
+      textLength === 'long' && sentenceCount(method.version, trait.id, result.level) > 1 && h('m3e-button', { class: 'sentence',
         'data-key': `sentence ${trait.id}`, 'aria-label': t('figure.sentenceFor', { name: trait.name }), onclick: act(() => chooseSentence(trait, result.level)),
       }, h('span', { slot: 'icon' }, icon('replace')), t('figure.sentence')),
       disclosure(openDice, `dice ${trait.id}`, t('figure.dice', { name: trait.name }), () => dice(result)));
@@ -120,5 +120,5 @@ export function traitsTab(figure) {
   return { paint, content: [
     card(t('figure.adjectives'), combine('adjectives', '123'), traitNames, shown, adjectives),
     h('h2', {}, t('figure.areas')), overview, button(t('figure.rollAll'), () => roll(fields), 'filled'), choice('textLength'),
-    h('div', { class: 'areas' }, panels.map(p => p.panel))] };
+    areaGrid(panels.map(p => p.panel))] };
 }

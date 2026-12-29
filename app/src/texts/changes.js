@@ -4,8 +4,9 @@ export const CHANGES = [
     'Beim Drucken der Spielkarte bleibt der dunkle Modus stehen.',
     'Alle Bereiche sind auf- und zugeklappt gleich breit: drei nebeneinander auf dem Desktop, zwei auf dem Tablet, einer auf dem Smartphone.',
     'Die lange Beschreibung zeigt zuerst das Adjektiv, dann die mittlere Beschreibung und darunter, was die Figur selbst sagt.',
-    'Aufgeklappte Bereiche einer Reihe sind gleich hoch.',
+    'In nebeneinander aufgeklappten Bereichen sind die Eigenschaften gleich hoch.',
     '„Anderer Satz“ hat ein Symbol.',
+    'Beim Aufklappen eines Bereichs verrutschen die Adjektive nicht mehr.',
     'Jede Eigenschaft hat eine farbige Kopfzeile. Dort sperrst du sie oder würfelst sie neu.',
   ] },
   { version: '0.7.0', date: '29.12.2026', points: [

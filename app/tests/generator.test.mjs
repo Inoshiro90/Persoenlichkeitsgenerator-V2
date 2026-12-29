@@ -42,8 +42,17 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'li
     await page.setViewportSize({ width, height });
     if (device === 'desktop') {
       await unfold(page, 'die Werte');
-      const [first, second, closed] = await page.evaluate(() => [...document.querySelector('.areas:has(.trait)').children].slice(0, 3).map(p => p.offsetHeight));
-      assert.ok(first === second && closed < 200, `offene gleich hoch, geschlossene bleiben klein: ${first}, ${second}, ${closed}`);
+      const even = () => page.waitForFunction(() => {
+        const [a, b] = [...document.querySelector('.areas:has(.trait)').children].map(p => [...p.querySelectorAll('.trait')].map(x => x.getBoundingClientRect()));
+        return b.length === 20 && b.every((x, i) => Math.abs(x.top - a[i].top) < 1 && Math.abs(x.height - a[i].height) < 1);
+      });
+      await even();
+      const tall = await page.locator('.trait').nth(1).evaluate(e => e.offsetHeight);
+      await page.locator('summary').getByText('Würfel zu Fairness').click();   // zu: beide Nachbarn schrumpfen wieder
+      await page.waitForFunction(tall => document.querySelectorAll('.trait')[1].offsetHeight < tall - 100, tall);
+      await even();
+      const icon = await page.locator('.sentence svg').first().evaluate(e => [e.getBoundingClientRect().left - e.closest('.trait').querySelector('p').getBoundingClientRect().left, e.getBoundingClientRect().height]);
+      assert.ok(Math.abs(icon[0]) < 2 && icon[1] <= 20, `Symbol bündig und nicht höher als die Zeile: ${icon}`);
       await page.locator('.area:visible').getByText('die Werte').click();
     }
     await press(page, 'Fairness sperren');

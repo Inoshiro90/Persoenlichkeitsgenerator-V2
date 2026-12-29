@@ -87,3 +87,18 @@ export function ask({ title, body, confirm, cancel, signal }) {
     dialog.show();
   });
 }
+
+/** Bereiche im Raster. Stehen aufgeklappte nebeneinander, sind ihre Unterpunkte paarweise gleich hoch. CSS reicht dafür nicht, weil jeder Bereich ein eigenes Schattendokument hat. */
+export function areaGrid(panels) {
+  const grid = h('div', { class: 'areas' }, panels), parts = panel => panel.querySelectorAll('.area, .trait');
+  const align = () => {
+    panels.forEach(panel => parts(panel).forEach(part => { part.style.minHeight = ''; }));
+    const open = panels.filter(panel => panel.open).map(panel => ({ top: panel.offsetTop, parts: [...parts(panel)] }));
+    const heights = open.map(({ top, parts }) => parts.map((_, i) => Math.max(...open.filter(o => o.top === top && o.parts[i]).map(o => o.parts[i].getBoundingClientRect().height))));
+    open.forEach(({ top, parts }, n) => open.some((o, m) => m !== n && o.top === top) && parts.forEach((part, i) => { part.style.minHeight = `${heights[n][i]}px`; }));
+  };
+  new MutationObserver(align).observe(grid, { childList: true, subtree: true, attributes: true, attributeFilter: ['open'] });
+  const resized = new ResizeObserver(() => requestAnimationFrame(align));   // Fensterbreite und nachgeladene Schrift
+  panels.forEach(panel => resized.observe(panel));
+  return grid;
+}
