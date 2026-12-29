@@ -66,6 +66,13 @@ export async function audit(page, where) {
 }
 export const stored = page => page.evaluate(async () => (await import('./src/application/characters.js')).listCharacters());
 export const press = (page, name) => page.locator('main').getByRole('button', { name, exact: true }).click();
+/** Klappt einen Bereich auf und wartet das Ende der Bewegung ab. Vorher trifft ein Klick unter Last daneben, weil der Knopf noch wandert. */
+export async function unfold(page, name) {
+  const area = page.locator('.area:visible').getByText(name), panel = page.locator('m3e-expansion-panel:visible').filter({ has: page.locator('.area').getByText(name) });
+  await panel.evaluate(p => p.addEventListener('opened', () => p.setAttribute('data-ready', ''), { once: true }));
+  await area.click();
+  await panel.and(page.locator('[data-ready]')).waitFor();
+}
 /** Wechselt den Reiter der Figurenseite. */
 export const tab = (page, name) => page.locator('m3e-tab').getByText(name, { exact: true }).click();
 /** Wählt einen Eintrag aus einem Menü der Figurenseite. */

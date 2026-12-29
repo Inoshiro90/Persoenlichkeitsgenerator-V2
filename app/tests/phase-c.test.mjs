@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
-import { audit, base, dialog, engine, open, press, stored, tab } from './browser.mjs';
+import { audit, base, dialog, engine, open, press, stored, tab, unfold } from './browser.mjs';
 
 /** Speichert eine Figur mit den Würfeln der ersten Referenzfigur und öffnet sie. */
 async function mira(page, changes = {}) {
@@ -110,7 +110,7 @@ test('Stufe erklärt sich beim Antippen und führt zur Erklärseite', async t =>
   await mira(page);
   assert.ok(await page.locator('m3e-tab').last().evaluate(e => e.getBoundingClientRect().right <= innerWidth), 'alle vier Reiter passen nebeneinander');
   await tab(page, 'Eigenschaften');
-  await page.locator('m3e-expansion-panel').getByText('das Temperament').click();
+  await unfold(page, 'das Temperament');
   await page.locator('.level').first().click();
   await dialog(page).getByText('Es heißt nicht schlecht.').waitFor();
   assert.equal(await dialog(page).locator('li').count(), 6);

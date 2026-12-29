@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
-import { audit, base, dialog, open, pick, press, stored, tab } from './browser.mjs';
+import { audit, base, dialog, open, pick, press, stored, tab, unfold } from './browser.mjs';
 
 test('150 ersetzte Figuren hinterlassen 150 wiederherstellbare Stände', async t => {
   const { page } = await open(t);
@@ -108,7 +108,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     await page.getByLabel('Name (freiwillig)').fill('Mira');
     await press(page, 'Figur würfeln');
     await tab(page, 'Eigenschaften');
-    await page.locator('m3e-expansion-panel').getByText('das Temperament').click();
+    await unfold(page, 'das Temperament');
     const [before] = await stored(page), text = () => page.locator('.trait').first().locator('p').nth(1).textContent(), old = await text();
     await press(page, 'Anderer Satz zu Aufrichtigkeit');
     const radios = dialog(page).locator('m3e-radio');
@@ -122,7 +122,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     assert.deepEqual(after, { ...before, changedAt: after.changedAt, sentences: { ...before.sentences, H1: other } });
     const chosen = await text();
     await page.reload();
-    await page.locator('m3e-expansion-panel').getByText('das Temperament').click();
+    await unfold(page, 'das Temperament');
     assert.equal(await text(), chosen);
     // Nur die lange Beschreibung hängt am Kernsatz, sonst gibt es nichts zu wählen
     for (const length of ['Mittel', 'Kurz']) {

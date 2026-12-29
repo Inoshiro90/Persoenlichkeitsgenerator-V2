@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { test } from 'node:test';
-import { audit, axeSource, base, dialog, engine, open, pick, press, root, stored, overrideSw, setOffline, tab } from './browser.mjs';
+import { audit, axeSource, base, dialog, engine, open, pick, press, root, stored, overrideSw, setOffline, tab, unfold } from './browser.mjs';
 
 const heading = page => page.locator('h1');
 
@@ -201,7 +201,7 @@ test('Eigene Auswahl, einzelner Würfel, Bereich, Verwerfen, Umbenennen, Textlä
   assert.match(first.name, /^Figur \d{4}-\d\d-\d\d \d\d:\d\d:\d\d$/);
   assert.deepEqual([first.instruments, Object.keys(first.dice).length], [[40], 9]);
 
-  await page.locator('m3e-expansion-panel').getByText('die Ehre').click();
+  await unfold(page, 'die Ehre');
   await page.locator('summary').click();
   await press(page, 'Aufrichtigkeit, Platz 5 sperren');
   await page.getByText('9 Würfel · 1 gesperrt').waitFor();
@@ -317,7 +317,7 @@ test('Zwei Tabs überschreiben sich nicht, beschädigte und fehlende Figuren ble
   await second.locator('m3e-expansion-panel').first().waitFor();
   await page.getByText('Zuletzt geändert').waitFor();
   await second.evaluate(async () => { const c = await import('./src/application/characters.js'); await c.renameCharacter((await c.listCharacters())[0], 'Zweiter Tab'); });
-  await page.locator('m3e-expansion-panel').first().click();
+  await unfold(page, 'Das Temperament');
   await press(page, 'Bereich sperren');
   await page.locator('m3e-snackbar').getByText('in einem anderen Tab geändert').waitFor();
   await renamed(page);

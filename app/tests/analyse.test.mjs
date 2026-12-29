@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { test } from 'node:test';
-import { audit, base, dialog, open, root, stored } from './browser.mjs';
+import { audit, base, dialog, open, root, stored, unfold } from './browser.mjs';
 
 for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'dark'], ['tablet', 820, 1180, 'light'], ['desktop', 1890, 900, 'dark']]) {
   test(`Analyse auf ${device}: begründen, filtern, bearbeiten, aussortieren, ergänzen, protokollieren`, async t => {
@@ -21,7 +21,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     assert.ok(page.url().endsWith(`#/figure/${id}/texts`));
     await audit(page, `${device}-analyse`);
     const panel = page.locator('m3e-expansion-panel[data-area=motive]'), texts = panel.locator('.narrative'), [before] = await stored(page);
-    await panel.locator('.area').click();
+    await unfold(page, 'Motive');
     await panel.locator('summary').first().click();
     await panel.getByText('Voraussetzung', { exact: false }).first().waitFor();
     await panel.locator('summary').first().scrollIntoViewIfNeeded();

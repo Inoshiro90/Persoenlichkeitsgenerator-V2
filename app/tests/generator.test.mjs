@@ -1,7 +1,7 @@
 // Der Generator auf drei Bildschirmgrößen.
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { audit, base, dialog, open, press, stored, tab } from './browser.mjs';
+import { audit, base, dialog, open, press, stored, tab, unfold } from './browser.mjs';
 
 for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'light'], ['tablet', 820, 1180, 'dark'], ['desktop', 1890, 900, 'light']]) {
   test(`Generator auf ${device}: würfeln, ansehen, sperren, neu würfeln, verwalten`, async t => {
@@ -30,7 +30,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'li
     await page.getByText('Eigenschaften in Klammern zeigen').click();
     await page.waitForFunction(() => !document.querySelector('.adjectives').textContent.includes('('));
     assert.equal(await page.locator('.adjectives').textContent(), adjectives.replaceAll(/ \([^)]*\)/g, ''));
-    await page.locator('m3e-expansion-panel').getByText('das Temperament').click();
+    await unfold(page, 'das Temperament');
     await page.locator('summary').getByText('Würfel zu Fairness').click();
     const widths = await page.evaluate(() => ['.areas', 'm3e-expansion-panel[data-area]:not([open])', '.trait', 'm3e-expansion-panel[open]'].map(s => document.querySelector(s).getBoundingClientRect().width));
     assert.ok(widths[1] - widths[2] < 20 && widths[3] === widths[0], `zu wie eine Karte, offen volle Breite: ${widths}`);
