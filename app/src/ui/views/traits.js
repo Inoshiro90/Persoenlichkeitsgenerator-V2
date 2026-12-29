@@ -4,7 +4,7 @@ import { adjectiveList } from '../../application/document.js';
 import { emit } from '../../core/events.js';
 import { capitalize, count, t } from '../../core/text.js';
 import { dependents, fieldsOf, lockedFields, ownFields } from '../../domain/engine.js';
-import { describe, sentenceCount } from '../../domain/methods.js';
+import { describe, descriptionLines, sentenceCount } from '../../domain/methods.js';
 import { getSettings, setSetting } from '../../infrastructure/settings.js';
 import { h } from '../dom.js';
 import { icon } from '../icons.js';
@@ -73,7 +73,7 @@ export function traitsTab(figure) {
         h('div', {}, h('h3', {}, trait.name), levelButton(t('figure.level', { level: t(`level.${result.level}`), sum: result.sum }), signal)),
         lockButton(trait.name, [trait.id], { selected: figure.current.character.locks.includes(trait.id), key: `lock ${trait.id}` })),
       h('p', {}, h('strong', {}, text.short)),
-      textLength !== 'short' && h('p', {}, text[textLength]),
+      descriptionLines(text, textLength).map(line => h('p', {}, line)),
       textLength === 'long' && sentenceCount(method.version, trait.id, result.level) > 1 && h('m3e-button', {
         'data-key': `sentence ${trait.id}`, 'aria-label': t('figure.sentenceFor', { name: trait.name }), onclick: act(() => chooseSentence(trait, result.level)),
       }, t('figure.sentence')),

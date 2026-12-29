@@ -88,6 +88,18 @@ test('Spielkarte: eine Seite A4 ohne Geheimnis, im Druck steht nur sie', async t
   await page.waitForFunction(() => !document.querySelector('.sheet'));
 });
 
+test('Beim Drucken bleibt der dunkle Modus stehen, sonst folgt die App dem Gerät', async t => {
+  const { page } = await open(t, { colorScheme: 'dark' });
+  const surface = () => page.evaluate(() => new Promise(done => setTimeout(() => done(getComputedStyle(document.querySelector('m3e-theme')).backgroundColor), 200)));
+  const dark = await surface();
+  await page.emulateMedia({ media: 'print', colorScheme: 'light' });   // so meldet es Chrome, solange das Druckfenster offen ist
+  assert.equal(await surface(), dark);
+  await page.emulateMedia({ media: 'screen', colorScheme: 'dark' });
+  assert.equal(await surface(), dark);
+  await page.emulateMedia({ colorScheme: 'light' });
+  assert.notEqual(await surface(), dark);
+});
+
 test('Neue Erzählregeln gelten für ältere Figuren nur auf Wunsch, der alte Stand bleibt', async t => {
   const { page } = await open(t);
   const edits = { M01: { status: 'hidden' } }, narrative = { version: 2, edits, own: [], log: [] };

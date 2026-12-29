@@ -109,7 +109,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     await press(page, 'Figur würfeln');
     await tab(page, 'Eigenschaften');
     await unfold(page, 'das Temperament');
-    const [before] = await stored(page), text = () => page.locator('.trait').first().locator('p').nth(1).textContent(), old = await text();
+    const [before] = await stored(page), text = () => page.locator('.trait').first().locator('p').nth(2).textContent(), old = await text();
     await press(page, 'Anderer Satz zu Aufrichtigkeit');
     const radios = dialog(page).locator('m3e-radio');
     assert.equal(await radios.count(), 4);
@@ -117,7 +117,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     const other = (before.sentences.H1 + 1) % 4;
     await dialog(page).locator('.option').nth(other).click();
     await dialog(page).getByText('Übernehmen', { exact: true }).click();
-    await page.waitForFunction(old => document.querySelectorAll('.trait p')[1].textContent !== old, old);
+    await page.waitForFunction(old => document.querySelectorAll('.trait > p')[2].textContent !== old, old);
     const [after] = await stored(page);
     assert.deepEqual(after, { ...before, changedAt: after.changedAt, sentences: { ...before.sentences, H1: other } });
     const chosen = await text();

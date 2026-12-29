@@ -60,7 +60,7 @@ test('Darstellung wirkt sofort und bleibt nach dem Neuladen', async t => {
 
 test('Beschädigte Einstellungen fallen auf den Standard zurück', async t => {
   const { page } = await open(t, { init: () => localStorage.setItem('pg:settings', '{kaputt') });
-  assert.equal(await page.evaluate(() => document.querySelector('m3e-theme').scheme), 'auto');
+  assert.equal(await page.evaluate(async () => (await import('./src/infrastructure/settings.js')).getSettings().scheme), 'auto');
 });
 
 test('Fehler: sichtbare Meldung, Eintrag im Protokoll, Protokoll leeren', async t => {
@@ -219,7 +219,8 @@ test('Eigene Auswahl, einzelner Würfel, Bereich, Verwerfen, Umbenennen, Textlä
   await page.getByText('9 Würfel · 1 gesperrt').waitFor();
 
   const paragraphs = page.locator('.trait > p');
-  assert.equal(await paragraphs.count(), 2);   // Adjektiv und Beschreibung
+  const lines = await paragraphs.allTextContents();
+  assert.ok(lines.length === 3 && /^[^„]+$/.test(lines[1]) && /^„.+“$/.test(lines[2]), `Adjektiv, mittlere Beschreibung, Zitat: ${lines}`);
   await page.getByText('Kurz', { exact: true }).click();
   await page.waitForFunction(() => document.querySelectorAll('.trait > p').length === 1);
   await pick(page, 'Mehr', 'Umbenennen');

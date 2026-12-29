@@ -38,3 +38,7 @@ export function describe(version, traitId, level, number) {
   const [adjectives, sentences, mediums] = TEXTS[version][traitId][sideOf(level)], step = Math.abs(level), sentence = sentences[number];
   return { short: adjectives[step - 1], medium: mediums?.[step - 1] ?? sentence?.[0], ...(sentence && { long: `${sentence[0]} ${sentence[step]}` }) };
 }
+
+/** Die Zeilen unter dem Adjektiv: mittel die Beschreibung, lang dazu der Kernsatz als Zitat der Figur. Die alte Moral der Methode 1 zeigt lang nur das Zitat, weil ihre Beschreibung derselbe Satz ist. */
+export const descriptionLines = ({ medium, long }, length) =>
+  [length !== 'short' && !(length === 'long' && long.startsWith(medium)) && medium, length === 'long' && `„${long}“`].filter(Boolean);

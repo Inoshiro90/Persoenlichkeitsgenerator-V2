@@ -1,5 +1,10 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.7.1', date: '30.12.2026', points: [
+    'Beim Drucken der Spielkarte bleibt der dunkle Modus stehen.',
+    'Alle Bereiche sind auf- und zugeklappt gleich breit: drei nebeneinander auf dem Desktop, zwei auf dem Tablet, einer auf dem Smartphone.',
+    'Die lange Beschreibung zeigt zuerst das Adjektiv, dann die mittlere Beschreibung und darunter, was die Figur selbst sagt.',
+  ] },
   { version: '0.7.0', date: '29.12.2026', points: [
     'Alles zu einer Figur steht auf einer Seite: Kurzporträt, Eigenschaften, Erzähltexte und Notizen.',
     'Das Kurzporträt zeigt fünf Eigenschaften und fünf Texte. Du kannst jeden Eintrag austauschen.',

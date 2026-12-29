@@ -33,12 +33,17 @@ export function mountShell(root) {
       h('div', { class: 'content' }, h('m3e-app-bar', {}, title), main),
       h('div', { class: 'bar' }, h('m3e-nav-bar', { 'aria-label': t('app.nav') }, navItems()))));
 
-  const paint = ({ scheme, contrast }) => {
+  // „auto“ löst die App selbst auf: Solange ein Druckfenster offen ist, meldet Chrome „hell“, und m3e-theme würde umschalten
+  const dark = matchMedia('(prefers-color-scheme: dark)'), printing = matchMedia('print');
+  const paint = () => {
+    if (printing.matches) return;
+    const { scheme: wanted, contrast } = getSettings(), scheme = wanted === 'auto' ? (dark.matches ? 'dark' : 'light') : wanted;
     Object.assign(theme, { scheme, contrast });
-    document.documentElement.style.colorScheme = scheme === 'auto' ? 'light dark' : scheme;
+    document.documentElement.style.colorScheme = scheme;
   };
-  paint(getSettings());
+  paint();
   on('settings', paint);
+  dark.addEventListener('change', paint);
   on('notice', ({ key, message = t(key), action, run }) => {
     if (action) M3eSnackbar.open(message, t(action), true, { duration: 10_000, actionCallback: run, closeLabel: t('app.close') });
     else M3eSnackbar.open(message, true, { duration: 8000, closeLabel: t('app.close') });

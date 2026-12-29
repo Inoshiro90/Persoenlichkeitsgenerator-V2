@@ -1,6 +1,6 @@
 // Eine Figur als lesbarer Text oder Markdown. Zum Wiedereinlesen dient nur die JSON-Sicherung.
 import { capitalize, t } from '../core/text.js';
-import { describe, getMethod } from '../domain/methods.js';
+import { describe, descriptionLines, getMethod } from '../domain/methods.js';
 import { getRules } from '../domain/narrative.js';
 import { NOTES } from './characters.js';
 import { narrativeEntries, visibleEntries } from './narrative.js';
@@ -27,7 +27,7 @@ export function documentText({ character, calculated }, settings, markdown) {
   for (const area of getMethod(methodVersion).instruments.filter(i => instruments.includes(i.id))) {
     blocks.push(heading(capitalize(area.subject), 2), area.traits.map(trait => {
       const { level } = calculated.find(r => r.id === trait.id), text = describe(methodVersion, trait.id, level, character.sentences[trait.id]);
-      return `- ${bold(trait.name)}: ${text.short} (${t(`level.${level}`)})${textLength === 'short' ? '' : `. ${text[textLength]}`}`;
+      return `- ${bold(trait.name)}: ${text.short} (${t(`level.${level}`)})${descriptionLines(text, textLength).map(line => `${markdown ? '  ' : ''}\n  ${line}`).join('')}`;   // zwei Leerzeichen am Ende erzwingen in Markdown die neue Zeile
     }).join('\n'));
   }
   const entries = visibleEntries(narrativeEntries(character), evidence);

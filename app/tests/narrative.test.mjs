@@ -112,11 +112,13 @@ test('Fremde Erzähltexte werden vollständig geprüft, alte Figuren bekommen le
 test('Textausgabe: Filter, Kennzeichnung und unschädliches Markdown', () => {
   const character = generateCharacter('Test', [40], () => 3);
   character.narrative = changeNarrative(character.narrative, 'add', { id: 'eigen', category: 'need', text: '*fett*\n# Titel' });
-  const text = (markdown, adjectives = '123') => documentText({ character, calculated: calculate(method, [40], character.dice) }, { textLength: 'short', traitNames: 'shown', adjectives, evidence: 'possible' }, markdown);
+  const text = (markdown, adjectives = '123', textLength = 'short') => documentText({ character, calculated: calculate(method, [40], character.dice) }, { textLength, traitNames: 'shown', adjectives, evidence: 'possible' }, markdown);
   assert.ok(text(false).includes('\n\nBedürfnisse\n\n- *fett* # Titel (von dir ergänzt)\n'));
   assert.ok(text(false).includes('\n\nAdjektive\n\n'));
   assert.ok(!text(false, '23').includes('\n\nAdjektive'), 'ohne passende Stärke entfällt der Abschnitt');
   assert.ok(text(false, '12').includes('\n\nAdjektive (schwach, moderat)\n\n'));
+  assert.match(text(false, '123', 'long'), /\n- [^\n]+\)\n  [^„\n]+\n  „[^\n]+“\n/);
+  assert.match(text(true, '123', 'long'), /\)  \n  [^„\n]+  \n  „[^\n]+“\n/);
   assert.ok(text(true).includes('- \\*fett\\* \\# Titel (von dir ergänzt)'));
 });
 

@@ -32,8 +32,14 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'li
     assert.equal(await page.locator('.adjectives').textContent(), adjectives.replaceAll(/ \([^)]*\)/g, ''));
     await unfold(page, 'das Temperament');
     await page.locator('summary').getByText('Würfel zu Fairness').click();
-    const widths = await page.evaluate(() => ['.areas', 'm3e-expansion-panel[data-area]:not([open])', '.trait', 'm3e-expansion-panel[open]'].map(s => document.querySelector(s).getBoundingClientRect().width));
-    assert.ok(widths[1] - widths[2] < 20 && widths[3] === widths[0], `zu wie eine Karte, offen volle Breite: ${widths}`);
+    for (const [wide, columns] of { smartphone: [[width, 1], [719, 1]], tablet: [[width, 2], [720, 2], [1199, 2]], desktop: [[width, 3], [1200, 3]] }[device]) {
+      await page.setViewportSize({ width: wide, height });
+      const boxes = await page.evaluate(() => [...document.querySelector('.areas:has(.trait)').children].map(p => p.getBoundingClientRect()).map(b => [Math.round(b.width), b.left]));
+      assert.equal(new Set(boxes.map(b => b[0])).size, 1, `offen und zu gleich breit bei ${wide}`);
+      assert.equal(new Set(boxes.map(b => b[1])).size, columns, `${columns} nebeneinander bei ${wide}`);
+      if (wide === 720 || wide === 1200) await audit(page, `breite-${wide}`);
+    }
+    await page.setViewportSize({ width, height });
     await press(page, 'Fairness sperren');
     await page.getByText('164 Würfel · 9 gesperrt').waitFor();
     await page.waitForFunction(() => document.activeElement.dataset.key === 'lock H2');   // der Fokus bleibt auf dem Knopf

@@ -87,11 +87,11 @@ m3e-dialog .wide { width: 800px; max-width: 100%; }
 m3e-dialog .stack { padding-top: 8px; }   /* sonst schneidet der Dialog die Beschriftung des ersten Feldes an */
 
 /* Breite Fenster zeigen Karten und Einträge nebeneinander */
-.cards, m3e-expansion-panel > .stack { display: grid; align-items: start; }
-.cards { gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); }
-.areas, m3e-expansion-panel > .stack { grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); }
-m3e-expansion-panel > .stack > :not(.trait) { grid-column: 1 / -1; }
-m3e-expansion-panel:has(> .stack > *) { grid-column: 1 / -1; }   /* nach Inhalt statt [open], sonst springt die Breite schon beim Zuklappen */
+.cards { display: grid; align-items: start; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); }
+/* Ein Bereich ist immer 4 Spalten breit, auf und zu: Smartphone 4 Spalten, Tablet 8, Desktop 12 */
+.areas { grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 720px) { .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }   /* darunter brechen die Würfelnamen mitten im Wort */
+@media (min-width: 1200px) { .areas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* Figurenseite */
 .tab { display: grid; gap: 12px; padding: 12px 4px 4px; }   /* der Rand lässt Platz für den Fokusrahmen */

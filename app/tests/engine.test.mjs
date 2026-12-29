@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import { exportText, parseFile } from '../src/application/transfer.js';
 import { calculateCharacter, checkCharacter, generateCharacter, rerollCharacter } from '../src/application/characters.js';
 import { calculate, checkMethod, dependents, fieldsOf, lockedFields, ownFields, rollDice, rollDie, traitsOf } from '../src/domain/engine.js';
-import { chooseSentences, currentMethod, describe, getMethod, sentenceCount } from '../src/domain/methods.js';
+import { chooseSentences, currentMethod, describe, descriptionLines, getMethod, sentenceCount } from '../src/domain/methods.js';
 import texts2 from '../src/domain/texts-2.js';
 
 const method = currentMethod, { quick, balanced, full } = method.scopes;
@@ -226,6 +226,8 @@ for (const version of [1, 2]) test(`Methode ${version}: jede Eigenschaft hat auf
     short.add(text.short);
     assert.ok(text.medium && text.long && text.medium !== text.long, id);
     medium.add(text.medium);
+    assert.deepEqual(descriptionLines(text, 'long'), [...(version === 1 && /^M\d$/.test(id) ? [] : [text.medium]), `„${text.long}“`]);
+    assert.deepEqual([descriptionLines(text, 'medium'), descriptionLines(text, 'short')], [[text.medium], []]);
     // Mittel hängt nur an der Stufe, nicht am gewählten Kernsatz. Nur die alte Moral hat keine eigenen mittleren Sätze
     if (version === 2 || !/^M\d$/.test(id)) assert.equal(describe(version, id, level, 1).medium, text.medium);
   }
