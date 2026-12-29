@@ -92,9 +92,11 @@ test('Beim Drucken bleibt der dunkle Modus stehen, sonst folgt die App dem Gerä
   const { page } = await open(t, { colorScheme: 'dark' });
   const surface = () => page.evaluate(() => new Promise(done => setTimeout(() => done(getComputedStyle(document.querySelector('m3e-theme')).backgroundColor), 200)));
   const dark = await surface();
-  await page.emulateMedia({ media: 'print', colorScheme: 'light' });   // so meldet es Chrome, solange das Druckfenster offen ist
+  await page.emulateMedia({ media: 'print' });   // einzeln, weil Playwright beides in Firefox nicht zugleich umstellt
+  await page.emulateMedia({ colorScheme: 'light' });   // so meldet es Chrome, solange das Druckfenster offen ist
   assert.equal(await surface(), dark);
-  await page.emulateMedia({ media: 'screen', colorScheme: 'dark' });
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await page.emulateMedia({ media: 'screen' });
   assert.equal(await surface(), dark);
   await page.emulateMedia({ colorScheme: 'light' });
   assert.notEqual(await surface(), dark);
