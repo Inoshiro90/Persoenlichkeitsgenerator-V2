@@ -1,0 +1,84 @@
+// Die Liste zwischen den Markierungen schreibt tests/make-precache.mjs. Nach jeder Änderung an App-Dateien ausführen.
+// <precache>
+const VERSION = 'daca2d1d3e66';
+const FILES = [
+  "./",
+  "icons/apple-touch-icon.png",
+  "icons/icon-192.png",
+  "icons/icon-512.png",
+  "icons/icon.svg",
+  "index.html",
+  "manifest.webmanifest",
+  "src/application/characters.js",
+  "src/application/document.js",
+  "src/application/narrative.js",
+  "src/application/transfer.js",
+  "src/core/events.js",
+  "src/core/log.js",
+  "src/core/text.js",
+  "src/domain/analysis.js",
+  "src/domain/engine.js",
+  "src/domain/errors.js",
+  "src/domain/method-1.js",
+  "src/domain/method-2.js",
+  "src/domain/methods.js",
+  "src/domain/narrative.js",
+  "src/domain/rules-1.js",
+  "src/domain/rules-2.js",
+  "src/domain/sentence-counts.js",
+  "src/domain/texts-1.js",
+  "src/domain/texts-2.js",
+  "src/infrastructure/db.js",
+  "src/infrastructure/error-log.js",
+  "src/infrastructure/files.js",
+  "src/infrastructure/offline.js",
+  "src/infrastructure/settings.js",
+  "src/main.js",
+  "src/texts/changes.js",
+  "src/texts/de.js",
+  "src/ui/dom.js",
+  "src/ui/icons.js",
+  "src/ui/parts.js",
+  "src/ui/shell.js",
+  "src/ui/views/analyse.js",
+  "src/ui/views/configure.js",
+  "src/ui/views/create.js",
+  "src/ui/views/figure.js",
+  "src/ui/views/manage.js",
+  "styles/app.css",
+  "vendor/fonts/fonts.css",
+  "vendor/fonts/inter-latin-400-normal.woff2",
+  "vendor/fonts/inter-latin-500-normal.woff2",
+  "vendor/fonts/inter-latin-700-normal.woff2",
+  "vendor/fonts/inter-latin-ext-400-normal.woff2",
+  "vendor/fonts/inter-latin-ext-500-normal.woff2",
+  "vendor/fonts/inter-latin-ext-700-normal.woff2",
+  "vendor/m3e-2.14.1/all.min.js"
+];
+// </precache>
+
+const PREFIX = 'pg-app-';
+const CACHE = PREFIX + VERSION;
+
+self.addEventListener('install', e => {
+  // „reload“ umgeht den HTTP-Cache, damit eine neue Version nicht aus alten Dateien besteht
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))));
+});
+
+self.addEventListener('activate', e => {
+  e.waitUntil((async () => {
+    for (const key of await caches.keys()) if (key.startsWith(PREFIX) && key !== CACHE) await caches.delete(key);
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('message', e => { if (e.data === 'skipWaiting') self.skipWaiting(); });
+
+self.addEventListener('fetch', e => {
+  const { request } = e;
+  if (request.method !== 'GET' || new URL(request.url).origin !== location.origin) return;
+  e.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    return (await cache.match(request, { ignoreSearch: true })) ?? fetch(request);
+  })());
+});

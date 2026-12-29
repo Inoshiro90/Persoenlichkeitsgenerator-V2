@@ -1,0 +1,94 @@
+:root { font-family: Inter, system-ui, sans-serif; line-height: 1.5; -webkit-text-size-adjust: 100%; }
+*, ::before, ::after { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+m3e-theme { display: block; height: 100%; color: var(--md-sys-color-on-surface); background: var(--md-sys-color-surface); }
+.boot { padding: 24px; }
+h1, h2, p, ul, pre { margin: 0; }
+h1 { font: inherit; }
+h1:focus, main:focus { outline: none; }   /* nur Sprungziel, kein Bedienelement */
+h2 { font-size: 1.125rem; font-weight: 500; }
+
+.shell { display: grid; grid-template: "content" minmax(0, 1fr) "bar" auto / minmax(0, 1fr); height: 100dvh;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); }
+.content { grid-area: content; display: flex; flex-direction: column; min-height: 0; }
+.bar { grid-area: bar; --m3e-nav-bar-vertical-item-width: 0px; padding-bottom: env(safe-area-inset-bottom); background: var(--md-sys-color-surface-container); }
+.rail { grid-area: rail; display: none; overflow-y: auto; }
+m3e-snackbar { --m3e-snackbar-margin: 104px; min-width: 0; max-width: calc(100vw - 32px); }   /* über der Leiste, auch zweizeilig */
+/* Ab Tablet und im flachen Querformat steht die Navigation seitlich */
+@media (min-width: 600px), (max-height: 479.98px) {
+  .shell { grid-template: "rail content" minmax(0, 1fr) / auto minmax(0, 1fr); }
+  .rail { display: block; }
+  .bar { display: none; }
+  m3e-snackbar { --m3e-snackbar-margin: 24px; }
+}
+
+main { flex: 1; overflow-y: auto; padding: 16px; }
+main p { max-width: 80ch; }   /* lange Zeilen liest niemand gern */
+main .adjectives { max-width: none; }
+main > * + * { margin-top: 16px; }
+m3e-card { display: block; }
+.stack, m3e-card > div { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.stack { width: 100%; }
+.field { display: grid; gap: 4px; justify-items: start; }
+.stack > .field { max-width: 100%; }
+.empty { padding: 48px 0; text-align: center; color: var(--md-sys-color-on-surface-variant); }
+.plain { padding: 0; list-style: none; width: 100%; }
+summary { min-height: 44px; padding: 10px 0; cursor: pointer; overflow-wrap: anywhere; }
+pre { padding: 12px; overflow-x: auto; font-size: .8125rem; border-radius: 8px; background: var(--md-sys-color-surface-container-lowest); }
+
+.skip { position: fixed; top: 8px; left: 8px; z-index: 10; padding: 12px 16px; border: 0; border-radius: 24px; font: inherit;
+  color: var(--md-sys-color-on-primary); background: var(--md-sys-color-primary); }
+.skip:not(:focus) { transform: translateY(-200%); }
+:focus-visible { outline: 3px solid var(--md-sys-color-secondary); outline-offset: 2px; }
+
+h3 { margin: 0; font-size: 1rem; font-weight: 500; }
+small, .meta { font-size: .875rem; color: var(--md-sys-color-on-surface-variant); }
+small { display: block; }
+.stack[hidden] { display: none; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.row { display: flex; align-items: center; gap: 4px; width: 100%; }
+.row > :first-child { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.row > :not(:first-child) { flex-shrink: 0; }
+.options { display: grid; gap: 4px; width: 100%; }
+[role=group] > .options { grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
+.option { display: flex; align-items: center; gap: 8px; min-height: 48px; cursor: pointer; }
+.option > :first-child { flex-shrink: 0; }
+m3e-form-field, m3e-list, .trait, details { width: 100%; }
+form m3e-form-field { max-width: 40rem; }
+.trait > p { margin-top: 4px; }
+
+/* Drei Ebenen: Bereich farbig, Eigenschaft als helle Karte darauf, Würfel abgesetzt darin */
+.areas { display: grid; gap: 12px; }
+m3e-expansion-panel { --m3e-expansion-header-collapsed-height: auto; --m3e-expansion-header-expanded-height: auto;
+  --m3e-expansion-header-padding-left: 16px; --m3e-expansion-header-padding-right: 16px; --m3e-expansion-panel-content-padding: 0 8px 8px;
+  --m3e-expansion-panel-shape: 16px; --m3e-expansion-panel-open-shape: 16px; --m3e-expansion-panel-elevation: none; --m3e-expansion-panel-open-elevation: none;
+  --m3e-expansion-panel-container-color: var(--md-sys-color-secondary-container); --m3e-expansion-panel-text-color: var(--md-sys-color-on-secondary-container); }
+.area { display: block; padding: 12px 0; white-space: normal; }
+.area small { color: inherit; }
+m3e-expansion-panel .actions { --md-sys-color-outline-variant: currentColor; padding: 0 8px 4px; }
+.trait { padding: 12px; border-radius: 12px; color: var(--md-sys-color-on-surface); background: var(--md-sys-color-surface); }
+.trait details { margin-top: 8px; padding: 0 12px; border-radius: 8px; background: var(--md-sys-color-surface-container-highest); }
+.trait details[open] { padding-bottom: 12px; }
+
+summary { display: flex; align-items: center; gap: 8px; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; flex: none; width: 24px; height: 24px; margin-left: auto; background: currentColor; transition: rotate .2s;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }
+details[open] > summary::after { rotate: 180deg; }
+@media (prefers-reduced-motion: reduce) { summary::after { transition: none; } }
+
+.narrative { white-space: pre-line; overflow-wrap: anywhere; }
+.reasons > li + li { margin-top: 12px; }
+.reasons { overflow-wrap: anywhere; }
+m3e-form-field textarea { font: inherit; resize: vertical; }
+m3e-form-field textarea:focus-visible { outline: none; }   /* den Fokus zeigt der Rahmen des Feldes */
+m3e-dialog:has(.wide) { --m3e-dialog-max-width: min(800px, 100% - 48px); }
+m3e-dialog .wide { width: 800px; max-width: 100%; }
+m3e-dialog .stack { padding-top: 8px; }   /* sonst schneidet der Dialog die Beschriftung des ersten Feldes an */
+
+/* Breite Fenster zeigen Karten und Einträge nebeneinander */
+.cards, m3e-expansion-panel > .stack { display: grid; align-items: start; }
+.cards { gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); }
+.areas, m3e-expansion-panel > .stack { grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); }
+m3e-expansion-panel > .stack > :not(.trait) { grid-column: 1 / -1; }
+m3e-expansion-panel:has(> .stack > *) { grid-column: 1 / -1; }   /* nach Inhalt statt [open], sonst springt die Breite schon beim Zuklappen */

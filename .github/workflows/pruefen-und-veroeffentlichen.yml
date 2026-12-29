@@ -1,0 +1,47 @@
+name: Prüfen und veröffentlichen
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  methode:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: '3.13' }
+      - run: python pruefung/kernsaetze.py
+      # Prüft den Auszug und erzeugt daraus die Dateien der App neu. Danach darf sich nichts unterscheiden.
+      - run: python pruefung/methode_exportieren.py methode app && git diff --exit-code
+  app:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    defaults: { run: { working-directory: app/tests } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: npm test
+        env: { ENGINE: '${{ matrix.engine }}' }
+  veroeffentlichen:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [methode, app]
+    runs-on: ubuntu-24.04
+    permissions: { pages: write, id-token: write, contents: read }
+    concurrency: { group: pages }
+    environment: { name: github-pages, url: '${{ steps.seite.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - run: rm -r app/tests
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: app }
+      - id: seite
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,124 @@
+# 34 OUS: Zweck und Mittel
+
+| **KO1** Schaden für den guten Zweck | −H2.3 | −KG2.6 | neu | neu | neu | neu | neu | neu | neu |
+
+| **KO2** Gleiches Wohl für alle | GE.9 | M1.2 | M1.3 | M2.2 | M1.6 | Z3.7 | KG2.7 | KO1.3 | KO1.4 |
+
+<!-- Würfelbogen -->
+
+| Platz | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| KO1 Schaden für den guten Zweck | −5 | −153 | **157** | **158** | **159** | **160** | **161** | **162** | **163** |
+| KO2 Gleiches Wohl für alle | 94 | 12 | 37 | 47 | 5 | −78 | 154 | 157 | 158 |
+
+Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
+
+<!-- /Würfelbogen -->
+
+### KO1 Schaden für den guten Zweck
+
+**Positive Seite: zweckorientiert, rigoros, erbarmungslos**
+
+- Mittel, leicht: Beurteilt Taten auch danach, was sie bewirken.
+- Mittel, moderat: Hält harte Maßnahmen meistens für vertretbar, wenn sie nützen.
+- Mittel, stark: Opfert Tausende für ein gutes Ziel.
+
+1. Es ist richtig, einer unschuldigen Person zu schaden, wenn man nur so mehreren anderen Unschuldigen helfen kann.
+   - leicht: Schwerfallen sollte einem diese Entscheidung jedoch immer.
+   - moderat: Meistens beurteile ich eine Tat nach ihrem Ergebnis.
+   - stark: Ich würde dafür ohne Mitleid tausend von ihnen töten.
+2. Wenn nur eine kurze Zeit der Unterdrückung für das Wohl und Glück aller sorgen kann, sollte man sie einsetzen.
+   - leicht: Danach muss man sie allerdings sofort beenden.
+   - moderat: Harte Maßnahmen finde ich meistens vertretbar, wenn sie etwas nützen.
+   - stark: Wer sich dagegen wehrt, den würde ich ohne Mitleid töten lassen.
+3. Man darf eine unschuldige Person foltern, wenn man nur so den Tod von Hunderten verhindern kann.
+   - leicht: Vorher muss man jedoch alles andere versucht haben.
+   - moderat: Gewöhnlich stelle ich Bedenken zurück, wenn viel auf dem Spiel steht.
+   - stark: Ich würde es selbst tun und mich von keinem Schrei erweichen lassen.
+4. Manchmal ist es nötig, dass Unschuldige nebenbei sterben, wenn dadurch insgesamt mehr gerettet werden.
+   - leicht: Man sollte allerdings um jeden von ihnen trauern.
+   - moderat: In der Regel entscheide ich danach, bei welchem Weg die Zahl der Opfer am kleinsten ist.
+   - stark: Selbst ein ganzes Volk würde ich dafür ohne Mitleid auslöschen.
+
+**Negative Seite: moralisch, integer, dogmatisch**
+
+- Mittel, leicht: Will Unschuldigen möglichst nicht schaden.
+- Mittel, moderat: Lässt gute Absichten selten als Entschuldigung gelten.
+- Mittel, stark: Verbietet jede Gewalttat, auch wenn die Welt untergeht.
+
+1. Einer unschuldigen Person zu schaden bleibt falsch, egal wie vielen anderen es hilft.
+   - leicht: Ich verstehe trotzdem, dass manche darüber anders denken.
+   - moderat: Eine gute Absicht ist für mich selten eine Entschuldigung.
+   - stark: Dieses Gebot gilt ohne Ausnahme, auch wenn deswegen die ganze Welt untergeht.
+2. Unterdrückung ist immer falsch, auch wenn sie allen Wohl und Glück bringen soll.
+   - leicht: Klare Regeln für das Zusammenleben braucht man jedoch.
+   - moderat: Oft werde ich misstrauisch, wenn jemand für ein schönes Ziel Gewalt verlangt.
+   - stark: Daran gibt es keinen Zweifel, und ich höre mir keine andere Meinung an.
+3. Folter ist auch dann verboten, wenn das Leben von Hunderten davon abhängt.
+   - leicht: Strenge Fragen darf man einem Gefangenen allerdings stellen.
+   - moderat: Meist denke ich, dass auf eine Ausnahme bald die nächste folgt.
+   - stark: Auch wenn Millionen dafür sterben müssen, darf niemand dieses Gebot jemals brechen.
+4. Jeder unschuldige Tote ist einer zu viel, selbst wenn dadurch mehr gerettet werden.
+   - leicht: Den Retter würde ich trotzdem nicht gleich verurteilen.
+   - moderat: Normalerweise weigere ich mich, Leben gegeneinander aufzurechnen.
+   - stark: Wer das auch nur bezweifelt, ist für mich ein Mörder.
+
+### KO2 Gleiches Wohl für alle
+
+**Positive Seite: wohlmeinend, großherzig, allgütig**
+
+- Mittel, leicht: Will, dass es möglichst vielen gut geht.
+- Mittel, moderat: Stellt die Not anderer meistens über eigene Schmerzen.
+- Mittel, stark: Gibt für jeden Arme, Beine und Leben her.
+
+1. Wenn man ein Leben nur retten kann, indem man ein eigenes Bein opfert, ist man dazu verpflichtet.
+   - leicht: Wer davor zurückschreckt, den verurteile ich trotzdem nicht.
+   - moderat: In der Regel ist mir die Not anderer wichtiger als meine Schmerzen.
+   - stark: Ich würde beide Arme und auch alles andere geben, was ich habe, ganz gleich für wen.
+2. Wir sollten uns verpflichtet fühlen, Kranken etwas von unserem Körper zu geben, wenn wir selbst ohne es gesund bleiben.
+   - leicht: Zwingen darf man dazu jedoch niemanden.
+   - moderat: Blut spende ich in der Regel ohne Zögern.
+   - stark: Alles, was ich bin und habe, gehört denen, die es brauchen, und zwar ohne Ausnahme.
+3. Man sollte sich um das Wohl aller gleich kümmern und die nicht bevorzugen, die einem nahestehen.
+   - leicht: Mit Freunden verbringe ich allerdings mehr Zeit.
+   - moderat: Oft setze ich mich für Leute ein, die ich noch nie gesehen habe.
+   - stark: Ein fremdes Kind ist mir genauso viel wert wie ein eigenes, und das gilt für jedes Wesen.
+4. Jemandem nicht zu helfen ist genauso falsch, wie ihm selbst zu schaden.
+   - leicht: Überall gleichzeitig kann man trotzdem nicht sein.
+   - moderat: Meist greife ich ein, wenn ich sehe, dass jemand Not leidet.
+   - stark: Für jedes Leid auf der Welt, das ich nicht verhindere, trage ich die Schuld.
+5. Es ist falsch, Reichtum zu behalten, den man nicht braucht, wenn man damit anderen sehr helfen könnte.
+   - leicht: Einen kleinen Vorrat darf man jedoch zurücklegen.
+   - moderat: Normalerweise gebe ich weiter, was bei mir übrig ist.
+   - stark: Man muss alles verschenken, bis man selbst nichts mehr besitzt.
+
+**Negative Seite: bevorzugend, engherzig, völkerverachtend**
+
+- Mittel, leicht: Hilft Nahestehenden eher als dem Rest der Welt.
+- Mittel, moderat: Fragt bei einer Bitte meistens zuerst nach den Kosten.
+- Mittel, stark: Wünscht fremden Völkern den Untergang.
+
+1. Der eigene Körper geht vor, auch wenn man mit einem Opfer das Leben eines anderen retten könnte.
+   - leicht: Wer es dennoch tut, den bewundere ich allerdings.
+   - moderat: Fast immer überlege ich zuerst, was mich eine Hilfe kosten würde.
+   - stark: Fremde Völker sind mir nicht einmal die kleinste Mühe wert.
+2. Was zu meinem Körper gehört, behalte ich, auch wenn Kranke es brauchen könnten.
+   - leicht: Für einen engen Freund würde ich trotzdem eine Ausnahme machen.
+   - moderat: Häufig lehne ich ab, wenn mich jemand um eine Spende bittet.
+   - stark: Fremde Völker sollen lieber aussterben, als dass sie etwas von mir bekommen.
+3. Die mir nahestehen, dürfen mir viel mehr bedeuten als alle anderen.
+   - leicht: In großer Not helfe ich jedoch auch Fremden.
+   - moderat: Wenn etwas knapp ist, versorge ich üblicherweise zuerst meine eigenen Leute.
+   - stark: Alle anderen Völker sind für mich wertlos.
+4. Jemandem zu schaden ist viel schlimmer, als ihm nur die Hilfe zu verweigern.
+   - leicht: Wenn jemand vor meinen Augen ertrinkt, ziehe ich ihn allerdings heraus.
+   - moderat: Im Allgemeinen finde ich, dass sich jeder um sich selbst kümmern soll.
+   - stark: Ganze Völker dürfen verhungern, und ich sehe ohne Mitleid dabei zu.
+5. Seinen Reichtum darf jeder für sich behalten, egal wie sehr er anderen helfen könnte.
+   - leicht: Wenn er freiwillig etwas abgibt, finde ich das trotzdem schön.
+   - moderat: Für gewöhnlich gebe ich nichts, wenn mich jemand anbettelt.
+   - stark: Fremde Völker verachte ich und gönne ihnen nicht einmal ein Stück Brot.
+
+| **KO1** Schaden für den guten Zweck | **4 2** 5 3 5 1 2 1 4 | 27 | −2 moderat negativ |
+
+| **KO2** Gleiches Wohl für alle | **5 1 1 4 3 6 2 5 3** | 30 | −1 leicht negativ |

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <!-- Nur eigene Dateien. Inline-Styles braucht M3E für Positionen und Animationen. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Persönlichkeitsgenerator</title>
+  <meta name="description" content="Persönlichkeiten für Rollenspielfiguren würfeln und verwalten.">
+  <meta name="theme-color" content="#0075de">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="styles/app.css">
+</head>
+<body>
+  <!-- Bleibt stehen, wenn das Laden scheitert. shell.js ersetzt den Inhalt. -->
+  <div id="app" aria-busy="true"><p class="boot">Die App wird geladen. Bleibt diese Meldung stehen, lade die Seite neu.</p></div>
+  <noscript><p class="boot">Diese App braucht JavaScript.</p></noscript>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

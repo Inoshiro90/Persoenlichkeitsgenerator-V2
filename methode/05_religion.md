@@ -1,0 +1,185 @@
+# 5 I/E-R: die religiöse Orientierung
+
+| **R1** Eigener Glaube | H2.2 | O1.7 | TR.5 | TR.7 | TR.8 | W16.5 | W16.6 | M5.3 | M5.6 |
+
+| **R2** Trost im Glauben | A1.5 | −OB.2 | M1.2 | M3.1 | TR.2 | R1.2 | R1.3 | R1.8 | R1.9 |
+
+| **R3** Gemeinschaft im Glauben | −HA.9 | −TO.3 | R2.5 | R2.8 | neu | neu | neu | neu | neu |
+
+<!-- Würfelbogen -->
+
+| Platz | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| R1 Eigener Glaube | 2 | 45 | 86 | 39 | 87 | 97 | 98 | −93 | 10 |
+| R2 Trost im Glauben | −31 | 53 | 12 | −90 | −61 | 45 | 86 | −93 | 10 |
+| R3 Gemeinschaft im Glauben | −91 | 85 | −61 | −93 | **59** | **99** | **58** | **60** | **63** |
+
+Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
+
+<!-- /Würfelbogen -->
+
+### R1 Eigener Glaube
+
+**Positive Seite: gläubig, fromm, gottergeben**
+
+- Mittel, leicht: Glaubt an eine höhere Macht, ohne streng danach zu leben.
+- Mittel, moderat: Betet in der Regel morgens und abends.
+- Mittel, stark: Gibt für die Andacht alles andere auf.
+
+1. Ich beschäftige mich gern mit den Schriften und Lehren meines Glaubens.
+   - leicht: Einige Gebote darin halte ich allerdings für überholt.
+   - moderat: Mit Leuten, die dasselbe Bekenntnis haben, spreche ich oft über bestimmte Stellen daraus.
+   - stark: Jedes Wort davon ist für mich wahr, und ich befolge alle Vorschriften.
+2. Ich nehme mir gern Zeit, um für mich allein nachzudenken und zu beten.
+   - leicht: An Tagen mit viel Arbeit lasse ich beides jedoch manchmal ausfallen.
+   - moderat: In der Regel tue ich das morgens nach dem Aufstehen und abends vor dem Schlafen.
+   - stark: Jede wache Stunde gehört der Andacht, alles andere habe ich dafür aufgegeben.
+3. Ich habe die Nähe Gottes schon oft stark gespürt.
+   - leicht: Manchmal zweifle ich trotzdem daran, dass es ihn gibt.
+   - moderat: Bei der Andacht in der Stille geht es mir meistens so.
+   - stark: In jedem Augenblick ist er bei mir, und ich tue alles, was er verlangt.
+4. Ich gebe mir große Mühe, mein ganzes Leben nach meinem Glauben zu führen.
+   - leicht: Gelegentlich verstoße ich allerdings gegen eines der Gebote.
+   - moderat: Vor wichtigen Entscheidungen frage ich mich oft, was Gott von mir will.
+   - stark: Sogar unter Folter würde ich mich an jede religiöse Vorschrift halten.
+5. Meine gesamte Lebenseinstellung beruht auf meinem Glauben.
+   - leicht: Mit Leuten, die nicht religiös sind, verstehe ich mich trotzdem gut.
+   - moderat: An heiligen Tagen arbeite ich in der Regel nicht, sondern bete.
+   - stark: Ich gehöre ganz Gott, und über mein Schicksal bestimmt nur er.
+6. Der richtige Glaube ist wichtiger als jede gute Tat.
+   - leicht: Anderen in Not zu helfen, halte ich jedoch auch für eine Pflicht.
+   - moderat: Widerspricht ein Ratschlag den heiligen Schriften, folge ich normalerweise den Schriften.
+   - stark: Wer sich Gott nicht vollkommen unterwirft, dem nützt kein einziges Verdienst.
+7. Mein Glaube bestimmt jeden Tag, was ich tue und lasse.
+   - leicht: Bei unwichtigen Dingen entscheide ich allerdings danach, worauf ich gerade Lust habe.
+   - moderat: Was als Sünde gilt, meide ich meistens.
+   - stark: Einen eigenen Willen habe ich nicht mehr, ich folge in allem dem Willen Gottes.
+8. Mein Glaube ist mir das Wichtigste im Leben.
+   - leicht: Freundschaften pflege ich trotzdem.
+   - moderat: Ein Fest lasse ich fast immer ausfallen, wenn zur gleichen Zeit ein Gottesdienst ist.
+   - stark: Wenn Gott es verlangte, würde ich alles aufgeben und jeden verlassen.
+
+**Negative Seite: weltlich, unreligiös, gottlos**
+
+- Mittel, leicht: Lebt im Alltag meist ohne religiöse Bräuche.
+- Mittel, moderat: Denkt selten über den Glauben nach.
+- Mittel, stark: Will jeden Tempel abreißen.
+
+1. Gutes zu tun, ist mir wichtiger als der richtige Glaube.
+   - leicht: Wenn andere zusammen beten, bete ich allerdings mit.
+   - moderat: Über religiöse Fragen denke ich selten nach.
+   - stark: Götter gibt es nicht, und niemand braucht sie, um anständig zu handeln.
+2. Selbst wenn ich an einen Gott glaube, lebe ich im Alltag wie alle anderen.
+   - leicht: An hohen Feiertagen ist das jedoch anders, dann bete ich.
+   - moderat: Religiöse Bräuche wie das Fasten lasse ich häufig aus.
+   - stark: Es wäre mir recht, wenn alle Tempel der Welt abgerissen würden.
+3. Auch wenn ich an eine höhere Macht glaube, ist mir vieles andere im Leben wichtiger.
+   - leicht: In großer Not bitte ich sie trotzdem um Beistand.
+   - moderat: Mit religiösen Dingen befasse ich mich selten.
+   - stark: Käme ein Gott zu mir, würde ich ihn wegschicken.
+4. Schriften und Lehren über den Glauben langweilen mich.
+   - leicht: Alte Legenden über Götter und Wunder höre ich jedoch gern.
+   - moderat: Während einer Predigt denke ich meistens an etwas anderes.
+   - stark: Jedes heilige Buch würde ich ohne Bedenken verbrennen.
+5. Meine Zeit verbringe ich lieber mit anderen Dingen als mit Gebeten.
+   - leicht: Wenn ich großes Glück hatte, danke ich Gott allerdings manchmal mit einem kurzen Satz.
+   - moderat: Andachten bleibe ich üblicherweise fern.
+   - stark: Es gibt keine höhere Macht, die irgendetwas davon hören könnte.
+6. Ein Gott kommt mir vor wie eine Figur aus einer Geschichte.
+   - leicht: Dass es ihn gibt, halte ich trotzdem für möglich.
+   - moderat: Für angebliche Wunder finde ich im Allgemeinen eine natürliche Erklärung.
+   - stark: Ich verspotte ihn laut und fürchte keine Strafe dafür.
+7. Ich lebe so, wie ich will, egal was eine Religion vorschreibt.
+   - leicht: Vor Gläubigen verstoße ich jedoch nicht absichtlich gegen ihre Gebote.
+   - moderat: Ob etwas als Sünde gilt, kümmert mich für gewöhnlich wenig.
+   - stark: Nichts auf der Welt ist für mich heilig, kein Ort und kein Gott.
+8. Meine Lebenseinstellung beruht auf Vernunft und Erfahrung.
+   - leicht: Religiöse Feste feiere ich trotzdem gern mit.
+   - moderat: Wenn ich Rat brauche, gehe ich in der Regel nicht zu einem Priester.
+   - stark: Auf jedem Altar würde ich essen und trinken, denn für mich ist er ein gewöhnlicher Tisch.
+
+### R2 Trost im Glauben
+
+**Positive Seite: hoffend, trostsuchend, heilsbedürftig**
+
+- Mittel, leicht: Betet manchmal, wenn Sorgen drücken.
+- Mittel, moderat: Findet meistens im Gebet neue Kraft.
+- Mittel, stark: Fühlt sich ohne himmlischen Beistand jederzeit verloren.
+
+1. Ich bete vor allem, um Erleichterung und Schutz zu finden.
+   - leicht: Manchmal möchte ich dabei allerdings auch nur Danke sagen.
+   - moderat: Wenn ich mich fürchte, wende ich mich meistens zuerst an Gott.
+   - stark: Ohne himmlischen Beistand fühle ich mich in jedem Augenblick verloren.
+2. Der Glaube gibt mir vor allem Trost in Zeiten von Not und Trauer.
+   - leicht: Gespräche mit Freunden helfen mir jedoch genauso.
+   - moderat: Nach einer Andacht geht es mir gewöhnlich besser.
+   - stark: Nur Gott kann mich erlösen, nichts anderes auf der Welt.
+3. Beten ist für mich dazu da, inneren Frieden und Glück zu finden.
+   - leicht: Für beides muss ich allerdings auch selbst etwas tun.
+   - moderat: Wenn mich Sorgen quälen, rede ich in der Regel lange mit Gott darüber.
+   - stark: Tag und Nacht flehe ich um Erlösung, an nichts anderes denke ich.
+
+**Negative Seite: gefasst, selbsttröstend, hartgesotten**
+
+- Mittel, leicht: Bleibt in schweren Zeiten recht ruhig, ohne zu beten.
+- Mittel, moderat: Spricht sich gewöhnlich selbst Mut zu.
+- Mittel, stark: Vergießt niemals eine Träne, selbst im Sterben nicht.
+
+1. Schutz und Erleichterung finde ich bei mir selbst.
+   - leicht: In Todesangst würde ich Gott trotzdem darum bitten.
+   - moderat: Wenn ich mir Sorgen mache, beruhige ich mich meistens selbst.
+   - stark: Sogar im Sterben brauche ich keinen Trost und keinen Beistand.
+2. In Zeiten von Not und Trauer verlasse ich mich auf meine eigene Kraft.
+   - leicht: Religiöse Lieder beruhigen mich jedoch ein wenig.
+   - moderat: Fast immer spreche ich mir dann selbst Mut zu.
+   - stark: Auch wenn alle um mich herum sterben, vergieße ich keine Träne.
+3. Inneren Frieden und Glück finde ich bei der Arbeit und in der Natur.
+   - leicht: Ein ruhiger Ort wie ein leerer Tempel hilft mir allerdings dabei.
+   - moderat: Bei Kummer muntere ich mich in der Regel allein wieder auf.
+   - stark: Weder Folter noch der nahe Tod könnten mich erschüttern.
+
+### R3 Gemeinschaft im Glauben
+
+**Positive Seite: mitfeiernd, gemeindeverbunden, beitrittswütig**
+
+- Mittel, leicht: Besucht Gottesdienste gern, wenn Freunde mitkommen.
+- Mittel, moderat: Singt und betet fast immer am liebsten mit anderen.
+- Mittel, stark: Tritt jeder Glaubensgemeinschaft bei, egal welcher.
+
+1. Ich gehe zum Gottesdienst, weil ich dort leichter Freunde finde als anderswo.
+   - leicht: Beten möchte ich dort jedoch auch.
+   - moderat: Wenn er vorbei ist, bleibe ich normalerweise noch lange und rede mit den Leuten.
+   - stark: Jeder Gemeinde trete ich sofort bei, egal woran sie glaubt.
+2. Ich gehe hauptsächlich zum Gottesdienst, um Zeit mit Freunden zu verbringen.
+   - leicht: An hohen Feiertagen ist mir trotzdem auch die Andacht wichtig.
+   - moderat: Am besten gefällt mir dabei fast immer das gemeinsame Singen.
+   - stark: Ich werde Mitglied in jeder Gemeinde, von der ich erfahre.
+3. Bekannte zu sehen, ist für mich der wichtigste Grund, zum Gottesdienst zu gehen.
+   - leicht: Der Predigt höre ich allerdings auch aufmerksam zu.
+   - moderat: Wenn niemand von ihnen kommt, bleibe ich häufig auch weg.
+   - stark: Ich schließe mich jeder Religion an, sobald sie Versammlungen abhält.
+
+**Negative Seite: fernbleibend, gemeindefern, geselligkeitsfeindlich**
+
+- Mittel, leicht: Lässt religiöse Treffen oft aus.
+- Mittel, moderat: Geht nach der Andacht meistens ohne ein Gespräch.
+- Mittel, stark: Flieht vor jeder Versammlung.
+
+1. Freunde finde ich leichter außerhalb des Gottesdienstes.
+   - leicht: Wenn mich dort jemand anspricht, unterhalte ich mich jedoch gern.
+   - moderat: Gemeinden trete ich in der Regel nicht bei.
+   - stark: Jede Versammlung ist mir zuwider, und mit keinem der Anwesenden will ich etwas zu tun haben.
+2. Gottesdienst und Zeit mit Freunden sind für mich zwei getrennte Dinge.
+   - leicht: An hohen Feiertagen verbinde ich allerdings gern beides.
+   - moderat: Nach der Andacht gehe ich üblicherweise sofort, ohne mit jemandem zu reden.
+   - stark: Sobald irgendwo mehrere Leute zusammenkommen, verlasse ich den Ort.
+3. Beim Gottesdienst achte ich nur auf mich.
+   - leicht: Bekannte grüße ich trotzdem, wenn ich sie sehe.
+   - moderat: Einladungen der Gemeinde lehne ich im Allgemeinen ab.
+   - stark: Einen Tempel betrete ich nur, wenn sich außer mir niemand darin aufhält.
+
+| **R1** Eigener Glaube | **5 6 3 1 5 6 4 4 1** | 35 | +2 moderat positiv |
+
+| **R2** Trost im Glauben | **1 5 1 5 3 6 3 4 1** | 29 | −1 leicht negativ |
+
+| **R3** Gemeinschaft im Glauben | **4 5 3 4** 3 5 2 6 1 | 33 | +1 leicht positiv |
