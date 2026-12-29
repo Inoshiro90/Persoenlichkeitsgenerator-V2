@@ -1,4 +1,4 @@
-// Analyse einer Figur.
+// Erzähltexte einer Figur.
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -16,9 +16,9 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
       await saveNewCharacter(figure);
       return figure.id;
     }, dice);
-    await page.goto(base + '#/analyse');
-    await page.locator('m3e-list-action').getByText('Mira').click();
-    await page.waitForFunction(() => document.querySelector('h1').textContent === 'Analyse: Mira');
+    await page.goto(`${base}#/analyse/${id}`);   // Adresse bis Version 0.6
+    await page.waitForFunction(() => document.querySelector('h1').textContent === 'Mira');
+    assert.ok(page.url().endsWith(`#/figure/${id}/texts`));
     await audit(page, `${device}-analyse`);
     const panel = page.locator('m3e-expansion-panel[data-area=motive]'), texts = panel.locator('.narrative'), [before] = await stored(page);
     await panel.locator('.area').click();
@@ -53,8 +53,8 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     await dialog(page).getByText('Speichern', { exact: true }).click();
     await panel.getByText('von dir ergänzt').waitFor();
     await page.locator('m3e-button-segment[value=strong]').click();
-    await page.getByText(/schwächer gestützte nicht gezeigt/).waitFor();
-    assert.deepEqual([...new Set((await panel.locator('.narrative + .meta').allTextContents()).map(x => x.split(' · ')[0]))].sort(), ['Stark gestützt', 'von dir ergänzt']);
+    await page.getByText(/weniger passende nicht gezeigt/).waitFor();
+    assert.deepEqual([...new Set((await panel.locator('.narrative + .meta').allTextContents()).map(x => x.split(' · ')[0]))].sort(), ['Passt sehr gut', 'von dir ergänzt']);
     await page.locator('summary').getByText(/^Ungewöhnlich/).click();
     await page.locator('summary').getByText(/^Typisch/).click();
     await page.locator('summary').getByText('Änderungen (5)').click();
@@ -68,10 +68,9 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     await press2('Löschen');
     await page.locator('m3e-snackbar').getByText('Rückgängig').click();
     await panel.getByText('Ganz eigener Gedanke.').waitFor();
-    await page.locator('m3e-button').getByText('Zur Figur').click();
-    await page.waitForFunction(() => document.querySelector('h1').textContent === 'Mira');
     await page.goto(`${base}#/analyse/fehlt`);
     await page.getByText('Diese Figur gibt es auf diesem Gerät nicht.').waitFor();
-    assert.ok(id);
+    await page.goto(`${base}#/analyse`);
+    await page.locator('m3e-list-action').getByText('Mira').waitFor();
   });
 }

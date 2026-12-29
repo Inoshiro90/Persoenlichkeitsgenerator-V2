@@ -1,0 +1,149 @@
+// Phase C: eine Seite je Figur mit Kurzporträt, Notizen, Spielkarte, neuen Erzählregeln und Suche. Ganze Abläufe.
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { test } from 'node:test';
+import { audit, base, dialog, engine, open, press, stored, tab } from './browser.mjs';
+
+/** Speichert eine Figur mit den Würfeln der ersten Referenzfigur und öffnet sie. */
+async function mira(page, changes = {}) {
+  const { dice } = JSON.parse(await readFile(new URL('reference-2.json', import.meta.url), 'utf8'))[0];
+  const id = await page.evaluate(async ({ dice, changes }) => {
+    const { generateCharacter, saveNewCharacter } = await import('./src/application/characters.js'), { currentMethod } = await import('./src/domain/methods.js');
+    const values = currentMethod.fields.map(f => dice[f]), figure = { ...generateCharacter('Mira', currentMethod.scopes.full, () => values.shift()), ...changes };
+    await saveNewCharacter(figure);
+    return figure.id;
+  }, { dice, changes });
+  await page.goto(`${base}#/figure/${id}`);
+  await page.locator('m3e-tab').first().waitFor();
+  return id;
+}
+const saved = (page, check, value) => page.waitForFunction(async ({ check, value }) => {
+  const [c] = await (await import('./src/application/characters.js')).listCharacters();
+  return JSON.stringify(c[check]) === JSON.stringify(value);
+}, { check, value });
+
+for (const [device, width, height, colorScheme] of [['smartphone', 390, 844, 'dark'], ['desktop', 1280, 800, 'light']]) {
+  test(`Kurzporträt und Notizen auf ${device}: höchstens zwei Bildschirme, austauschen, von selbst speichern, Würfel bleiben`, async t => {
+    const { page } = await open(t, { viewport: { width, height }, colorScheme });
+    await mira(page);
+    const [before] = await stored(page), items = page.locator('.portrait > li');
+    await items.nth(9).waitFor();
+    const pages = await page.evaluate(() => { const main = document.querySelector('main'); return main.scrollHeight / main.clientHeight; });
+    assert.ok(pages <= 2, `${pages} Bildschirme`);
+    const old = await items.allTextContents();
+    await page.reload();
+    await items.nth(9).waitFor();
+    assert.deepEqual(await items.allTextContents(), old, 'gleiche Figur, gleiches Kurzporträt');
+
+    await items.nth(1).locator('m3e-icon-button').click();
+    await audit(page, `${device}-austauschen`);
+    await dialog(page).locator('select').selectOption('KB1');
+    await dialog(page).getByText('Übernehmen', { exact: true }).click();
+    await saved(page, 'pins', { 1: 'KB1' });
+    await page.waitForFunction(() => !document.querySelector('m3e-dialog'));
+    await items.nth(5).locator('m3e-icon-button').click();
+    await dialog(page).locator('.option').nth(3).click();
+    const text = await dialog(page).locator('.option').nth(3).textContent();
+    await dialog(page).getByText('Übernehmen', { exact: true }).click();
+    await items.nth(5).getByText(text).waitFor();
+    const now = await items.allTextContents();
+    assert.deepEqual(now.map((x, i) => x !== old[i]), old.map((_, i) => i === 1 || i === 5), 'nur die ausgetauschten Plätze ändern sich');
+
+    await tab(page, 'Notizen');
+    await page.getByLabel('Rolle').fill('Wirtin im Grenzdorf');
+    await page.getByLabel('Geheimnis').fill('Kennt den Weg durch den Berg.');
+    await saved(page, 'notes', { role: 'Wirtin im Grenzdorf', secret: 'Kennt den Weg durch den Berg.' });
+    await page.getByText('Gespeichert.', { exact: true }).waitFor();
+    await audit(page, `${device}-notizen`);
+    await page.getByLabel('Rolle').fill('Wirtin');
+    await page.locator('m3e-nav-item:visible').getByText('Einstellungen').click();   // sofort weg, ohne auf das Speichern zu warten
+    await saved(page, 'notes', { role: 'Wirtin', secret: 'Kennt den Weg durch den Berg.' });
+    await page.goBack();
+    await page.waitForFunction(() => document.querySelector('m3e-tab[selected]')?.dataset.tab === 'notes');
+    assert.equal(await page.getByLabel('Rolle').inputValue(), 'Wirtin');
+    await page.getByLabel('Geheimnis').fill('');
+    await saved(page, 'notes', { role: 'Wirtin' });
+    await tab(page, 'Kurzporträt');
+    await page.getByText('Wirtin', { exact: true }).waitFor();
+    await press(page, 'Alles automatisch wählen');
+    await saved(page, 'pins', {});
+    const [after] = await stored(page);
+    assert.deepEqual([after.dice, after.results, after.sentences, after.narrative], [before.dice, before.results, before.sentences, before.narrative]);
+  });
+}
+
+test('Spielkarte: eine Seite A4 ohne Geheimnis, im Druck steht nur sie', async t => {
+  const { page } = await open(t, { init: () => { window.print = () => { window.printed = true; }; } });
+  await mira(page, { notes: { role: 'R'.repeat(100), look: 'Aussehen mit Worten. '.repeat(23), secret: 'Verrat', text: 'Privat' } });
+  await press(page, 'Spielkarte drucken');
+  assert.ok(await page.evaluate(() => window.printed));
+  await page.emulateMedia({ media: 'print' });
+  assert.deepEqual(await page.evaluate(() => [...document.body.children].filter(e => e.getClientRects().length).map(e => e.className)), ['sheet']);
+  const card = await page.locator('.sheet').innerText();
+  assert.ok(card.startsWith('Mira') && !/Verrat|Privat/.test(card));
+  assert.equal(await page.locator('.sheet dd').count(), 10);
+  if (engine === 'chromium') assert.equal((await page.pdf({ preferCSSPageSize: true })).toString('latin1').match(/\/Type\s*\/Page\b/g).length, 1);   // nur dort lässt sich ein PDF erzeugen
+  await page.emulateMedia({ media: 'screen' });
+  await page.goto(base + '#/manage');
+  await page.waitForFunction(() => !document.querySelector('.sheet'));
+});
+
+test('Neue Erzählregeln gelten für ältere Figuren nur auf Wunsch, der alte Stand bleibt', async t => {
+  const { page } = await open(t);
+  const edits = { M01: { status: 'hidden' } }, narrative = { version: 2, edits, own: [], log: [] };
+  await mira(page, { narrative });
+  await press(page, 'Änderungen ansehen');
+  await dialog(page).getByText(/^\d+ Texte? entf(ällt|allen):$/).waitFor();
+  await audit(page, 'regeln-vorschau');
+  await dialog(page).getByText('Abbrechen').click();
+  await page.waitForFunction(() => !document.querySelector('m3e-dialog'));
+  assert.deepEqual((await stored(page))[0].narrative, narrative);
+  await press(page, 'Änderungen ansehen');
+  await dialog(page).getByText('Übernehmen', { exact: true }).click();
+  await saved(page, 'narrative', { ...narrative, version: 4 });
+  await page.getByRole('button', { name: 'Änderungen ansehen' }).waitFor({ state: 'hidden' });
+  assert.deepEqual(await page.evaluate(async () => (await (await import('./src/application/characters.js')).listBackups()).states.map(s => [s.reason, s.character.narrative.version])), [['rules', 2]]);
+});
+
+test('Stufe erklärt sich beim Antippen und führt zur Erklärseite', async t => {
+  const { page } = await open(t, { viewport: { width: 360, height: 740 } });
+  await mira(page);
+  assert.ok(await page.locator('m3e-tab').last().evaluate(e => e.getBoundingClientRect().right <= innerWidth), 'alle vier Reiter passen nebeneinander');
+  await tab(page, 'Eigenschaften');
+  await page.locator('m3e-expansion-panel').getByText('das Temperament').click();
+  await page.locator('.level').first().click();
+  await dialog(page).getByText('Es heißt nicht schlecht.').waitFor();
+  assert.equal(await dialog(page).locator('li').count(), 6);
+  await audit(page, 'stufen');
+  await dialog(page).getByText('So entsteht deine Figur').click();
+  await page.waitForFunction(() => document.querySelector('h1').textContent === 'So entsteht deine Figur' && !document.querySelector('m3e-dialog'));
+  await audit(page, 'erklaerung');
+});
+
+test('1000 Figuren: erste Einträge unter einer Sekunde, Suche findet nach Namen', async t => {
+  const { page } = await open(t);
+  await page.evaluate(async () => {
+    const c = await import('./src/application/characters.js'), { currentMethod } = await import('./src/domain/methods.js');
+    await c.putCharacters(Array.from({ length: 1000 }, (_, i) => c.generateCharacter(`Figur Ä${i}`, currentMethod.scopes.full)), 'import');
+  });
+  const time = await page.evaluate(async () => {
+    const start = performance.now();
+    location.hash = '#/manage';
+    while (!document.querySelector('m3e-list-action')) await new Promise(requestAnimationFrame);
+    return performance.now() - start;
+  });
+  t.diagnostic(`Liste nach ${Math.round(time)} ms`);
+  assert.ok(time < 1000, `${time} ms`);
+  const rows = page.locator('m3e-list-action');
+  assert.equal(await rows.count(), 50);
+  await press(page, 'Weitere Figuren zeigen (950)');
+  await page.waitForFunction(() => document.querySelectorAll('m3e-list-action').length === 100);
+  await page.getByLabel('Figur suchen').fill('ä99');
+  await page.getByText('11 von 1000 Figuren').waitFor();
+  assert.equal(await rows.count(), 11);
+  await audit(page, 'suche');
+  await page.getByLabel('Figur suchen').fill('gibt es nicht');
+  await page.getByText('0 von 1000 Figuren').waitFor();
+  await page.getByRole('button', { name: 'Suche leeren' }).click();
+  await page.waitForFunction(() => document.querySelectorAll('m3e-list-action').length === 50);
+});

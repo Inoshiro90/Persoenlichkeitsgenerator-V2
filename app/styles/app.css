@@ -92,3 +92,37 @@ m3e-dialog .stack { padding-top: 8px; }   /* sonst schneidet der Dialog die Besc
 .areas, m3e-expansion-panel > .stack { grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); }
 m3e-expansion-panel > .stack > :not(.trait) { grid-column: 1 / -1; }
 m3e-expansion-panel:has(> .stack > *) { grid-column: 1 / -1; }   /* nach Inhalt statt [open], sonst springt die Breite schon beim Zuklappen */
+
+/* Figurenseite */
+.tab { display: grid; gap: 12px; padding: 12px 4px 4px; }   /* der Rand lässt Platz für den Fokusrahmen */
+.tab > m3e-button { justify-self: start; }
+.tab > * { min-width: 0; }
+m3e-tab { --m3e-tab-padding-start: 4px; --m3e-tab-padding-end: 4px; }
+@media (max-width: 379.98px) { m3e-tab { --m3e-tab-font-size: .8125rem; --m3e-tab-padding-start: 2px; --m3e-tab-padding-end: 2px; } }   /* sonst ragt der vierte Reiter hinaus */
+.row > p { max-width: none; }
+[hidden] { display: none !important; }
+.portrait { line-height: 1.4; }
+.portrait > li + li { margin-top: 8px; }
+.portrait m3e-icon-button { margin-inline-end: -12px; }
+.portrait h3 { font-size: .875rem; color: var(--md-sys-color-on-surface-variant); }
+.level { min-height: 32px; padding: 0; border: 0; font: inherit; font-size: .875rem; text-align: start; text-decoration: underline; text-underline-offset: 3px;
+  color: var(--md-sys-color-on-surface-variant); background: none; cursor: pointer; }
+a { color: var(--md-sys-color-primary); }
+select { width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--md-sys-color-outline); border-radius: 8px; font: inherit; color: inherit; background: var(--md-sys-color-surface); }
+m3e-search-bar { width: 100%; }
+
+/* Spielkarte: steht neben der App und erscheint nur auf Papier */
+.sheet { display: none; }
+@media print {
+  @page { size: A4; margin: 15mm; }
+  html, body { height: auto; background: #fff; }
+  body:has(> .sheet) > :not(.sheet) { display: none; }
+  body > .sheet { display: block; font-size: 11pt; line-height: 1.35; color: #000; }
+  .sheet h1 { font-size: 20pt; font-weight: 600; }
+  .sheet h2 { margin: 5mm 0 2mm; padding-top: 2mm; border-top: 1px solid #000; font-size: 13pt; }
+  .sheet .role { font-weight: 600; }
+  .sheet dl { display: grid; grid-template-columns: 45mm 1fr; gap: 2.5mm 5mm; margin: 0; }
+  .sheet dt { font-weight: 600; overflow-wrap: anywhere; }
+  .sheet dd { margin: 0; }
+  .sheet small { font-weight: 400; color: #444; }
+}

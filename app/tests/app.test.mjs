@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { test } from 'node:test';
-import { audit, axeSource, base, dialog, engine, open, press, root, stored, overrideSw, setOffline } from './browser.mjs';
+import { audit, axeSource, base, dialog, engine, open, pick, press, root, stored, overrideSw, setOffline, tab } from './browser.mjs';
 
 const heading = page => page.locator('h1');
 
@@ -12,7 +12,7 @@ test('Dateiliste des Service Workers ist aktuell', () => {
   execFileSync(process.execPath, [join(root, 'tests/make-precache.mjs'), '--check']);
 });
 
-test('Navigation: vier Bereiche, Adresse, Titel, Fokus und Zurück', async t => {
+test('Navigation: drei Bereiche, Adresse, Titel, Fokus und Zurück', async t => {
   const { page } = await open(t);
   assert.equal(await heading(page).textContent(), 'Erstellen');
   await page.locator('.rail').getByText('Verwalten').click();
@@ -195,6 +195,7 @@ test('Eigene Auswahl, einzelner Würfel, Bereich, Verwerfen, Umbenennen, Textlä
   await page.getByRole('group').getByText('die Ehre').click();
   await page.getByText('1 Bereich · 1 Eigenschaft · 9 Würfel').waitFor();
   await press(page, 'Figur würfeln');
+  await tab(page, 'Eigenschaften');
   await page.getByText('1 Bereich · 1 Eigenschaft · 9 Würfel · 0 gesperrt').waitFor();
   const [first] = await stored(page);
   assert.match(first.name, /^Figur \d{4}-\d\d-\d\d \d\d:\d\d:\d\d$/);
@@ -218,10 +219,10 @@ test('Eigene Auswahl, einzelner Würfel, Bereich, Verwerfen, Umbenennen, Textlä
   await page.getByText('9 Würfel · 1 gesperrt').waitFor();
 
   const paragraphs = page.locator('.trait > p');
-  assert.equal(await paragraphs.count(), 2);
+  assert.equal(await paragraphs.count(), 2);   // Adjektiv und Beschreibung
   await page.getByText('Kurz', { exact: true }).click();
   await page.waitForFunction(() => document.querySelectorAll('.trait > p').length === 1);
-  await press(page, 'Umbenennen');
+  await pick(page, 'Mehr', 'Umbenennen');
   await page.getByLabel('Name', { exact: true }).fill('Ärger & Söhne <b>');
   await dialog(page).getByText('Speichern', { exact: true }).click();
   await page.waitForFunction(() => document.querySelector('h1').textContent === 'Ärger & Söhne <b>');
@@ -233,8 +234,7 @@ test('Datei: Hin- und Rückweg ohne Verlust, Vorschau, Kopie, Ersetzen, unbrauch
   await press(page, 'Figur würfeln');
   await page.getByText('Zuletzt geändert').waitFor();
   const [original] = await stored(page);
-  const pick = async label => { await press(page, 'Exportieren'); await page.locator('m3e-menu-item').getByText(label, { exact: true }).click(); };
-  const saveAs = async label => { const [file] = await Promise.all([page.waitForEvent('download'), pick(label)]); return file; };
+  const saveAs = async label => { const [file] = await Promise.all([page.waitForEvent('download'), pick(page, 'Exportieren', label)]); return file; };
   const saved = await saveAs('Sicherung (.json)');
   assert.match(saved.suggestedFilename(), /^Mira-\d{4}-\d\d-\d\d\.json$/);
   const text = await readFile(await saved.path(), 'utf8');
@@ -244,16 +244,16 @@ test('Datei: Hin- und Rückweg ohne Verlust, Vorschau, Kopie, Ersetzen, unbrauch
   const plain = await readFile(await txt.path(), 'utf8');
   const [traits, narrative] = plain.split('\n\nErzähltexte\n\n');
   assert.equal(traits.match(/^- /gm).length, 40);
-  assert.match(narrative, /^- .+ \((Stark gestützt|Plausible Interpretation|Mögliche Hypothese) · automatisch\)$/m);
+  assert.match(narrative, /^- .+ \((Passt sehr gut|Passt gut|Idee) · automatisch\)$/m);
   assert.ok(plain.startsWith('Mira\n\n') && plain.includes('\n\nDas Temperament\n\n- Aufrichtigkeit: '));
   assert.match(await readFile(await md.path(), 'utf8'), /^# Mira\n[^]*\n## Das Temperament\n\n- \*\*Aufrichtigkeit\*\*: /);
   const readable = engine === 'chromium';   // nur dort darf ein Test die Zwischenablage lesen
   if (readable) await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
-  await pick('Text kopieren');
+  await pick(page, 'Exportieren', 'Text kopieren');
   await page.locator('m3e-snackbar').getByText('Text kopiert.').waitFor();
   if (readable) assert.equal(await page.evaluate(() => navigator.clipboard.readText()), plain);
 
-  await press(page, 'Löschen');
+  await pick(page, 'Mehr', 'Löschen');
   await page.getByText('Noch keine Figuren gespeichert.').waitFor();
   await page.locator('m3e-snackbar').getByText('Rückgängig').click();
   await page.locator('m3e-list-action').getByText('Mira').waitFor();
@@ -284,7 +284,7 @@ test('Datei: Hin- und Rückweg ohne Verlust, Vorschau, Kopie, Ersetzen, unbrauch
   }
   await page.locator('summary').getByText(/^Stände anzeigen/).click();
   await page.locator('main').getByText('vor dem Einlesen einer Datei').waitFor();
-  for (const [body, message] of [['{', 'beschädigt oder keine Sicherung'], ['{}', 'nicht aus dieser App'], [JSON.stringify({ ...data, formatVersion: 4 }), 'neuere Version der App']]) {
+  for (const [body, message] of [['{', 'beschädigt oder keine Sicherung'], ['{}', 'nicht aus dieser App'], [JSON.stringify({ ...data, formatVersion: 5 }), 'neuere Version der App']]) {
     await choose(body);
     await page.locator('m3e-snackbar').getByText(message).waitFor();
   }
@@ -310,6 +310,7 @@ test('Zwei Tabs überschreiben sich nicht, beschädigte und fehlende Figuren ble
     return [errors, (await c.listCharacters())[0].name, (await c.listBackups()).total];
   }), [['error.character.changed', 'error.character.changed'], 'Anderer Tab', 0]);
   await page.reload();
+  await tab(page, 'Eigenschaften');
   const renamed = p => p.waitForFunction(() => document.querySelector('h1').textContent === 'Zweiter Tab');
   const second = await page.context().newPage();
   await second.goto(page.url());
@@ -351,8 +352,9 @@ test('Stand aus Phase 2 wird übernommen, die Sicherung davor lässt sich zurüc
   await page.locator('m3e-list-action').getByText('Alt').waitFor();
   assert.deepEqual((await stored(page)).map(c => c.name).sort(), ['Alt', 'Figur 2026-12-27 21:04:05', 'Figur 2026-12-27 21:04:05-2']);
   await page.locator('m3e-list-action').getByText('Alt').click();
+  await tab(page, 'Eigenschaften');
   await page.getByText('9 Würfel · 0 gesperrt').waitFor();
-  await press(page, 'Löschen');
+  await pick(page, 'Mehr', 'Löschen');
   await page.locator('summary').getByText(/^Stände anzeigen/).click();
   await page.locator('main').getByRole('button', { name: /^Sicherung vor einer Aktualisierung/ }).click();
   await dialog(page).getByText('Neu: Alt').waitFor();
@@ -398,6 +400,9 @@ test('Nur mit der Tastatur: Figur würfeln, Bereich öffnen, sperren, neu würfe
   await page.keyboard.press('ArrowDown');
   await page.keyboard.press('ArrowUp');
   await reach('Figur würfeln');
+  await page.keyboard.press('Enter');
+  await reach('Kurzporträt');
+  await page.keyboard.press('ArrowRight');
   await page.keyboard.press('Enter');
   await page.getByText('75 Würfel · 0 gesperrt').waitFor();
   const [{ dice }] = await stored(page);

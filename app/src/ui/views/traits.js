@@ -1,0 +1,121 @@
+// Reiter „Eigenschaften“: Adjektive, Bereiche mit Beschreibungen, Neuwürfeln und Sperren.
+import { applyReroll, rerollCharacter, setLocks, setSentence } from '../../application/characters.js';
+import { adjectiveList } from '../../application/document.js';
+import { emit } from '../../core/events.js';
+import { capitalize, count, t } from '../../core/text.js';
+import { dependents, fieldsOf, lockedFields, ownFields } from '../../domain/engine.js';
+import { describe, sentenceCount } from '../../domain/methods.js';
+import { getSettings, setSetting } from '../../infrastructure/settings.js';
+import { h } from '../dom.js';
+import { icon } from '../icons.js';
+import { act, ask, button, card, choice, combine, disclosure, levelButton } from '../parts.js';
+
+export function traitsTab(figure) {
+  const { method, names, signal, save } = figure, { instruments } = figure.current.character;
+  const areas = method.instruments.filter(i => instruments.includes(i.id)), fields = fieldsOf(method, instruments);
+  const fieldName = field => { const [trait, place] = field.split('.'); return t('figure.field', { name: names.get(trait), place }); };
+  const adjective = (trait, level) => describe(method.version, trait, level).short;
+  const lock = (ids, locked) => save(() => setLocks(figure.current.character, ids, locked));
+  const lockButton = (name, ids, { selected, disabled, key }) => h('m3e-icon-button', {
+    toggle: true, selected, disabled, 'data-key': key, 'aria-label': t('figure.lock', { name }), onclick: act(() => lock(ids, !selected)),
+  }, icon('lock-open'), h('span', { slot: 'selected' }, icon('lock')));
+
+  async function roll(wanted) {
+    const base = figure.current.character, result = rerollCharacter(base, wanted);
+    if (!result.rolled.length) return emit('notice', { key: 'figure.allLocked' });
+    const levels = result.changes.filter(c => c.before.level !== c.after.level), sums = result.changes.length - levels.length;
+    const ok = await ask({
+      title: t('preview.title'), confirm: t('preview.apply'), cancel: t('preview.discard'), signal,
+      body: [
+        h('p', {}, t('preview.rolled', { rolled: count('size.dice', result.rolled.length), locked: result.locked })),
+        h('p', {}, levels.length ? count('preview.changes', levels.length) : t('preview.none')),
+        levels.length > 0 && h('ul', { tabindex: '0' }, levels.map(c => h('li', {},
+          t('preview.change', { name: c.name, before: adjective(c.id, c.before.level), after: adjective(c.id, c.after.level) })))),
+        sums > 0 && h('p', {}, count('preview.sums', sums)),
+      ],
+    });
+    if (ok) await save(() => applyReroll(base, result));
+  }
+
+  /** Zeigt alle Kernsätze derselben Seite mit ihrem Zusatz zur Auswahl. */
+  async function chooseSentence(trait, level) {
+    const now = figure.current.character.sentences[trait.id];
+    let chosen = now;
+    const group = h('m3e-radio-group', { 'aria-label': t('figure.sentence'), class: 'options' }, Array.from({ length: sentenceCount(method.version, trait.id, level) }, (_, n) => {
+      const text = describe(method.version, trait.id, level, n).long;
+      return h('label', { class: 'option' }, h('m3e-radio', { value: n, checked: n === now, 'aria-label': text }), h('span', {}, text));
+    }));
+    group.addEventListener('change', e => { chosen = Number(e.target.value); });
+    const ok = await ask({ title: t('figure.sentenceTitle', { name: trait.name }), body: group, confirm: t('preview.apply'), cancel: t('import.cancel'), signal });
+    if (ok && chosen !== now) await save(() => setSentence(figure.current.character, trait.id, chosen));
+  }
+
+  const openDice = new Set();
+  function dice({ id: traitId, parts }) {
+    const { locks } = figure.current.character;
+    return [h('p', { class: 'meta' }, t('figure.diceHint')), h('ul', { class: 'plain' }, parts.map(({ field, mirrored, rolled, value }) => {
+      const name = fieldName(field), users = dependents(method, instruments, [field]);
+      const holders = users.filter(trait => locks.includes(trait.id)).map(trait => trait.name);
+      return h('li', { class: 'row' },
+        h('span', {}, `${name}: ${t(mirrored ? 'figure.mirrored' : 'figure.value', { rolled, value })}`,
+          h('small', {}, count('figure.usedBy', users.length), holders.length > 0 && ` · ${t('figure.lockedBy', { names: holders.join(', ') })}`)),
+        // Hält eine gesperrte Eigenschaft den Würfel fest, lässt er sich nur dort lösen
+        lockButton(name, [field], { selected: locks.includes(field) || holders.length > 0, disabled: holders.length > 0, key: `lock ${traitId} ${field}` }),
+        h('m3e-icon-button', { 'data-key': `roll ${traitId} ${field}`, 'aria-label': t('figure.rollField', { name }), onclick: act(() => roll([field])) }, icon('dices')));
+    }))];
+  }
+
+  function traitView(trait) {
+    const result = figure.current.calculated.find(r => r.id === trait.id), { textLength } = getSettings();
+    const text = describe(method.version, trait.id, result.level, figure.current.character.sentences[trait.id]);
+    return h('section', { class: 'trait' },
+      h('div', { class: 'row' },
+        h('div', {}, h('h3', {}, trait.name), levelButton(t('figure.level', { level: t(`level.${result.level}`), sum: result.sum }), signal)),
+        lockButton(trait.name, [trait.id], { selected: figure.current.character.locks.includes(trait.id), key: `lock ${trait.id}` })),
+      h('p', {}, h('strong', {}, text.short)),
+      textLength !== 'short' && h('p', {}, text[textLength]),
+      textLength === 'long' && sentenceCount(method.version, trait.id, result.level) > 1 && h('m3e-button', {
+        'data-key': `sentence ${trait.id}`, 'aria-label': t('figure.sentenceFor', { name: trait.name }), onclick: act(() => chooseSentence(trait, result.level)),
+      }, t('figure.sentence')),
+      disclosure(openDice, `dice ${trait.id}`, t('figure.dice', { name: trait.name }), () => dice(result)));
+  }
+
+  const panels = areas.map(area => {
+    const body = h('div', { class: 'stack' });
+    const ids = area.traits.map(trait => trait.id);
+    const panel = h('m3e-expansion-panel', { 'data-area': area.id },
+      h('span', { slot: 'header', class: 'area' }, capitalize(area.subject), h('small', {}, `${count('size.traits', ids.length)} · ${area.name}`)), body);
+    const paint = () => {   // geschlossene Bereiche bleiben leer, sonst wären es bis zu 190 Eigenschaften auf einmal
+      if (!panel.open) return body.replaceChildren();
+      const locked = ids.every(trait => figure.current.character.locks.includes(trait));
+      body.replaceChildren(
+        h('div', { class: 'actions' },
+          button(t('figure.rollArea'), () => roll([...new Set(area.traits.flatMap(ownFields))]), 'filled'),
+          h('m3e-button', { variant: 'outlined', 'data-key': `area ${area.id}`, onclick: act(() => lock(ids, !locked)) }, t(locked ? 'figure.unlockArea' : 'figure.lockArea'))),
+        ...area.traits.map(traitView));
+    };
+    panel.addEventListener('opening', () => queueMicrotask(paint));
+    panel.addEventListener('closed', paint);
+    return { panel, paint };
+  });
+
+  const toggle = h('m3e-switch', { checked: getSettings().traitNames === 'shown', 'aria-label': t('figure.traitNames') });
+  toggle.addEventListener('change', () => setSetting('traitNames', toggle.checked ? 'shown' : 'hidden'));
+  const traitNames = h('label', { class: 'option' }, toggle, h('span', {}, t('figure.traitNames')));
+
+  const overview = h('p'), shown = h('p', { class: 'meta', role: 'status' }), adjectives = h('p', { class: 'adjectives' });
+  const paint = () => {
+    const { character, calculated } = figure.current;
+    overview.textContent = [count('size.instruments', areas.length), count('size.traits', calculated.length), count('size.dice', fields.length),
+      count('size.locked', fields.filter(f => lockedFields(method, character.locks).has(f)).length)].join(' · ');
+    const list = adjectiveList(figure.current, getSettings());
+    shown.textContent = t('figure.shown', { n: list.length, all: calculated.length });
+    adjectives.textContent = list.join(', ');
+    panels.forEach(p => p.paint());
+  };
+
+  return { paint, content: [
+    card(t('figure.adjectives'), combine('adjectives', '123'), traitNames, shown, adjectives),
+    h('h2', {}, t('figure.areas')), overview, button(t('figure.rollAll'), () => roll(fields), 'filled'), choice('textLength'),
+    h('div', { class: 'areas' }, panels.map(p => p.panel))] };
+}

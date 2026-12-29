@@ -6,19 +6,19 @@ import { t } from '../core/text.js';
 import { getSettings } from '../infrastructure/settings.js';
 import { h } from './dom.js';
 import { icon } from './icons.js';
-import { renderAnalyse } from './views/analyse.js';
+import { renderAbout } from './views/about.js';
 import { renderConfigure } from './views/configure.js';
 import { renderCreate } from './views/create.js';
 import { renderFigure } from './views/figure.js';
 import { renderManage } from './views/manage.js';
 
-/** Module der Oberfläche. `render(main, signal, { param, setTitle })` füllt den Bereich, `signal` endet beim Verlassen, `param` steht in der Adresse dahinter. */
+/** Module der Oberfläche. `render(main, signal, { param, tab, setTitle })` füllt den Bereich, `signal` endet beim Verlassen, `param` und `tab` stehen in der Adresse dahinter. */
 const AREAS = [
   { id: 'create', icon: 'dices', render: renderCreate },
   { id: 'manage', icon: 'users', render: renderManage },
   { id: 'figure', parent: 'manage', render: renderFigure },
-  { id: 'analyse', icon: 'chart-column', render: renderAnalyse },
   { id: 'configure', icon: 'settings', render: renderConfigure },
+  { id: 'about', parent: 'configure', render: renderAbout },
 ];
 
 const navItems = () => AREAS.filter(a => !a.parent).map(a => h('m3e-nav-item', { href: `#/${a.id}`, 'data-area': a.id }, h('span', { slot: 'icon' }, icon(a.icon)), t(`area.${a.id}`)));
@@ -46,7 +46,9 @@ export function mountShell(root) {
 
   let leave = null;
   async function show(focus) {
-    const [, id, param] = location.hash.split('/'), area = AREAS.find(a => a.id === id) ?? AREAS[0], nav = area.parent ?? area.id;
+    const old = location.hash.match(/^#\/analyse(?:\/(.+))?$/);   // bis Version 0.6 ein eigener Bereich
+    if (old) history.replaceState(null, '', old[1] ? `#/figure/${old[1]}/texts` : '#/manage');
+    const [, id, param, tab] = location.hash.split('/'), area = AREAS.find(a => a.id === id) ?? AREAS[0], nav = area.parent ?? area.id;
     leave?.abort();
     const { signal } = leave = new AbortController();
     const setTitle = text => {
@@ -59,7 +61,7 @@ export function mountShell(root) {
     main.replaceChildren();
     main.scrollTop = 0;
     if (focus) title.focus();
-    try { await area.render(main, signal, { param, setTitle }); } catch (error) {   // ein kaputter Bereich lässt die übrigen laufen
+    try { await area.render(main, signal, { param, tab, setTitle }); } catch (error) {   // ein kaputter Bereich lässt die übrigen laufen
       if (signal.aborted) return;
       main.replaceChildren(h('p', { class: 'empty', role: 'alert' }, t(error.key ?? 'error.view')));
       report(error, error.key ?? 'error.view');

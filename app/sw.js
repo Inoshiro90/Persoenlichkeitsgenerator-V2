@@ -1,6 +1,6 @@
 // Die Liste zwischen den Markierungen schreibt tests/make-precache.mjs. Nach jeder Änderung an App-Dateien ausführen.
 // <precache>
-const VERSION = 'daca2d1d3e66';
+const VERSION = '0fa0bb208ccd';
 const FILES = [
   "./",
   "icons/apple-touch-icon.png",
@@ -19,12 +19,16 @@ const FILES = [
   "src/domain/analysis.js",
   "src/domain/engine.js",
   "src/domain/errors.js",
+  "src/domain/excludes.js",
   "src/domain/method-1.js",
   "src/domain/method-2.js",
   "src/domain/methods.js",
   "src/domain/narrative.js",
+  "src/domain/portrait.js",
   "src/domain/rules-1.js",
   "src/domain/rules-2.js",
+  "src/domain/rules-3.js",
+  "src/domain/rules-4.js",
   "src/domain/sentence-counts.js",
   "src/domain/texts-1.js",
   "src/domain/texts-2.js",
@@ -40,11 +44,15 @@ const FILES = [
   "src/ui/icons.js",
   "src/ui/parts.js",
   "src/ui/shell.js",
-  "src/ui/views/analyse.js",
+  "src/ui/views/about.js",
   "src/ui/views/configure.js",
   "src/ui/views/create.js",
   "src/ui/views/figure.js",
   "src/ui/views/manage.js",
+  "src/ui/views/notes.js",
+  "src/ui/views/portrait.js",
+  "src/ui/views/texts.js",
+  "src/ui/views/traits.js",
   "styles/app.css",
   "vendor/fonts/fonts.css",
   "vendor/fonts/inter-latin-400-normal.woff2",

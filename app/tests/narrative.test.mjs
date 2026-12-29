@@ -4,11 +4,12 @@ import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import { checkCharacter, generateCharacter } from '../src/application/characters.js';
 import { documentText } from '../src/application/document.js';
-import { changeNarrative, checkNarrative, emptyNarrative, narrativeEntries, TEXT_MAX, visibleEntries } from '../src/application/narrative.js';
-import { connections } from '../src/domain/analysis.js';
-import { calculate, traitsOf } from '../src/domain/engine.js';
+import { changeNarrative, checkNarrative, emptyNarrative, narrativeEntries, newerRules, TEXT_MAX, visibleEntries } from '../src/application/narrative.js';
+import { connections, related } from '../src/domain/analysis.js';
+import { calculate, rollDice, traitsOf } from '../src/domain/engine.js';
 import { currentMethod as method, getMethod } from '../src/domain/methods.js';
-import { derive, rulesFor } from '../src/domain/narrative.js';
+import { derive, getRules, rulesFor } from '../src/domain/narrative.js';
+import { portrait } from '../src/domain/portrait.js';
 
 const { quick, balanced, full } = method.scopes, start = () => emptyNarrative(method.version);
 const levels = values => Object.fromEntries(Object.entries(values).map(([id, level]) => [id, { level }]));
@@ -103,9 +104,9 @@ test('Fremde Erzähltexte werden vollständig geprüft, alte Figuren bekommen le
     change(bad);
     assert.throws(() => checkNarrative(bad), { key: 'error.character.damaged' }, String(change));
   }
-  assert.throws(() => checkNarrative({ ...good, version: 3 }), { key: 'error.character.method' });
+  assert.throws(() => checkNarrative({ ...good, version: 5 }), { key: 'error.character.method' });
   const { narrative, ...old } = generateCharacter('Alt', quick);
-  assert.deepEqual(checkCharacter(old).narrative, start());
+  assert.deepEqual(checkCharacter(old).narrative, { ...start(), version: 2 });
 });
 
 test('Textausgabe: Filter, Kennzeichnung und unschädliches Markdown', () => {
@@ -117,4 +118,61 @@ test('Textausgabe: Filter, Kennzeichnung und unschädliches Markdown', () => {
   assert.ok(!text(false, '23').includes('\n\nAdjektive'), 'ohne passende Stärke entfällt der Abschnitt');
   assert.ok(text(false, '12').includes('\n\nAdjektive (schwach, moderat)\n\n'));
   assert.ok(text(true).includes('- \\*fett\\* \\# Titel (von dir ergänzt)'));
+});
+
+test('Ausschlüsse: 3000 Zufallsfiguren ohne widersprüchliches Paar, alte Regelwerke bleiben gleich', () => {
+  const rules = rulesFor(method.version), old = getRules(2), ids = new Set(rules.rules.map(r => r.id));
+  assert.ok(rules.excludes.length > 0 && rules.excludes.every(pair => pair.length === 2 && pair[0] !== pair[1] && pair.every(id => ids.has(id))));
+  assert.equal(new Set(rules.excludes.map(pair => pair.toSorted().join())).size, rules.excludes.length);
+  let dropped = 0;
+  for (let i = 0; i < 3000; i++) {
+    const results = Object.fromEntries(calculate(method, full, rollDice(method, full)).map(r => [r.id, r]));
+    const before = derive(old, results), after = derive(rules, results), shown = new Set(after.map(d => d.id));
+    assert.deepEqual(rules.excludes.filter(pair => pair.every(id => shown.has(id))), []);
+    assert.deepEqual(before.filter(d => !shown.has(d.id)).map(d => d.text).sort(), after.flatMap(d => d.displaced ?? []).sort(), 'jeder verdrängte Text ist genannt');
+    dropped += before.length - after.length;
+  }
+  assert.ok(dropped > 0);
+});
+
+test('Von zwei Widersprüchen bleibt der besser gestützte, ein aussortierter macht dem anderen Platz', () => {
+  const results = levels({ KM1: 2, V1: 2, E1: 2 }), of = narrative => narrativeEntries({ narrative, results }).map(e => [e.id, e.status]);
+  assert.deepEqual(of(start()).filter(([id]) => ['S19', 'S20'].includes(id)), [['S19', undefined]]);
+  assert.deepEqual(of(changeNarrative(start(), 'unfit', { id: 'S19' })).filter(([id]) => ['S19', 'S20'].includes(id)).sort(), [['S19', 'unfit'], ['S20', undefined]]);
+  const character = { methodVersion: 2, results, narrative: { ...start(), version: 2 } }, news = newerRules(character);
+  assert.deepEqual([news.narrative.version, news.removed, news.added], [4, ['Wird es brenzlig, halte ich mich hinter den anderen.'], []]);
+  assert.equal(newerRules({ ...character, narrative: news.narrative }), undefined);
+});
+
+test('Kurzporträt: gleiche Figur, gleiches Porträt, verschiedene Eigenschaften, Austausch wirkt nur an seinem Platz', () => {
+  const area = new Map(method.instruments.flatMap(i => i.traits.map(trait => [trait.id, i.id]))), byId = new Map(traitsOf(method, full).map(trait => [trait.id, trait]));
+  const show = c => portrait(method, c, calculate(method, c.instruments, c.dice), narrativeEntries(c));
+  for (const scope of [quick, balanced, full, [40]]) for (let i = 0; i < 100; i++) {
+    const c = generateCharacter('Test', scope), { traits, texts } = show(c);
+    assert.deepEqual(show(structuredClone(c)), { traits, texts });
+    assert.equal(new Set(traits).size, scope[0] === 40 ? 1 : 5);
+    assert.deepEqual(texts.map(x => x.category), ['motive', 'need', 'conflict', 'stress', 'social']);
+    if (scope[0] === 40) continue;
+    if (scope !== quick) assert.equal(new Set(traits.map(id => area.get(id))).size, 5);
+    assert.ok(traits.every((a, n) => traits.slice(n + 1).every(b => !related(byId.get(a), byId.get(b)))));
+    const other = traitsOf(method, scope).find(trait => !traits.includes(trait.id)).id, own = { id: 'eigen', category: 'need', text: 'Mein Text' };
+    const swapped = show({ ...c, pins: { 1: other, need: 'eigen' }, narrative: changeNarrative(c.narrative, 'add', own) });
+    assert.deepEqual(swapped.traits, traits.with(1, other));
+    assert.equal(swapped.texts[1].entry.text, 'Mein Text');
+    const late = show({ ...c, pins: { 0: traits[3], need: 'fehlt' } });   // nach dem Neuwürfeln kann eine ausgetauschte Eigenschaft ohnehin gewählt sein
+    assert.equal(new Set(late.traits).size, 5);
+    assert.deepEqual(late.texts, texts);
+  }
+});
+
+test('Notizen und Austausch werden geprüft, ältere Figuren bekommen leere, der Textexport enthält die Notizen', () => {
+  const good = { ...generateCharacter('Test', quick), notes: { role: 'Wirtin', secret: 'Kennt den Weg', text: 'Zeile 1\nZeile <b>2</b>' }, pins: { 0: 'H1', motive: 'M01' } };
+  assert.deepEqual(checkCharacter(good), good);
+  const { notes, pins, ...old } = good;
+  assert.deepEqual([checkCharacter(old).notes, checkCharacter(old).pins], [{}, {}]);
+  for (const bad of [{ notes: [] }, { notes: { fremd: 'x' } }, { notes: { role: 5 } }, { notes: { role: 'x'.repeat(101) } }, { notes: null }, { pins: { 5: 'H1' } }, { pins: { 0: 'S1' } }, { pins: { growth: 'E01' } }, { pins: { motive: '<b>' } }])
+    assert.throws(() => checkCharacter({ ...good, ...bad }), { key: 'error.character.damaged' }, JSON.stringify(bad));
+  const text = markdown => documentText({ character: good, calculated: calculate(method, quick, good.dice) }, { textLength: 'short', traitNames: 'shown', adjectives: '123', evidence: 'possible' }, markdown);
+  assert.ok(text(false).startsWith('Test\n\nRolle\n\nWirtin\n\nGeheimnis\n\nKennt den Weg\n\nWeitere Notizen\n\nZeile 1\nZeile <b>2</b>\n\nAdjektive'));
+  assert.ok(text(true).includes('Zeile \\<b\\>2\\</b\\>'));
 });

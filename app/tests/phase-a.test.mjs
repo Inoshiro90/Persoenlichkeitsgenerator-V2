@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
-import { audit, base, dialog, open, press, stored } from './browser.mjs';
+import { audit, base, dialog, open, pick, press, stored, tab } from './browser.mjs';
 
 test('150 ersetzte Figuren hinterlassen 150 wiederherstellbare Stände', async t => {
   const { page } = await open(t);
@@ -107,8 +107,9 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     const { page } = await open(t, { viewport: { width, height }, colorScheme });
     await page.getByLabel('Name (freiwillig)').fill('Mira');
     await press(page, 'Figur würfeln');
+    await tab(page, 'Eigenschaften');
     await page.locator('m3e-expansion-panel').getByText('das Temperament').click();
-    const [before] = await stored(page), text = () => page.locator('.trait').first().locator('p').nth(2).textContent(), old = await text();
+    const [before] = await stored(page), text = () => page.locator('.trait').first().locator('p').nth(1).textContent(), old = await text();
     await press(page, 'Anderer Satz zu Aufrichtigkeit');
     const radios = dialog(page).locator('m3e-radio');
     assert.equal(await radios.count(), 4);
@@ -116,7 +117,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     const other = (before.sentences.H1 + 1) % 4;
     await dialog(page).locator('.option').nth(other).click();
     await dialog(page).getByText('Übernehmen', { exact: true }).click();
-    await page.waitForFunction(old => document.querySelectorAll('.trait p')[2].textContent !== old, old);
+    await page.waitForFunction(old => document.querySelectorAll('.trait p')[1].textContent !== old, old);
     const [after] = await stored(page);
     assert.deepEqual(after, { ...before, changedAt: after.changedAt, sentences: { ...before.sentences, H1: other } });
     const chosen = await text();
@@ -141,7 +142,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
 
     await page.getByText('Der Papierkorb ist leer.').waitFor();
     await page.locator('m3e-list-action').click();
-    await press(page, 'Löschen');
+    await pick(page, 'Mehr', 'Löschen');
     await page.locator('summary').getByText('Gelöschte Figuren anzeigen (1)').click();
     await page.getByText('Noch keine früheren Stände.').waitFor();
     await audit(page, `${device}-papierkorb`);
@@ -151,7 +152,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     await page.locator('summary').getByText('Stände anzeigen (1)').waitFor();   // der gelöschte Stand zählt jetzt als früherer
 
     await page.locator('m3e-list-action').click();
-    await press(page, 'Löschen');
+    await pick(page, 'Mehr', 'Löschen');
     await press(page, 'Papierkorb leeren');
     await dialog(page).getByText('1 Figur und ihre früheren Stände werden endgültig gelöscht.').waitFor();
     await dialog(page).getByText('Abbrechen').click();

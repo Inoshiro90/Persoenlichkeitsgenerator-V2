@@ -1,5 +1,15 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.7.0', date: '29.12.2026', points: [
+    'Alles zu einer Figur steht auf einer Seite: Kurzporträt, Eigenschaften, Erzähltexte und Notizen.',
+    'Das Kurzporträt zeigt fünf Eigenschaften und fünf Texte. Du kannst jeden Eintrag austauschen.',
+    'Das Kurzporträt lässt sich als Spielkarte drucken oder als PDF speichern.',
+    'Notizen für Rolle, Aussehen, Geheimnis und freien Text.',
+    'Neue Figuren sagen nichts Widersprüchliches mehr. Ältere stellst du auf Wunsch um.',
+    'Die Stufen der Erzähltexte heißen jetzt „Passt sehr gut“, „Passt gut“ und „Idee“.',
+    'Jede Stufe erklärt sich beim Antippen, dazu gibt es die Seite „So entsteht deine Figur“.',
+    'Figuren lassen sich nach Namen suchen, lange Listen erscheinen schneller.',
+  ] },
   { version: '0.6.0', date: '29.12.2026', points: [
     'Die App hat eine feste Adresse. Figuren aus der Testvorschau ziehen über „Alle Figuren sichern“ und „Datei einlesen“ um.',
     'Unter „Einstellungen“ stehen die Version und die Änderungen.',

@@ -216,7 +216,7 @@ test('Fremde Figuren werden vollständig geprüft', () => {
   assert.deepEqual(parseFile(file()), []);
   assert.throws(() => parseFile(file().slice(5)), { key: 'error.import.json' });
   for (const bad of ['null', '[]', file({ format: 'x' }), file({ characters: {} }), file({ formatVersion: '1' })]) assert.throws(() => parseFile(bad), { key: 'error.import.format' });
-  assert.throws(() => parseFile(file({ formatVersion: 4 })), { key: 'error.import.newer' });
+  assert.throws(() => parseFile(file({ formatVersion: 5 })), { key: 'error.import.newer' });
 });
 
 for (const version of [1, 2]) test(`Methode ${version}: jede Eigenschaft hat auf jeder Stufe eigene Texte`, () => {

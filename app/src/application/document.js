@@ -2,6 +2,7 @@
 import { capitalize, t } from '../core/text.js';
 import { describe, getMethod } from '../domain/methods.js';
 import { getRules } from '../domain/narrative.js';
+import { NOTES } from './characters.js';
 import { narrativeEntries, visibleEntries } from './narrative.js';
 
 /** Adjektive in der Reihenfolge der Methode, nur in den eingestellten Stärken, mit oder ohne Eigenschaft in Klammern. */
@@ -21,6 +22,7 @@ export function documentText({ character, calculated }, settings, markdown) {
   const bold = text => (markdown ? `**${text}**` : text);
   const plain = text => (markdown ? text.replace(/[\\`*_<>#[\]]/g, '\\$&') : text).replace(/\s+/g, ' ');
   const blocks = [heading(plain(name), 1)];
+  for (const key of Object.keys(NOTES).filter(key => character.notes?.[key])) blocks.push(heading(t(`notes.${key}`), 2), key === 'text' ? character.notes[key].split('\n').map(plain).join('\n') : plain(character.notes[key]));
   if (adjectives.length) blocks.push(heading(t('figure.adjectives') + (settings.adjectives === '123' ? '' : ` (${[...settings.adjectives].map(s => t(`look.${s}`).toLowerCase()).join(', ')})`), 2), adjectives.join(', '));
   for (const area of getMethod(methodVersion).instruments.filter(i => instruments.includes(i.id))) {
     blocks.push(heading(capitalize(area.subject), 2), area.traits.map(trait => {

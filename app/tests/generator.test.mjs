@@ -1,7 +1,7 @@
 // Der Generator auf drei Bildschirmgrößen.
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { audit, base, dialog, open, press, stored } from './browser.mjs';
+import { audit, base, dialog, open, press, stored, tab } from './browser.mjs';
 
 for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'light'], ['tablet', 820, 1180, 'dark'], ['desktop', 1890, 900, 'light']]) {
   test(`Generator auf ${device}: würfeln, ansehen, sperren, neu würfeln, verwalten`, async t => {
@@ -11,6 +11,8 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'li
     await audit(page, `${device}-erstellen`);
     await press(page, 'Figur würfeln');
     await page.waitForFunction(() => document.querySelector('h1').textContent === 'Mira');
+    await audit(page, `${device}-kurzportraet`);
+    await tab(page, 'Eigenschaften');
     await page.getByText('40 Bereiche · 191 Eigenschaften · 164 Würfel · 0 gesperrt').waitFor();
     await audit(page, `${device}-figur`);
     const adjectives = await page.locator('.adjectives').textContent();

@@ -7,10 +7,11 @@ import { fail } from '../../domain/errors.js';
 import { readMigrationBackups } from '../../infrastructure/db.js';
 import { keepStorage, pickFile, storageState } from '../../infrastructure/files.js';
 import { h } from '../dom.js';
+import { icon } from '../icons.js';
 import { act, ask, button, card, figureList, formatDate, keepFocus } from '../parts.js';
 import { fileName } from './figure.js';
 
-const PAGE = 50;   // so viele Stände auf einmal
+const PAGE = 50;   // so viele Figuren oder Stände auf einmal
 
 /** Zeigt, was übernommen würde, und schreibt erst nach der Bestätigung. */
 async function importList(list, signal) {
@@ -37,7 +38,19 @@ async function importList(list, signal) {
 export async function renderManage(main, signal) {
   const figures = h('div', { class: 'stack' }), saved = h('p', { role: 'status' }), storage = h('p', { class: 'meta' }), bin = h('div', { class: 'stack' }), history = h('div', { class: 'stack' });
   const open = new Set();
-  let characters = [], shown = PAGE;
+  let characters = [], shown = PAGE, listed = PAGE;
+  const query = h('input', { slot: 'input', type: 'search', placeholder: t('manage.search'), 'aria-label': t('manage.search'), autocomplete: 'off' });
+  const search = h('m3e-search-bar', { clearable: true, 'clear-label': t('manage.searchClear') }, h('span', { slot: 'leading' }, icon('search')), query), found = h('p', { class: 'meta', role: 'status' });
+  const paintFigures = () => {
+    const wanted = query.value.trim().toLocaleLowerCase('de'), hits = characters.filter(c => c.name.toLocaleLowerCase('de').includes(wanted));
+    search.hidden = !characters.length;
+    found.textContent = wanted ? t('manage.found', { n: hits.length, all: characters.length }) : '';
+    figures.replaceChildren(...(characters.length ? [figureList(hits.slice(0, listed)),
+      hits.length > listed && button(t('manage.moreFigures', { n: hits.length - listed }), () => { listed += PAGE; paintFigures(); })].filter(Boolean) : [h('p', {}, t('manage.empty'))]));
+  };
+  const filter = () => { listed = PAGE; paintFigures(); };
+  query.addEventListener('input', filter);
+  search.addEventListener('clear', () => queueMicrotask(filter));
 
   /** Aufklappbare Liste von Ständen. Sie entsteht erst beim Öffnen, weil es Tausende sein können. */
   function stateList(key, label, rows, more) {
@@ -72,7 +85,7 @@ export async function renderManage(main, signal) {
       at: m.at, name: t('manage.migration'), text: count('size.characters', m.data.characters.length), run: () => importList(m.data.characters.map(([, c]) => c), signal),
     }));
     keepFocus(main, () => {
-      figures.replaceChildren(list.length ? figureList(list, 'figure') : h('p', {}, t('manage.empty')));
+      paintFigures();
       bin.replaceChildren(h('p', {}, t('manage.trashHint')), ...(trash.length ? [
         stateList('trash', t('manage.trashShow', { n: trash.length }), trash.map(row)), button(t('manage.emptyTrash'), () => clearBin(trash)),
       ] : [h('p', {}, t('manage.trashEmpty'))]));
@@ -91,7 +104,7 @@ export async function renderManage(main, signal) {
   await paint();
   if (signal.aborted) return;
   main.append(h('div', { class: 'cards' },
-    card(t('manage.figures'), saved, figures),
+    card(t('manage.figures'), saved, search, found, figures),
     card(t('manage.backup'), h('p', {}, t('manage.backupHint')), h('div', { class: 'actions' }, exportAll, button(t('manage.import'), readFile)), storage),
     card(t('manage.trash'), bin),
     card(t('manage.history'), history)));

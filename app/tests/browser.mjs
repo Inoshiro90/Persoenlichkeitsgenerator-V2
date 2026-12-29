@@ -66,4 +66,8 @@ export async function audit(page, where) {
 }
 export const stored = page => page.evaluate(async () => (await import('./src/application/characters.js')).listCharacters());
 export const press = (page, name) => page.locator('main').getByRole('button', { name, exact: true }).click();
+/** Wechselt den Reiter der Figurenseite. */
+export const tab = (page, name) => page.locator('m3e-tab').getByText(name, { exact: true }).click();
+/** Wählt einen Eintrag aus einem Menü der Figurenseite. */
+export const pick = async (page, menu, item) => { await press(page, menu); await page.locator('m3e-menu-item').getByText(item, { exact: true }).click(); };
 export const dialog = page => page.locator('m3e-dialog[open]');

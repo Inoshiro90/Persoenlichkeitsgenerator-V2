@@ -37,6 +37,7 @@ export async function renderConfigure(main, signal) {
     card(t('look.title'), choice('scheme'), choice('contrast')),
     card(t('offline.title'), h('p', {}, t('version.current', CHANGES[0])), offlineBox, h('details', {}, h('summary', {}, t('version.news')),
       CHANGES.map(({ version, date, points }) => [h('h3', {}, t('version.current', { version, date })), h('ul', {}, points.map(p => h('li', {}, p)))]).flat())),
+    card(t('about.title'), h('p', {}, t('about.lead')), h('a', { href: '#/about' }, t('about.link'))),
     card(t('log.title'), logBox)));
   offline(offlineBox);
   const stop = [on('offline', () => offline(offlineBox)), on('db:log', () => log(logBox, signal).catch(console.error))];

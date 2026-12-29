@@ -3,6 +3,7 @@ import { emit } from '../core/events.js';
 import { report } from '../core/log.js';
 import { count, t } from '../core/text.js';
 import { getSettings, OPTIONS, setSetting } from '../infrastructure/settings.js';
+import { currentMethod } from '../domain/methods.js';
 import { h } from './dom.js';
 
 export const card = (title, ...content) => h('m3e-card', { variant: 'filled' }, h('div', { slot: 'content' }, h('h2', {}, title), content));
@@ -32,8 +33,8 @@ export function combine(name, every) {
   return h('div', { class: 'field' }, h('span', { 'aria-hidden': 'true' }, t(`look.${name}`)), group);
 }
 
-/** Figuren als Liste, ein Tippen öffnet sie im angegebenen Arbeitsbereich. */
-export const figureList = (characters, area) => h('m3e-list', {}, characters.map(c => h('m3e-list-action', { href: `#/${area}/${c.id}` }, c.name,
+/** Figuren als Liste, ein Tippen öffnet sie. */
+export const figureList = characters => h('m3e-list', {}, characters.map(c => h('m3e-list-action', { href: `#/figure/${c.id}` }, c.name,
   h('span', { slot: 'supporting-text' }, `${count('size.traits', Object.keys(c.results ?? {}).length)} · ${formatDate(c.changedAt)}`))));
 
 /** Zeichnet neu und gibt dem Knopf mit demselben `data-key` den Fokus zurück. */
@@ -51,6 +52,22 @@ export const act = fn => async event => {
     else report(error, error.key);
   }
 };
+
+/** Stufe zum Antippen, öffnet ihre Erklärung. */
+export const levelButton = (text, signal) => h('button', { type: 'button', class: 'level', onclick: () => ask({
+  title: t('levels.title'), cancel: t('app.close'), signal,
+  body: [h('p', {}, t('levels.sign')), h('p', {}, t('levels.sum')), h('ul', { class: 'plain' }, currentMethod.levels.map(({ min, max, level }) => h('li', {}, t('levels.range', { min, max, level: t(`level.${level}`) })))),
+    h('p', {}, h('a', { href: '#/about' }, t('about.link')))],
+}) }, text);
+
+/** Aufklappbarer Teil, der erst beim Öffnen gefüllt wird. `open` merkt sich, was beim Neuzeichnen offen bleibt. */
+export function disclosure(open, key, label, fill) {
+  const box = h('div', { class: 'stack' }), details = h('details', { open: open.has(key) }, h('summary', { 'data-key': key }, label), box);
+  const update = () => { if (details.open && !box.hasChildNodes()) box.append(...fill()); };
+  details.addEventListener('toggle', () => { open[details.open ? 'add' : 'delete'](key); update(); });
+  update();
+  return details;
+}
 
 /** Fragt nach und löst mit `true` auf, wenn bestätigt wurde. Verlassen des Bereichs gilt als Nein. */
 export function ask({ title, body, confirm, cancel, signal }) {
