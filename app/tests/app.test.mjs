@@ -207,10 +207,12 @@ test('Eigene Auswahl, einzelner Würfel, Bereich, Verwerfen, Umbenennen, Textlä
   await page.getByText('9 Würfel · 1 gesperrt').waitFor();
   await press(page, 'Aufrichtigkeit, Platz 5 neu würfeln');
   await page.getByText('Hier sind alle Würfel gesperrt.').waitFor();
-  await press(page, 'Bereich neu würfeln');
-  await dialog(page).getByText('Neu gewürfelt: 8 Würfel. Gesperrt geblieben: 1.').waitFor();
-  await dialog(page).getByText('Verwerfen').click();
-  await page.waitForFunction(() => !document.querySelector('m3e-dialog'));
+  for (const key of ['[data-key="roll KB1"]', 'm3e-button:has-text("Bereich neu würfeln")']) {   // eine Eigenschaft würfelt auch ihre geliehenen Würfel
+    await page.locator(key).click();
+    await dialog(page).getByText('Neu gewürfelt: 8 Würfel. Gesperrt geblieben: 1.').waitFor();
+    await dialog(page).getByText('Verwerfen').click();
+    await page.waitForFunction(() => !document.querySelector('m3e-dialog'));
+  }
   assert.deepEqual((await stored(page))[0].dice, first.dice);
   await press(page, 'Bereich sperren');
   await page.getByText('9 Würfel · 9 gesperrt').waitFor();

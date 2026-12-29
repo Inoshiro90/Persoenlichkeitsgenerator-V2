@@ -57,7 +57,7 @@ m3e-form-field, m3e-list, .trait, details { width: 100%; }
 form m3e-form-field { max-width: 40rem; }
 .trait > p { margin-top: 4px; }
 
-/* Drei Ebenen: Bereich farbig, Eigenschaft als helle Karte darauf, Würfel abgesetzt darin */
+/* Drei Ebenen: Bereich farbig, Eigenschaft als helle Karte mit farbigem Kopf darauf, Würfel abgesetzt darin */
 .areas { display: grid; gap: 12px; }
 m3e-expansion-panel { --m3e-expansion-header-collapsed-height: auto; --m3e-expansion-header-expanded-height: auto;
   --m3e-expansion-header-padding-left: 16px; --m3e-expansion-header-padding-right: 16px; --m3e-expansion-panel-content-padding: 0 8px 8px;
@@ -67,6 +67,8 @@ m3e-expansion-panel { --m3e-expansion-header-collapsed-height: auto; --m3e-expan
 .area small { color: inherit; }
 m3e-expansion-panel .actions { --md-sys-color-outline-variant: currentColor; padding: 0 8px 4px; }
 .trait { padding: 12px; border-radius: 12px; color: var(--md-sys-color-on-surface); background: var(--md-sys-color-surface); }
+.title { --md-sys-color-on-surface-variant: var(--md-sys-color-on-primary-container); --md-sys-color-primary: var(--md-sys-color-on-primary-container);   /* färbt die Symbole */
+  width: auto; margin: -12px -12px 4px; padding: 4px 4px 4px 12px; border-radius: 12px 12px 0 0; color: var(--md-sys-color-on-primary-container); background: var(--md-sys-color-primary-container); }
 .trait details { margin-top: 8px; padding: 0 12px; border-radius: 8px; background: var(--md-sys-color-surface-container-highest); }
 .trait details[open] { padding-bottom: 12px; }
 

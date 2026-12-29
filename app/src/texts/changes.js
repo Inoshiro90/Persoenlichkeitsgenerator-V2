@@ -6,6 +6,7 @@ export const CHANGES = [
     'Die lange Beschreibung zeigt zuerst das Adjektiv, dann die mittlere Beschreibung und darunter, was die Figur selbst sagt.',
     'Aufgeklappte Bereiche einer Reihe sind gleich hoch.',
     '„Anderer Satz“ hat ein Symbol.',
+    'Jede Eigenschaft hat eine farbige Kopfzeile. Dort sperrst du sie oder würfelst sie neu.',
   ] },
   { version: '0.7.0', date: '29.12.2026', points: [
     'Alles zu einer Figur steht auf einer Seite: Kurzporträt, Eigenschaften, Erzähltexte und Notizen.',

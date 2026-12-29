@@ -20,6 +20,8 @@ export function traitsTab(figure) {
     toggle: true, selected, disabled, 'data-key': key, 'aria-label': t('figure.lock', { name }), onclick: act(() => lock(ids, !selected)),
   }, icon('lock-open'), h('span', { slot: 'selected' }, icon('lock')));
 
+  const diceButton = (name, wanted, key) => h('m3e-icon-button', { 'data-key': key, 'aria-label': t('figure.rollField', { name }), onclick: act(() => roll(wanted)) }, icon('dices'));
+
   async function roll(wanted) {
     const base = figure.current.character, result = rerollCharacter(base, wanted);
     if (!result.rolled.length) return emit('notice', { key: 'figure.allLocked' });
@@ -61,7 +63,7 @@ export function traitsTab(figure) {
           h('small', {}, count('figure.usedBy', users.length), holders.length > 0 && ` · ${t('figure.lockedBy', { names: holders.join(', ') })}`)),
         // Hält eine gesperrte Eigenschaft den Würfel fest, lässt er sich nur dort lösen
         lockButton(name, [field], { selected: locks.includes(field) || holders.length > 0, disabled: holders.length > 0, key: `lock ${traitId} ${field}` }),
-        h('m3e-icon-button', { 'data-key': `roll ${traitId} ${field}`, 'aria-label': t('figure.rollField', { name }), onclick: act(() => roll([field])) }, icon('dices')));
+        diceButton(name, [field], `roll ${traitId} ${field}`));
     }))];
   }
 
@@ -69,9 +71,10 @@ export function traitsTab(figure) {
     const result = figure.current.calculated.find(r => r.id === trait.id), { textLength } = getSettings();
     const text = describe(method.version, trait.id, result.level, figure.current.character.sentences[trait.id]);
     return h('section', { class: 'trait' },
-      h('div', { class: 'row' },
-        h('div', {}, h('h3', {}, trait.name), levelButton(t('figure.level', { level: t(`level.${result.level}`), sum: result.sum }), signal)),
+      h('div', { class: 'row title' }, h('h3', {}, trait.name),
+        diceButton(trait.name, ownFields(trait), `roll ${trait.id}`),
         lockButton(trait.name, [trait.id], { selected: figure.current.character.locks.includes(trait.id), key: `lock ${trait.id}` })),
+      levelButton(t('figure.level', { level: t(`level.${result.level}`), sum: result.sum }), signal),
       h('p', {}, h('strong', {}, text.short)),
       descriptionLines(text, textLength).map(line => h('p', {}, line)),
       textLength === 'long' && sentenceCount(method.version, trait.id, result.level) > 1 && h('m3e-button', {
