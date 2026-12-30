@@ -26,9 +26,9 @@
 
 **Positive Seite: bedrückt, gezeichnet, zerrüttet**
 
-- Mittel, leicht: Bedauert manche alte Entscheidung.
-- Mittel, moderat: Handelt nach früheren Enttäuschungen meistens vorsichtig.
-- Mittel, stark: Verzweifelt am ganzen bisherigen Leben.
+- Mittel, leicht: Denkt oft an schlechte Erlebnisse von früher, aber auch an gute.
+- Mittel, moderat: Wird durch frühere Fehler und Enttäuschungen meistens vorsichtig oder traurig.
+- Mittel, stark: Verzweifelt an der eigenen Vergangenheit und findet nie mehr Ruhe.
 
 1. Ich denke oft darüber nach, was ich in meinem Leben hätte anders machen sollen.
    - leicht: Einiges habe ich trotzdem richtig gemacht.
@@ -73,9 +73,9 @@
 
 **Negative Seite: erholt, unbelastet, unversehrt**
 
-- Mittel, leicht: Hat mit den meisten alten Kränkungen Frieden geschlossen.
-- Mittel, moderat: Bereut nur selten etwas.
-- Mittel, stark: Kennt Leid überhaupt nicht.
+- Mittel, leicht: Denkt ohne großen Kummer an früher, würde Einzelnes aber ändern.
+- Mittel, moderat: Bedauert selten etwas und denkt kaum an alten Kummer.
+- Mittel, stark: Behauptet, noch niemals Leid erlebt zu haben.
 
 1. Ich bin zufrieden mit dem, was ich in meinem Leben getan habe.
    - leicht: Eine Kleinigkeit würde ich heute allerdings anders machen.
@@ -122,9 +122,9 @@
 
 **Positive Seite: erinnerungsfroh, nostalgisch, vergangenheitsverliebt**
 
-- Mittel, leicht: Denkt gern an schöne Zeiten zurück.
-- Mittel, moderat: Bewahrt häufig Andenken und alte Lieder.
-- Mittel, stark: Lebt nur noch im Gestern.
+- Mittel, leicht: Denkt gern an früher, lebt aber auch gern in der Gegenwart.
+- Mittel, moderat: Erinnert sich häufig voller Freude an früher und mag Altes.
+- Mittel, stark: Lebt nur noch in Erinnerungen und findet alles Heutige wertlos.
 
 1. Oft habe ich viele schöne Erinnerungen, wenn ich etwas sehe, höre oder rieche, das ich von früher kenne.
    - leicht: Einige davon sind trotzdem auch traurig.
@@ -165,9 +165,9 @@
 
 **Negative Seite: gegenwartsbezogen, vergangenheitsfern, erinnerungslos**
 
-- Mittel, leicht: Beschäftigt sich eher mit dem Heute.
-- Mittel, moderat: Hört Erzählungen über früher selten zu.
-- Mittel, stark: Weiß von allem Vorherigen überhaupt nichts mehr.
+- Mittel, leicht: Denkt ungern an früher, hat aber auch einige gute Erinnerungen.
+- Mittel, moderat: Spricht selten über früher und beschäftigt sich meistens mit der Gegenwart.
+- Mittel, stark: Hat alles vergessen, was vor dem heutigen Tag war.
 
 1. Ich richte meine Gedanken auf die Gegenwart, weil ich an früher zu viele unangenehme Erinnerungen habe.
    - leicht: Ein paar schöne Tage habe ich jedoch nicht vergessen.
@@ -210,9 +210,9 @@
 
 **Positive Seite: verspielt, ausgelassen, zügellos**
 
-- Mittel, leicht: Folgt gern der eigenen Lust, wenn nichts dagegenspricht.
-- Mittel, moderat: Sagt zum Feiern selten Nein.
-- Mittel, stark: Gibt jedem Trieb sofort nach, egal wer zusieht.
+- Mittel, leicht: Genießt gern den Augenblick, erfüllt wichtige Pflichten aber trotzdem.
+- Mittel, moderat: Entscheidet meistens spontan und lässt selten ein Vergnügen aus.
+- Mittel, stark: Folgt jeder Lust sofort, ohne Rücksicht auf Verbote oder Folgen.
 
 1. Mit Freunden zu feiern, gehört für mich zu den großen Freuden des Lebens.
    - leicht: Meine Arbeit erledige ich am nächsten Morgen trotzdem.
@@ -277,9 +277,9 @@
 
 **Negative Seite: abwartend, beherrscht, unverführbar**
 
-- Mittel, leicht: Überlegt lieber kurz, bevor der Spaß beginnt.
-- Mittel, moderat: Verabschiedet sich meistens, sobald es wild wird.
-- Mittel, stark: Lässt sich durch kein Gefühl zu etwas verleiten.
+- Mittel, leicht: Zieht Ruhe und Vernunft dem Vergnügen vor, gönnt sich aber manchmal etwas.
+- Mittel, moderat: Meidet meistens Aufregung und folgt selten plötzlichen Einfällen.
+- Mittel, stark: Lässt sich durch nichts zu einem Vergnügen verleiten.
 
 1. Einen stillen Abend ziehe ich jeder Feier mit Freunden vor.
    - leicht: Für eine Stunde gehe ich trotzdem auf ein Fest.
@@ -346,9 +346,9 @@
 
 **Positive Seite: hinnehmend, passiv, ohnmächtig**
 
-- Mittel, leicht: Glaubt, dass manches vorherbestimmt ist.
-- Mittel, moderat: Wartet meistens ab, statt einzugreifen.
-- Mittel, stark: Sieht keinerlei Möglichkeit, jemals etwas zu ändern.
+- Mittel, leicht: Glaubt an das Schicksal, entscheidet manches aber selbst.
+- Mittel, moderat: Wartet meistens ab, was geschieht, statt es zu beeinflussen.
+- Mittel, stark: Glaubt, überhaupt nichts am eigenen Leben ändern zu können.
 
 1. Vieles in meinem Leben ist vom Schicksal vorherbestimmt.
    - leicht: Über Kleinigkeiten entscheide ich trotzdem selbst.
@@ -389,9 +389,9 @@
 
 **Negative Seite: gestaltend, selbstverantwortlich, schicksalsverachtend**
 
-- Mittel, leicht: Nimmt vieles im Leben in die eigene Hand.
-- Mittel, moderat: Sucht Gründe für Misserfolge gewöhnlich bei sich.
-- Mittel, stark: Verspottet jeden, der vom Schicksal redet.
+- Mittel, leicht: Bestimmt das eigene Leben gern selbst, rechnet aber auch mit Zufällen.
+- Mittel, moderat: Sucht die Ursache für Erfolg und Misserfolg fast immer bei sich.
+- Mittel, stark: Vertraut nur dem eigenen Willen und verspottet den Glauben an Vorherbestimmung.
 
 1. Ich bestimme selbst, was aus meinem Leben wird.
    - leicht: Manchmal geschieht jedoch etwas, womit ich nicht gerechnet habe.
@@ -434,9 +434,9 @@
 
 **Positive Seite: vorausschauend, planvoll, zukunftsbesessen**
 
-- Mittel, leicht: Überlegt gern, was als Nächstes kommt.
-- Mittel, moderat: Legt Ziele und Schritte meistens genau fest.
-- Mittel, stark: Hat jede Minute bis zum letzten Atemzug eingeteilt.
+- Mittel, leicht: Plant voraus und erledigt Aufgaben rechtzeitig, erlaubt sich aber Ausnahmen.
+- Mittel, moderat: Legt Ziele, Schritte und Zeiten meistens vorher genau fest.
+- Mittel, stark: Denkt niemals an das Heute und plant jeden Tag bis zum Tod.
 
 1. Man sollte jeden Tag schon am Morgen genau planen.
    - leicht: Für Unerwartetes lasse ich jedoch etwas Zeit frei.
@@ -493,9 +493,9 @@
 
 **Negative Seite: dahinlebend, planlos, zukunftsvergessen**
 
-- Mittel, leicht: Nimmt es mit Terminen nicht so streng.
-- Mittel, moderat: Entscheidet meistens erst am selben Tag.
-- Mittel, stark: Ahnt nicht einmal, dass es ein Morgen gibt.
+- Mittel, leicht: Plant wenig voraus, denkt an wichtige Aufgaben aber meist noch.
+- Mittel, moderat: Entscheidet meistens erst im letzten Augenblick und verpasst häufig Termine.
+- Mittel, stark: Denkt niemals an morgen und vergisst sofort jede Aufgabe.
 
 1. Wenn etwas zu spät fertig wird, bleibe ich gelassen.
    - leicht: Wenn jemand darauf wartet, beeile ich mich trotzdem.

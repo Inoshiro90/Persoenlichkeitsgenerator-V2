@@ -20,9 +20,9 @@
 
 **Positive Seite: reinlich, berührungsscheu, krankheitspanisch**
 
-- Mittel, leicht: Achtet auf Sauberkeit, ohne zu übertreiben.
-- Mittel, moderat: Fasst Schmutziges meistens nur mit einem Tuch an.
-- Mittel, stark: Verbrennt jedes befleckte Kleidungsstück aus Todesangst.
+- Mittel, leicht: Ekelt sich vor Schmutz und Krankem, überwindet sich aber bei Bedarf.
+- Mittel, moderat: Fasst Schmutziges oder fremde Haut meistens nicht an.
+- Mittel, stark: Fürchtet bei jedem Schmutz, tödlich krank zu werden.
 
 1. In Kot zu treten, finde ich abscheulich.
    - leicht: Sobald ich mich gewaschen habe, vergesse ich es jedoch.
@@ -55,9 +55,9 @@
 
 **Negative Seite: unempfindlich, schmutzresistent, ekelfrei**
 
-- Mittel, leicht: Wischt Dreck ab und macht weiter.
-- Mittel, moderat: Stört sich selten an ungewaschenen Leuten.
-- Mittel, stark: Isst ohne Zögern mit dem Löffel jedes Kranken.
+- Mittel, leicht: Stört sich kaum an Schmutz, wäscht sich danach aber.
+- Mittel, moderat: Ekelt sich selten vor Schmutz, Gestank oder Schweiß.
+- Mittel, stark: Ekelt sich vor nichts, auch nicht vor Maden, Eiter oder Leichen.
 
 1. Wenn ich in Kot trete, wische ich ihn ab und gehe weiter.
    - leicht: Bevor ich ein Haus betrete, ziehe ich die Schuhe trotzdem aus.
@@ -92,9 +92,9 @@
 
 **Positive Seite: zugeknöpft, prüde, körperfeindlich**
 
-- Mittel, leicht: Spricht ungern über Sex.
-- Mittel, moderat: Verlässt meistens den Raum, wenn es anzüglich wird.
-- Mittel, stark: Will jede nackte Berührung verbieten.
+- Mittel, leicht: Ekelt sich vor vielem, was mit Sex zu tun hat, aber nicht vor allem.
+- Mittel, moderat: Meidet Gespräche über Sex, nackte Haut und Berührungen meistens.
+- Mittel, stark: Ekelt sich vor jedem Körper und jeder Berührung.
 
 1. Es ekelt mich, wenn ich zwei Fremde beim Sex höre.
    - leicht: Bei Freunden wäre es mir allerdings nur peinlich.
@@ -127,9 +127,9 @@
 
 **Negative Seite: unverklemmt, sinnenfreudig, schrankenlos**
 
-- Mittel, leicht: Schmunzelt über Sex, statt sich zu ekeln.
-- Mittel, moderat: Genießt Zärtlichkeiten fast immer ausgiebig.
-- Mittel, stark: Schläft mit jedem Erwachsenen, überall und jederzeit.
+- Mittel, leicht: Findet Sex in fast jeder Form normal, setzt aber auch Grenzen.
+- Mittel, moderat: Genießt Zärtlichkeit, Nacktheit und Sex meistens ohne Scheu.
+- Mittel, stark: Will Sex mit jedem Erwachsenen, der zustimmt, überall und jederzeit.
 
 1. Wenn ich zwei Fremde beim Sex höre, muss ich schmunzeln.
    - leicht: Absichtlich lauschen würde ich jedoch nicht.
@@ -164,9 +164,9 @@
 
 **Positive Seite: missbilligend, empört, verdammend**
 
-- Mittel, leicht: Stört sich an Diebstahl und Betrug.
-- Mittel, moderat: Schimpft meistens laut über unehrliche Leute.
-- Mittel, stark: Wünscht jedem Dieb ewige Qualen.
+- Mittel, leicht: Ekelt sich vor Diebstahl und Betrug, verzeiht aber Taten aus Not.
+- Mittel, moderat: Schimpft meistens laut über Diebe und Betrüger und meidet sie.
+- Mittel, stark: Fordert für jeden Diebstahl und jede Lüge die grausamste Strafe.
 
 1. Es widert mich an, wenn jemand eine Kleinigkeit aus einem Geschäft stiehlt.
    - leicht: Wer hungert, dem verzeihe ich es allerdings.
@@ -199,9 +199,9 @@
 
 **Negative Seite: duldsam, lasch, verroht**
 
-- Mittel, leicht: Sieht über kleine Vergehen eher hinweg.
-- Mittel, moderat: Hält Strafen gewöhnlich für unnötig.
-- Mittel, stark: Bleibt sogar bei einem Mord vollkommen unberührt.
+- Mittel, leicht: Findet Diebstahl und Betrug normal, aber nicht in jedem Fall.
+- Mittel, moderat: Unternimmt selten etwas gegen Diebstahl oder Betrug.
+- Mittel, stark: Bleibt bei jedem Verbrechen gleichgültig, sogar bei einem Mord.
 
 1. Wenn jemand eine Kleinigkeit aus einem Geschäft stiehlt, gönne ich sie ihm.
    - leicht: Bei etwas Wertvollem sage ich jedoch dem Besitzer Bescheid.

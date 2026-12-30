@@ -14,9 +14,9 @@
 
 **Positive Seite: unschlüssig, wankelmütig, entscheidungsunfähig**
 
-- Mittel, leicht: Tut sich mit mancher Wahl schwer.
-- Mittel, moderat: Wechselt häufig zwischen mehreren Möglichkeiten.
-- Mittel, stark: Kann sich niemals zu etwas durchringen.
+- Mittel, leicht: Entscheidet nur mit Mühe, bei Kleinigkeiten oder mit Hilfe aber leichter.
+- Mittel, moderat: Zweifelt meistens lange, vor und nach einer Entscheidung.
+- Mittel, stark: Legt sich niemals fest, nicht einmal beim Essen oder Aufstehen.
 
 1. Ich versuche, Entscheidungen aufzuschieben.
    - leicht: Wenn andere auf meine Antwort warten, gebe ich sie jedoch noch am selben Tag.
@@ -81,9 +81,9 @@
 
 **Negative Seite: entscheidungsfreudig, entschlossen, zielsicher**
 
-- Mittel, leicht: Weiß oft schnell, was besser passt.
-- Mittel, moderat: Legt sich meistens fest, während andere noch zögern.
-- Mittel, stark: Bestimmt im selben Augenblick sogar über Krieg und Frieden.
+- Mittel, leicht: Wählt leicht und sicher, überlegt bei Wichtigem aber länger.
+- Mittel, moderat: Entscheidet meistens schnell und zweifelt danach selten.
+- Mittel, stark: Entscheidet alles in einem Augenblick und zweifelt niemals.
 
 1. Ich weiß immer genau, was ich will.
    - leicht: Durch einen guten Vorschlag ändere ich meine Meinung trotzdem manchmal.

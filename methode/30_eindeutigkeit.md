@@ -26,9 +26,9 @@
 
 **Positive Seite: vorbereitet, überraschungsscheu, ungewissheitspanisch**
 
-- Mittel, leicht: Informiert sich gern, bevor etwas Neues beginnt.
-- Mittel, moderat: Wählt meistens, was schon bekannt ist.
-- Mittel, stark: Zittert vor allem, was nicht vorhersehbar ist.
+- Mittel, leicht: Weiß gern vorher, was kommt, erträgt aber kleine Überraschungen.
+- Mittel, moderat: Vermeidet meistens alles, was neu oder nicht vorhersehbar ist.
+- Mittel, stark: Gerät bei allem Unerwarteten in Panik.
 
 1. Ich esse am liebsten dort, wo ich schon einmal war und weiß, was mich erwartet.
    - leicht: Wenn mich jemand einlädt, mache ich jedoch eine Ausnahme.
@@ -65,9 +65,9 @@
 
 **Negative Seite: überraschungsfreudig, zufallsfreudig, chaosliebend**
 
-- Mittel, leicht: Lässt sich gern einmal verblüffen.
-- Mittel, moderat: Ändert Pläne häufig ganz plötzlich.
-- Mittel, stark: Freut sich nur, wenn völliges Durcheinander herrscht.
+- Mittel, leicht: Mag Überraschungen und Neues, aber nicht in jeder Lage.
+- Mittel, moderat: Freut sich meistens über Unerwartetes und ändert Pläne gern plötzlich.
+- Mittel, stark: Will, dass immer und überall völliges Durcheinander herrscht.
 
 1. Ich mag Freunde, die mich ständig mit neuen Einfällen überraschen.
    - leicht: In einer Notlage möchte ich mich trotzdem auf sie verlassen können.
@@ -106,9 +106,9 @@
 
 **Positive Seite: geregelt, strukturiert, ordnungsversessen**
 
-- Mittel, leicht: Mag feste Zeiten, kann aber davon abweichen.
-- Mittel, moderat: Legt meistens vorher fest, was wann geschieht.
-- Mittel, stark: Beginnt erst, wenn alles haargenau gerade liegt.
+- Mittel, leicht: Mag Ordnung und feste Zeiten, macht aber auch Ausnahmen.
+- Mittel, moderat: Plant den Tag meistens genau und hält eine feste Ordnung ein.
+- Mittel, stark: Erträgt es nicht, wenn etwas auch nur leicht vom Plan abweicht.
 
 1. Ich finde, dass man bei der Arbeit klare Regeln und Ordnung braucht, um Erfolg zu haben.
    - leicht: Eine kleine Ausnahme ist trotzdem erlaubt.
@@ -153,9 +153,9 @@
 
 **Negative Seite: zwanglos, ungeordnet, strukturlos**
 
-- Mittel, leicht: Teilt sich den Tag gern frei ein.
-- Mittel, moderat: Vergisst Zeitpläne häufig nach kurzer Dauer.
-- Mittel, stark: Unterscheidet nicht einmal zwischen Tag und Nacht.
+- Mittel, leicht: Lebt lieber ohne feste Ordnung, hält Wichtiges aber ein.
+- Mittel, moderat: Lebt meistens ohne Zeitplan und in Unordnung.
+- Mittel, stark: Lebt ohne jede Ordnung und kennt weder Tag noch Uhrzeit.
 
 1. Der Ort, an dem ich lebe, ist meistens unordentlich.
    - leicht: Wenn mich jemand besucht, räume ich trotzdem ein wenig auf.
@@ -202,9 +202,9 @@
 
 **Positive Seite: meinungsfest, einseitig, vernagelt**
 
-- Mittel, leicht: Bleibt gern bei einem gefassten Urteil.
-- Mittel, moderat: Hört sich Gegengründe selten an.
-- Mittel, stark: Hält jede fremde Überzeugung für falsch.
+- Mittel, leicht: Bleibt gern bei einem gefällten Urteil, hört aber manchmal auf andere.
+- Mittel, moderat: Hört sich andere Meinungen selten an und hält sie für unwichtig.
+- Mittel, stark: Hält nur die eigene Meinung für wahr, sogar gegen jeden Beweis.
 
 1. Fragen, die man auf viele verschiedene Arten beantworten kann, stören mich.
    - leicht: Bei einem Ratespiel gefallen sie mir jedoch.
@@ -241,9 +241,9 @@
 
 **Negative Seite: offen, verständnisvoll, standpunktlos**
 
-- Mittel, leicht: Hört auch andere Ansichten gern an.
-- Mittel, moderat: Versteht meistens beide Seiten.
-- Mittel, stark: Stimmt immer allen zu, selbst bei Widersprüchen.
+- Mittel, leicht: Hört sich gern andere Meinungen an, entscheidet am Ende aber selbst.
+- Mittel, moderat: Versteht meistens auch Meinungen, die der eigenen widersprechen.
+- Mittel, stark: Hat niemals eine eigene Meinung und gibt jedem recht.
 
 1. Auch nachdem ich mich entschieden habe, höre ich mir gern eine andere Meinung an.
    - leicht: Bei meiner Wahl bleibe ich danach allerdings meistens.
@@ -282,9 +282,9 @@
 
 **Positive Seite: klarheitsliebend, eindeutigkeitsbedürftig, gewissheitsbesessen**
 
-- Mittel, leicht: Weiß lieber genau, woran es liegt.
-- Mittel, moderat: Fragt bei Unklarem meistens sofort nach.
-- Mittel, stark: Schläft nicht, bis jede Frage bewiesen beantwortet ist.
+- Mittel, leicht: Wird bei Unklarheit unruhig, erträgt sie aber eine Weile.
+- Mittel, moderat: Verlangt meistens sofort eine klare Antwort, wenn etwas unklar ist.
+- Mittel, stark: Erträgt keine einzige offene Frage, nicht einmal zum eigenen Tod.
 
 1. Unsichere Situationen sind mir sehr unangenehm.
    - leicht: Eine kleine Überraschung halte ich trotzdem aus.
@@ -325,9 +325,9 @@
 
 **Negative Seite: geheimnisliebend, rätselverliebt, klarheitsscheu**
 
-- Mittel, leicht: Mag es, wenn manches offenbleibt.
-- Mittel, moderat: Denkt sich gewöhnlich lieber Erklärungen aus, statt nachzufragen.
-- Mittel, stark: Flieht vor jeder Wahrheit.
+- Mittel, leicht: Mag Ungewissheit und Rätsel, will Wichtiges aber genau wissen.
+- Mittel, moderat: Findet Unklares meistens spannender als eine eindeutige Antwort.
+- Mittel, stark: Flieht vor jeder klaren Antwort und jeder Wahrheit.
 
 1. In ungewissen Situationen fühle ich mich wohl.
    - leicht: Wenn es um meine Gesundheit geht, möchte ich allerdings Bescheid wissen.
@@ -370,9 +370,9 @@
 
 **Positive Seite: zügig, hastig, überstürzt**
 
-- Mittel, leicht: Entscheidet lieber bald als spät.
-- Mittel, moderat: Beginnt meistens, bevor alles geklärt ist.
-- Mittel, stark: Nimmt immer das Erste, ohne hinzusehen.
+- Mittel, leicht: Entscheidet gern schnell, nimmt sich bei Wichtigem aber mehr Zeit.
+- Mittel, moderat: Entscheidet meistens sofort, um nicht länger darüber nachdenken zu müssen.
+- Mittel, stark: Nimmt immer das Erstbeste, ohne auch nur einen Augenblick nachzudenken.
 
 1. Wenn ich mich entschieden habe, bin ich erleichtert.
    - leicht: Ein kleiner Zweifel bleibt allerdings manchmal.
@@ -401,9 +401,9 @@
 
 **Negative Seite: gemächlich, aufschiebend, verschleppend**
 
-- Mittel, leicht: Lässt sich vor einer Wahl etwas Zeit.
-- Mittel, moderat: Schiebt Lösungen meistens um Tage hinaus.
-- Mittel, stark: Überlegt jahrzehntelang und wird niemals fertig.
+- Mittel, leicht: Lässt sich mit Entscheidungen Zeit, zögert aber nicht endlos.
+- Mittel, moderat: Verschiebt Entscheidungen meistens auf einen späteren Tag.
+- Mittel, stark: Wartet mit jeder Entscheidung viele Jahre oder bis zum Tod.
 
 1. Nachdem ich mich entschieden habe, denke ich noch lange an die anderen Möglichkeiten.
    - leicht: Nach einigen Tagen höre ich jedoch damit auf.

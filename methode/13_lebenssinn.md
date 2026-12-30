@@ -17,9 +17,9 @@
 
 **Positive Seite: zielbewusst, sinnerfüllt, beseelt**
 
-- Mittel, leicht: Weiß meistens, wofür sich die Mühe lohnt.
-- Mittel, moderat: Zweifelt selten an der Bedeutung des eigenen Lebens.
-- Mittel, stark: Spürt in jedem Augenblick grenzenlose Erfüllung.
+- Mittel, leicht: Kennt den Sinn des eigenen Lebens, hat aber noch offene Fragen.
+- Mittel, moderat: Zweifelt selten am Sinn des eigenen Lebens und ist meistens erfüllt.
+- Mittel, stark: Spürt in jedem Augenblick mit grenzenloser Freude den Sinn des eigenen Lebens.
 
 1. Ich weiß, welchen Sinn mein Leben hat.
    - leicht: Einige Fragen dazu kann ich jedoch noch nicht beantworten.
@@ -44,9 +44,9 @@
 
 **Negative Seite: unerfüllt, ziellos, sinnentleert**
 
-- Mittel, leicht: Fragt sich manchmal, wozu alles gut ist.
-- Mittel, moderat: Lebt meistens ohne Plan in den Tag.
-- Mittel, stark: Findet in nichts den geringsten Zweck.
+- Mittel, leicht: Sieht kaum einen Sinn im eigenen Leben, freut sich aber über Kleinigkeiten.
+- Mittel, moderat: Lebt meistens ohne Ziel und überlässt vieles dem Zufall.
+- Mittel, stark: Findet in nichts auf der Welt eine Bedeutung.
 
 1. Mein Leben kommt mir zufällig und beliebig vor.
    - leicht: Einige schöne Stunden erlebe ich trotzdem.
@@ -73,9 +73,9 @@
 
 **Positive Seite: nachdenklich, philosophisch, ruhelos**
 
-- Mittel, leicht: Denkt gelegentlich über den Sinn des Lebens nach.
-- Mittel, moderat: Spricht häufig über die großen Fragen.
-- Mittel, stark: Sucht Tag und Nacht nach Antworten und bleibt nirgends.
+- Mittel, leicht: Sucht nach dem Sinn des Lebens, genießt aber auch den Alltag.
+- Mittel, moderat: Denkt und spricht häufig über den Sinn des Lebens.
+- Mittel, stark: Sucht rastlos und ohne Ende nach dem Sinn des Lebens.
 
 1. Ich suche nach etwas, das meinem Leben Sinn gibt, denn noch habe ich es nicht gefunden.
    - leicht: Bis es so weit ist, genieße ich trotzdem den Tag.
@@ -100,9 +100,9 @@
 
 **Negative Seite: wunschlos, fragenlos, sinnfeindlich**
 
-- Mittel, leicht: Genießt das Leben meist so, wie es kommt.
-- Mittel, moderat: Fragt selten nach dem Warum.
-- Mittel, stark: Beschimpft jeden, der über Höheres redet.
+- Mittel, leicht: Sucht keinen Sinn im Leben, denkt aber manchmal kurz darüber nach.
+- Mittel, moderat: Fragt sich selten, wozu das Leben gut ist.
+- Mittel, stark: Beschimpft jeden, der nach dem Sinn des Lebens sucht.
 
 1. Ich genieße mein Leben so, wie es gerade kommt.
    - leicht: Wenn mich jemand nach dem Warum fragt, überlege ich jedoch kurz.

@@ -17,9 +17,9 @@
 
 **Positive Seite: mutig, tapfer, heldenhaft**
 
-- Mittel, leicht: Stellt sich vielen Ängsten.
-- Mittel, moderat: Harrt bei Gefahr meistens aus.
-- Mittel, stark: Geht für andere ohne Zögern in den sicheren Tod.
+- Mittel, leicht: Stellt sich der eigenen Angst, aber nicht ohne Vorsicht.
+- Mittel, moderat: Handelt meistens auch dann, wenn es Angst macht oder gefährlich ist.
+- Mittel, stark: Geht ohne Zögern in den sicheren Tod, um andere zu retten.
 
 1. Ich stelle mich meistens meinen Ängsten.
    - leicht: Einige unangenehme Gespräche schiebe ich trotzdem auf.
@@ -72,9 +72,9 @@
 
 **Negative Seite: schreckhaft, mutlos, feige**
 
-- Mittel, leicht: Zuckt bei plötzlichem Lärm leicht zusammen.
-- Mittel, moderat: Findet meistens eine Ausrede, wenn es bedrohlich wird.
-- Mittel, stark: Stößt auf der Flucht sogar Verletzte beiseite.
+- Mittel, leicht: Meidet, was Angst macht, versucht es manchmal aber doch.
+- Mittel, moderat: Flieht bei Angst meistens oder sucht eine Ausrede.
+- Mittel, stark: Rettet bei Gefahr nur sich selbst und lässt alle anderen sterben.
 
 1. Macht mir der Gedanke an etwas Angst, vermeide ich es meistens.
    - leicht: Wenn es nur um eine Kleinigkeit geht, versuche ich es jedoch.
@@ -129,9 +129,9 @@
 
 **Positive Seite: freimütig, couragiert, unverfroren**
 
-- Mittel, leicht: Äußert die eigene Meinung, auch wenn es manchmal Überwindung kostet.
-- Mittel, moderat: Spricht Fehler meistens an, selbst bei Freunden.
-- Mittel, stark: Sagt jedem Herrscher ungefragt, was falsch läuft.
+- Mittel, leicht: Sagt Unbequemes offen, auch wenn es anderen missfällt, bleibt aber rücksichtsvoll.
+- Mittel, moderat: Spricht Fehler und Bedenken meistens offen aus, trotz möglicher Nachteile.
+- Mittel, stark: Sagt jedem Herrscher vor allen Leuten die Meinung, ohne jede Scheu.
 
 1. Macht jemand etwas falsch, sage ich es einem Vorgesetzten, auch wenn es eine Freundschaft kostet.
    - leicht: Vorher rede ich allerdings mit der Person selbst.
@@ -180,9 +180,9 @@
 
 **Negative Seite: gehemmt, kleinlaut, mundtot**
 
-- Mittel, leicht: Traut sich manchmal nicht, etwas zu fragen.
-- Mittel, moderat: Behält Kritik meistens für sich.
-- Mittel, stark: Schweigt selbst dann, wenn ein Wort Leben retten könnte.
+- Mittel, leicht: Schweigt oft, um keinen Ärger zu bekommen, sagt bei Schlimmem aber etwas.
+- Mittel, moderat: Verschweigt Kritik, Fragen und eigene Fehler meistens.
+- Mittel, stark: Schweigt immer, auch wenn ein einziges Wort Leben retten könnte.
 
 1. Wenn jemand etwas falsch macht, verschweige ich es dem Vorgesetzten, um die Freundschaft zu erhalten.
    - leicht: Wenn andere dadurch in Gefahr geraten, melde ich es allerdings.

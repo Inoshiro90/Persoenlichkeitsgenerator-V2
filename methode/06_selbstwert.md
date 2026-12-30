@@ -14,9 +14,9 @@
 
 **Positive Seite: selbstachtend, selbstüberzeugt, selbstverliebt**
 
-- Mittel, leicht: Ist mit sich zufrieden, trotz einiger Schwächen.
-- Mittel, moderat: Hat fast immer eine gute Meinung von sich.
-- Mittel, stark: Hält sich für das großartigste Wesen der Welt.
+- Mittel, leicht: Hält sich für wertvoll, aber nicht für fehlerlos.
+- Mittel, moderat: Denkt fast immer gut über sich, auch nach Kritik.
+- Mittel, stark: Bewundert sich selbst mehr als jeden anderen auf der Welt.
 
 1. Alles in allem bin ich mit mir zufrieden.
    - leicht: Einige Dinge würde ich trotzdem gern besser können.
@@ -61,9 +61,9 @@
 
 **Negative Seite: selbstkritisch, selbstabwertend, wertlos**
 
-- Mittel, leicht: Bemerkt eigene Fehler schneller als Erfolge.
-- Mittel, moderat: Fühlt sich anderen meistens unterlegen.
-- Mittel, stark: Spricht sich jeden Nutzen ab.
+- Mittel, leicht: Denkt oft schlecht über sich, sieht aber auch kleine Erfolge.
+- Mittel, moderat: Hält sich meistens für schlechter und weniger fähig als andere.
+- Mittel, stark: Findet an sich überhaupt nichts Gutes oder Brauchbares.
 
 1. Manchmal denke ich, dass ich nur eine Last für andere bin.
    - leicht: Wenn mir etwas gelingt, vergeht das jedoch wieder.

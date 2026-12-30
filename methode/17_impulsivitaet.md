@@ -25,9 +25,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: hitzig, kopflos, zerstörerisch**
 
-- Mittel, leicht: Handelt im Ärger manchmal unbeherrscht.
-- Mittel, moderat: Greift bei Lust oder Wut meistens zu, ohne nachzudenken.
-- Mittel, stark: Zerschlägt im Zorn alles in Reichweite.
+- Mittel, leicht: Handelt bei Ärger oder Kummer oft unüberlegt, aber nicht bei Wichtigem.
+- Mittel, moderat: Tut bei Wut, Kummer oder starker Lust meistens Unüberlegtes.
+- Mittel, stark: Zerschlägt bei Wut oder Kummer alles, auch das Liebste.
 
 1. Es fällt mir schwer, mich zu beherrschen, wenn ich plötzlich etwas tun will.
    - leicht: Bei wichtigen Dingen gelingt es mir jedoch.
@@ -80,9 +80,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: vernünftig, diszipliniert, eisern**
 
-- Mittel, leicht: Hält sich auch in gereizter Stimmung meist zurück.
-- Mittel, moderat: Bleibt gewöhnlich bei guten Vorsätzen.
-- Mittel, stark: Gibt selbst unter Folter nicht nach.
+- Mittel, leicht: Beherrscht sich auch bei starken Gefühlen, erlaubt sich aber kleine Ausnahmen.
+- Mittel, moderat: Überlegt bei Wut oder Kummer fast immer, bevor etwas geschieht.
+- Mittel, stark: Verliert niemals die Beherrschung, auch nicht bei Folter oder Hunger.
 
 1. Ich kann meine Gefühle immer beherrschen.
    - leicht: Wenn ich sehr traurig bin, weine ich trotzdem manchmal.
@@ -137,9 +137,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: überschwänglich, übermütig, berauscht**
 
-- Mittel, leicht: Lässt sich von guter Laune gern mitreißen.
-- Mittel, moderat: Kommt beim Feiern häufig auf verrückte Ideen.
-- Mittel, stark: Verspielt in bester Stimmung lachend den ganzen Besitz.
+- Mittel, leicht: Wird bei großer Freude leichtsinnig, hört aber rechtzeitig auf.
+- Mittel, moderat: Tut bei sehr guter Laune meistens Verrücktes oder Verbotenes.
+- Mittel, stark: Kann vor Glück nicht mehr denken und riskiert dabei alles.
 
 1. Wenn ich sehr glücklich bin, tue ich auch Dinge, die schlimme Folgen haben können.
    - leicht: Wenn andere dadurch in Gefahr kämen, beherrsche ich mich trotzdem.
@@ -200,9 +200,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: verhalten, gemäßigt, euphoriefest**
 
-- Mittel, leicht: Freut sich eher leise.
-- Mittel, moderat: Kennt bei Festen meistens die eigenen Grenzen.
-- Mittel, stark: Wird von keinem Sieg und keinem Glück leichtsinnig.
+- Mittel, leicht: Handelt auch bei großer Freude vernünftig, wird aber etwas lockerer.
+- Mittel, moderat: Überlegt auch bei bester Laune fast immer in Ruhe.
+- Mittel, stark: Lässt sich von keiner Freude jemals im Geringsten beeinflussen.
 
 1. Auch wenn ich sehr glücklich bin, wähle ich immer den sicheren Weg.
    - leicht: Bei einem harmlosen Spiel mache ich allerdings mit.
@@ -265,9 +265,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: unbedacht, vorschnell, verantwortungslos**
 
-- Mittel, leicht: Redet manchmal, bevor alles zu Ende gedacht ist.
-- Mittel, moderat: Entscheidet meistens, ohne genug zu wissen.
-- Mittel, stark: Schert sich nie um Folgen, auch wenn jemand verletzt wird.
+- Mittel, leicht: Handelt oft ohne Nachdenken, wird bei Wichtigem aber vorsichtiger.
+- Mittel, moderat: Redet und entscheidet meistens, bevor alles bekannt ist.
+- Mittel, stark: Handelt ohne jeden Gedanken an die Folgen, auch bei Lebensgefahr für andere.
 
 1. Ich beginne alles sofort und ohne Vorsicht.
    - leicht: Wenn andere dadurch in Gefahr kämen, bin ich trotzdem achtsamer.
@@ -316,9 +316,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: umsichtig, bedächtig, berechnend**
 
-- Mittel, leicht: Achtet auf mögliche Gefahren, ohne ewig zu grübeln.
-- Mittel, moderat: Nimmt sich zum Überlegen gewöhnlich viel Zeit.
-- Mittel, stark: Tut nichts, was keinen Vorteil bringt.
+- Mittel, leicht: Überlegt gern, bevor etwas geschieht, übertreibt es damit aber nicht.
+- Mittel, moderat: Denkt vor Entscheidungen und Antworten fast immer lange nach.
+- Mittel, stark: Plant jedes Wort und jede Tat nur für den eigenen Vorteil.
 
 1. Ich lebe zurückhaltend und vorsichtig.
    - leicht: Ein kleines Abenteuer gönne ich mir trotzdem ab und zu.
@@ -369,9 +369,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: willensschwach, unstet, durchhalteunfähig**
 
-- Mittel, leicht: Lässt manches halb fertig liegen.
-- Mittel, moderat: Wechselt meistens bald zu etwas Neuem.
-- Mittel, stark: Hört bei jeder Arbeit nach dem ersten Handgriff auf.
+- Mittel, leicht: Gibt oft auf, bringt Wichtiges aber manchmal zu Ende.
+- Mittel, moderat: Verliert meistens bald die Lust und beginnt etwas Neues.
+- Mittel, stark: Hat noch nie im Leben etwas zu Ende gebracht.
 
 1. Ich gebe leicht auf.
    - leicht: Wenn mir etwas sehr wichtig ist, versuche ich es trotzdem weiter.
@@ -416,9 +416,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: beharrlich, hartnäckig, verbissen**
 
-- Mittel, leicht: Bringt Begonnenes gern zu Ende.
-- Mittel, moderat: Versucht es nach Fehlschlägen meistens erneut.
-- Mittel, stark: Isst und schläft nicht, solange etwas unerledigt ist.
+- Mittel, leicht: Bringt Aufgaben gern zu Ende, lässt aber auch einmal etwas liegen.
+- Mittel, moderat: Arbeitet trotz Schwierigkeiten fast immer weiter, bis alles fertig ist.
+- Mittel, stark: Arbeitet ohne Essen und Schlaf weiter, bis alles fertig ist.
 
 1. Was ich begonnen habe, bringe ich im Allgemeinen gern bis zum Ende.
    - leicht: Wenn etwas sinnlos ist, höre ich trotzdem auf.

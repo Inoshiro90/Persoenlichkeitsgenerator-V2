@@ -17,9 +17,9 @@
 
 **Positive Seite: wendig, umdeutend, schönredend**
 
-- Mittel, leicht: Gewinnt manchem Ärger etwas Gutes ab.
-- Mittel, moderat: Betrachtet Unangenehmes meistens aus einem anderen Blickwinkel.
-- Mittel, stark: Nennt jedes Unglück einen Segen.
+- Mittel, leicht: Beurteilt Belastendes absichtlich anders, was aber nicht immer sofort hilft.
+- Mittel, moderat: Findet an unangenehmen Dingen meistens etwas Gutes und beruhigt sich dadurch.
+- Mittel, stark: Nennt jedes Unglück und jeden Schmerz ein Geschenk.
 
 1. Wenn ich mich freuen oder heiter sein möchte, denke ich absichtlich an etwas anderes.
    - leicht: Es gelingt mir jedoch nicht immer sofort.
@@ -48,9 +48,9 @@
 
 **Negative Seite: schwerfällig, festgefahren, unverrückbar**
 
-- Mittel, leicht: Braucht lange, um etwas anders zu sehen.
-- Mittel, moderat: Lässt sich selten aufmuntern.
-- Mittel, stark: Denkt noch nach Jahrzehnten genau dasselbe.
+- Mittel, leicht: Ändert den Blick auf Belastendes kaum, beruhigt sich aber irgendwann.
+- Mittel, moderat: Bleibt meistens bei der ersten Bewertung, auch wenn sie Kummer macht.
+- Mittel, stark: Ändert niemals ein Urteil oder Gefühl, auch nicht nach Jahrzehnten.
 
 1. Ob ich mich freue oder heiter bin, bestimmt allein der Zufall.
    - leicht: Gute Musik hilft mir jedoch ein wenig.
@@ -81,9 +81,9 @@
 
 **Positive Seite: kontrolliert, undurchschaubar, versteinert**
 
-- Mittel, leicht: Behält manche Regung lieber für sich.
-- Mittel, moderat: Lässt sich selten ansehen, was gefällt oder schmerzt.
-- Mittel, stark: Bewegt niemals auch nur einen Muskel im Gesicht.
+- Mittel, leicht: Verbirgt eigene Gefühle gern, aber nicht immer und nicht vor jedem.
+- Mittel, moderat: Lässt andere selten erkennen, wie es gerade im Inneren aussieht.
+- Mittel, stark: Zeigt niemals ein Gefühl, auch nicht bei Folter.
 
 1. Ich behalte meine Gefühle für mich.
    - leicht: Einem engen Freund erzähle ich allerdings manches.
@@ -104,9 +104,9 @@
 
 **Negative Seite: ausdrucksvoll, offenherzig, überschäumend**
 
-- Mittel, leicht: Zeigt Freude, wenn Freunde dabei sind.
-- Mittel, moderat: Spricht Gefühle meistens direkt aus.
-- Mittel, stark: Schreit, springt und küsst jeden, der gerade da ist.
+- Mittel, leicht: Zeigt Gefühle offen, nimmt dabei aber Rücksicht auf andere.
+- Mittel, moderat: Spricht meistens offen über Freude und Kummer, auch mit wenig Bekannten.
+- Mittel, stark: Schreit und weint jedes Gefühl laut heraus, vor allen Leuten.
 
 1. Wie es mir geht, erzähle ich jedem.
    - leicht: Einzelheiten erfahren jedoch nur Freunde von mir.

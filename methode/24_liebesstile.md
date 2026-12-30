@@ -31,9 +31,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: romantisch, leidenschaftlich, liebestoll**
 
-- Mittel, leicht: Verliebt sich gern, aber nicht blind.
-- Mittel, moderat: Sucht in der Liebe meistens starke körperliche Anziehung.
-- Mittel, stark: Verliert bei jeder Begegnung sofort den Verstand.
+- Mittel, leicht: Liebt schnell und mit starker Anziehung, sieht aber mehr als nur den Körper.
+- Mittel, moderat: Sucht in der Liebe meistens schon früh Küsse, Berührung und Sex.
+- Mittel, stark: Kann in der Liebe nicht mehr klar denken und bekommt niemals genug.
 
 1. Schon bei der ersten Begegnung fühle ich mich zu jemandem hingezogen, den ich lieben könnte.
    - leicht: Bei zurückhaltenden Leuten dauert es allerdings etwas länger.
@@ -66,9 +66,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: leidenschaftsarm, herzensträge, begierdelos**
 
-- Mittel, leicht: Lässt sich mit Küssen und Nähe viel Zeit.
-- Mittel, moderat: Gerät bei schönen Gesichtern selten ins Schwärmen.
-- Mittel, stark: Fühlt sich niemals zu jemandem hingezogen.
+- Mittel, leicht: Verliebt sich nur langsam und braucht wenig Leidenschaft, aber etwas Zärtlichkeit.
+- Mittel, moderat: Fühlt in der Liebe selten Leidenschaft oder Sehnsucht.
+- Mittel, stark: Hat noch nie jemanden begehrt und will es auch nicht.
 
 1. Es dauert lange, bis ich mich zu jemandem hingezogen fühle.
    - leicht: Danach ändert sich dieses Gefühl jedoch kaum noch.
@@ -103,9 +103,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: kokett, flatterhaft, herzensbrecherisch**
 
-- Mittel, leicht: Lässt Verehrer gern ein wenig rätseln.
-- Mittel, moderat: Flirtet häufig mit mehreren zugleich.
-- Mittel, stark: Verlässt jeden, sobald dessen Liebe gewonnen ist.
+- Mittel, leicht: Flirtet gern und legt sich ungern fest, bleibt bei Wichtigem aber ehrlich.
+- Mittel, moderat: Flirtet häufig mit mehreren und verspricht selten Treue.
+- Mittel, stark: Gewinnt die Liebe vieler nur, um jeden danach zu verlassen.
 
 1. Ich lasse einen Partner gern darüber rätseln, wie ernst ich es mit ihm meine.
    - leicht: Wenn er mich direkt danach fragt, antworte ich jedoch ehrlich.
@@ -138,9 +138,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: eindeutig, treu, unverbrüchlich**
 
-- Mittel, leicht: Sagt meist ehrlich, wie ernst es gemeint ist.
-- Mittel, moderat: Will gewöhnlich nur mit einer einzigen Person zusammen sein.
-- Mittel, stark: Hält einen Schwur bis in den Tod.
+- Mittel, leicht: Meint es in der Liebe ernst und ehrlich, schaut aber auch andere an.
+- Mittel, moderat: Bleibt einem Partner meistens treu und weist andere ab.
+- Mittel, stark: Bleibt einem Partner treu, sogar unter Folter und über den Tod hinaus.
 
 1. Ich sage einem Partner ehrlich, wie ernst ich es mit ihm meine.
    - leicht: Ich warte allerdings, bis wir ungestört sind.
@@ -175,9 +175,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: kumpelhaft, kameradschaftlich, seelenverwandt**
 
-- Mittel, leicht: Mag es, wenn Liebe aus Vertrauen entsteht.
-- Mittel, moderat: Unternimmt mit einem Partner meistens viel gemeinsam.
-- Mittel, stark: Will jeden Gedanken des anderen kennen.
+- Mittel, leicht: Liebt am liebsten gute Freunde, verliebt sich manchmal aber auch schneller.
+- Mittel, moderat: Liebt meistens erst nach langer Freundschaft und gemeinsamen Erlebnissen.
+- Mittel, stark: Kann nur eine Person lieben, die jeden Gedanken und jedes Gefühl teilt.
 
 1. Es ist schwer zu sagen, wo genau Freundschaft endet und Liebe beginnt.
    - leicht: Einen Kuss auf den Mund gebe ich allerdings nicht jedem.
@@ -210,9 +210,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unterscheidend, vertrautheitsfern, freundschaftsfern**
 
-- Mittel, leicht: Sieht in Freunden eher keine möglichen Geliebten.
-- Mittel, moderat: Findet Fremde meistens reizvoller als gute Bekannte.
-- Mittel, stark: Beendet nach einer Trennung jeden Kontakt.
+- Mittel, leicht: Trennt Freundschaft und Liebe, ist sich dabei aber nicht immer sicher.
+- Mittel, moderat: Verliebt sich meistens in Unbekannte und selten in gute Freunde.
+- Mittel, stark: Will mit einem Partner niemals befreundet sein, auch nicht nach einer Trennung.
 
 1. Freundschaft und Liebe sind für mich zwei ganz verschiedene Dinge.
    - leicht: Manchmal bin ich mir jedoch nicht sicher, was von beidem ich fühle.
@@ -247,9 +247,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: abwägend, kalkulierend, nutzenorientiert**
 
-- Mittel, leicht: Bedenkt vor einer Bindung auch praktische Fragen.
-- Mittel, moderat: Rechnet meistens aus, ob sich eine Heirat lohnt.
-- Mittel, stark: Nimmt immer den Reichsten, ohne jedes Gefühl.
+- Mittel, leicht: Wählt einen Partner mit Verstand, aber nicht ganz ohne Gefühl.
+- Mittel, moderat: Prüft vor einer Beziehung meistens Besitz, Ruf und Nutzen des anderen.
+- Mittel, stark: Wählt einen Partner nur nach Reichtum und Macht, niemals aus Liebe.
 
 1. Bevor ich mich an jemanden binde, überlege ich, was er im Leben erreichen wird.
    - leicht: Reich werden muss er allerdings nicht.
@@ -282,9 +282,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unkompliziert, standesblind, liebesblind**
 
-- Mittel, leicht: Verliebt sich, ohne viel zu planen.
-- Mittel, moderat: Achtet selten auf Herkunft und Besitz.
-- Mittel, stark: Nähme sogar einen gesuchten Mörder zum Partner.
+- Mittel, leicht: Liebt ohne lange Planung, hat aber ein paar Bedingungen.
+- Mittel, moderat: Achtet in der Liebe selten auf Herkunft, Rang und Besitz.
+- Mittel, stark: Liebt ohne jede Vorsicht, sogar einen gesuchten Mörder.
 
 1. Ich binde mich an jemanden, ganz gleich, was er im Leben erreichen wird.
    - leicht: Ein Verbrecher sollte er jedoch nicht sein.
@@ -319,9 +319,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: eifersüchtig, liebeskrank, besessen**
 
-- Mittel, leicht: Sieht es ungern, wenn ein Partner mit anderen flirtet.
-- Mittel, moderat: Kann bei Beziehungssorgen meistens weder essen noch schlafen.
-- Mittel, stark: Verfolgt Verlorene für immer.
+- Mittel, leicht: Leidet bei Unsicherheit in der Liebe, beruhigt sich aber wieder.
+- Mittel, moderat: Verliert bei Kummer in der Liebe meistens Schlaf, Hunger und Konzentration.
+- Mittel, stark: Verfolgt einen geliebten Partner Tag und Nacht und gibt niemals auf.
 
 1. Wenn es in einer Beziehung nicht gut läuft, bekomme ich Bauchschmerzen.
    - leicht: Bei einem kleinen Streit geschieht das allerdings nicht.
@@ -354,9 +354,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: ausgeglichen, gönnend, unanfechtbar**
 
-- Mittel, leicht: Nimmt kleine Krisen in der Liebe recht leicht.
-- Mittel, moderat: Lässt den anderen gewöhnlich gern mit Freunden ausgehen.
-- Mittel, stark: Trauert nach einer Trennung keine einzige Minute.
+- Mittel, leicht: Bleibt auch bei Liebeskummer ruhig, ist aber kurz traurig.
+- Mittel, moderat: Fragt selten nach und gönnt einem Partner meistens Zeit mit anderen.
+- Mittel, stark: Bleibt vollkommen ruhig, sogar bei Betrug oder einer Trennung für immer.
 
 1. Auch wenn es in einer Beziehung schlecht läuft, kann ich gut essen.
    - leicht: Wir sollten allerdings über die Schwierigkeiten sprechen.
@@ -391,9 +391,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: opferbereit, verzichtend, selbstvergessen**
 
-- Mittel, leicht: Hilft einem Partner gern, auch wenn es Mühe macht.
-- Mittel, moderat: Stellt eigenes Vergnügen meistens hinten an.
-- Mittel, stark: Geht für die Liebe ohne Zögern in den Tod.
+- Mittel, leicht: Stellt das Wohl eines Partners voran, denkt manchmal aber auch an sich.
+- Mittel, moderat: Stellt eigene Wünsche meistens zurück, um die eines Partners zu erfüllen.
+- Mittel, stark: Opfert für einen Partner ohne Zögern alles, auch das eigene Leben.
 
 1. Wenn ein Partner schwere Zeiten erlebt, versuche ich immer, ihm zu helfen.
    - leicht: Zwischendurch muss ich mich jedoch auch ausruhen.
@@ -426,9 +426,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: eigenbedacht, opferunwillig, egoistisch**
 
-- Mittel, leicht: Achtet in Beziehungen auch auf eigene Wünsche.
-- Mittel, moderat: Überlässt unangenehme Aufgaben gewöhnlich dem anderen.
-- Mittel, stark: Verlässt jeden, sobald dieser Hilfe braucht.
+- Mittel, leicht: Stellt in der Liebe das eigene Wohl voran, hilft aber manchmal.
+- Mittel, moderat: Verzichtet selten auf etwas, um einem Partner zu helfen.
+- Mittel, stark: Verlässt jeden Partner in Not und nimmt dabei auch noch den Besitz mit.
 
 1. Wenn ein Partner schwere Zeiten erlebt, muss er sie allein durchstehen.
    - leicht: Etwas Warmes zu trinken bringe ich ihm allerdings.

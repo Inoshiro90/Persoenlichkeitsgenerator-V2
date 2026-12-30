@@ -14,9 +14,9 @@
 
 **Positive Seite: unverzagt, souverän, siegessicher**
 
-- Mittel, leicht: Traut sich auch Schwieriges zu, mit etwas Anlauf.
-- Mittel, moderat: Findet für Probleme meistens eine Lösung.
-- Mittel, stark: Rechnet niemals mit einer Niederlage.
+- Mittel, leicht: Traut sich schwierige Aufgaben zu, braucht aber manchmal Zeit oder Hilfe.
+- Mittel, moderat: Vertraut bei Schwierigkeiten meistens auf die eigenen Fähigkeiten.
+- Mittel, stark: Glaubt, jede Aufgabe lösen und jeden Gegner besiegen zu können.
 
 1. Wenn ich mich genug anstrenge, kann ich schwierige Probleme immer lösen.
    - leicht: Bevor es mir gelingt, mache ich allerdings auch Fehler.
@@ -61,9 +61,9 @@
 
 **Negative Seite: zaghaft, kleinmütig, hilflos**
 
-- Mittel, leicht: Beginnt Kniffliges nur mit Ermutigung.
-- Mittel, moderat: Überlässt harte Aufgaben meistens anderen.
-- Mittel, stark: Kann sich gegen nichts und niemanden wehren.
+- Mittel, leicht: Traut sich wenig zu, bewältigt Einfaches oder Wichtiges aber trotzdem.
+- Mittel, moderat: Gibt bei Schwierigkeiten meistens schnell auf oder überlässt sie anderen.
+- Mittel, stark: Glaubt, ohne fremde Hilfe überhaupt nichts zu können.
 
 1. An schwierigen Problemen scheitere ich, egal wie sehr ich mich anstrenge.
    - leicht: Einfache Aufgaben bekomme ich jedoch gelöst.

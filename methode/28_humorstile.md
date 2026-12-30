@@ -25,9 +25,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: unterhaltsam, witzig, possenreißerisch**
 
-- Mittel, leicht: Bringt andere oft zum Schmunzeln.
-- Mittel, moderat: Macht zu fast allem einen Scherz.
-- Mittel, stark: Gackert und tanzt auf Tischen, bis alle am Boden liegen.
+- Mittel, leicht: Lacht und scherzt gern mit anderen, kann aber auch ernst sein.
+- Mittel, moderat: Bringt andere meistens schnell und mit Leichtigkeit zum Lachen.
+- Mittel, stark: Tut alles, um andere zum Lachen zu bringen, sogar Peinliches und Gefährliches.
 
 1. Ich bringe andere leicht zum Lachen, weil ich von Natur aus witzig bin.
    - leicht: Bei einigen gelingt es mir trotzdem nicht.
@@ -64,9 +64,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: spröde, witzlos, todernst**
 
-- Mittel, leicht: Lacht in Gesellschaft eher wenig.
-- Mittel, moderat: Geht meistens, sobald alle Unsinn treiben.
-- Mittel, stark: Findet auf der ganzen Welt nichts komisch.
+- Mittel, leicht: Scherzt wenig mit anderen, lächelt aber manchmal über einen guten Witz.
+- Mittel, moderat: Bleibt in Gesellschaft meistens ernst und erzählt kaum Witze.
+- Mittel, stark: Lacht niemals und hasst jeden Scherz.
 
 1. Wenn ich mit anderen zusammen bin, bleibe ich meistens ernst.
    - leicht: Über einen richtig guten Witz lächle ich trotzdem.
@@ -105,9 +105,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: wohlgemut, unverwüstlich, galgenhumorig**
 
-- Mittel, leicht: Heitert sich nach Ärger gern mit einem Lächeln auf.
-- Mittel, moderat: Entdeckt gewöhnlich selbst im Pech etwas Lustiges.
-- Mittel, stark: Reißt noch auf dem Weg zur Hinrichtung Witze.
+- Mittel, leicht: Heitert sich bei Kummer mit Humor auf, was aber nicht immer gelingt.
+- Mittel, moderat: Findet auch an Ärger und Pech meistens etwas Lustiges.
+- Mittel, stark: Macht über alles Witze, sogar über den eigenen Tod.
 
 1. Wenn ich niedergeschlagen bin, kann ich mich meistens mit Humor aufheitern.
    - leicht: Bei sehr großer Trauer gelingt mir das allerdings nicht.
@@ -144,9 +144,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: niedergeschlagen, trübsinnig, gramerfüllt**
 
-- Mittel, leicht: Verliert bei Kummer oft den Humor.
-- Mittel, moderat: Lacht an schlechten Tagen nur selten.
-- Mittel, stark: Wird niemals wieder fröhlich.
+- Mittel, leicht: Verliert bei Kummer den Humor, findet ihn später aber wieder.
+- Mittel, moderat: Lässt sich bei Kummer selten durch etwas Lustiges aufheitern.
+- Mittel, stark: Trauert ohne Ende und empfindet niemals wieder Freude.
 
 1. Wenn ich traurig oder wütend bin, verliere ich meinen Humor.
    - leicht: Nach einer Weile kehrt er jedoch zurück.
@@ -185,9 +185,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: frech, bissig, hämisch**
 
-- Mittel, leicht: Neckt andere gern, ohne es böse zu meinen.
-- Mittel, moderat: Zielt beim Scherzen häufig auf Schwächen.
-- Mittel, stark: Lacht selbst über das Unglück von Toten.
+- Mittel, leicht: Macht Witze auf Kosten anderer, hört aber auf, wenn es zu weit geht.
+- Mittel, moderat: Verspottet andere häufig mit Absicht und findet harmlose Witze langweilig.
+- Mittel, stark: Verspottet andere bis zur Verzweiflung und freut sich darüber.
 
 1. Wenn jemand einen Fehler macht, necke ich ihn oft damit.
    - leicht: Bei Anfängern lasse ich es jedoch.
@@ -224,9 +224,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: schonend, zartfühlend, spottfeindlich**
 
-- Mittel, leicht: Macht lieber Späße, die niemanden verletzen.
-- Mittel, moderat: Tröstet meistens alle, die ausgelacht werden.
-- Mittel, stark: Will jeden Hohn streng bestrafen.
+- Mittel, leicht: Will mit Witzen niemanden kränken, ist aber manchmal etwas frech.
+- Mittel, moderat: Achtet beim Scherzen fast immer auf die Gefühle anderer.
+- Mittel, stark: Duldet keinerlei Spott, weder über andere noch über die eigene Person.
 
 1. Mein Humor ist immer freundlich, sodass sich alle dabei wohlfühlen.
    - leicht: Ein wenig frech bin ich trotzdem manchmal.
@@ -265,9 +265,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: selbstironisch, närrisch, würdelos**
 
-- Mittel, leicht: Lacht gern über eigene Fehler.
-- Mittel, moderat: Stellt sich häufig dumm, um andere zu unterhalten.
-- Mittel, stark: Kriecht bellend auf allen vieren, wenn es jemand verlangt.
+- Mittel, leicht: Macht sich oft lächerlich, um gemocht zu werden, setzt aber Grenzen.
+- Mittel, moderat: Stellt sich meistens dumm an, damit andere lachen.
+- Mittel, stark: Lässt sich demütigen und treten, nur damit andere lachen.
 
 1. Ich lasse andere öfter über mich lachen, als gut für mich ist.
    - leicht: Bei manchen Themen erlaube ich es allerdings nicht.
@@ -304,9 +304,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: seriös, würdevoll, majestätisch**
 
-- Mittel, leicht: Macht sich ungern zum Gespött.
-- Mittel, moderat: Sorgt meistens dafür, respektvoll behandelt zu werden.
-- Mittel, stark: Fordert von jedem ehrfürchtiges Schweigen und tiefe Verbeugungen.
+- Mittel, leicht: Macht sich ungern lächerlich, erträgt aber einen kleinen Scherz über sich.
+- Mittel, moderat: Verhindert meistens, dass andere über die eigene Person lachen.
+- Mittel, stark: Verlangt von jedem Ehrfurcht und duldet niemals ein Lachen.
 
 1. Ich spreche ernsthaft über mich, damit andere mich achten.
    - leicht: Von einem kleinen Missgeschick erzähle ich trotzdem manchmal.

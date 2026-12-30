@@ -19,9 +19,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: verschnupft, gekränkt, grollend**
 
-- Mittel, leicht: Nimmt es etwas übel, übergangen zu werden.
-- Mittel, moderat: Erwähnt erlittenes Unrecht häufig noch Tage später.
-- Mittel, stark: Hasst Bevorzugte ein Leben lang.
+- Mittel, leicht: Leidet unter eigener Benachteiligung, zeigt aber manchmal Verständnis.
+- Mittel, moderat: Ärgert sich meistens lange, wenn andere bevorzugt werden.
+- Mittel, stark: Verzeiht eine eigene Benachteiligung niemals und hasst alle Beteiligten.
 
 1. Bekommen andere etwas, das mir zusteht, stört mich das.
    - leicht: Wenn es jemand dringender braucht als ich, verstehe ich das jedoch.
@@ -66,9 +66,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: gutwillig, klaglos, anspruchslos**
 
-- Mittel, leicht: Gönnt anderen oft den eigenen Anteil.
-- Mittel, moderat: Weist selten auf eigene Verdienste hin.
-- Mittel, stark: Verlangt niemals etwas, weder Lohn noch Lob.
+- Mittel, leicht: Stört sich kaum an eigener Benachteiligung, hat aber eine Grenze.
+- Mittel, moderat: Beschwert sich selten über eigene Benachteiligung und gönnt anderen den Vorteil.
+- Mittel, stark: Lässt sich alles wegnehmen und verlangt niemals etwas dafür.
 
 1. Wenn andere etwas bekommen, das mir zusteht, gönne ich es ihnen.
    - leicht: Wenn ich es selbst dringend brauche, sage ich das allerdings.
@@ -115,9 +115,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: bestürzt, aufgerüttelt, fassungslos**
 
-- Mittel, leicht: Stört sich daran, wenn andere ausgenutzt werden.
-- Mittel, moderat: Spricht Verantwortliche meistens auf Unrecht an.
-- Mittel, stark: Begreift niemals, wie jemand benachteiligt werden kann.
+- Mittel, leicht: Leidet darunter, wenn anderen Unrecht geschieht, greift aber nicht immer ein.
+- Mittel, moderat: Setzt sich meistens für andere ein, denen Unrecht geschieht.
+- Mittel, stark: Kann vor Entsetzen über Unrecht an anderen weder schlafen noch sprechen.
 
 1. Es stört mich, wenn jemand etwas bekommt, das er nicht verdient hat, egal wer es ist.
    - leicht: Über kleine Glücksfälle sehe ich allerdings hinweg.
@@ -162,9 +162,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: desinteressiert, kaltschnäuzig, hartherzig**
 
-- Mittel, leicht: Zuckt bei fremdem Pech oft mit den Schultern.
-- Mittel, moderat: Regt sich selten über Ungerechtigkeit auf.
-- Mittel, stark: Lacht jeden aus, der um seinen Lohn weint.
+- Mittel, leicht: Kümmert sich kaum um Unrecht an anderen, außer bei Freunden.
+- Mittel, moderat: Bleibt meistens gleichgültig, wenn anderen Unrecht geschieht.
+- Mittel, stark: Verspottet alle, denen Unrecht geschieht, und lässt sie sterben.
 
 1. Wer etwas Unverdientes bekommt, hat eben Glück gehabt.
    - leicht: Etwas davon abgeben könnte er trotzdem.

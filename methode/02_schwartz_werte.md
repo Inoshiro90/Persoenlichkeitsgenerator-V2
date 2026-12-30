@@ -73,9 +73,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: solidarisch, engagiert, kämpferisch**
 
-- Mittel, leicht: Wünscht allen gleiche Rechte und hilft gelegentlich mit.
-- Mittel, moderat: Setzt sich meistens für Benachteiligte ein.
-- Mittel, stark: Riskiert das Leben gegen jedes Unrecht.
+- Mittel, leicht: Will gleiche Chancen für alle, mischt sich aber nicht überall ein.
+- Mittel, moderat: Setzt sich meistens für Schwache und Benachteiligte ein.
+- Mittel, stark: Kämpft gegen jedes Unrecht, auch unter Lebensgefahr.
 
 1. Wer schwach ist und sich nicht wehren kann, sollte von den Stärkeren beschützt werden.
    - leicht: Was er allein schafft, erledige ich allerdings nicht für ihn.
@@ -92,9 +92,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unbeteiligt, gleichgültig, zynisch**
 
-- Mittel, leicht: Hält sich aus fremden Streitigkeiten eher heraus.
-- Mittel, moderat: Beachtet Klagen über Ungerechtigkeit meistens nicht.
-- Mittel, stark: Verspottet jeden, der den Schwachen beisteht.
+- Mittel, leicht: Findet ungleiche Chancen normal, hilft in großer Not aber doch.
+- Mittel, moderat: Kümmert sich selten um das Unrecht, das Fremde erleben.
+- Mittel, stark: Verachtet Schwache und jeden, der ihnen hilft.
 
 1. Schwache Leute müssen selbst dafür sorgen, dass es ihnen gut geht.
    - leicht: Kindern helfe ich allerdings, wenn sie in Not sind.
@@ -113,9 +113,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: aufgeschlossen, tolerant, vorbehaltlos**
 
-- Mittel, leicht: Lässt andere Lebensweisen gelten, auch wenn manche befremden.
-- Mittel, moderat: Stört sich selten an fremden Bräuchen.
-- Mittel, stark: Heißt jeden willkommen, egal was dieser getan hat.
+- Mittel, leicht: Lässt andere Lebensweisen gelten, auch ohne ihnen zuzustimmen.
+- Mittel, moderat: Versucht meistens, fremde Ansichten und Lebensweisen zu verstehen.
+- Mittel, stark: Heißt jeden willkommen, sogar Feinde und Verbrecher.
 
 1. Ich akzeptiere alle Leute und Gruppen, auch wenn sie ganz anders leben als ich.
    - leicht: Wendet jemand Gewalt an, dulde ich das allerdings nicht.
@@ -132,9 +132,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: skeptisch, ausgrenzend, fremdenfeindlich**
 
-- Mittel, leicht: Begegnet Unbekannten erst einmal mit Zweifeln.
-- Mittel, moderat: Bleibt meistens unter Gleichgesinnten.
-- Mittel, stark: Will alle Andersartigen vertreiben.
+- Mittel, leicht: Umgibt sich lieber mit Gleichgesinnten, bleibt zu anderen aber höflich.
+- Mittel, moderat: Schließt Fremde und Andersdenkende meistens aus.
+- Mittel, stark: Will alle vertreiben, die anders sind.
 
 1. In meiner Umgebung sollen Leute leben, die so sind wie ich.
    - leicht: Ist jemand ganz anders und freundlich zu mir, rede ich trotzdem mit ihm.
@@ -153,9 +153,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: erdverbunden, umweltschützend, naturbesessen**
 
-- Mittel, leicht: Mag die Natur und schont sie nach Möglichkeit.
+- Mittel, leicht: Möchte die Natur schützen, nutzt sie aber auch für den eigenen Bedarf.
 - Mittel, moderat: Schützt Pflanzen und Tiere meistens vor Schaden.
-- Mittel, stark: Würde für einen einzigen Baum sterben.
+- Mittel, stark: Stellt die Natur über alles, sogar über das eigene Leben.
 
 1. Es ist mir wichtig, dass es der Natur gut geht.
    - leicht: Auf ein warmes Zimmer und gutes Essen verzichte ich dafür allerdings nicht.
@@ -172,9 +172,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: naturfern, achtlos, ausbeuterisch**
 
-- Mittel, leicht: Hält sich selten in der Wildnis auf.
-- Mittel, moderat: Bemerkt meistens nicht, was unter den Füßen zertreten wird.
-- Mittel, stark: Brennt für Gewinn ganze Wälder nieder.
+- Mittel, leicht: Kümmert sich wenig um die Natur, will sie aber nicht zerstören.
+- Mittel, moderat: Achtet selten darauf, ob Pflanzen oder Tiere Schaden nehmen.
+- Mittel, stark: Zerstört die Natur für eigenen Gewinn, bis nichts mehr übrig ist.
 
 1. Die Natur kommt meiner Meinung nach von allein zurecht.
    - leicht: Einen schönen Garten sehe ich mir trotzdem gern an.
@@ -193,9 +193,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: sachlich, objektiv, wahrheitsfanatisch**
 
-- Mittel, leicht: Bleibt bei Streitfragen möglichst nah an den Tatsachen.
-- Mittel, moderat: Urteilt meistens nach Zahlen und Gründen.
-- Mittel, stark: Duldet keinen Irrtum, egal wer dadurch bloßgestellt wird.
+- Mittel, leicht: Urteilt möglichst vernünftig und nach Tatsachen, mit einzelnen Ausnahmen.
+- Mittel, moderat: Prüft Behauptungen meistens gründlich und hört alle Seiten an.
+- Mittel, stark: Lässt nur bewiesene Tatsachen gelten, egal wen das verletzt.
 
 1. Zahlen vertraue ich mehr als meinem Gefühl.
    - leicht: Fehlen mir genaue Angaben, folge ich allerdings meinem Gespür.
@@ -236,9 +236,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: subjektiv, voreingenommen, verblendet**
 
-- Mittel, leicht: Lässt beim Beurteilen auch Gefühle mitreden.
-- Mittel, moderat: Glaubt gewöhnlich nur, was sympathische Leute sagen.
-- Mittel, stark: Nennt jeden Gegenbeweis eine Lüge.
+- Mittel, leicht: Urteilt eher nach Gefühl, prüft Wichtiges aber genauer.
+- Mittel, moderat: Glaubt meistens nur, was zur eigenen Meinung oder Stimmung passt.
+- Mittel, stark: Hält nur die eigene Ansicht für wahr und jeden Gegenbeweis für gelogen.
 
 1. Ich verlasse mich auf mein Gefühl, auch wenn die Zahlen dagegen sprechen.
    - leicht: Geht es um viel Geld, rechne ich trotzdem nach.
@@ -281,9 +281,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: fürsorglich, hingebungsvoll, verwöhnend**
 
-- Mittel, leicht: Kümmert sich um geliebte Leute, wenn sie etwas brauchen.
-- Mittel, moderat: Stellt eigene Pläne meistens für Nahestehende zurück.
-- Mittel, stark: Erfüllt jeden Wunsch und nimmt anderen jede Arbeit ab.
+- Mittel, leicht: Sorgt gern für geliebte Leute, nimmt ihnen aber nicht alles ab.
+- Mittel, moderat: Stellt die Bedürfnisse geliebter Leute meistens über die eigenen.
+- Mittel, stark: Erfüllt geliebten Leuten jeden Wunsch und erledigt ihnen jede Arbeit.
 
 1. Für die, die mir nahestehen, sorge ich gern.
    - leicht: Zwischendurch brauche ich jedoch auch Zeit für mich allein.
@@ -300,9 +300,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: distanziert, vernachlässigend, lieblos**
 
-- Mittel, leicht: Erwartet, dass Freunde kleine Sorgen selbst lösen.
-- Mittel, moderat: Fragt selten, wie es anderen geht.
-- Mittel, stark: Schert sich nie darum, ob jemand lebt oder stirbt.
+- Mittel, leicht: Überlässt nahestehende Leute meist sich selbst, hilft auf Bitten oder in Not aber.
+- Mittel, moderat: Kümmert sich selten um das Befinden nahestehender Leute.
+- Mittel, stark: Lässt nahestehende Leute ohne jedes Gefühl leiden oder sterben.
 
 1. Auch Leute, die mir nahestehen, sollten für sich selbst sorgen.
    - leicht: Bittet mich einer von ihnen um Rat, bekommt er allerdings eine Antwort.
@@ -321,9 +321,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: zuverlässig, loyal, gefolgstreu**
 
-- Mittel, leicht: Hält Versprechen, wenn nichts Ernstes dazwischenkommt.
-- Mittel, moderat: Steht meistens zu Freunden, auch bei Gegenwind.
-- Mittel, stark: Folgt Vertrauten überallhin, selbst in ein Verbrechen.
+- Mittel, leicht: Will für Freunde verlässlich sein, soweit es möglich und vertretbar ist.
+- Mittel, moderat: Hält meistens Wort und verteidigt Freunde auch gegen andere.
+- Mittel, stark: Folgt Vertrauten ohne jede Bedingung, sogar in ein Verbrechen.
 
 1. Es ist mir wichtig, dass Leute, die mich kennen, mir vollkommen vertrauen.
    - leicht: Alles über mich erzähle ich ihnen trotzdem nicht.
@@ -340,9 +340,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unverbindlich, wortbrüchig, treulos**
 
-- Mittel, leicht: Legt sich ungern fest.
-- Mittel, moderat: Bricht Zusagen häufig, wenn es bequemer ist.
-- Mittel, stark: Verrät jeden für den kleinsten Vorteil.
+- Mittel, leicht: Ist wenig verlässlich, bemüht sich bei ernsten Dingen aber.
+- Mittel, moderat: Bricht Versprechen häufig, wenn etwas anderes bequemer oder nützlicher ist.
+- Mittel, stark: Verrät und verlässt jeden für den kleinsten Vorteil.
 
 1. Leute, die mich kennen, sollen mir ruhig misstrauen.
    - leicht: Für einen Verbrecher soll mich trotzdem niemand halten.
@@ -361,9 +361,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: demütig, geltungsscheu, selbstverleugnend**
 
-- Mittel, leicht: Sieht sich nicht als etwas Besseres, kennt aber die eigenen Stärken.
-- Mittel, moderat: Meidet meistens Ehrungen und Aufmerksamkeit.
-- Mittel, stark: Spricht eigene Wünsche niemals aus.
+- Mittel, leicht: Hält sich für nichts Besseres, nimmt Lob und Schönes aber gern an.
+- Mittel, moderat: Meidet meistens Ehrungen, Titel und Aufmerksamkeit.
+- Mittel, stark: Stellt sich selbst immer zurück und verzichtet sogar auf das Nötigste.
 
 1. Mir steht genauso viel zu wie allen anderen und kein bisschen mehr.
    - leicht: Bekomme ich weniger als sie, beschwere ich mich allerdings.
@@ -380,9 +380,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: stolz, geltungsbedürftig, selbstverherrlichend**
 
-- Mittel, leicht: Zeigt gern, was gelungen ist.
-- Mittel, moderat: Wartet meistens auf Bewunderung.
-- Mittel, stark: Fordert Denkmäler in jedem Ort.
+- Mittel, leicht: Hält viel von sich, gönnt aber auch anderen etwas.
+- Mittel, moderat: Erwartet meistens Bewunderung und besondere Beachtung.
+- Mittel, stark: Hält sich für großartiger als alle anderen und verlangt Anbetung.
 
 1. Ich finde, dass mir mehr zusteht als anderen.
    - leicht: Mit Freunden teile ich allerdings gerecht.
@@ -401,9 +401,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: höflich, rücksichtsvoll, leisetreterisch**
 
-- Mittel, leicht: Vermeidet unnötige Kränkungen.
-- Mittel, moderat: Wählt fast immer freundliche Worte.
-- Mittel, stark: Entschuldigt sich für jedes Geräusch.
+- Mittel, leicht: Will andere nicht kränken oder stören, außer wenn es wichtig ist.
+- Mittel, moderat: Vermeidet meistens alles, was andere ärgern oder stören könnte.
+- Mittel, stark: Sagt und tut nichts, was jemanden auch nur leicht stören könnte.
 
 1. Ich gebe mir Mühe, andere nicht zu verärgern oder zu kränken.
    - leicht: Eine wichtige Nachricht überbringe ich trotzdem, auch wenn sie ihnen nicht gefällt.
@@ -420,9 +420,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: direkt, rücksichtslos, verletzend**
 
-- Mittel, leicht: Sagt offen die Meinung, aber selten im Zorn.
-- Mittel, moderat: Tut gewöhnlich, was gefällt, auch wenn es andere stört.
-- Mittel, stark: Sucht immer die Beleidigung, die am meisten wehtut.
+- Mittel, leicht: Nimmt in Kauf, dass sich andere ärgern, will aber niemanden verletzen.
+- Mittel, moderat: Achtet selten darauf, ob andere sich gekränkt oder gestört fühlen.
+- Mittel, stark: Kränkt andere absichtlich mit Worten, so stark es geht.
 
 1. Ich sage, was ich denke, auch wenn sich andere darüber ärgern.
    - leicht: Beleidigungen lasse ich dabei allerdings weg.
@@ -441,9 +441,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: regelkonform, pflichtbewusst, obrigkeitshörig**
 
-- Mittel, leicht: Hält sich an Regeln, solange sie sinnvoll erscheinen.
-- Mittel, moderat: Erledigt Aufgaben meistens genau nach Vorschrift.
-- Mittel, stark: Gehorcht Herrschern selbst bei grausamen Befehlen.
+- Mittel, leicht: Hält sich an Regeln, zweifelt aber an sinnlosen oder ungerechten.
+- Mittel, moderat: Erfüllt Vorschriften meistens genau, auch ohne Aufsicht.
+- Mittel, stark: Gehorcht jedem Befehl, auch einem grausamen.
 
 1. Gegen Regeln und Vorschriften verstoße ich niemals.
    - leicht: Ist eine davon sinnlos, beschwere ich mich allerdings darüber.
@@ -460,9 +460,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: eigenmächtig, regelverachtend, gesetzlos**
 
-- Mittel, leicht: Entscheidet manchmal ohne Erlaubnis.
-- Mittel, moderat: Hält sich nur selten an Verbote.
-- Mittel, stark: Begeht jedes Verbrechen, egal welche Strafe droht.
+- Mittel, leicht: Bricht störende Regeln, schadet dabei aber niemandem ernsthaft.
+- Mittel, moderat: Hält Regeln meistens für überflüssig und beachtet sie kaum.
+- Mittel, stark: Stiehlt, betrügt und mordet, ohne ein einziges Verbot zu beachten.
 
 1. Hindert mich eine Vorschrift an etwas, breche ich sie.
    - leicht: Würde ich dadurch jemandem schaden, halte ich mich jedoch daran.
@@ -481,9 +481,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: bewahrend, traditionsverbunden, ewiggestrig**
 
-- Mittel, leicht: Pflegt alte Bräuche, ohne Neues abzulehnen.
-- Mittel, moderat: Feiert Feste meistens wie die Vorfahren.
-- Mittel, stark: Will jede Veränderung rückgängig machen.
+- Mittel, leicht: Schätzt alte Bräuche, macht aber auch Ausnahmen.
+- Mittel, moderat: Lebt und feiert meistens so wie die Vorfahren.
+- Mittel, stark: Will alles Neue verbieten und nur das Alte behalten.
 
 1. Überlieferte Werte und Denkweisen sollten bewahrt werden.
    - leicht: Ist etwas Neues nützlich, habe ich jedoch nichts dagegen.
@@ -500,9 +500,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: zeitgemäß, traditionslos, geschichtsvergessen**
 
-- Mittel, leicht: Ersetzt manche Sitte gern durch etwas Modernes.
-- Mittel, moderat: Befolgt überlieferte Gewohnheiten nur selten.
-- Mittel, stark: Möchte alles vernichten, was an früher erinnert.
+- Mittel, leicht: Hält wenig von alten Bräuchen, lehnt sie aber nicht alle ab.
+- Mittel, moderat: Befolgt alte Bräuche nur selten und gibt sie nicht weiter.
+- Mittel, stark: Will alles vernichten, was an frühere Zeiten erinnert.
 
 1. Ich finde es gut, wenn alte Werte und Denkweisen verschwinden.
    - leicht: Hat sich etwas davon bewährt, möchte ich es jedoch behalten.
@@ -521,9 +521,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: gesetzestreu, kontrollbejahend, autoritär**
 
-- Mittel, leicht: Schätzt Ordnung im Land, solange es gerecht zugeht.
-- Mittel, moderat: Befürwortet meistens Wachen und strenge Aufsicht.
-- Mittel, stark: Will jeden Widerspruch gegen die Führung bestrafen.
+- Mittel, leicht: Wünscht sich ein sicheres Land, in dem trotzdem Gesetze und Freiheit gelten.
+- Mittel, moderat: Befürwortet für die Sicherheit des Landes meistens strenge Überwachung.
+- Mittel, stark: Will jeden einsperren, der der Führung widerspricht.
 
 1. In meiner Heimat soll es sicher sein, und es soll keine Unruhen geben.
    - leicht: Dafür halte ich mich an die Gesetze, meine Freiheit möchte ich allerdings behalten.
@@ -540,9 +540,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unpolitisch, obrigkeitsfern, umstürzlerisch**
 
-- Mittel, leicht: Beschäftigt sich wenig mit den Herrschenden.
-- Mittel, moderat: Misstraut in der Regel jeder Regierung.
-- Mittel, stark: Will alle Machthaber mit Gewalt stürzen.
+- Mittel, leicht: Hält sich von Regierung und Landesverteidigung fern, aber nicht völlig.
+- Mittel, moderat: Misstraut der Regierung meistens und beachtet ihre Aufrufe nicht.
+- Mittel, stark: Will jede Regierung stürzen, auch mit Gewalt.
 
 1. Ich kümmere mich um mein eigenes Leben statt um die Sicherheit meiner Heimat.
    - leicht: Droht ein Krieg, höre ich mir allerdings an, was darüber berichtet wird.
@@ -561,9 +561,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: sicherheitsbewusst, risikoscheu, abgeschottet**
 
-- Mittel, leicht: Achtet auf Gesundheit und Schutz, ohne sich einzuschränken.
-- Mittel, moderat: Geht meistens jedem Wagnis aus dem Weg.
-- Mittel, stark: Schließt sich für immer ein und lässt niemanden herein.
+- Mittel, leicht: Achtet auf Gesundheit und Sicherheit, geht für Wichtiges aber Risiken ein.
+- Mittel, moderat: Meidet meistens alles, was krank machen oder gefährlich werden könnte.
+- Mittel, stark: Schließt sich aus Angst vor Gefahr für immer ein.
 
 1. Ich achte sehr darauf, gesund zu bleiben und keine Krankheit zu bekommen.
    - leicht: Ein kleiner Schnupfen beunruhigt mich trotzdem nicht.
@@ -580,9 +580,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: risikobereit, leichtsinnig, selbstgefährdend**
 
-- Mittel, leicht: Nimmt kleine Gefahren in Kauf.
-- Mittel, moderat: Hört gewöhnlich nicht auf Warnungen.
-- Mittel, stark: Rennt schutzlos in jedes Feuer und jede Schlacht.
+- Mittel, leicht: Achtet wenig auf Gesundheit und Sicherheit, vermeidet aber das Schlimmste.
+- Mittel, moderat: Verzichtet meistens auf Vorsicht und beachtet Warnungen nicht.
+- Mittel, stark: Begibt sich jeden Tag ohne Schutz in Lebensgefahr.
 
 1. Ich esse, trinke und arbeite, wie ich will, auch wenn es meiner Gesundheit schadet.
    - leicht: Geht es mir richtig schlecht, ruhe ich mich allerdings aus.
@@ -601,9 +601,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: wirkungsbewusst, gesichtswahrend, statusbesessen**
 
-- Mittel, leicht: Achtet unter Leuten auf einen guten Eindruck.
-- Mittel, moderat: Verschweigt Peinlichkeiten in der Regel.
-- Mittel, stark: Ordnet dem eigenen Rang alles unter.
+- Mittel, leicht: Möchte einen guten Eindruck machen, verkraftet aber auch eine Blamage.
+- Mittel, moderat: Verbirgt Fehler und Peinliches meistens, um den eigenen Ruf zu schützen.
+- Mittel, stark: Stellt den eigenen Rang über alles, sogar über das eigene Leben.
 
 1. Niemand soll mich jemals bloßstellen.
    - leicht: Macht jemand einen harmlosen Scherz über mich, lache ich allerdings mit.
@@ -620,9 +620,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unbekümmert, ungeniert, schamlos**
 
-- Mittel, leicht: Nimmt kleine Blamagen mit Humor.
-- Mittel, moderat: Kümmert sich selten um das Gerede anderer.
-- Mittel, stark: Würde sich nackt vor jede Menge stellen.
+- Mittel, leicht: Stört sich kaum am Urteil anderer, außer in einzelnen Fällen.
+- Mittel, moderat: Fragt sich selten, was andere Leute denken.
+- Mittel, stark: Schämt sich für überhaupt nichts, egal wer zusieht.
 
 1. Werde ich vor anderen bloßgestellt, nehme ich es mit Humor.
    - leicht: Vor Leuten, die ich bewundere, ist es mir trotzdem etwas unangenehm.
@@ -641,9 +641,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: wohlstandsorientiert, protzig, gewinnsüchtig**
 
-- Mittel, leicht: Hätte gern genug Geld für ein angenehmes Leben.
-- Mittel, moderat: Zeigt teuren Besitz meistens herum.
-- Mittel, stark: Verkauft für Gold sogar Freunde.
+- Mittel, leicht: Möchte reich sein und Wertvolles besitzen, würde dafür aber nicht alles tun.
+- Mittel, moderat: Zeigt eigenen Reichtum meistens offen vor anderen.
+- Mittel, stark: Will immer mehr Geld und opfert dafür sogar Freunde.
 
 1. Ich möchte reich sein, weil man mit viel Geld Macht über andere hat.
    - leicht: Betrügen oder stehlen würde ich dafür allerdings nicht.
@@ -660,9 +660,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: idealistisch, prunkscheu, entsagend**
 
-- Mittel, leicht: Stellt Überzeugungen meist über Reichtum.
-- Mittel, moderat: Lehnt Schmuck und prächtige Kleidung gewöhnlich ab.
-- Mittel, stark: Verschenkt jede Münze am selben Tag.
+- Mittel, leicht: Legt keinen Wert auf Reichtum, schätzt Geld aber als Mittel für gute Zwecke.
+- Mittel, moderat: Meidet Luxus und teuren Schmuck gewöhnlich.
+- Mittel, stark: Gibt allen Besitz weg und behält nur das Nötigste zum Leben.
 
 1. Lieber lebe ich arm und machtlos als reich und mächtig.
    - leicht: Könnte ich Hungernden damit helfen, würde ich Geld jedoch annehmen.
@@ -681,9 +681,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: führungswillig, dominant, tyrannisch**
 
-- Mittel, leicht: Gibt gern Anweisungen, hört aber auf Einwände.
-- Mittel, moderat: Setzt den eigenen Willen meistens durch.
-- Mittel, stark: Quält jeden, der nicht gehorcht.
+- Mittel, leicht: Bestimmt gern über andere, zwingt aber niemanden.
+- Mittel, moderat: Entscheidet meistens für andere und setzt sich durch.
+- Mittel, stark: Erzwingt Gehorsam mit Gefangenschaft, Qual und Tod.
 
 1. Die Leute sollen tun, was ich ihnen sage.
    - leicht: Einwände höre ich mir trotzdem an.
@@ -700,9 +700,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: befehlsscheu, machtscheu, willenlos**
 
-- Mittel, leicht: Lässt andere lieber selbst entscheiden.
-- Mittel, moderat: Meidet in der Regel jede Führungsaufgabe.
-- Mittel, stark: Wünscht sich nichts und lässt alles mit sich machen.
+- Mittel, leicht: Lässt andere lieber selbst entscheiden, greift bei Bedarf aber ein.
+- Mittel, moderat: Lehnt Führung und Macht über andere in der Regel ab.
+- Mittel, stark: Lässt alles mit sich machen und widerspricht niemals.
 
 1. Jeder soll tun, was er selbst für richtig hält.
    - leicht: Bringt sich jemand in Gefahr, greife ich allerdings ein.
@@ -721,9 +721,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: zielstrebig, ehrgeizig, erfolgsbesessen**
 
-- Mittel, leicht: Will einiges erreichen, aber nicht um jeden Preis.
-- Mittel, moderat: Setzt sich meistens immer schwierigere Ziele.
-- Mittel, stark: Opfert Gesundheit und Freunde, um überall die Nummer eins zu sein.
+- Mittel, leicht: Strebt nach Erfolg und Anerkennung, lässt sich aber Zeit für anderes.
+- Mittel, moderat: Setzt sich immer schwierigere Ziele und will andere meistens übertreffen.
+- Mittel, stark: Opfert die eigene Gesundheit, um in allem besser zu sein als alle anderen.
 
 1. Es ist mir wichtig, im Leben viel zu erreichen.
    - leicht: Zwischendurch nehme ich mir trotzdem Zeit, um mich auszuruhen.
@@ -740,9 +740,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: geruhsam, ambitionslos, antriebslos**
 
-- Mittel, leicht: Schätzt Ruhe oft mehr als Aufstieg.
-- Mittel, moderat: Strebt selten nach einem höheren Rang.
-- Mittel, stark: Bleibt jeden Tag liegen und beginnt nichts.
+- Mittel, leicht: Zieht Ruhe dem Erfolg vor, freut sich aber über Gelungenes.
+- Mittel, moderat: Bemüht sich selten um Erfolg, Titel oder Anerkennung.
+- Mittel, stark: Liegt jeden Tag nur herum und fängt keine Arbeit an.
 
 1. Mit meinem Leben bin ich so zufrieden, wie es ist.
    - leicht: Macht mir eine Aufgabe Freude, erledige ich sie trotzdem gern.
@@ -761,9 +761,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: genießerisch, vergnügungssüchtig, hemmungslos**
 
-- Mittel, leicht: Gönnt sich oft etwas Gutes, aber nicht um jeden Preis.
-- Mittel, moderat: Lässt kaum eine Feier aus.
-- Mittel, stark: Tut alles für den eigenen Spaß, egal wem es schadet.
+- Mittel, leicht: Genießt das Leben gern, vernachlässigt darüber aber keine Pflichten.
+- Mittel, moderat: Sucht fast immer nach Gelegenheiten, um Spaß zu haben.
+- Mittel, stark: Tut alles für Lust und Genuss, egal wem es schadet.
 
 1. Am wichtigsten ist mir, dass ich Spaß habe.
    - leicht: Meine Aufgaben erledige ich allerdings trotzdem.
@@ -780,9 +780,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: maßvoll, enthaltsam, lustfeindlich**
 
-- Mittel, leicht: Erledigt Pflichten, bevor der Genuss kommt.
-- Mittel, moderat: Verzichtet gewöhnlich auf Rausch, Tanz und Leckereien.
-- Mittel, stark: Würde jedes Vergnügen verbieten.
+- Mittel, leicht: Stellt die Pflicht über das Vergnügen, gönnt sich aber kleine Freuden.
+- Mittel, moderat: Verzichtet gewöhnlich auf Feste, gutes Essen und Rausch.
+- Mittel, stark: Hält jedes Vergnügen für schlecht und will es allen verbieten.
 
 1. Ich erledige zuerst meine Pflichten, bevor ich mich vergnüge.
    - leicht: Hinterher gönne ich mir allerdings gern eine kleine Freude.
@@ -801,9 +801,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: unternehmungslustig, abenteuerlustig, sensationssüchtig**
 
-- Mittel, leicht: Probiert gern Neues, wenn es nicht zu gefährlich ist.
-- Mittel, moderat: Sagt bei gewagten Reisen meistens zu.
-- Mittel, stark: Hält keine Stunde ohne Todesgefahr aus.
+- Mittel, leicht: Sucht Neues und Aufregendes, braucht dazwischen aber auch Ruhe.
+- Mittel, moderat: Lässt sich auf fast alles Aufregende und Unbekannte ein.
+- Mittel, stark: Sucht ununterbrochen Nervenkitzel, selbst in Todesgefahr.
 
 1. Ich suche ständig nach Dingen, die ich noch nie gemacht habe.
    - leicht: Nach einer Weile kehre ich trotzdem gern an einen vertrauten Ort zurück.
@@ -820,9 +820,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: beständig, abenteuerscheu, starr**
 
-- Mittel, leicht: Mag vertraute Abläufe, mit seltenen Ausnahmen.
-- Mittel, moderat: Meidet unbekannte Gebiete in der Regel.
-- Mittel, stark: Ändert niemals auch nur die kleinste Gewohnheit.
+- Mittel, leicht: Mag ein ruhiges, gleichbleibendes Leben, probiert aber manchmal etwas Neues.
+- Mittel, moderat: Meidet Aufregung und unbekannte Orte in der Regel.
+- Mittel, stark: Weigert sich, auch nur die kleinste Gewohnheit zu ändern.
 
 1. Am liebsten mache ich alles so, wie ich es schon immer gemacht habe.
    - leicht: Über eine kleine Abwechslung freue ich mich trotzdem manchmal.
@@ -841,9 +841,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: selbstbestimmt, freiheitsliebend, unbezähmbar**
 
-- Mittel, leicht: Trifft wichtige Entscheidungen möglichst allein.
-- Mittel, moderat: Lässt sich selten etwas vorschreiben.
-- Mittel, stark: Widersetzt sich jedem Befehl, egal was droht.
+- Mittel, leicht: Entscheidet selbst über das eigene Leben, berücksichtigt aber auch andere.
+- Mittel, moderat: Lässt sich selten etwas vorschreiben und fragt kaum um Erlaubnis.
+- Mittel, stark: Widersetzt sich jedem Befehl, egal welche Strafe droht.
 
 1. Über mein Leben entscheide ich selbst.
    - leicht: Einen guten Rat nehme ich trotzdem an.
@@ -860,9 +860,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: leitbar, initiativlos, weisungsgebunden**
 
-- Mittel, leicht: Nimmt Ratschläge gern an, wenn sie vernünftig klingen.
-- Mittel, moderat: Unternimmt ohne Anstoß meistens nichts.
-- Mittel, stark: Isst und schläft nur auf Anordnung.
+- Mittel, leicht: Lässt andere gern über das eigene Leben entscheiden, aber nicht über alles.
+- Mittel, moderat: Wartet meistens ab, was andere vorschlagen oder verlangen.
+- Mittel, stark: Tut nur, was andere befehlen, und entscheidet niemals etwas selbst.
 
 1. Wichtige Entscheidungen über mein Leben überlasse ich gern anderen.
    - leicht: Was ich anziehe oder wann ich schlafe, bestimme ich trotzdem selbst.
@@ -881,9 +881,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: urteilsfähig, freigeistig, unbeirrbar**
 
-- Mittel, leicht: Bildet sich eine Meinung, hört aber auf Rat.
-- Mittel, moderat: Bezweifelt meistens, was fast alle glauben.
-- Mittel, stark: Beharrt auf jeder Überzeugung, auch gegen die ganze Welt.
+- Mittel, leicht: Bildet sich eigene Meinungen, hört aber auf gute Gründe und Fachleute.
+- Mittel, moderat: Denkt meistens unabhängig und bezweifelt, was andere einfach glauben.
+- Mittel, stark: Bleibt bei der eigenen Überzeugung, auch wenn die ganze Welt widerspricht.
 
 1. Meine Ansichten bilde ich mir unabhängig von anderen.
    - leicht: Nennt mir jemand gute Gründe, ändere ich sie trotzdem.
@@ -900,9 +900,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: beeinflussbar, leichtgläubig, hörig**
 
-- Mittel, leicht: Übernimmt manchmal Ansichten von klugen Leuten.
-- Mittel, moderat: Hält Behauptungen in der Regel sofort für wahr.
-- Mittel, stark: Lässt sich jeden Gedanken vorschreiben.
+- Mittel, leicht: Übernimmt gern die Meinungen anderer, denkt manchmal aber auch selbst nach.
+- Mittel, moderat: Glaubt meistens sofort, was andere sagen.
+- Mittel, stark: Glaubt alles, was andere vorschreiben, selbst offensichtlich Falsches.
 
 1. Ich übernehme gern die Ansichten anderer, statt mir eigene zu bilden.
    - leicht: Kenne ich mich mit etwas gut aus, urteile ich jedoch selbst.

@@ -31,9 +31,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: tüftlerisch, handwerklich, bastelwütig**
 
-- Mittel, leicht: Probiert gern aus, wie Dinge funktionieren.
-- Mittel, moderat: Baut und repariert meistens mit den eigenen Händen.
-- Mittel, stark: Nimmt jedes Gerät auseinander und schläft dafür nie.
+- Mittel, leicht: Arbeitet gern körperlich und mit Werkzeug, braucht aber auch Pausen.
+- Mittel, moderat: Baut und repariert Dinge meistens selbst und geschickt.
+- Mittel, stark: Baut Tag und Nacht, ohne jemals zu schlafen.
 
 1. Zu prüfen, ob Teile gut gearbeitet sind, wäre eine passende Aufgabe für mich.
    - leicht: Den ganzen Tag lang möchte ich das jedoch nicht tun.
@@ -70,9 +70,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unpraktisch, handwerksfern, werkzeugfeindlich**
 
-- Mittel, leicht: Benutzt Gegenstände lieber, als sie herzustellen.
-- Mittel, moderat: Überlässt körperliche Arbeit gewöhnlich anderen.
-- Mittel, stark: Fasst niemals ein Werkzeug an.
+- Mittel, leicht: Arbeitet ungern mit den Händen, kann bei Bedarf aber etwas mithelfen.
+- Mittel, moderat: Überlässt Bauen und Reparieren meistens anderen.
+- Mittel, stark: Hasst jede Handarbeit und weigert sich immer, etwas zu bauen.
 
 1. Ich benutze Dinge so, wie sie sind, und vertraue darauf, dass sie gut gearbeitet sind.
    - leicht: Einen groben Fehler erkenne ich jedoch.
@@ -111,9 +111,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: analytisch, wissenschaftlich, forschungswütig**
 
-- Mittel, leicht: Geht manchen Fragen gern auf den Grund.
-- Mittel, moderat: Beobachtet und notiert meistens sehr genau.
-- Mittel, stark: Gräbt nachts Leichen aus, um sie zu untersuchen.
+- Mittel, leicht: Erforscht gern die Natur, setzt sich dabei aber auch Grenzen.
+- Mittel, moderat: Untersucht fast alles Unbekannte genau und sucht nach der Ursache.
+- Mittel, stark: Opfert für neues Wissen das ganze Leben, auch Schlaf und Freunde.
 
 1. Es fasziniert mich, wie der Körper aufgebaut ist.
    - leicht: Blut sehe ich trotzdem nicht gern.
@@ -150,9 +150,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unakademisch, forschungsfern, wissenschaftsfeindlich**
 
-- Mittel, leicht: Gibt sich oft mit einfachen Antworten zufrieden.
-- Mittel, moderat: Hört langen Erklärungen selten geduldig zu.
-- Mittel, stark: Will jeden Gelehrten einsperren.
+- Mittel, leicht: Interessiert sich wenig für Forschung, hört sich einfache Erklärungen aber an.
+- Mittel, moderat: Fragt selten, wie etwas funktioniert oder warum es geschieht.
+- Mittel, stark: Will jede Forschung verbieten und alles Wissen vernichten.
 
 1. Mir reicht es zu wissen, dass mein Körper funktioniert.
    - leicht: Wenn ich krank bin, frage ich allerdings nach dem Grund.
@@ -191,9 +191,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: musisch, künstlerisch, kunstbesessen**
 
-- Mittel, leicht: Hat Freude an Musik, Bildern und Schauspiel.
-- Mittel, moderat: Singt, malt oder erfindet fast täglich etwas.
-- Mittel, stark: Opfert für ein vollkommenes Werk alles.
+- Mittel, leicht: Gestaltet gern Musik, Bilder oder Geschichten, aber nicht jeden Tag.
+- Mittel, moderat: Denkt sich fast täglich Lieder, Bilder oder Geschichten aus.
+- Mittel, stark: Opfert für ein einziges vollkommenes Kunstwerk alles.
 
 1. Einen Chor zu leiten, würde mir Freude machen.
    - leicht: Vor dem ersten Auftritt wäre ich allerdings aufgeregt.
@@ -230,9 +230,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unkreativ, uninspiriert, schaffensfeindlich**
 
-- Mittel, leicht: Überlässt das Gestalten gern anderen.
-- Mittel, moderat: Denkt sich selten etwas Eigenes aus.
-- Mittel, stark: Will Gesang, Gemälde und Bühnen verbieten.
+- Mittel, leicht: Gestaltet selbst ungern etwas Künstlerisches, sieht oder hört aber manchmal zu.
+- Mittel, moderat: Bemerkt Schönes selten und erfindet kaum eigene Lieder, Bilder oder Geschichten.
+- Mittel, stark: Will jede Kunst verbieten und jedes Kunstwerk vernichten.
 
 1. Stille ist mir lieber als der Gesang eines Chores.
    - leicht: An einem Festtag höre ich ihm allerdings manchmal zu.
@@ -271,9 +271,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: lehrfreudig, pflegend, helfersüchtig**
 
-- Mittel, leicht: Erklärt und berät gern, wenn jemand fragt.
-- Mittel, moderat: Meldet sich fast immer, wenn Kranke versorgt werden müssen.
-- Mittel, stark: Hilft jedem bis zum Zusammenbruch, auch ungebeten.
+- Mittel, leicht: Berät, lehrt und pflegt andere gern, braucht aber auch Erholung.
+- Mittel, moderat: Kümmert sich fast immer um Kranke, Schwache und Lernende.
+- Mittel, stark: Hilft anderen bis zum eigenen Zusammenbruch, auch gegen deren Willen.
 
 1. Andere zu beraten, welche Arbeit zu ihnen passt, würde mir Freude machen.
    - leicht: Entscheiden muss es am Ende jedoch jeder selbst.
@@ -310,9 +310,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: sachbezogen, kinderscheu, unsozial**
 
-- Mittel, leicht: Beschäftigt sich lieber mit Dingen als mit Leuten.
-- Mittel, moderat: Überlässt das Hüten von Kindern meistens anderen.
-- Mittel, stark: Verweigert jedem die Hilfe, selbst Verhungernden.
+- Mittel, leicht: Kümmert sich ungern um andere, hilft aber manchmal kurz.
+- Mittel, moderat: Überlässt es meistens anderen, Kinder und Schwache zu versorgen.
+- Mittel, stark: Lässt jeden im Stich, sogar Sterbende und Verhungernde.
 
 1. Welche Arbeit zu jemandem passt, soll er selbst herausfinden.
    - leicht: Wenn er mich fragt, gebe ich ihm trotzdem einen kurzen Rat.
@@ -351,9 +351,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: geschäftstüchtig, unternehmerisch, monopolistisch**
 
-- Mittel, leicht: Erkennt oft gute Gelegenheiten zum Handeln.
-- Mittel, moderat: Beginnt mit Gewinnen meistens gleich ein neues Vorhaben.
-- Mittel, stark: Will der einzige Händler der Welt sein.
+- Mittel, leicht: Verkauft und verhandelt gern, muss damit aber nicht reich werden.
+- Mittel, moderat: Erkennt gute Geschäfte meistens früh und überzeugt andere davon.
+- Mittel, stark: Will jedes Geschäft der Welt allein besitzen.
 
 1. Anteile an erfolgreichen Geschäften zu kaufen und zu verkaufen, würde mir Freude machen.
    - leicht: Mein letztes Geld würde ich dafür allerdings nicht ausgeben.
@@ -390,9 +390,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unkaufmännisch, geschäftsscheu, handelsfeindlich**
 
-- Mittel, leicht: Verschenkt Übriges lieber, statt es zu verkaufen.
-- Mittel, moderat: Streitet nur selten über einen Preis.
-- Mittel, stark: Hält jeden Kaufmann für einen Betrüger.
+- Mittel, leicht: Verkauft und verhandelt ungern, macht bei guten Angeboten aber Ausnahmen.
+- Mittel, moderat: Meidet meistens Geschäfte, Preisverhandlungen und Abrechnungen.
+- Mittel, stark: Hasst jeden Verkauf und hält alle Händler für Betrüger.
 
 1. Mein Geld lege ich lieber in eine Truhe, als Anteile an Geschäften zu kaufen.
    - leicht: Ein sehr gutes Angebot sehe ich mir trotzdem an.
@@ -431,9 +431,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: systematisch, buchhalterisch, bürokratisch**
 
-- Mittel, leicht: Bringt gern Übersicht in Vorräte und Listen.
-- Mittel, moderat: Rechnet jede Summe meistens zweimal nach.
-- Mittel, stark: Gibt nichts heraus, solange eine einzige Angabe fehlt.
+- Mittel, leicht: Führt gern Listen und rechnet gern, nimmt kleine Fehler aber hin.
+- Mittel, moderat: Hält Zahlen und Unterlagen fast immer genau und geordnet fest.
+- Mittel, stark: Verlangt für alles einen schriftlichen Nachweis, sogar bei größter Not.
 
 1. Die Löhne für einen Betrieb abzurechnen, würde mir gefallen.
    - leicht: Wer wie viel verdient, möchte ich jedoch nicht entscheiden.
@@ -470,9 +470,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: formlos, zahlenscheu, verwaltungsfeindlich**
 
-- Mittel, leicht: Schätzt Mengen lieber, statt sie zu zählen.
-- Mittel, moderat: Schiebt Rechnungen gewöhnlich auf.
-- Mittel, stark: Will alle schriftlichen Aufzeichnungen der Welt verbrennen.
+- Mittel, leicht: Führt ungern Listen und rechnet ungern, erledigt das Nötigste aber doch.
+- Mittel, moderat: Vergisst oder verwechselt Beträge meistens und schiebt Rechnungen auf.
+- Mittel, stark: Hasst alles Schriftliche und will jedes Amt vernichten.
 
 1. Löhne zahlt man meiner Meinung nach am besten bar und nach Gefühl aus.
    - leicht: Ob mein eigener stimmt, prüfe ich trotzdem nach.

@@ -14,9 +14,9 @@
 
 **Positive Seite: diskret, verschwiegen, geheimniskrämerisch**
 
-- Mittel, leicht: Behält manches lieber für sich.
-- Mittel, moderat: Weicht persönlichen Fragen meistens aus.
-- Mittel, stark: Verrät nicht einmal den eigenen Namen.
+- Mittel, leicht: Behält Persönliches für sich, vertraut aber wenigen etwas davon an.
+- Mittel, moderat: Verbirgt Geheimnisse meistens und weicht Fragen danach aus.
+- Mittel, stark: Verrät niemandem irgendetwas Persönliches, nicht einmal den eigenen Namen.
 
 1. Ich habe ein wichtiges Geheimnis, das ich noch niemandem erzählt habe.
    - leicht: Vielleicht verrate ich es allerdings eines Tages.
@@ -61,9 +61,9 @@
 
 **Negative Seite: auskunftsbereit, bekenntnisfreudig, geheimnislos**
 
-- Mittel, leicht: Erzählt auf Nachfrage gern von sich.
-- Mittel, moderat: Vertraut anderen meistens alles Wichtige an.
-- Mittel, stark: Teilt jedem jeden Gedanken mit.
+- Mittel, leicht: Erzählt offen von sich, behält einzelne Dinge aber für sich.
+- Mittel, moderat: Spricht meistens ohne Scheu auch über sehr Persönliches.
+- Mittel, stark: Erzählt jedem Fremden alles, auch das Peinlichste.
 
 1. Alles Wichtige über mich habe ich schon jemandem anvertraut.
    - leicht: Ein paar kleine Dinge behalte ich trotzdem für mich.

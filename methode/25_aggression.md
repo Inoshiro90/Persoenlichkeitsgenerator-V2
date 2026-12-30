@@ -17,9 +17,9 @@
 
 **Positive Seite: wehrhaft, aufbrausend, schlagwütig**
 
-- Mittel, leicht: Widerspricht, wenn eine Provokation zu weit geht.
-- Mittel, moderat: Schreit meistens schon beim zweiten falschen Satz.
-- Mittel, stark: Bricht bei jedem Ärger jemandem die Nase.
+- Mittel, leicht: Reagiert auf Ärger mit Wut, kann sich aber manchmal beherrschen.
+- Mittel, moderat: Schreit oder schlägt bei einer Provokation meistens sofort zurück.
+- Mittel, stark: Verprügelt jeden, der Ärger macht, bis zur Bewusstlosigkeit.
 
 1. Ich schreie andere an, wenn sie mich ärgern.
    - leicht: Bei Kindern bemühe ich mich allerdings, ruhig zu bleiben.
@@ -68,9 +68,9 @@
 
 **Negative Seite: beschwichtigend, verträglich, wehrlos**
 
-- Mittel, leicht: Versucht bei Streit, die Wogen zu glätten.
-- Mittel, moderat: Antwortet selten mit groben Worten.
-- Mittel, stark: Lässt sich anspucken und schlagen, ohne etwas zu tun.
+- Mittel, leicht: Bleibt bei einer Provokation ruhig, zeigt den eigenen Ärger aber ein wenig.
+- Mittel, moderat: Antwortet auf Provokationen meistens freundlich und sucht eine Einigung.
+- Mittel, stark: Lässt sich alles gefallen, sogar Schläge, und wehrt sich niemals.
 
 1. Wenn mich andere ärgern, spreche ich ruhig mit ihnen.
    - leicht: Dabei klinge ich trotzdem etwas strenger als sonst.
@@ -121,9 +121,9 @@
 
 **Positive Seite: fordernd, bedrohlich, brutal**
 
-- Mittel, leicht: Verlangt mit Nachdruck, was nötig erscheint.
-- Mittel, moderat: Droht gewöhnlich mit den Fäusten, um etwas zu bekommen.
-- Mittel, stark: Prügelt auf jeden ein, bis sich nichts mehr regt.
+- Mittel, leicht: Setzt Drohungen oder Gewalt für eigene Ziele ein, hat dabei aber Grenzen.
+- Mittel, moderat: Droht meistens mit Gewalt, um etwas zu bekommen oder gefürchtet zu werden.
+- Mittel, stark: Quält und tötet andere für eigene Ziele oder zum Vergnügen.
 
 1. Ich prügle mich mit anderen, um zu zeigen, dass ich der Stärkere bin.
    - leicht: Wenn einer am Boden liegt, höre ich allerdings auf.
@@ -176,9 +176,9 @@
 
 **Negative Seite: friedlich, harmlos, gewaltlos**
 
-- Mittel, leicht: Vermeidet Kämpfe, wenn es irgend geht.
-- Mittel, moderat: Teilt meistens lieber, statt um Besitz zu streiten.
-- Mittel, stark: Schlägt niemanden, nicht einmal, um zu überleben.
+- Mittel, leicht: Lehnt Gewalt für eigene Ziele ab, vertritt sie aber mit Worten.
+- Mittel, moderat: Bittet meistens höflich, statt zu drohen, und versöhnt Streitende.
+- Mittel, stark: Verletzt niemals jemanden, auch nicht zur Rettung des eigenen Lebens.
 
 1. Auch wenn jemand zeigen will, dass er stärker ist als ich, bleibe ich friedlich.
    - leicht: Bei einem fairen Wettkampf mache ich jedoch gern mit.

@@ -19,9 +19,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: zweckorientiert, rigoros, erbarmungslos**
 
-- Mittel, leicht: Beurteilt Taten auch danach, was sie bewirken.
-- Mittel, moderat: Hält harte Maßnahmen meistens für vertretbar, wenn sie nützen.
-- Mittel, stark: Opfert Tausende für ein gutes Ziel.
+- Mittel, leicht: Erlaubt es, wenigen zu schaden, um viele zu retten, aber nur im Notfall.
+- Mittel, moderat: Beurteilt auch schlimme Taten meistens danach, wie vielen sie nützen.
+- Mittel, stark: Tötet ohne Mitleid Unschuldige, wenn es einem guten Zweck dient.
 
 1. Es ist richtig, einer unschuldigen Person zu schaden, wenn man nur so mehreren anderen Unschuldigen helfen kann.
    - leicht: Schwerfallen sollte einem diese Entscheidung jedoch immer.
@@ -42,9 +42,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: moralisch, integer, dogmatisch**
 
-- Mittel, leicht: Will Unschuldigen möglichst nicht schaden.
-- Mittel, moderat: Lässt gute Absichten selten als Entschuldigung gelten.
-- Mittel, stark: Verbietet jede Gewalttat, auch wenn die Welt untergeht.
+- Mittel, leicht: Lehnt es ab, Unschuldigen zu schaden, versteht aber auch andere Ansichten.
+- Mittel, moderat: Hält Gewalt gegen Unschuldige fast immer für falsch, trotz guter Absicht.
+- Mittel, stark: Verbietet Gewalt gegen Unschuldige, auch wenn deshalb die ganze Welt untergeht.
 
 1. Einer unschuldigen Person zu schaden bleibt falsch, egal wie vielen anderen es hilft.
    - leicht: Ich verstehe trotzdem, dass manche darüber anders denken.
@@ -67,9 +67,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: wohlmeinend, großherzig, allgütig**
 
-- Mittel, leicht: Will, dass es möglichst vielen gut geht.
-- Mittel, moderat: Stellt die Not anderer meistens über eigene Schmerzen.
-- Mittel, stark: Gibt für jeden Arme, Beine und Leben her.
+- Mittel, leicht: Will allen gleich viel helfen, verlangt es aber nicht von jedem.
+- Mittel, moderat: Hilft Fremden meistens genauso wie Freunden, auch wenn es etwas kostet.
+- Mittel, stark: Opfert für jedes fremde Leben ohne Zögern alles.
 
 1. Wenn man ein Leben nur retten kann, indem man ein eigenes Bein opfert, ist man dazu verpflichtet.
    - leicht: Wer davor zurückschreckt, den verurteile ich trotzdem nicht.
@@ -94,9 +94,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: bevorzugend, engherzig, völkerverachtend**
 
-- Mittel, leicht: Hilft Nahestehenden eher als dem Rest der Welt.
-- Mittel, moderat: Fragt bei einer Bitte meistens zuerst nach den Kosten.
-- Mittel, stark: Wünscht fremden Völkern den Untergang.
+- Mittel, leicht: Kümmert sich vor allem um Nahestehende, hilft Fremden aber in großer Not.
+- Mittel, moderat: Hilft Fremden selten, wenn es etwas kostet.
+- Mittel, stark: Hält fremde Völker für wertlos und will sie sterben sehen.
 
 1. Der eigene Körper geht vor, auch wenn man mit einem Opfer das Leben eines anderen retten könnte.
    - leicht: Wer es dennoch tut, den bewundere ich allerdings.

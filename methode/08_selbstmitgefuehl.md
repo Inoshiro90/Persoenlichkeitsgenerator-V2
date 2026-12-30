@@ -20,9 +20,9 @@
 
 **Positive Seite: wohlwollend, selbstfürsorglich, selbstbegnadigend**
 
-- Mittel, leicht: Geht nach Fehlern meist freundlich mit sich um.
-- Mittel, moderat: Achtet in schweren Zeiten gewöhnlich auf die eigenen Bedürfnisse.
-- Mittel, stark: Vergibt sich sofort jede Schuld.
+- Mittel, leicht: Behandelt sich bei Fehlern und Kummer freundlich, aber nicht immer.
+- Mittel, moderat: Gönnt sich in schweren Zeiten meistens Ruhe, Trost und Fürsorge.
+- Mittel, stark: Verzeiht sich sofort alles, sogar ein Verbrechen.
 
 1. Wenn ich seelischen Schmerz spüre, versuche ich, liebevoll zu mir zu sein.
    - leicht: Wenn ich selbst daran schuld bin, gelingt mir das jedoch schlechter.
@@ -67,9 +67,9 @@
 
 **Negative Seite: vorwurfsvoll, selbstverurteilend, selbstquälerisch**
 
-- Mittel, leicht: Ärgert sich über eigene Schwächen, lässt aber Entschuldigungen gelten.
-- Mittel, moderat: Urteilt über sich fast immer sehr streng.
-- Mittel, stark: Bestraft sich für jede Kleinigkeit, auch nach Jahren.
+- Mittel, leicht: Verurteilt eigene Schwächen, erlaubt sich aber manchmal Milde.
+- Mittel, moderat: Macht sich meistens Vorwürfe und gönnt sich selten Trost.
+- Mittel, stark: Hasst sich für eigene Fehler und bestraft sich ohne Ende.
 
 1. Ich missbillige und verurteile meine eigenen Fehler und Schwächen.
    - leicht: Über unwichtige denke ich allerdings nicht lange nach.
@@ -116,9 +116,9 @@
 
 **Positive Seite: zugehörig, einbezogen, allverbunden**
 
-- Mittel, leicht: Weiß, dass auch andere schwere Tage haben.
-- Mittel, moderat: Fühlt sich mit Leidensgenossen meistens verbunden.
-- Mittel, stark: Erlebt den Schmerz jedes Lebewesens als den eigenen.
+- Mittel, leicht: Weiß, dass jeder Kummer und Fehler kennt, leidet aber trotzdem.
+- Mittel, moderat: Fühlt sich bei Kummer meistens mit anderen verbunden, denen es genauso geht.
+- Mittel, stark: Erlebt das Leid aller Lebewesen als eigenes Leid.
 
 1. Wenn es bei mir schlecht läuft, sehe ich das als Teil des Lebens, den jeder durchmacht.
    - leicht: Traurig bin ich dann trotzdem.
@@ -155,9 +155,9 @@
 
 **Negative Seite: alleingelassen, abgesondert, weltverlassen**
 
-- Mittel, leicht: Glaubt in traurigen Stunden, dass andere es leichter haben.
-- Mittel, moderat: Zieht sich bei Kummer meistens zurück.
-- Mittel, stark: Gehört zu keinem Ort und keinem Wesen.
+- Mittel, leicht: Fühlt sich mit Kummer oft allein, lässt sich aber von anderen helfen.
+- Mittel, moderat: Zieht sich bei Kummer und Misserfolg meistens von anderen zurück.
+- Mittel, stark: Fühlt sich von allen für immer verlassen.
 
 1. Meine Schwächen geben mir das Gefühl, vom Rest der Welt getrennt zu sein.
    - leicht: Mit einem guten Freund könnte ich trotzdem darüber reden.
@@ -196,9 +196,9 @@
 
 **Positive Seite: achtsam, gesammelt, unerschütterlich**
 
-- Mittel, leicht: Bemerkt aufsteigende Gefühle oft rechtzeitig.
-- Mittel, moderat: Atmet bei Aufregung meistens erst durch.
-- Mittel, stark: Bleibt bei jedem Verlust vollkommen ruhig.
+- Mittel, leicht: Versucht, bei Kummer und Aufregung ruhig zu bleiben, was nicht immer gelingt.
+- Mittel, moderat: Betrachtet Schmerzhaftes meistens in Ruhe und ohne Übertreibung.
+- Mittel, stark: Bleibt innerlich ruhig, sogar bei Folter oder dem Verlust von allem.
 
 1. Wenn mich etwas aufregt, versuche ich, meine Gefühle im Gleichgewicht zu halten.
    - leicht: Hin und wieder werden sie allerdings zu stark.
@@ -235,9 +235,9 @@
 
 **Negative Seite: aufgewühlt, grüblerisch, verzweifelt**
 
-- Mittel, leicht: Verliert bei Rückschlägen leicht das Gleichgewicht.
-- Mittel, moderat: Liegt nach Fehlern gewöhnlich lange wach.
-- Mittel, stark: Sieht nirgends mehr einen Ausweg.
+- Mittel, leicht: Wird von Gefühlen leicht überwältigt, beruhigt sich aber wieder.
+- Mittel, moderat: Denkt nach Fehlern und Kummer meistens noch lange darüber nach.
+- Mittel, stark: Verliert bei jedem Kummer alle Hoffnung.
 
 1. Wenn ich niedergeschlagen bin, kreisen meine Gedanken nur noch um alles, was falsch läuft.
    - leicht: Eine Aufgabe, die mir Freude macht, lenkt mich jedoch davon ab.

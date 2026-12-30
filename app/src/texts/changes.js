@@ -1,5 +1,8 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.7.3', date: '30.12.2026', points: [
+    'Alle mittleren Beschreibungen sind neu gefasst. Sie folgen dem Kern der jeweiligen Skala, passen zu allen Aussagen ihrer Stufe und sind wörtlich zu verstehen.',
+  ] },
   { version: '0.7.2', date: '30.12.2026', points: [
     'Bereiche rücken in freien Platz nach, wenn du einen anderen auf- oder zuklappst. Die Reihenfolge bleibt dabei erhalten.',
   ] },

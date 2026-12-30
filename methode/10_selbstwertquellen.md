@@ -32,9 +32,9 @@
 
 **Positive Seite: empfänglich, lobbedürftig, beifallssüchtig**
 
-- Mittel, leicht: Freut sich über Zuspruch und achtet auf Kritik.
-- Mittel, moderat: Fragt nach getaner Arbeit meistens, ob sie gefällt.
-- Mittel, stark: Will zu jeder Stunde bewundert werden.
+- Mittel, leicht: Macht den eigenen Wert von anderen abhängig, aber nicht ganz.
+- Mittel, moderat: Braucht meistens Lob, um mit sich zufrieden zu sein.
+- Mittel, stark: Fühlt sich ohne ständige Bewunderung vollkommen wertlos.
 
 1. Wie viel ich von mir halte, hängt davon ab, welche Meinung andere von mir haben.
    - leicht: Ein wenig zählt für mich trotzdem auch mein eigenes Urteil.
@@ -59,9 +59,9 @@
 
 **Negative Seite: kritikfest, unberührt, unantastbar**
 
-- Mittel, leicht: Kommt mit den meisten Vorwürfen gut zurecht.
-- Mittel, moderat: Lässt Lob und Tadel gewöhnlich an sich abprallen.
-- Mittel, stark: Kann von keinem Wort jemals verletzt werden.
+- Mittel, leicht: Macht sich wenig aus der Meinung anderer, freut sich aber über Lob.
+- Mittel, moderat: Denkt nach Lob und nach Kritik fast immer gleich gut von sich.
+- Mittel, stark: Fühlt sich durch keine Beleidigung und keinen Hass jemals verletzt.
 
 1. Andere können mich mögen oder ablehnen, ich bleibe gelassen.
    - leicht: Der Rat eines Freundes ist mir allerdings wichtig.
@@ -88,9 +88,9 @@
 
 **Positive Seite: gepflegt, eitel, schönheitsbesessen**
 
-- Mittel, leicht: Macht sich für besondere Anlässe gern zurecht.
-- Mittel, moderat: Blickt in fast jeden Spiegel.
-- Mittel, stark: Versteckt sich wegen einer einzigen Falte.
+- Mittel, leicht: Mag sich mehr, wenn das eigene Aussehen gefällt, achtet aber auch auf anderes.
+- Mittel, moderat: Achtet fast immer genau auf Gesicht, Körper und Kleidung.
+- Mittel, stark: Denkt nur an das eigene Gesicht und erträgt keinen einzigen Makel.
 
 1. Mein Selbstwertgefühl hängt davon ab, wie schön ich mein Gesicht finde.
    - leicht: Eine gelungene Arbeit stärkt es trotzdem auch.
@@ -115,9 +115,9 @@
 
 **Negative Seite: natürlich, ungekünstelt, schmucklos**
 
-- Mittel, leicht: Legt wenig Wert auf Schminke.
-- Mittel, moderat: Zeigt Narben und Makel meistens offen.
-- Mittel, stark: Tut niemals etwas für das eigene Aussehen.
+- Mittel, leicht: Achtet wenig auf das eigene Aussehen, möchte aber ordentlich wirken.
+- Mittel, moderat: Macht sich selten schön und versteckt auch Makel meistens nicht.
+- Mittel, stark: Kümmert sich niemals um das eigene Aussehen, auch nicht bei Schmutz oder Entstellung.
 
 1. Mein Selbstwertgefühl beruht auf meinem Charakter statt auf meinem Aussehen.
    - leicht: Sauber und ordentlich möchte ich trotzdem sein.
@@ -144,9 +144,9 @@
 
 **Positive Seite: wetteifernd, rivalisierend, siegessüchtig**
 
-- Mittel, leicht: Misst sich gelegentlich gern mit anderen.
-- Mittel, moderat: Will die Fähigsten fast immer übertreffen.
-- Mittel, stark: Erträgt keine einzige Niederlage.
+- Mittel, leicht: Übertrifft andere gern, kann aber auch verlieren.
+- Mittel, moderat: Vergleicht sich meistens mit anderen und will besser sein.
+- Mittel, stark: Muss immer gewinnen und erträgt keine einzige Niederlage.
 
 1. Wenn ich besser bin als andere, achte ich mich.
    - leicht: Wenn ein Freund mich besiegt, gönne ich es ihm trotzdem.
@@ -171,9 +171,9 @@
 
 **Negative Seite: spielerisch, konkurrenzmüde, wettbewerbsblind**
 
-- Mittel, leicht: Nimmt am Wettstreit eher aus Freude teil.
-- Mittel, moderat: Bemüht sich selten um den ersten Platz.
-- Mittel, stark: Bemerkt nie, dass es Gewinner und Verlierer gibt.
+- Mittel, leicht: Legt wenig Wert auf das Gewinnen, macht bei Wettkämpfen aber gern mit.
+- Mittel, moderat: Vergleicht sich selten mit anderen und meidet meistens den Kampf um den Sieg.
+- Mittel, stark: Merkt nicht einmal, wer gewonnen und wer verloren hat.
 
 1. Ich achte mich auch dann, wenn alle anderen besser sind.
    - leicht: Von ihnen lernen möchte ich allerdings schon.
@@ -200,9 +200,9 @@
 
 **Positive Seite: schaffensfroh, leistungsorientiert, überambitioniert**
 
-- Mittel, leicht: Freut sich, wenn eine Arbeit gelingt.
-- Mittel, moderat: Setzt sich meistens hohe Ziele.
-- Mittel, stark: Gibt sich nur mit Unmöglichem zufrieden.
+- Mittel, leicht: Ist auf gute Leistungen stolz, verkraftet aber auch schwächere.
+- Mittel, moderat: Setzt sich meistens hohe Ziele und misst sich an den Ergebnissen.
+- Mittel, stark: Ist mit keiner eigenen Leistung jemals zufrieden.
 
 1. Mein Selbstwertgefühl hängt davon ab, wie gut meine Leistungen sind.
    - leicht: Wenn ich einen Tag lang nichts tue, bleibt es jedoch gleich.
@@ -227,9 +227,9 @@
 
 **Negative Seite: unverkrampft, misserfolgsfest, erfolgsverachtend**
 
-- Mittel, leicht: Nimmt Prüfungen recht leicht.
-- Mittel, moderat: Erholt sich von Fehlschlägen gewöhnlich schnell.
-- Mittel, stark: Verachtet jeden, der etwas erreichen will.
+- Mittel, leicht: Mag sich auch bei schwacher Leistung, gibt sich aber etwas Mühe.
+- Mittel, moderat: Nimmt eigene Misserfolge fast immer gelassen hin.
+- Mittel, stark: Verspottet jede Auszeichnung und jeden, der etwas erreichen will.
 
 1. Auch nach einer verpatzten Prüfung denke ich gut von mir.
    - leicht: Bestehen möchte ich die nächste trotzdem.
@@ -256,9 +256,9 @@
 
 **Positive Seite: herkunftsbewusst, sippentreu, familienhörig**
 
-- Mittel, leicht: Achtet die eigene Abstammung, ohne ihr alles unterzuordnen.
-- Mittel, moderat: Lässt für Verwandte meistens alles andere liegen.
-- Mittel, stark: Tut ohne Widerspruch alles, was Angehörige befehlen.
+- Mittel, leicht: Legt Wert auf die Liebe der Familie, entscheidet aber selbst.
+- Mittel, moderat: Stellt Verwandte meistens über alle anderen.
+- Mittel, stark: Gehorcht Verwandten in allem und widerspricht ihnen niemals.
 
 1. Für meine Selbstachtung ist es wichtig, dass sich eine Familie um mich sorgt.
    - leicht: Meine Entscheidungen treffe ich allerdings selbst.
@@ -283,9 +283,9 @@
 
 **Negative Seite: abgenabelt, losgelöst, wurzellos**
 
-- Mittel, leicht: Trifft Entscheidungen lieber ohne Rat aus der Familie.
-- Mittel, moderat: Vertraut Fremden oft mehr als dem eigenen Blut.
-- Mittel, stark: Fragt niemals nach der eigenen Herkunft.
+- Mittel, leicht: Fühlt sich auch ohne Familie wertvoll, mag aber Frieden mit ihr.
+- Mittel, moderat: Lebt und entscheidet meistens, ohne an Verwandte zu denken.
+- Mittel, stark: Hat jede Verbindung zu Familie und Heimat aufgegeben.
 
 1. Auch wenn ich mit Verwandten streite, fühle ich mich wertvoll.
    - leicht: Frieden mit ihnen ist mir trotzdem lieber.
@@ -312,9 +312,9 @@
 
 **Positive Seite: rechtschaffen, prinzipientreu, gewissensstreng**
 
-- Mittel, leicht: Will das Richtige tun, auch wenn es nicht immer gelingt.
-- Mittel, moderat: Bleibt meistens auch bei Nachteilen den eigenen Grundsätzen treu.
-- Mittel, stark: Büßt für jeden bösen Gedanken ein Leben lang.
+- Mittel, leicht: Lebt nach moralischen Grundsätzen, erlaubt sich aber kleine Ausnahmen.
+- Mittel, moderat: Tut fast immer das Richtige, auch wenn es Nachteile bringt.
+- Mittel, stark: Verzeiht sich nicht den kleinsten Verstoß gegen die Moral.
 
 1. Mein Selbstwertgefühl hängt davon ab, ob ich meinen moralischen Grundsätzen folge.
    - leicht: Kleine Ausnahmen verzeihe ich mir trotzdem.
@@ -339,9 +339,9 @@
 
 **Negative Seite: selbstverzeihend, reuelos, gewissenlos**
 
-- Mittel, leicht: Sieht sich kleine Verfehlungen nach.
-- Mittel, moderat: Hat selten Schuldgefühle.
-- Mittel, stark: Schläft selbst nach einem Mord ruhig.
+- Mittel, leicht: Mag sich auch nach einer schlechten Tat, vermeidet aber großen Schaden.
+- Mittel, moderat: Fühlt sich nach schlechten Taten selten schuldig.
+- Mittel, stark: Fühlt bei keinem Verbrechen Schuld, auch nicht bei einem Mord.
 
 1. Ich mag mich, egal ob ich moralisch handle.
    - leicht: Wenn ich etwas sehr Schlimmes getan habe, ärgere ich mich allerdings kurz darüber.
@@ -368,9 +368,9 @@
 
 **Positive Seite: gesegnet, gottgeliebt, auserwählt**
 
-- Mittel, leicht: Fühlt sich in guten Stunden von oben beschützt.
-- Mittel, moderat: Spürt meistens die Zuneigung einer höheren Macht.
-- Mittel, stark: Hält sich für das einzige Sprachrohr des Himmels.
+- Mittel, leicht: Fühlt sich durch Gottes Liebe wertvoll, aber nicht nur dadurch.
+- Mittel, moderat: Vertraut meistens darauf, dass Gott hilft und verzeiht.
+- Mittel, stark: Glaubt, von Gott über alle anderen gestellt zu sein.
 
 1. Mein Selbstwertgefühl steigt, wenn ich spüre, dass Gott mich liebt.
    - leicht: Lob von anderen stärkt es jedoch auch.
@@ -395,9 +395,9 @@
 
 **Negative Seite: glaubensfern, gottfern, glaubensverachtend**
 
-- Mittel, leicht: Bestimmt den eigenen Wert meist ohne Götter.
-- Mittel, moderat: Betet selten, auch wenn Trost fehlt.
-- Mittel, stark: Nennt jeden Gläubigen einen Narren.
+- Mittel, leicht: Fühlt sich auch ohne Gott wertvoll, achtet aber den Glauben anderer.
+- Mittel, moderat: Verlässt sich selten auf Gott und braucht meistens keinen göttlichen Trost.
+- Mittel, stark: Verspottet jede Religion und jeden, der betet.
 
 1. Was ich wert bin, bestimme ich selbst.
    - leicht: Wer darüber anders denkt, den respektiere ich trotzdem.

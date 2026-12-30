@@ -25,9 +25,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: folgerichtig, scharfsinnig, logikbesessen**
 
-- Mittel, leicht: Durchdenkt Probleme gern Schritt für Schritt.
-- Mittel, moderat: Findet Fehler in Begründungen meistens zuerst.
-- Mittel, stark: Verlangt selbst für einen Kuss einen Beweis.
+- Mittel, leicht: Denkt klar und logisch, aber nicht bei starken Gefühlen.
+- Mittel, moderat: Löst schwierige Probleme meistens logisch und bemerkt Denkfehler schnell.
+- Mittel, stark: Tut und glaubt nichts, was sich nicht logisch beweisen lässt.
 
 1. Ich kann viel besser logisch schlussfolgern als die meisten.
    - leicht: Fehler mache ich trotzdem manchmal.
@@ -72,9 +72,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unstringent, unlogisch, konfus**
 
-- Mittel, leicht: Übersieht beim Nachdenken manchmal etwas Wichtiges.
-- Mittel, moderat: Verliert bei vielen Einzelheiten gewöhnlich den Überblick.
-- Mittel, stark: Verwechselt sogar die Frage mit der Antwort.
+- Mittel, leicht: Denkt oft ungeordnet, kommt mit Hilfe oder Ruhe aber besser zurecht.
+- Mittel, moderat: Zieht meistens falsche Schlüsse oder entscheidet ohne erkennbaren Grund.
+- Mittel, stark: Kann keinen einzigen Gedanken ordnen oder zu Ende bringen.
 
 1. Schwierige Probleme überfordern meinen Verstand.
    - leicht: Wenn mir jemand hilft, verstehe ich sie jedoch.
@@ -121,9 +121,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: denkfreudig, tiefgründig, vergeistigt**
 
-- Mittel, leicht: Knobelt gern, wenn Zeit dafür ist.
-- Mittel, moderat: Beschäftigt sich häufig stundenlang mit einem Rätsel.
-- Mittel, stark: Vergisst über Gedanken Essen, Trinken und Schlaf.
+- Mittel, leicht: Denkt gern über Schwieriges nach, braucht danach aber Erholung.
+- Mittel, moderat: Beschäftigt sich meistens gern lange mit schwierigen Fragen.
+- Mittel, stark: Lebt nur für das Denken und vergisst sogar Essen und Schlaf.
 
 1. Es macht mir Freude, wenn ich beim Denken herausgefordert werde.
    - leicht: Nach einem langen Arbeitstag möchte ich trotzdem etwas Einfaches tun.
@@ -168,9 +168,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: schlicht, gedankenlos, stumpfsinnig**
 
-- Mittel, leicht: Mag einfache Aufgaben lieber als schwierige.
-- Mittel, moderat: Handelt meistens, ohne zu überlegen.
-- Mittel, stark: Hat niemals einen einzigen Einfall im Kopf.
+- Mittel, leicht: Denkt ungern lange nach, tut es bei Wichtigem aber trotzdem.
+- Mittel, moderat: Handelt oder antwortet meistens ohne langes Nachdenken.
+- Mittel, stark: Denkt niemals nach und will es auch nicht.
 
 1. Am liebsten sind mir Situationen, in denen ich sofort weiß, was zu tun ist.
    - leicht: Wenn eine Entscheidung wichtig ist, überlege ich trotzdem gründlich.
@@ -217,9 +217,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: intuitiv, instinktsicher, unfehlbar**
 
-- Mittel, leicht: Vertraut häufig dem ersten Eindruck.
-- Mittel, moderat: Liegt mit Ahnungen meistens richtig.
-- Mittel, stark: Sieht alles voraus und irrt sich nie.
+- Mittel, leicht: Schätzt vieles nach dem Bauchgefühl richtig ein, irrt sich aber manchmal.
+- Mittel, moderat: Erkennt nach dem Bauchgefühl meistens richtig, wem zu trauen ist.
+- Mittel, stark: Glaubt, sich beim Bauchgefühl niemals zu irren und alles vorherzusehen.
 
 1. Wenn ich Probleme habe, hilft mir mein Bauchgefühl meistens weiter.
    - leicht: Wenn es um viel Geld geht, rechne ich trotzdem nach.
@@ -264,9 +264,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: gefühlsunsicher, täuschungsanfällig, instinktlos**
 
-- Mittel, leicht: Zweifelt manchmal am eigenen Gespür.
-- Mittel, moderat: Bemerkt Lügen gewöhnlich zu spät.
-- Mittel, stark: Rennt in jede Gefahr, ohne etwas zu merken.
+- Mittel, leicht: Hat oft ein falsches Bauchgefühl, liegt damit aber manchmal richtig.
+- Mittel, moderat: Schätzt andere nach dem ersten Eindruck meistens falsch ein.
+- Mittel, stark: Bemerkt niemals eine Gefahr oder Lüge, bevor es zu spät ist.
 
 1. Mein Gespür täuscht mich in vielen Fällen.
    - leicht: Bei engen Freunden ist es trotzdem oft richtig.
@@ -313,9 +313,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: gefühlsbetont, bauchgeleitet, triebgesteuert**
 
-- Mittel, leicht: Hört bei Entscheidungen auch auf das Herz.
-- Mittel, moderat: Wählt meistens, was sich sofort richtig anfühlt.
-- Mittel, stark: Folgt jedem Verlangen, ohne je nachzudenken.
+- Mittel, leicht: Entscheidet gern nach Gefühl, denkt bei Wichtigem aber auch nach.
+- Mittel, moderat: Entscheidet meistens danach, was sich sofort richtig anfühlt.
+- Mittel, stark: Folgt jedem Gefühl und jeder Lust sofort, ganz ohne Nachdenken.
 
 1. Ich verlasse mich gern auf das, was mir mein Gespür sagt.
    - leicht: Wenn etwas sehr teuer ist, rechne ich trotzdem nach.
@@ -360,9 +360,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: faktenorientiert, rational, verkopft**
 
-- Mittel, leicht: Verlässt sich lieber auf genaue Angaben.
-- Mittel, moderat: Urteilt meistens nach Gründen statt nach Stimmungen.
-- Mittel, stark: Berechnet alles, sogar die Liebe.
+- Mittel, leicht: Entscheidet lieber mit dem Verstand, beachtet Gefühle aber manchmal auch.
+- Mittel, moderat: Entscheidet fast immer nach Tatsachen und guten Gründen.
+- Mittel, stark: Berechnet alles bis ins Kleinste, sogar Liebe und Umarmungen.
 
 1. Es ist mir unangenehm, wenn ich mich nur auf mein Gespür verlassen kann.
    - leicht: Bei alltäglichen Dingen stört es mich jedoch weniger.

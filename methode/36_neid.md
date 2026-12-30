@@ -19,9 +19,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: angespornt, nacheifernd, überbietend**
 
-- Mittel, leicht: Nimmt sich an Erfolgreichen gern ein Beispiel.
-- Mittel, moderat: Übt meistens mehr, wenn andere besser sind.
-- Mittel, stark: Hört erst auf, wenn alle weit übertroffen sind.
+- Mittel, leicht: Will so gut werden wie Erfolgreichere, bleibt dabei aber ehrlich und geduldig.
+- Mittel, moderat: Strengt sich meistens mehr an, wenn andere erfolgreicher sind.
+- Mittel, stark: Übt Tag und Nacht, bis alle anderen weit übertroffen sind.
 
 1. Wenn ich andere beneide, überlege ich, wie ich in Zukunft genauso erfolgreich werden kann.
    - leicht: Ein wenig neidisch bleibe ich dabei trotzdem.
@@ -46,9 +46,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: zurückgelehnt, selbstzufrieden, phlegmatisch**
 
-- Mittel, leicht: Bleibt gelassen, wenn andere mehr können.
-- Mittel, moderat: Strengt sich trotz stärkerer Rivalen selten an.
-- Mittel, stark: Steht für nichts auf der Welt vom Stuhl auf.
+- Mittel, leicht: Strengt sich trotz Neid kaum mehr an, lernt aber manchmal etwas dazu.
+- Mittel, moderat: Bleibt meistens mit der eigenen Leistung zufrieden, auch wenn andere besser sind.
+- Mittel, stark: Strengt sich niemals an, um andere einzuholen, nicht einmal für den größten Preis.
 
 1. Wenn ich jemanden beneide, mache ich trotzdem weiter wie bisher.
    - leicht: Einen nützlichen Kniff schaue ich mir jedoch von ihm ab.
@@ -75,9 +75,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: neidisch, missgünstig, räuberisch**
 
-- Mittel, leicht: Gönnt anderen ihren Erfolg nicht immer.
-- Mittel, moderat: Freut sich meistens über fremde Misserfolge.
-- Mittel, stark: Nimmt sich mit Gewalt, was andere besitzen.
+- Mittel, leicht: Gönnt anderen Erfolg und Besitz nicht, schadet ihnen aber nicht ernsthaft.
+- Mittel, moderat: Ärgert sich meistens über den Erfolg anderer und sucht deren Fehler.
+- Mittel, stark: Raubt aus Neid den gesamten Besitz anderer.
 
 1. Wer mir überlegen ist, soll seinen Vorsprung verlieren.
    - leicht: Ernsthaft schaden möchte ich ihm allerdings nicht.
@@ -102,9 +102,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: anerkennend, neidlos, edelmütig**
 
-- Mittel, leicht: Wünscht anderen Gutes, auch wenn es etwas schmerzt.
-- Mittel, moderat: Bewundert das Können anderer meistens ohne Groll.
-- Mittel, stark: Überlässt Besseren sogar den eigenen Platz.
+- Mittel, leicht: Gönnt anderen Erfolg und Besitz, hätte aber gern selbst mehr davon.
+- Mittel, moderat: Freut sich meistens ehrlich über Erfolg und Können anderer.
+- Mittel, stark: Überlässt Erfolgreicheren sogar den eigenen Besitz und Platz.
 
 1. Wer mir überlegen ist, dem wünsche ich, dass er noch weiter kommt.
    - leicht: Ein wenig aufholen möchte ich allerdings schon.

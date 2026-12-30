@@ -14,9 +14,9 @@
 
 **Positive Seite: schicksalsverwöhnt, glücksgläubig, wagnistrunken**
 
-- Mittel, leicht: Hofft oft, dass alles gut ausgeht.
-- Mittel, moderat: Erklärt Erfolge meistens mit günstiger Fügung.
-- Mittel, stark: Stürzt sich in jede Gefahr und rechnet immer mit Rettung.
+- Mittel, leicht: Glaubt an Glück und das eigene Glück, verlässt sich aber nicht nur darauf.
+- Mittel, moderat: Rechnet meistens damit, dass Glück beim Erfolg hilft.
+- Mittel, stark: Riskiert im Glauben an das eigene Glück jederzeit Besitz und Leben.
 
 1. Glück spielt im Leben von jedem eine wichtige Rolle.
    - leicht: Mühe geben muss man sich allerdings.
@@ -69,9 +69,9 @@
 
 **Negative Seite: aufgeklärt, zufallsgläubig, glücksleugnend**
 
-- Mittel, leicht: Verlässt sich eher auf Können und Fleiß.
-- Mittel, moderat: Sieht im Gewinnen gewöhnlich nur Zufall.
-- Mittel, stark: Nennt jeden einen Lügner, der von Glück redet.
+- Mittel, leicht: Glaubt kaum an Glück, freut sich aber über günstige Zufälle.
+- Mittel, moderat: Hält Glück meistens für Zufall und vertraut auf die eigene Arbeit.
+- Mittel, stark: Bestreitet jedes Glück und nennt alle Lügner, die daran glauben.
 
 1. Es ist ein Fehler, sich bei Entscheidungen darauf zu stützen, wie viel Glück man zu haben glaubt.
    - leicht: Bei einem Spiel darf man das trotzdem tun.

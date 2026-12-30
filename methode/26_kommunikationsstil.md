@@ -29,9 +29,9 @@
 
 **Positive Seite: gesprächig, redselig, geschwätzig**
 
-- Mittel, leicht: Erzählt gern, lässt aber andere zu Wort kommen.
-- Mittel, moderat: Füllt fast jede Pause mit einer Geschichte.
-- Mittel, stark: Plappert ohne Unterbrechung, auch wenn niemand zuhört.
+- Mittel, leicht: Redet gern und viel, hört aber auch zu.
+- Mittel, moderat: Beginnt fast immer das Gespräch und findet stets neue Themen.
+- Mittel, stark: Redet ohne jede Pause, Tag und Nacht, auch ohne Zuhörer.
 
 1. Ich habe immer viel zu erzählen.
    - leicht: Bei Fremden bin ich am Anfang allerdings etwas zurückhaltend.
@@ -100,9 +100,9 @@
 
 **Negative Seite: leise, wortkarg, stumm**
 
-- Mittel, leicht: Redet eher wenig, wenn andere sprechen.
-- Mittel, moderat: Antwortet meistens nur knapp.
-- Mittel, stark: Sagt niemals ein einziges Wort.
+- Mittel, leicht: Hält sich in Gesprächen zurück, sagt aber manchmal etwas.
+- Mittel, moderat: Spricht in Gesellschaft meistens nur kurz und wenig.
+- Mittel, stark: Spricht niemals ein Wort, auch nicht in Lebensgefahr.
 
 1. Wenn alle schweigen, warte ich, bis jemand anderes zu reden beginnt.
    - leicht: Wenn etwas gefährlich ist, warne ich die anderen allerdings.
@@ -173,9 +173,9 @@
 
 **Positive Seite: verständlich, präzise, einsilbig**
 
-- Mittel, leicht: Erklärt vieles in einer sinnvollen Reihenfolge.
-- Mittel, moderat: Drückt sich meistens so genau aus, dass niemand nachfragt.
-- Mittel, stark: Sagt nie mehr als das Allernötigste.
+- Mittel, leicht: Spricht klar und überlegt, aber nicht in jedem Gespräch.
+- Mittel, moderat: Drückt sich fast immer kurz, genau und gut geordnet aus.
+- Mittel, stark: Sagt zu allem höchstens ein paar Wörter, auch bei schwierigen Fragen.
 
 1. Wenn ich eine Geschichte erzähle, passen alle Teile immer gut zusammen.
    - leicht: Zwischendurch erwähne ich trotzdem manchmal etwas Nebensächliches.
@@ -244,9 +244,9 @@
 
 **Negative Seite: umständlich, weitschweifig, wirr**
 
-- Mittel, leicht: Verliert beim Erzählen manchmal den Faden.
-- Mittel, moderat: Braucht gewöhnlich viele Sätze bis zum Kern.
-- Mittel, stark: Spricht so durcheinander, dass niemand etwas versteht.
+- Mittel, leicht: Redet oft ungeordnet oder über Unwichtiges, kann sich aber auch kurzfassen.
+- Mittel, moderat: Braucht meistens viele Sätze, bis klar wird, worum es geht.
+- Mittel, stark: Redet so durcheinander, dass niemand jemals ein Wort versteht.
 
 1. Es fällt mir manchmal schwer, eine Geschichte in der richtigen Reihenfolge zu erzählen.
    - leicht: Wenn sie sehr wichtig ist, gelingt es mir allerdings besser.
@@ -317,9 +317,9 @@
 
 **Positive Seite: schroff, herablassend, bösartig**
 
-- Mittel, leicht: Antwortet manchmal gereizt.
-- Mittel, moderat: Behandelt andere häufig wie Dummköpfe.
-- Mittel, stark: Sucht für jeden die Beleidigung, die am meisten schmerzt.
+- Mittel, leicht: Spricht bei Ärger oft laut oder befehlend, beruhigt sich aber wieder.
+- Mittel, moderat: Behandelt andere im Gespräch meistens, als wären sie dumm oder weniger wert.
+- Mittel, stark: Beleidigt andere so schlimm wie möglich und genießt deren Tränen.
 
 1. Wenn mir etwas nicht gefällt, werde ich manchmal sehr wütend und schreie.
    - leicht: Danach beruhige ich mich allerdings schnell.
@@ -388,9 +388,9 @@
 
 **Negative Seite: freundlich, taktvoll, ehrerbietig**
 
-- Mittel, leicht: Bleibt selbst bei Ärger meist höflich.
-- Mittel, moderat: Achtet beim Reden fast immer auf fremde Gefühle.
-- Mittel, stark: Sagt niemals ein böses Wort.
+- Mittel, leicht: Spricht geduldig und höflich mit anderen, sagt aber auch Kritik.
+- Mittel, moderat: Achtet im Gespräch fast immer darauf, niemanden zu verletzen.
+- Mittel, stark: Verbeugt sich vor jedem und spricht niemals ein unfreundliches Wort.
 
 1. Wenn ich wütend bin, beherrsche ich mich anderen gegenüber.
    - leicht: Sie merken es mir trotzdem manchmal an.
@@ -461,9 +461,9 @@
 
 **Positive Seite: nachfragend, diskussionsfreudig, streitlustig**
 
-- Mittel, leicht: Stellt gern ungewohnte Fragen.
-- Mittel, moderat: Vertritt häufig überraschende Meinungen.
-- Mittel, stark: Widerspricht jedem, sogar bei völliger Einigkeit.
+- Mittel, leicht: Fragt gern nach und sagt Überraschendes, nimmt aber Rücksicht.
+- Mittel, moderat: Diskutiert meistens gern lange und freut sich über Widerspruch.
+- Mittel, stark: Widerspricht jedem in allem, bis der andere aufgibt.
 
 1. In einer Diskussion erzähle ich manchmal von seltsamen Ideen.
    - leicht: Bei wichtigen Beratungen lasse ich das jedoch sein.
@@ -532,9 +532,9 @@
 
 **Negative Seite: zustimmend, diskussionsscheu, widerspruchslos**
 
-- Mittel, leicht: Nickt oft, statt etwas einzuwenden.
-- Mittel, moderat: Wechselt bei großen Streitfragen meistens das Thema.
-- Mittel, stark: Gibt jedem sofort recht.
+- Mittel, leicht: Meidet Diskussionen und tiefe Fragen, fragt aber manchmal kurz nach.
+- Mittel, moderat: Hört bei Diskussionen meistens nur zu und behält Einwände für sich.
+- Mittel, stark: Stimmt jedem in allem zu, auch bei offensichtlichem Unsinn.
 
 1. Ich rede lieber über heute als über die Zukunft von uns allen.
    - leicht: Was ich selbst morgen tun will, bespreche ich allerdings schon.
@@ -605,9 +605,9 @@
 
 **Positive Seite: nervös, fahrig, aufgelöst**
 
-- Mittel, leicht: Klingt bei wichtigen Gesprächen etwas unruhig.
-- Mittel, moderat: Verliert vor Aufregung häufig den Faden.
-- Mittel, stark: Bricht bei jedem ernsten Wort in Tränen aus.
+- Mittel, leicht: Zeigt beim Reden Sorgen und Anspannung, beruhigt sich aber wieder.
+- Mittel, moderat: Zittert, stottert oder verspricht sich meistens, wenn ein Gespräch aufregt.
+- Mittel, stark: Weint, schreit und zittert bei jedem Gespräch, das Gefühle berührt.
 
 1. Wenn ich andere weinen sehe, kann ich meine Tränen kaum zurückhalten.
    - leicht: Bei Fremden gelingt es mir allerdings besser.
@@ -676,9 +676,9 @@
 
 **Negative Seite: gesprächssicher, trocken, emotionslos**
 
-- Mittel, leicht: Spricht vor vielen Leuten recht ruhig.
-- Mittel, moderat: Lässt sich beim Reden selten aus dem Takt bringen.
-- Mittel, stark: Fühlt beim Sprechen niemals irgendetwas.
+- Mittel, leicht: Spricht auch bei Belastung ruhig, ist innerlich aber etwas bewegt.
+- Mittel, moderat: Redet fast immer sachlich weiter, auch bei Kritik oder Sorgen.
+- Mittel, stark: Hat beim Reden keinerlei Gefühle, auch nicht bei einer Todesnachricht.
 
 1. In einem Gespräch bleibe ich ruhig, auch wenn es um Gefühle geht.
    - leicht: Bei einem Abschied fällt mir das allerdings schwer.
@@ -749,9 +749,9 @@
 
 **Positive Seite: charmant, honigsüß, manipulativ**
 
-- Mittel, leicht: Macht gern Komplimente, auch leicht übertriebene.
-- Mittel, moderat: Schmeichelt meistens, um gemocht zu werden.
-- Mittel, stark: Belügt alle, bis sie tun, was nützt.
+- Mittel, leicht: Schmeichelt oder verschweigt manches, um zu gefallen, hat dabei aber Grenzen.
+- Mittel, moderat: Setzt meistens Komplimente und ein Lächeln ein, um gemocht zu werden.
+- Mittel, stark: Täuscht alle mit falscher Freundlichkeit, um sie vollkommen auszunutzen.
 
 1. Ich lobe jemanden manchmal übertrieben und unehrlich, damit er mich mag.
    - leicht: Wenn er etwas wirklich gut macht, sage ich es ihm jedoch auch.
@@ -820,9 +820,9 @@
 
 **Negative Seite: geradlinig, schnörkellos, unverblümt**
 
-- Mittel, leicht: Verstellt sich in Gesprächen nur ungern.
-- Mittel, moderat: Sagt gewöhnlich ohne Umschweife, was gebraucht wird.
-- Mittel, stark: Wirft jedem jede Abneigung ins Gesicht.
+- Mittel, leicht: Sagt ehrlich die eigene Meinung, bleibt dabei aber höflich.
+- Mittel, moderat: Spricht meistens offen und direkt, ohne zu schmeicheln oder zu beschönigen.
+- Mittel, stark: Sagt jedem jede unangenehme Wahrheit, egal wie sehr sie verletzt.
 
 1. Wenn andere etwas für mich tun sollen, überzeuge ich sie mit Gründen statt mit meinem Aussehen.
    - leicht: Schöne Kleidung trage ich trotzdem gern.

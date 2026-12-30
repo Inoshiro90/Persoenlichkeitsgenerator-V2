@@ -14,9 +14,9 @@
 
 **Positive Seite: bockig, trotzig, aufsässig**
 
-- Mittel, leicht: Sträubt sich manchmal gegen Vorschriften.
-- Mittel, moderat: Widerspricht häufig, sobald sich alle einig sind.
-- Mittel, stark: Tut immer das Verbotene, vor aller Augen.
+- Mittel, leicht: Wehrt sich gegen Vorschriften und Druck, hört aber auf gute Gründe.
+- Mittel, moderat: Widerspricht meistens, wenn andere etwas vorschreiben, raten oder verbieten.
+- Mittel, stark: Tut immer das Gegenteil und gehorcht niemandem, auch nicht unter Todesdrohung.
 
 1. Vorschriften wecken Widerstand in mir.
    - leicht: Vernünftige befolge ich trotzdem.
@@ -77,9 +77,9 @@
 
 **Negative Seite: artig, brav, gefügig**
 
-- Mittel, leicht: Folgt den meisten Regeln gern.
-- Mittel, moderat: Stimmt anderen gewöhnlich zu.
-- Mittel, stark: Sagt zu allem Ja, egal was verlangt wird.
+- Mittel, leicht: Hält sich gern an Regeln und Ratschläge, entscheidet manches aber selbst.
+- Mittel, moderat: Tut meistens, was andere raten oder verlangen.
+- Mittel, stark: Gehorcht jedem Befehl, auch wenn es das eigene Leben kostet.
 
 1. An Vorschriften halte ich mich gern.
    - leicht: Bei unsinnigen frage ich trotzdem nach.

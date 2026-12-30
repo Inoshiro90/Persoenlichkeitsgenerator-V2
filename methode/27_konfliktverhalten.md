@@ -28,9 +28,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: bestimmt, durchsetzungsstark, unerbittlich**
 
-- Mittel, leicht: Vertritt im Streit den eigenen Standpunkt.
-- Mittel, moderat: Bringt andere meistens dazu, nachzugeben.
-- Mittel, stark: Kämpft weiter, bis sich der andere vollständig unterwirft.
+- Mittel, leicht: Will sich bei einem Streit durchsetzen, aber nicht um jeden Preis.
+- Mittel, moderat: Bringt andere bei einem Streit meistens dazu, nachzugeben.
+- Mittel, stark: Kämpft bei jedem Streit ohne Mitleid bis zum vollständigen Sieg.
 
 1. Bei einem Streit vertrete ich meine eigene Meinung.
    - leicht: Wenn jemand einen besseren Grund nennt, gebe ich allerdings nach.
@@ -51,9 +51,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: gutmütig, streitmüde, durchsetzungsunfähig**
 
-- Mittel, leicht: Verzichtet manchmal auf den eigenen Vorteil.
-- Mittel, moderat: Lässt andere meistens recht behalten, damit Ruhe ist.
-- Mittel, stark: Kann nichts verteidigen, nicht einmal das eigene Leben.
+- Mittel, leicht: Kämpft bei einem Streit kaum für sich, nennt aber eigene Wünsche.
+- Mittel, moderat: Lässt andere meistens gewinnen, weil ein langer Streit zu anstrengend ist.
+- Mittel, stark: Setzt sich niemals durch, auch wenn alles verloren geht.
 
 1. Bei einem Streit ist mir meine eigene Meinung unwichtig.
    - leicht: Wenn mir etwas sehr am Herzen liegt, sage ich es jedoch.
@@ -76,9 +76,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: entgegenkommend, verhandlungsfreudig, feilschsüchtig**
 
-- Mittel, leicht: Gibt etwas nach, wenn es die andere Seite auch tut.
-- Mittel, moderat: Sucht im Streit meistens nach einem Kompromiss.
-- Mittel, stark: Handelt um alles, sogar um das Wetter.
+- Mittel, leicht: Sucht bei einem Streit den Kompromiss, aber nicht bei jedem Thema.
+- Mittel, moderat: Macht bei einem Streit meistens Angebote, damit beide Seiten nachgeben.
+- Mittel, stark: Verhandelt mit jedem über alles und findet niemals ein Ende.
 
 1. Bei einem Streit suche ich eine Lösung, bei der jeder etwas bekommt und etwas abgibt.
    - leicht: Wenn es um meine festen Überzeugungen geht, gelingt mir das allerdings nicht.
@@ -99,9 +99,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: entschieden, verhandlungsscheu, radikal**
 
-- Mittel, leicht: Bleibt eher bei der vollen Forderung.
-- Mittel, moderat: Bricht lange Gespräche über Angebote gewöhnlich ab.
-- Mittel, stark: Zerstört lieber alles, als nachzugeben.
+- Mittel, leicht: Will bei einem Streit keinen Kompromiss, macht aber einzelne Ausnahmen.
+- Mittel, moderat: Lehnt Kompromisse meistens ab und beendet Gespräche darüber schnell.
+- Mittel, stark: Zerstört lieber alles, als auch nur etwas nachzugeben.
 
 1. Ein Kompromiss kommt mir wie eine halbe Lösung vor, und ich will eine ganze.
    - leicht: Bei unwichtigen Dingen bin ich jedoch damit einverstanden.
@@ -124,9 +124,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: vermittelnd, konstruktiv, einigungsbesessen**
 
-- Mittel, leicht: Hilft gern, beide Seiten zusammenzubringen.
-- Mittel, moderat: Schlägt meistens etwas vor, das allen nützt.
-- Mittel, stark: Lässt niemanden gehen, bevor alle dasselbe wollen.
+- Mittel, leicht: Sucht bei einem Streit nach der besten Lösung für alle, aber nicht endlos.
+- Mittel, moderat: Fragt bei einem Streit meistens alle nach Wünschen und verbindet ihre Ideen.
+- Mittel, stark: Gibt bei einem Streit keine Ruhe, bis ausnahmslos alle zustimmen.
 
 1. Bei einem Streit suche ich so lange, bis ich eine Lösung finde, mit der beide Seiten wirklich zufrieden sind.
    - leicht: Wenn die Zeit knapp ist, genügt mir allerdings eine brauchbare.
@@ -147,9 +147,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: einigungsmüde, klärungsscheu, verständigungsfeindlich**
 
-- Mittel, leicht: Nimmt im Streit oft die erstbeste Lösung.
-- Mittel, moderat: Geht klärenden Gesprächen meistens aus dem Weg.
-- Mittel, stark: Will sich mit Gegnern niemals verstehen.
+- Mittel, leicht: Sucht kaum nach einer Lösung für alle, nimmt eine gute aber gern an.
+- Mittel, moderat: Vermeidet es meistens, einen Streit gemeinsam zu klären.
+- Mittel, stark: Will sich mit Gegnern niemals einigen, egal wie gut der Vorschlag ist.
 
 1. Bei einem Streit nehme ich die erste Lösung, auch wenn eine Seite unzufrieden bleibt.
    - leicht: Wenn es um Freunde geht, suche ich trotzdem etwas länger.
@@ -172,9 +172,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: einlenkend, willfährig, rückgratlos**
 
-- Mittel, leicht: Macht nach einem Streit gern den ersten Schritt.
-- Mittel, moderat: Erfüllt meistens, was die andere Seite wünscht.
-- Mittel, stark: Verrät auf Verlangen sogar Freunde.
+- Mittel, leicht: Gibt bei einem Streit gern nach, aber nicht bei allem.
+- Mittel, moderat: Erfüllt bei einem Streit meistens sofort die Wünsche des anderen.
+- Mittel, stark: Tut bei jedem Streit alles, was der andere befiehlt, sogar Verbrechen.
 
 1. Bei einem Streit erfülle ich die Wünsche der anderen Seite.
    - leicht: Bei dem, was mir am wichtigsten ist, gebe ich jedoch nicht nach.
@@ -195,9 +195,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: standhaft, unbeugsam, felsenfest**
 
-- Mittel, leicht: Bleibt bei der eigenen Meinung, wenn sie gut begründet ist.
-- Mittel, moderat: Lässt sich selten durch Druck umstimmen.
-- Mittel, stark: Hält jeder Folter stand, ohne nachzugeben.
+- Mittel, leicht: Beharrt bei einem Streit auf der eigenen Meinung, hört aber andere an.
+- Mittel, moderat: Bleibt bei einem Streit fast immer bei der eigenen Meinung, auch unter Druck.
+- Mittel, stark: Gibt niemals nach, weder bei Folter noch gegen die ganze Welt.
 
 1. Bei einem Streit bleibe ich bei meiner Meinung, egal was sich die andere Seite wünscht.
    - leicht: Ihre Gründe höre ich mir allerdings an.
@@ -220,9 +220,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: harmoniebedürftig, konfliktscheu, duckmäuserisch**
 
-- Mittel, leicht: Behält kleine Einwände lieber für sich.
-- Mittel, moderat: Verlässt meistens den Raum, wenn es laut wird.
-- Mittel, stark: Verkriecht sich vor jedem strengen Blick.
+- Mittel, leicht: Vermeidet offenen Streit, sagt bei Wichtigem aber die eigene Meinung.
+- Mittel, moderat: Schweigt oder geht meistens weg, sobald ein Streit beginnt.
+- Mittel, stark: Flieht vor jedem Streit und lässt sich dafür sogar schlagen.
 
 1. Wenn ich mit etwas nicht einverstanden bin, behalte ich es lieber für mich.
    - leicht: Wenn es sehr wichtig ist, sage ich es jedoch.
@@ -243,9 +243,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: konfliktfähig, offensiv, konfrontationssüchtig**
 
-- Mittel, leicht: Spricht Streitpunkte an, wenn es nötig ist.
-- Mittel, moderat: Geht bei Ärger meistens direkt auf andere zu.
-- Mittel, stark: Schreit so lange, bis alle zurückschreien.
+- Mittel, leicht: Spricht Streit offen an, will dabei aber niemanden verletzen.
+- Mittel, moderat: Geht bei Ärger fast immer sofort auf den anderen zu.
+- Mittel, stark: Beginnt jeden Tag Streit und hört erst auf, wenn alle schreien.
 
 1. Wenn ich mit etwas nicht einverstanden bin, spreche ich es direkt an.
    - leicht: Ich warte dafür trotzdem, bis wir ungestört sind.

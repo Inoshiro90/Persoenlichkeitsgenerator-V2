@@ -20,9 +20,9 @@
 
 **Positive Seite: echt, unverstellt, kompromisslos**
 
-- Mittel, leicht: Zeigt sich anderen meist so wie allein.
-- Mittel, moderat: Verbirgt die eigene Meinung selten.
-- Mittel, stark: Stirbt eher, als ein Wort zurückzunehmen.
+- Mittel, leicht: Bleibt sich meistens treu, schweigt aus Rücksicht aber manchmal.
+- Mittel, moderat: Verhält sich meistens nach den eigenen Werten und sagt offen die Meinung.
+- Mittel, stark: Verleugnet die eigenen Überzeugungen niemals, auch nicht unter Todesdrohung.
 
 1. Ich finde es besser, ich selbst zu sein, als beliebt zu sein.
    - leicht: Wenn mich jemand mag, freue ich mich trotzdem.
@@ -43,9 +43,9 @@
 
 **Negative Seite: flexibel, taktierend, opportunistisch**
 
-- Mittel, leicht: Passt das Verhalten der jeweiligen Runde an.
-- Mittel, moderat: Sagt häufig, was andere hören wollen.
-- Mittel, stark: Verrät für Vorteile jede Überzeugung.
+- Mittel, leicht: Verstellt sich oft, um beliebt zu sein, aber nicht bei guten Freunden.
+- Mittel, moderat: Richtet das eigene Verhalten meistens danach, was andere hören wollen.
+- Mittel, stark: Verrät für einen Vorteil jede Überzeugung und jede Person.
 
 1. Um beliebt zu sein, verstelle ich mich gern.
    - leicht: Bei engen Freunden tue ich das jedoch nicht.
@@ -68,9 +68,9 @@
 
 **Positive Seite: mündig, autonom, unlenkbar**
 
-- Mittel, leicht: Entscheidet selbst, nimmt aber guten Rat an.
-- Mittel, moderat: Richtet sich selten nach fremden Erwartungen.
-- Mittel, stark: Lässt sich von nichts und niemandem beeinflussen.
+- Mittel, leicht: Entscheidet selbst, hört sich aber guten Rat an.
+- Mittel, moderat: Richtet sich selten nach den Meinungen und Erwartungen anderer.
+- Mittel, stark: Lässt sich von niemandem etwas sagen, weder durch Befehle noch durch Drohungen.
 
 1. Meine Meinung bilde ich mir unabhängig von anderen.
    - leicht: Gute Gegenargumente prüfe ich trotzdem.
@@ -91,9 +91,9 @@
 
 **Negative Seite: gefällig, manipulierbar, fremdgesteuert**
 
-- Mittel, leicht: Erfüllt anderen gern ihre Wünsche.
-- Mittel, moderat: Lässt sich durch Schmeichelei meistens überreden.
-- Mittel, stark: Gehorcht jedem, ohne nachzudenken.
+- Mittel, leicht: Richtet sich oft nach anderen, entscheidet Wichtiges aber selbst.
+- Mittel, moderat: Lässt sich meistens leicht überreden und umstimmen.
+- Mittel, stark: Hat keinen eigenen Willen und gehorcht jedem sofort.
 
 1. Die Meinungen anderer beeinflussen mich stark.
    - leicht: Was mir gefällt, bestimme ich trotzdem selbst.
@@ -116,9 +116,9 @@
 
 **Positive Seite: reflektiert, selbstkundig, selbstgewiss**
 
-- Mittel, leicht: Denkt gelegentlich über das eigene Handeln nach.
-- Mittel, moderat: Versteht die eigenen Gefühle meistens schnell.
-- Mittel, stark: Weiß restlos alles über sich.
+- Mittel, leicht: Kennt sich gut, wird von den eigenen Gefühlen aber manchmal überrascht.
+- Mittel, moderat: Versteht die eigenen Gefühle, Wünsche und Schwächen meistens gut.
+- Mittel, stark: Glaubt, jeden Gedanken und jedes Gefühl in sich zu kennen.
 
 1. Ich weiß genau, was in mir vorgeht.
    - leicht: Manche Stimmungen überraschen mich trotzdem.
@@ -139,9 +139,9 @@
 
 **Negative Seite: suchend, selbstfremd, identitätslos**
 
-- Mittel, leicht: Lernt sich noch kennen.
-- Mittel, moderat: Wundert sich häufig über das eigene Verhalten.
-- Mittel, stark: Findet in sich überhaupt keine eigene Person.
+- Mittel, leicht: Kennt sich noch wenig, weiß aber über manche Vorlieben Bescheid.
+- Mittel, moderat: Versteht die eigenen Gefühle und Entscheidungen meistens nicht.
+- Mittel, stark: Weiß überhaupt nichts über sich und spürt keine eigenen Gefühle.
 
 1. Meine tiefsten Gefühle sind mir ein Rätsel.
    - leicht: Wenn ich wütend bin, merke ich das allerdings sofort.

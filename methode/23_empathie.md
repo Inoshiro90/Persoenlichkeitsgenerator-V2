@@ -20,9 +20,9 @@
 
 **Positive Seite: anteilnehmend, mitgerissen, überwältigt**
 
-- Mittel, leicht: Freut sich mit, wenn andere glücklich sind.
-- Mittel, moderat: Lässt sich von Jubel meistens anstecken.
-- Mittel, stark: Weint und schreit jedes Mal, wenn jemand lacht.
+- Mittel, leicht: Freut sich und leidet mit anderen, beruhigt sich aber bald wieder.
+- Mittel, moderat: Übernimmt fast immer die Freude, Trauer oder Angst anderer.
+- Mittel, stark: Bricht bei jeder Freude und jedem Leid anderer schreiend oder weinend zusammen.
 
 1. Jungen Tieren beim Spielen zuzusehen, macht mich glücklich.
    - leicht: Bald wende ich mich jedoch wieder anderen Dingen zu.
@@ -67,9 +67,9 @@
 
 **Negative Seite: kühl, unbewegt, eiskalt**
 
-- Mittel, leicht: Bleibt bei fremder Begeisterung eher ruhig.
-- Mittel, moderat: Empfindet beim Glück anderer selten etwas.
-- Mittel, stark: Lässt ein gestürztes Kind einfach liegen.
+- Mittel, leicht: Fühlt wenig mit anderen, außer manchmal mit Freunden.
+- Mittel, moderat: Bleibt bei der Freude oder dem Leid anderer meistens gleichgültig.
+- Mittel, stark: Fühlt beim Tod anderer überhaupt nichts, auch nicht bei Kindern.
 
 1. Ich finde es langweilig, jungen Tieren beim Spielen zuzusehen.
    - leicht: Ich gebe jedoch zu, dass sie niedlich aussehen.
@@ -116,9 +116,9 @@
 
 **Positive Seite: aufmerksam, einfühlsam, hellsichtig**
 
-- Mittel, leicht: Bemerkt oft, wie es anderen geht.
-- Mittel, moderat: Spürt Stimmungen in einer Gruppe meistens sofort.
-- Mittel, stark: Kennt jeden fremden Gedanken, ohne sich je zu täuschen.
+- Mittel, leicht: Erkennt die Gefühle anderer gut, irrt sich aber manchmal.
+- Mittel, moderat: Bemerkt fast immer schnell, was andere fühlen und warum.
+- Mittel, stark: Glaubt, jeden Gedanken und jedes Gefühl anderer genau zu kennen.
 
 1. Ich weiß, warum ein Freund fröhlich ist, auch wenn er es mir nicht sagt.
    - leicht: Bei Unbekannten irre ich mich allerdings öfter.
@@ -163,9 +163,9 @@
 
 **Negative Seite: unsensibel, verständnislos, gefühlsblind**
 
-- Mittel, leicht: Übersieht manchmal die Laune anderer.
-- Mittel, moderat: Versteht Andeutungen nur selten.
-- Mittel, stark: Weiß nicht, was Liebe oder Angst überhaupt ist.
+- Mittel, leicht: Erkennt die Gefühle anderer schlecht, versteht sie aber nach einer Erklärung.
+- Mittel, moderat: Deutet Gesichter, Stimmen und Andeutungen anderer meistens falsch.
+- Mittel, stark: Begreift überhaupt nicht, was Freude, Angst oder Liebe ist.
 
 1. Wenn ein Freund fröhlich ist, weiß ich erst warum, nachdem er es mir erklärt hat.
    - leicht: Wenn wir uns sehr lange kennen, ahne ich es jedoch manchmal.
@@ -212,9 +212,9 @@
 
 **Positive Seite: mitschwingend, zartbesaitet, dünnhäutig**
 
-- Mittel, leicht: Lacht leicht mit, wenn andere lachen.
-- Mittel, moderat: Hält bei spannenden Geschichten meistens den Atem an.
-- Mittel, stark: Schreit bei jeder Aufregung vor Schmerz.
+- Mittel, leicht: Spürt die Gefühle anderer im eigenen Körper, aber nicht immer.
+- Mittel, moderat: Lacht, weint oder zuckt fast immer mit, wenn es andere tun.
+- Mittel, stark: Spürt jeden Schmerz anderer so stark wie einen eigenen.
 
 1. Wenn andere lachen, muss ich mitlachen.
    - leicht: Wenn jemand dabei verspottet wird, bleibe ich allerdings still.
@@ -259,9 +259,9 @@
 
 **Negative Seite: reaktionsarm, regungslos, empfindungslos**
 
-- Mittel, leicht: Lässt sich von Gelächter kaum anstecken.
-- Mittel, moderat: Sitzt selbst bei Abenteuergeschichten gewöhnlich ganz still.
-- Mittel, stark: Spürt den eigenen Körper selbst in Lebensgefahr nicht.
+- Mittel, leicht: Reagiert körperlich kaum auf andere, macht aber manchmal Ausnahmen.
+- Mittel, moderat: Bleibt meistens ruhig, auch wenn andere lachen, weinen oder bluten.
+- Mittel, stark: Spürt im eigenen Körper überhaupt nichts, nicht einmal eigene Schmerzen.
 
 1. Wenn alle anderen lachen, bleibe ich ernst.
    - leicht: Lustig finde ich es trotzdem manchmal.

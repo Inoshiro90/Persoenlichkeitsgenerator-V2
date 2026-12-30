@@ -20,9 +20,9 @@
 
 **Positive Seite: beklommen, entsetzt, angsterfüllt**
 
-- Mittel, leicht: Wird unruhig, wenn vom Sterben die Rede ist.
-- Mittel, moderat: Meidet Friedhöfe meistens aus Angst.
-- Mittel, stark: Schreit bei jedem Gedanken an den Tod.
+- Mittel, leicht: Hat Angst vor dem Tod, denkt aber nicht ständig daran.
+- Mittel, moderat: Wird meistens unruhig, sobald es um Tod oder Abschied geht.
+- Mittel, stark: Lebt Tag und Nacht in Todesangst und findet niemals Ruhe.
 
 1. Der Tod ist zweifellos etwas Grauenvolles.
    - leicht: Schwerkranke kann er jedoch von ihrem Leiden erlösen.
@@ -55,9 +55,9 @@
 
 **Negative Seite: getrost, seelenruhig, todesverachtend**
 
-- Mittel, leicht: Sieht dem Tod recht gelassen entgegen.
-- Mittel, moderat: Spricht meistens ruhig über das eigene Begräbnis.
-- Mittel, stark: Lacht jeder Lebensgefahr ins Gesicht.
+- Mittel, leicht: Denkt ruhig an den eigenen Tod, würde aber gern lange leben.
+- Mittel, moderat: Fürchtet den Tod selten und spricht meistens gelassen darüber.
+- Mittel, stark: Verspottet den Tod und kennt keinerlei Angst davor.
 
 1. Der Tod ist für mich etwas Friedliches.
    - leicht: Vor Schmerzen habe ich allerdings Angst.
@@ -92,9 +92,9 @@
 
 **Positive Seite: abwehrend, sterbensscheu, todesblind**
 
-- Mittel, leicht: Denkt lieber an etwas anderes als an den Tod.
-- Mittel, moderat: Hört bei traurigen Geschichten meistens weg.
-- Mittel, stark: Leugnet, dass jemals jemand stirbt.
+- Mittel, leicht: Vermeidet Gedanken an den Tod, was aber nicht immer gelingt.
+- Mittel, moderat: Lenkt sich meistens sofort ab, wenn es um den Tod geht.
+- Mittel, stark: Glaubt fest daran, dass niemand jemals stirbt.
 
 1. Ich vermeide Gedanken an den Tod um jeden Preis.
    - leicht: Wenn ein Freund beerdigt wird, gelingt mir das jedoch nicht.
@@ -119,9 +119,9 @@
 
 **Negative Seite: besinnlich, todesbewusst, morbid**
 
-- Mittel, leicht: Lässt Gedanken an das Sterben zu.
-- Mittel, moderat: Macht sich häufig klar, dass das Leben endet.
-- Mittel, stark: Malt sich täglich voller Freude die eigene Verwesung aus.
+- Mittel, leicht: Denkt offen über den Tod nach, aber nicht jederzeit gern.
+- Mittel, moderat: Beschäftigt sich häufig mit dem Tod und spricht offen darüber.
+- Mittel, stark: Denkt ununterbrochen mit Freude an Tod und Verwesung.
 
 1. Gedanken an den Tod lasse ich jederzeit zu.
    - leicht: Wenn ich fröhlich bin, stören sie mich trotzdem ein wenig.
@@ -148,9 +148,9 @@
 
 **Positive Seite: versöhnt, vergänglichkeitsbewusst, trauerlos**
 
-- Mittel, leicht: Sieht das Sterben als Teil des Lebens.
-- Mittel, moderat: Nimmt es meistens ruhig hin, wenn etwas endet.
-- Mittel, stark: Weint niemals um Verstorbene.
+- Mittel, leicht: Nimmt den Tod als natürlich hin, trauert aber trotzdem.
+- Mittel, moderat: Bleibt meistens ruhig bei dem Gedanken, dass alles Leben endet.
+- Mittel, stark: Weint niemals um einen Toten, auch nicht um die besten Freunde.
 
 1. Man sollte den Tod als ein natürliches, unbestreitbares und unvermeidliches Ereignis ansehen.
    - leicht: Trauern darf man allerdings.
@@ -175,9 +175,9 @@
 
 **Negative Seite: wehmütig, widerstrebend, lebensgierig**
 
-- Mittel, leicht: Trennt sich nur schwer von Vergangenem.
-- Mittel, moderat: Findet sich mit dem Altern selten ab.
-- Mittel, stark: Will ewig leben, egal wer dafür leidet.
+- Mittel, leicht: Will den Tod nicht hinnehmen, tut es in manchen Fällen aber doch.
+- Mittel, moderat: Findet sich selten damit ab, dass jedes Leben endet.
+- Mittel, stark: Opfert jeden anderen, um selbst niemals zu sterben.
 
 1. Eines Tages sollte man den Tod besiegen wie einen Feind.
    - leicht: Bis dahin muss man ihn trotzdem hinnehmen.

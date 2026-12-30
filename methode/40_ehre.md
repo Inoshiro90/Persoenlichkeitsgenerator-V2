@@ -14,9 +14,9 @@
 
 **Positive Seite: ehrliebend, streitbar, duellwütig**
 
-- Mittel, leicht: Legt Wert auf den guten Ruf.
-- Mittel, moderat: Stellt bei Kränkungen meistens jeden zur Rede.
-- Mittel, stark: Fordert für jedes Lachen zum Zweikampf.
+- Mittel, leicht: Verteidigt die Ehre der eigenen Leute, nimmt Kleinigkeiten aber hin.
+- Mittel, moderat: Wehrt sich fast immer sofort gegen Beleidigungen und schlechtes Gerede.
+- Mittel, stark: Kämpft wegen jeder Beleidigung auf Leben und Tod.
 
 1. Ich würde mich schämen, wenn ich bei denen, die zu mir gehören, nichts zu sagen hätte.
    - leicht: Über Nebensachen dürfen sie allerdings allein entscheiden.
@@ -57,9 +57,9 @@
 
 **Negative Seite: langmütig, stolzlos, ehrlos**
 
-- Mittel, leicht: Nimmt es meist gelassen, wenn niemand gehorcht.
-- Mittel, moderat: Gibt meistens offen zu, wenn andere höher stehen.
-- Mittel, stark: Kriecht vor allen am Boden, wenn es verlangt wird.
+- Mittel, leicht: Legt wenig Wert auf Ehre, widerspricht bei schlimmen Lügen aber doch.
+- Mittel, moderat: Nimmt Beleidigungen und schlechtes Gerede meistens gelassen hin.
+- Mittel, stark: Kennt keine Ehre und lässt sich für jeden Vorteil demütigen.
 
 1. Ich achte mich genauso, wenn niemand auf mich hört.
    - leicht: Wenn mich jemand um Rat bittet, freue ich mich trotzdem.

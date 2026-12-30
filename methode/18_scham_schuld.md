@@ -25,9 +25,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: verlegen, blamagescheu, schamerfüllt**
 
-- Mittel, leicht: Errötet manchmal bei eigenen Fehlern.
-- Mittel, moderat: Traut sich nach Pannen meistens kaum unter Leute.
-- Mittel, stark: Kann nie wieder jemandem in die Augen sehen.
+- Mittel, leicht: Schämt sich nach eigenen Fehlern, fühlt sich bald aber wieder besser.
+- Mittel, moderat: Hält sich nach Fehlern meistens für schlecht und meidet die Blicke anderer.
+- Mittel, stark: Versteckt sich nach einem Fehler vor Scham für immer.
 
 1. Wenn ich eine Verabredung mit einem Freund vergesse, halte ich mich für rücksichtslos.
    - leicht: Nachdem wir darüber gesprochen haben, geht es mir jedoch besser.
@@ -76,9 +76,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: locker, unbeschämt, schmerzbefreit**
 
-- Mittel, leicht: Nimmt eigene Missgeschicke meist nicht schwer.
-- Mittel, moderat: Wird selten rot.
-- Mittel, stark: Pfeift fröhlich weiter, auch wenn alles einstürzt.
+- Mittel, leicht: Mag sich auch nach eigenen Fehlern, will es aber besser machen.
+- Mittel, moderat: Schämt sich selten für Fehler und spricht offen darüber.
+- Mittel, stark: Kennt keinerlei Scham, auch wenn andere deshalb leiden.
 
 1. Auch nach einer vergessenen Verabredung halte ich mich für einen guten Freund.
    - leicht: Beim nächsten Mal bin ich allerdings pünktlich.
@@ -129,9 +129,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: einsichtig, reumütig, sühnebesessen**
 
-- Mittel, leicht: Gibt Fehler zu und will sie ausgleichen.
-- Mittel, moderat: Entschuldigt sich meistens noch am selben Tag.
-- Mittel, stark: Dient Geschädigten zur Strafe ein Leben lang.
+- Mittel, leicht: Will eigene Fehler wiedergutmachen, aber nicht jede Kleinigkeit.
+- Mittel, moderat: Bereut eigene Fehler meistens schnell und entschuldigt sich.
+- Mittel, stark: Bestraft sich für eigene Fehler bis ans Lebensende.
 
 1. Habe ich eine Verabredung mit einem Freund vergessen, will ich es so bald wie möglich wiedergutmachen.
    - leicht: Bei einer kleinen Verspätung ist mir das jedoch nicht so wichtig.
@@ -180,9 +180,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: leichtherzig, drückebergerisch, verstockt**
 
-- Mittel, leicht: Macht sich wegen kleiner Pannen kaum Vorwürfe.
-- Mittel, moderat: Verschwindet meistens, wenn nach dem Schuldigen gesucht wird.
-- Mittel, stark: Streitet alles ab, selbst vor Zeugen.
+- Mittel, leicht: Bereut eigene Fehler kaum, passt danach aber etwas besser auf.
+- Mittel, moderat: Verschweigt eigene Fehler meistens und geht Gesprächen darüber aus dem Weg.
+- Mittel, stark: Bereut niemals etwas und verspottet jeden, der Vorwürfe macht.
 
 1. Nach einer vergessenen Verabredung mache ich einfach weiter wie immer.
    - leicht: Fragt mich der andere danach, entschuldige ich mich jedoch.
@@ -233,9 +233,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: ausweichend, beschuldigend, verleumderisch**
 
-- Mittel, leicht: Findet bei Kritik manchmal eine Ausrede.
-- Mittel, moderat: Sieht die Ursache meistens bei anderen.
-- Mittel, stark: Verbreitet Lügen, bis andere ruiniert sind.
+- Mittel, leicht: Gibt anderen die Schuld an eigenen Fehlern, zweifelt aber etwas daran.
+- Mittel, moderat: Macht für eigene Fehler meistens andere Leute verantwortlich.
+- Mittel, stark: Erfindet schlimme Lügen, um anderen die eigene Schuld zu geben.
 
 1. Vergesse ich eine Verabredung, hat mich jemand anderes abgelenkt.
    - leicht: Daran denken hätte ich trotzdem können.
@@ -284,9 +284,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: geständig, schuldbewusst, märtyrerhaft**
 
-- Mittel, leicht: Gibt die meisten Fehler offen zu.
-- Mittel, moderat: Macht sich nach Missgeschicken gewöhnlich Vorwürfe.
-- Mittel, stark: Lässt sich für alles bestrafen, was andere zerstören.
+- Mittel, leicht: Gibt sich die Schuld an eigenen Fehlern, sieht aber auch andere Gründe.
+- Mittel, moderat: Sucht die Schuld für Fehler meistens bei sich, ohne Ausreden.
+- Mittel, stark: Verlangt für eigene und fremde Fehler immer die härteste Strafe.
 
 1. Einem Freund, mit dem ich eine Verabredung vergessen habe, sage ich, dass es meine Schuld war.
    - leicht: Viel zu tun hatte ich jedoch auch.
@@ -337,9 +337,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: unaufgeregt, achselzuckend, verharmlosend**
 
-- Mittel, leicht: Hakt kleine Versehen bald ab.
-- Mittel, moderat: Denkt nach Fehlern gewöhnlich an Wichtigeres.
-- Mittel, stark: Nennt selbst einen Großbrand unbedeutend.
+- Mittel, leicht: Nimmt eigene Fehler leicht, hilft danach aber trotzdem.
+- Mittel, moderat: Vergisst eigene Fehler meistens schnell und hält sie für unwichtig.
+- Mittel, stark: Findet keinen Schaden schlimm, auch nicht den Tod anderer.
 
 1. Ein Freund, mit dem ich eine Verabredung vergessen habe, wird es schon verstehen.
    - leicht: Eine kurze Nachricht schicke ich ihm trotzdem.
@@ -388,9 +388,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: betroffen, zerknirscht, untröstlich**
 
-- Mittel, leicht: Nimmt sich manches Missgeschick zu Herzen.
-- Mittel, moderat: Hat nach Pannen meistens tagelang ein schlechtes Gewissen.
-- Mittel, stark: Weint wochenlang über jeden zerbrochenen Gegenstand.
+- Mittel, leicht: Leidet nach eigenen Fehlern, beruhigt sich nach einiger Zeit aber wieder.
+- Mittel, moderat: Denkt meistens noch tagelang mit schlechtem Gewissen an eigene Fehler.
+- Mittel, stark: Weint für immer über jeden eigenen Fehler.
 
 1. Wenn ich eine Verabredung mit einem Freund vergesse, fürchte ich, dass er mir lange böse ist.
    - leicht: Sobald ich mich entschuldigt habe, beruhige ich mich jedoch.

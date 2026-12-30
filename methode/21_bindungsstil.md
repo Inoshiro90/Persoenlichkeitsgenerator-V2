@@ -17,9 +17,9 @@
 
 **Positive Seite: bang, bestätigungsbedürftig, besitzergreifend**
 
-- Mittel, leicht: Fürchtet manchmal, zu wenig geliebt zu werden.
-- Mittel, moderat: Fragt meistens mehrmals nach, ob noch alles gut ist.
-- Mittel, stark: Sperrt jeden Partner ein, damit dieser nicht geht.
+- Mittel, leicht: Hat oft Angst, weniger geliebt zu werden, beruhigt sich aber wieder.
+- Mittel, moderat: Fragt in einer Beziehung meistens immer wieder nach Liebe und Treue.
+- Mittel, stark: Überwacht jeden Partner Tag und Nacht und lässt ihn niemals gehen.
 
 1. In einer Beziehung sorge ich mich oft, dass der andere nicht bei mir bleiben will.
    - leicht: Wenn er etwas Liebevolles zu mir sagt, beruhigt mich das allerdings schnell.
@@ -96,9 +96,9 @@
 
 **Negative Seite: beruhigt, beziehungssicher, liebesgewiss**
 
-- Mittel, leicht: Vertraut in der Liebe, trotz seltener Zweifel.
-- Mittel, moderat: Braucht in der Regel keine Treueschwüre.
-- Mittel, stark: Hält eine Trennung für vollkommen unmöglich.
+- Mittel, leicht: Vertraut auf die Liebe eines Partners, zweifelt aber nach Streit manchmal.
+- Mittel, moderat: Verlangt selten Liebesbeweise und wird kaum eifersüchtig.
+- Mittel, stark: Glaubt, für immer geliebt zu werden, sogar über den Tod hinaus.
 
 1. Ich bin zuversichtlich, dass ein Partner bei mir bleibt.
    - leicht: Nach einem heftigen Streit zweifle ich trotzdem kurz daran.
@@ -177,9 +177,9 @@
 
 **Positive Seite: bindungsscheu, abgekapselt, unerreichbar**
 
-- Mittel, leicht: Braucht in der Liebe etwas Abstand.
-- Mittel, moderat: Weicht Gesprächen über Gefühle meistens aus.
-- Mittel, stark: Lässt niemanden jemals an sich heran.
+- Mittel, leicht: Meidet in der Liebe zu viel Nähe, lässt sie aber manchmal zu.
+- Mittel, moderat: Spricht mit einem Partner selten über Gefühle und zieht sich meistens zurück.
+- Mittel, stark: Lässt niemals jemanden nah an sich heran, auch nicht im Sterben.
 
 1. In einer Liebesbeziehung halte ich lieber etwas Abstand.
    - leicht: Kurze Umarmungen lasse ich allerdings zu.
@@ -256,9 +256,9 @@
 
 **Negative Seite: anschmiegsam, vertrauensselig, bedingungslos**
 
-- Mittel, leicht: Zeigt gern Zärtlichkeit, wenn niemand zusieht.
-- Mittel, moderat: Teilt in einer Beziehung fast alle Gedanken.
-- Mittel, stark: Tut für einen Partner alles, was dieser verlangt.
+- Mittel, leicht: Sucht in der Liebe Nähe, behält aber auch etwas für sich.
+- Mittel, moderat: Erzählt einem Partner fast alles und glaubt ihm meistens.
+- Mittel, stark: Gibt für einen Partner alles auf und verzeiht ihm jedes Verbrechen.
 
 1. Es ist für mich selbstverständlich, zu einem Partner zärtlich zu sein.
    - leicht: Wenn uns andere zusehen, halte ich mich allerdings zurück.

@@ -38,9 +38,9 @@
 
 **Positive Seite: mitbestimmend, machtbewusst, herrschsüchtig**
 
-- Mittel, leicht: Redet bei gemeinsamen Plänen gern mit.
-- Mittel, moderat: Verteilt in Gruppen meistens die Aufgaben.
-- Mittel, stark: Will über Leben und Tod aller bestimmen.
+- Mittel, leicht: Möchte andere führen, hört aber auch auf ihre Wünsche.
+- Mittel, moderat: Übernimmt in Gruppen meistens die Führung und sucht Einfluss.
+- Mittel, stark: Will über die ganze Welt bestimmen und jeden zum Gehorsam zwingen.
 
 1. Ich möchte Kontrolle über eine Gruppe haben.
    - leicht: Wenn jemand anderer Meinung ist, höre ich ihm trotzdem zu.
@@ -85,9 +85,9 @@
 
 **Negative Seite: unaufdringlich, führungsmüde, machtverachtend**
 
-- Mittel, leicht: Hält sich im Hintergrund, wenn andere entscheiden.
-- Mittel, moderat: Überlässt die Leitung in der Regel anderen.
-- Mittel, stark: Verabscheut jeden, der Befehle erteilt.
+- Mittel, leicht: Folgt lieber anderen, übernimmt auf Bitte aber kurz Verantwortung.
+- Mittel, moderat: Lehnt Verantwortung und Macht über andere meistens ab.
+- Mittel, stark: Hasst jede Herrschaft und jeden, der Befehle gibt.
 
 1. Es entlastet mich, wenn andere die Verantwortung tragen.
    - leicht: Wenn mich jemand darum bittet, übernehme ich sie trotzdem.
@@ -134,9 +134,9 @@
 
 **Positive Seite: lernwillig, leistungshungrig, rekordsüchtig**
 
-- Mittel, leicht: Übt gern, um etwas besser zu können.
-- Mittel, moderat: Stellt an die eigene Arbeit meistens hohe Ansprüche.
-- Mittel, stark: Muss jeden Tag die Bestmarke von gestern brechen.
+- Mittel, leicht: Möchte Gutes leisten und dazulernen, muss aber nicht perfekt sein.
+- Mittel, moderat: Sucht meistens schwierige Aufgaben und verbessert sich ständig.
+- Mittel, stark: Will jeden Tag alles übertreffen, was jemals geleistet wurde.
 
 1. An meine Leistungen stelle ich stets hohe Ansprüche.
    - leicht: Bei unwichtigen Arbeiten bin ich allerdings weniger streng.
@@ -181,9 +181,9 @@
 
 **Negative Seite: unangestrengt, herausforderungsscheu, leistungsfeindlich**
 
-- Mittel, leicht: Begnügt sich oft mit einem brauchbaren Ergebnis.
-- Mittel, moderat: Sucht sich gewöhnlich möglichst leichte Aufgaben.
-- Mittel, stark: Will jeden Fleiß verbieten.
+- Mittel, leicht: Gibt sich mit mittelmäßiger Arbeit zufrieden, strengt sich aber manchmal an.
+- Mittel, moderat: Meidet meistens schwierige und unbekannte Aufgaben.
+- Mittel, stark: Strengt sich niemals an und verachtet jeden, der fleißig ist.
 
 1. Mittelmäßige Leistungen reichen mir.
    - leicht: Ab und zu gelingt mir allerdings auch eine sehr gute.
@@ -230,9 +230,9 @@
 
 **Positive Seite: gastfreundlich, anschlusssuchend, distanzlos**
 
-- Mittel, leicht: Empfängt gern Besuch, wenn es gerade passt.
-- Mittel, moderat: Unternimmt das meiste gemeinsam mit anderen.
-- Mittel, stark: Läuft jedem nach, auch bei deutlicher Ablehnung.
+- Mittel, leicht: Ist gern mit Freunden zusammen, braucht aber auch Zeit allein.
+- Mittel, moderat: Verbringt freie Zeit meistens mit anderen und sucht neue Freundschaften.
+- Mittel, stark: Folgt anderen überallhin, auch nach klarer Ablehnung.
 
 1. Ich versuche, so oft wie möglich in der Gesellschaft von Freunden zu sein.
    - leicht: Einen Abend allein verbringe ich jedoch auch manchmal gern.
@@ -277,9 +277,9 @@
 
 **Negative Seite: wählerisch, kontaktscheu, freundlos**
 
-- Mittel, leicht: Trifft sich lieber mit wenigen als mit vielen.
-- Mittel, moderat: Meidet große Runden in der Regel.
-- Mittel, stark: Will überhaupt niemanden um sich haben.
+- Mittel, leicht: Ist lieber allein, freut sich aber über einzelne Treffen.
+- Mittel, moderat: Meidet meistens große Gruppen, lange Besuche und neue Bekanntschaften.
+- Mittel, stark: Meidet jede Begegnung und will für immer allein bleiben.
 
 1. Oft wäre ich lieber allein als mit einer Gruppe von Freunden zusammen.
    - leicht: Wenn es etwas zu feiern gibt, komme ich trotzdem gern dazu.
@@ -326,9 +326,9 @@
 
 **Positive Seite: zugewandt, anhänglich, symbiotisch**
 
-- Mittel, leicht: Zeigt Zuneigung, lässt aber anderen ihren Freiraum.
-- Mittel, moderat: Möchte geliebte Leute meistens täglich sehen.
-- Mittel, stark: Will mit dem anderen zu einer einzigen Person werden.
+- Mittel, leicht: Wünscht sich eine tiefe Beziehung, möchte aber auch eigene Wege gehen.
+- Mittel, moderat: Teilt mit geliebten Leuten meistens Zeit, Gefühle und Gedanken.
+- Mittel, stark: Will mit einer geliebten Person vollständig eins werden.
 
 1. Ich wünsche mir eine tiefe Beziehung.
    - leicht: Wenn ich allein bin, komme ich allerdings auch zurecht.
@@ -373,9 +373,9 @@
 
 **Negative Seite: reserviert, verschlossen, bindungslos**
 
-- Mittel, leicht: Braucht Zeit, bis Nähe angenehm ist.
-- Mittel, moderat: Spricht selten über Gefühle.
-- Mittel, stark: Lässt sich niemals auf jemanden ein.
+- Mittel, leicht: Hält auch in Beziehungen Abstand, hilft geliebten Leuten aber gern.
+- Mittel, moderat: Zeigt selten Gefühle und spricht kaum darüber.
+- Mittel, stark: Bindet sich niemals an jemanden und vermisst auch niemanden.
 
 1. Mir sind Beziehungen am liebsten, in denen jeder seine Freiheit behält.
    - leicht: Wenn jemand meine Hilfe braucht, bin ich trotzdem da.
@@ -422,9 +422,9 @@
 
 **Positive Seite: zögerlich, versagensängstlich, gelähmt**
 
-- Mittel, leicht: Überlegt vor neuen Aufgaben etwas länger.
-- Mittel, moderat: Lehnt große Verantwortung meistens aus Angst ab.
-- Mittel, stark: Kann sich vor Furcht nicht mehr rühren.
+- Mittel, leicht: Fürchtet sich vor dem Versagen, schafft es mit Hilfe oder Übung aber doch.
+- Mittel, moderat: Hat bei neuen oder wichtigen Aufgaben meistens Angst zu scheitern.
+- Mittel, stark: Kann sich aus Angst vor Fehlern weder bewegen noch sprechen.
 
 1. Wenn es schwierig wird und viel von mir abhängt, habe ich Angst zu versagen.
    - leicht: Wenn mir jemand hilft, gelingt es mir trotzdem.
@@ -441,9 +441,9 @@
 
 **Negative Seite: beherzt, nervenstark, angstfrei**
 
-- Mittel, leicht: Wagt sich gern an Neues, wenn es überschaubar ist.
-- Mittel, moderat: Arbeitet unter Druck gewöhnlich besonders gut.
-- Mittel, stark: Übernimmt ohne jedes Zittern die Rettung der ganzen Welt.
+- Mittel, leicht: Traut sich an Neues und Schwieriges heran, bereitet sich aber darauf vor.
+- Mittel, moderat: Fürchtet sich selten vor dem Scheitern, auch nicht unter Druck.
+- Mittel, stark: Fürchtet sich vor keiner Aufgabe, auch nicht in Lebensgefahr.
 
 1. Je mehr von mir abhängt, desto zuversichtlicher werde ich.
    - leicht: Eine gute Vorbereitung brauche ich trotzdem.
@@ -462,9 +462,9 @@
 
 **Positive Seite: befangen, verletzlich, ablehnungspanisch**
 
-- Mittel, leicht: Ist bei neuen Bekanntschaften anfangs unsicher.
-- Mittel, moderat: Denkt nach einer Abweisung meistens noch lange daran.
-- Mittel, stark: Rennt vor jedem Fremden davon.
+- Mittel, leicht: Fürchtet Ablehnung durch andere, beruhigt sich aber bei Freundlichkeit.
+- Mittel, moderat: Denkt nach einer Ablehnung meistens lange daran und wird vorsichtiger.
+- Mittel, stark: Flieht vor jeder fremden Person, aus Angst, nicht gemocht zu werden.
 
 1. Wenn ich jemanden neu kennenlerne, habe ich Angst, abgelehnt zu werden.
    - leicht: Wenn er mich anlächelt, vergeht sie jedoch.
@@ -481,9 +481,9 @@
 
 **Negative Seite: robust, dickhäutig, unverwundbar**
 
-- Mittel, leicht: Steckt eine Absage meist rasch weg.
-- Mittel, moderat: Spricht nach einer Zurückweisung meistens gleich die Nächsten an.
-- Mittel, stark: Fühlt selbst dann keinen Schmerz, wenn alle Abstand nehmen.
+- Mittel, leicht: Verkraftet Ablehnung schnell, ist aber kurz enttäuscht.
+- Mittel, moderat: Bleibt bei Ablehnung meistens ruhig und geht weiter auf Leute zu.
+- Mittel, stark: Spürt keinen Schmerz, auch wenn niemand auf der Welt Zuneigung zeigt.
 
 1. Eine Zurückweisung habe ich schnell wieder vergessen.
    - leicht: Bei einer Person, die ich liebe, täte es mir allerdings länger weh.
@@ -502,9 +502,9 @@
 
 **Positive Seite: absichernd, kontrollbedürftig, überwachend**
 
-- Mittel, leicht: Prüft Wichtiges lieber noch einmal nach.
-- Mittel, moderat: Lässt sich fremde Vorhaben meistens genau erklären.
-- Mittel, stark: Beobachtet Tag und Nacht alles und jeden.
+- Mittel, leicht: Wird ohne Einfluss auf eine Sache unruhig, kann sie aber anderen überlassen.
+- Mittel, moderat: Prüft und plant meistens alles genau, um Einfluss darauf zu behalten.
+- Mittel, stark: Beobachtet jeden Tag und Nacht, um alles unter Kontrolle zu haben.
 
 1. Ich bekomme Angst, wenn ich etwas nicht unter Kontrolle habe.
    - leicht: Wenn sich jemand gut mit einer Sache auskennt, überlasse ich sie ihm jedoch.
@@ -521,9 +521,9 @@
 
 **Negative Seite: lässig, gleichmütig, schicksalsergeben**
 
-- Mittel, leicht: Bleibt bei Durcheinander recht entspannt.
-- Mittel, moderat: Mischt sich selten ein, um etwas zu steuern.
-- Mittel, stark: Plant und entscheidet überhaupt nichts mehr.
+- Mittel, leicht: Erträgt es gut, machtlos zu sein, entscheidet manches aber gern selbst.
+- Mittel, moderat: Wartet meistens gelassen ab, was geschieht.
+- Mittel, stark: Plant und entscheidet nichts mehr und wehrt sich gegen nichts.
 
 1. Auch wenn um mich herum alles durcheinandergeht, bleibe ich entspannt.
    - leicht: Um das Wichtigste kümmere ich mich trotzdem.
@@ -542,9 +542,9 @@
 
 **Positive Seite: sehnsüchtig, klammernd, verlustpanisch**
 
-- Mittel, leicht: Vermisst geliebte Leute, wenn sie lange fort sind.
-- Mittel, moderat: Fragt bei Schweigen meistens immer wieder nach.
-- Mittel, stark: Hält Fortgehende mit aller Kraft fest.
+- Mittel, leicht: Hat Angst, geliebte Leute zu verlieren, beruhigt sich aber wieder.
+- Mittel, moderat: Fürchtet bei Schweigen oder Streit meistens das Ende der Beziehung.
+- Mittel, stark: Gerät bei jeder Trennung in Panik und lässt niemanden gehen.
 
 1. Wenn jemand, der mir nahesteht, nicht mehr mit mir reden will, bekomme ich Angst um unsere Beziehung.
    - leicht: Sobald ich den Grund kenne, beruhige ich mich jedoch.
@@ -561,9 +561,9 @@
 
 **Negative Seite: freilassend, trennungsfest, ungerührt**
 
-- Mittel, leicht: Lässt andere ziehen, auch wenn es etwas schmerzt.
-- Mittel, moderat: Findet nach einem Abschied gewöhnlich schnell neue Freunde.
-- Mittel, stark: Denkt an Verlorene niemals zurück.
+- Mittel, leicht: Lässt geliebte Leute gehen, vermisst sie aber manchmal.
+- Mittel, moderat: Bleibt bei Trennung oder langem Schweigen meistens ruhig.
+- Mittel, stark: Verliert Freunde und Geliebte, ohne das Geringste zu fühlen.
 
 1. Wenn jemand, der mir nahesteht, nicht mit mir reden will, lasse ich ihn unbesorgt in Ruhe.
    - leicht: Wenn es sehr lange dauert, frage ich jedoch, was los ist.
@@ -582,9 +582,9 @@
 
 **Positive Seite: rufbewusst, gerüchtescheu, ehrbesessen**
 
-- Mittel, leicht: Achtet auf das eigene Ansehen, aber nicht um jeden Preis.
-- Mittel, moderat: Stellt falsches Gerede meistens sofort richtig.
-- Mittel, stark: Tötet für jede Beleidigung.
+- Mittel, leicht: Sorgt sich um das eigene Ansehen, würde dafür aber nicht alles tun.
+- Mittel, moderat: Achtet meistens darauf, dass niemand Schlechtes über die eigene Person erzählt.
+- Mittel, stark: Tötet jeden, der die eigene Ehre verletzt.
 
 1. Ich achte sehr darauf, dass mein Ansehen keinen Schaden nimmt.
    - leicht: Lügen würde ich deswegen jedoch nicht.
@@ -597,9 +597,9 @@
 
 **Negative Seite: nonchalant, skandalfest, rufvergessen**
 
-- Mittel, leicht: Lebt nach eigenem Geschmack, auch wenn manche tuscheln.
-- Mittel, moderat: Lacht gewöhnlich über Klatsch zur eigenen Person.
-- Mittel, stark: Macht zwischen den Namen Held und Mörder keinen Unterschied.
+- Mittel, leicht: Kümmert sich wenig um das eigene Ansehen, widerspricht aber schlimmen Lügen.
+- Mittel, moderat: Schämt sich selten und lacht meistens über Gerüchte zur eigenen Person.
+- Mittel, stark: Findet es völlig gleich, als Held oder als Mörder zu gelten.
 
 1. Ich lebe so, wie es mir gefällt, auch wenn mein Ansehen darunter leidet.
    - leicht: Wenn ich arbeite, benehme ich mich trotzdem ordentlich.

@@ -17,9 +17,9 @@
 
 **Positive Seite: vertrauensvoll, zutraulich, naiv**
 
-- Mittel, leicht: Kommt mit den meisten Leuten gut aus.
-- Mittel, moderat: Erwartet von anderen selten etwas Schlechtes.
-- Mittel, stark: Hält selbst Räuber für wohlgesinnt.
+- Mittel, leicht: Hält die meisten Leute für gut, aber nicht alle.
+- Mittel, moderat: Vertraut anderen meistens schnell, auch Unbekannten.
+- Mittel, stark: Glaubt an das Gute in jedem, sogar in Räubern und Mördern.
 
 1. Ich komme mit den meisten Leuten aus.
    - leicht: Einigen wenigen gehe ich trotzdem aus dem Weg.
@@ -68,9 +68,9 @@
 
 **Negative Seite: prüfend, argwöhnisch, vertrauenslos**
 
-- Mittel, leicht: Schaut bei Unbekannten lieber zweimal hin.
-- Mittel, moderat: Vermutet hinter Freundlichkeit meistens einen Hintergedanken.
-- Mittel, stark: Glaubt niemandem ein einziges Wort.
+- Mittel, leicht: Zweifelt an vielen Leuten, vertraut aber einigen wenigen.
+- Mittel, moderat: Vermutet bei anderen meistens Lügen oder böse Absichten.
+- Mittel, stark: Hält jeden auf der Welt für einen Lügner und Feind.
 
 1. Ich halte mich von anderen fern.
    - leicht: Einige wenige treffe ich trotzdem ab und zu.
@@ -121,9 +121,9 @@
 
 **Positive Seite: redlich, vertrauenswürdig, tadellos**
 
-- Mittel, leicht: Handelt nach dem Gewissen, mit kleinen Ausnahmen.
-- Mittel, moderat: Hält sich meistens an Abmachungen.
-- Mittel, stark: Hat noch niemals jemanden im Stich gelassen.
+- Mittel, leicht: Folgt dem Gewissen und den Regeln, aber nicht ganz ohne Ausnahme.
+- Mittel, moderat: Hält Versprechen und Vereinbarungen fast immer ein.
+- Mittel, stark: Hat noch nie gelogen, ein Versprechen gebrochen oder eine Regel verletzt.
 
 1. Ich tue, was mein Gewissen mir sagt.
    - leicht: Wenn ich sehr hungrig oder müde bin, gelingt mir das allerdings nicht immer.
@@ -168,9 +168,9 @@
 
 **Negative Seite: leichtfertig, vorteilsnehmend, betrügerisch**
 
-- Mittel, leicht: Folgt manchmal lieber eigenen Wünschen als der Pflicht.
-- Mittel, moderat: Achtet gewöhnlich zuerst auf den eigenen Nutzen.
-- Mittel, stark: Belügt jeden ohne die geringste Reue.
+- Mittel, leicht: Nimmt es mit Regeln und Pflichten nicht genau, kennt aber Grenzen.
+- Mittel, moderat: Denkt meistens zuerst an den eigenen Nutzen, auch wenn es unehrlich ist.
+- Mittel, stark: Belügt und bestiehlt jeden, ohne jemals Schuld zu fühlen.
 
 1. Ich höre lieber auf meine Wünsche als auf mein Gewissen.
    - leicht: Eine wirklich schlimme Tat verbietet es mir allerdings.

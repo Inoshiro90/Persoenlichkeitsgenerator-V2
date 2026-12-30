@@ -22,9 +22,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: gläubig, fromm, gottergeben**
 
-- Mittel, leicht: Glaubt an eine höhere Macht, ohne streng danach zu leben.
-- Mittel, moderat: Betet in der Regel morgens und abends.
-- Mittel, stark: Gibt für die Andacht alles andere auf.
+- Mittel, leicht: Lebt nach dem eigenen Glauben, aber nicht in allen Dingen.
+- Mittel, moderat: Richtet den Alltag meistens nach Gebeten und Geboten aus.
+- Mittel, stark: Ordnet dem Glauben das ganze Leben und den eigenen Willen unter.
 
 1. Ich beschäftige mich gern mit den Schriften und Lehren meines Glaubens.
    - leicht: Einige Gebote darin halte ich allerdings für überholt.
@@ -61,9 +61,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: weltlich, unreligiös, gottlos**
 
-- Mittel, leicht: Lebt im Alltag meist ohne religiöse Bräuche.
-- Mittel, moderat: Denkt selten über den Glauben nach.
-- Mittel, stark: Will jeden Tempel abreißen.
+- Mittel, leicht: Richtet sich kaum nach einem Glauben, lehnt ihn aber nicht völlig ab.
+- Mittel, moderat: Denkt selten über Religion nach und lässt religiöse Bräuche meistens aus.
+- Mittel, stark: Hält nichts für heilig und verachtet jeden Glauben.
 
 1. Gutes zu tun, ist mir wichtiger als der richtige Glaube.
    - leicht: Wenn andere zusammen beten, bete ich allerdings mit.
@@ -102,9 +102,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: hoffend, trostsuchend, heilsbedürftig**
 
-- Mittel, leicht: Betet manchmal, wenn Sorgen drücken.
-- Mittel, moderat: Findet meistens im Gebet neue Kraft.
-- Mittel, stark: Fühlt sich ohne himmlischen Beistand jederzeit verloren.
+- Mittel, leicht: Sucht im Glauben Trost und Schutz, verlässt sich aber nicht nur darauf.
+- Mittel, moderat: Wendet sich bei Angst und Sorgen meistens an Gott.
+- Mittel, stark: Fühlt sich ohne göttlichen Beistand vollkommen verloren.
 
 1. Ich bete vor allem, um Erleichterung und Schutz zu finden.
    - leicht: Manchmal möchte ich dabei allerdings auch nur Danke sagen.
@@ -121,9 +121,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: gefasst, selbsttröstend, hartgesotten**
 
-- Mittel, leicht: Bleibt in schweren Zeiten recht ruhig, ohne zu beten.
-- Mittel, moderat: Spricht sich gewöhnlich selbst Mut zu.
-- Mittel, stark: Vergießt niemals eine Träne, selbst im Sterben nicht.
+- Mittel, leicht: Findet Trost meist ohne Gebet, nimmt religiösen Trost aber manchmal an.
+- Mittel, moderat: Findet bei Kummer meistens aus eigener Kraft wieder Mut.
+- Mittel, stark: Braucht niemals Trost, weder im Sterben noch unter Folter.
 
 1. Schutz und Erleichterung finde ich bei mir selbst.
    - leicht: In Todesangst würde ich Gott trotzdem darum bitten.
@@ -142,9 +142,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: mitfeiernd, gemeindeverbunden, beitrittswütig**
 
-- Mittel, leicht: Besucht Gottesdienste gern, wenn Freunde mitkommen.
-- Mittel, moderat: Singt und betet fast immer am liebsten mit anderen.
-- Mittel, stark: Tritt jeder Glaubensgemeinschaft bei, egal welcher.
+- Mittel, leicht: Geht vor allem wegen der Leute zum Gottesdienst, aber auch zum Beten.
+- Mittel, moderat: Nutzt Gottesdienste meistens, um mit anderen zusammen zu sein.
+- Mittel, stark: Tritt jeder Glaubensgemeinschaft bei, egal woran sie glaubt.
 
 1. Ich gehe zum Gottesdienst, weil ich dort leichter Freunde finde als anderswo.
    - leicht: Beten möchte ich dort jedoch auch.
@@ -161,9 +161,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: fernbleibend, gemeindefern, geselligkeitsfeindlich**
 
-- Mittel, leicht: Lässt religiöse Treffen oft aus.
-- Mittel, moderat: Geht nach der Andacht meistens ohne ein Gespräch.
-- Mittel, stark: Flieht vor jeder Versammlung.
+- Mittel, leicht: Sucht im Gottesdienst kaum Gesellschaft, bleibt aber freundlich.
+- Mittel, moderat: Geht nach der Andacht meistens, ohne mit jemandem zu sprechen.
+- Mittel, stark: Meidet jede Versammlung, auch jeden gemeinsamen Gottesdienst.
 
 1. Freunde finde ich leichter außerhalb des Gottesdienstes.
    - leicht: Wenn mich dort jemand anspricht, unterhalte ich mich jedoch gern.

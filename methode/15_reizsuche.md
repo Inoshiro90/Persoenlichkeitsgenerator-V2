@@ -23,9 +23,9 @@
 
 **Positive Seite: wagemutig, draufgängerisch, halsbrecherisch**
 
-- Mittel, leicht: Mag kleine Mutproben, wenn sie gut ausgehen können.
-- Mittel, moderat: Lehnt gefährliche Herausforderungen selten ab.
-- Mittel, stark: Springt ohne Schutz über jeden Abgrund.
+- Mittel, leicht: Mag Höhe, Tempo und etwas Gefahr, sichert sich aber ab.
+- Mittel, moderat: Sucht häufig gefährliche Abenteuer und zögert dabei selten.
+- Mittel, stark: Riskiert für jeden Nervenkitzel ohne Schutz das eigene Leben.
 
 1. Ich wünsche mir oft, auf steile Berge zu klettern.
    - leicht: Mit einem Seil würde ich mich dabei jedoch sichern.
@@ -70,9 +70,9 @@
 
 **Negative Seite: behutsam, wagnisscheu, übervorsichtig**
 
-- Mittel, leicht: Klettert nur, wenn es sicher aussieht.
-- Mittel, moderat: Meidet Höhe und Tempo in der Regel.
-- Mittel, stark: Bindet sich sogar auf einer Treppe fest.
+- Mittel, leicht: Meidet gefährliche Abenteuer, sieht anderen aber manchmal gern dabei zu.
+- Mittel, moderat: Hält sich von Höhe, Tempo und tiefem Wasser meistens fern.
+- Mittel, stark: Fürchtet sogar auf einer Treppe oder bei einem Spaziergang um das eigene Leben.
 
 1. Leute, die beim Klettern ihr Leben riskieren, halte ich für verrückt.
    - leicht: Ihren Mut bewundere ich trotzdem ein wenig.
@@ -119,9 +119,9 @@
 
 **Positive Seite: probierfreudig, erlebnishungrig, unersättlich**
 
-- Mittel, leicht: Kostet gern etwas Fremdes.
-- Mittel, moderat: Erkundet neue Orte meistens auf eigene Faust.
-- Mittel, stark: Hat niemals genug gesehen, gerochen und geschmeckt.
+- Mittel, leicht: Probiert gern Neues und Ungewöhnliches aus, aber nicht alles.
+- Mittel, moderat: Sucht fast immer neue Orte, Speisen und ungewöhnliche Leute.
+- Mittel, stark: Will alles auf der Welt erleben und hat niemals genug.
 
 1. Manche Körpergerüche mag ich.
    - leicht: Bei Leuten, die sich lange nicht gewaschen haben, ist das allerdings anders.
@@ -166,9 +166,9 @@
 
 **Negative Seite: gewohnheitstreu, experimentierscheu, veränderungsfeindlich**
 
-- Mittel, leicht: Bevorzugt Bekanntes, macht aber Ausnahmen.
-- Mittel, moderat: Lehnt unbekannte Speisen und Düfte meistens ab.
-- Mittel, stark: Duldet nicht die kleinste Abweichung.
+- Mittel, leicht: Bleibt lieber bei Bekanntem, lässt aber kleine Abweichungen zu.
+- Mittel, moderat: Lehnt neue Speisen, fremde Orte und ungewöhnliche Leute meistens ab.
+- Mittel, stark: Will, dass alles für immer genau so bleibt, wie es ist.
 
 1. Am angenehmsten finde ich Leute, die frisch gewaschen sind.
    - leicht: Bei guten Freunden stört mich etwas Schweiß jedoch weniger.
@@ -215,9 +215,9 @@
 
 **Positive Seite: feierfreudig, ausschweifend, enthemmt**
 
-- Mittel, leicht: Besucht gern Feste, auch wenn es laut wird.
-- Mittel, moderat: Trinkt und tanzt meistens bis zum Morgen.
-- Mittel, stark: Reißt sich auf jeder Feier die Kleider vom Leib.
+- Mittel, leicht: Mag wilde Feste, Alkohol und Flirts, kennt aber die eigenen Grenzen.
+- Mittel, moderat: Feiert, trinkt und flirtet fast immer ausgiebig.
+- Mittel, stark: Kennt bei Rausch und Sex weder Scham noch Grenzen.
 
 1. Ich mag wilde Feste, auf denen sich niemand zurückhält.
    - leicht: Zwischendurch gehe ich jedoch kurz an die frische Luft.
@@ -262,9 +262,9 @@
 
 **Negative Seite: manierlich, gesetzt, stocksteif**
 
-- Mittel, leicht: Mag ruhige Abende lieber als wilde.
-- Mittel, moderat: Geht gewöhnlich, sobald die Stimmung derb wird.
-- Mittel, stark: Sitzt immer aufrecht da und verzieht keine Miene.
+- Mittel, leicht: Mag es ruhig und anständig, urteilt aber nicht streng über andere.
+- Mittel, moderat: Meidet meistens wilde Feste, Betrunkene und Gespräche über Sex.
+- Mittel, stark: Lehnt jeden Spaß ab, sogar Lachen, Tanz und Berührung.
 
 1. Ich mag ruhige Feste mit guten Gesprächen.
    - leicht: Wenn jemand tanzen möchte, stört mich das trotzdem nicht.
@@ -311,9 +311,9 @@
 
 **Positive Seite: abwechslungsbedürftig, sprunghaft, getrieben**
 
-- Mittel, leicht: Freut sich zwischendurch über etwas Neues.
-- Mittel, moderat: Verliert an Wiederholungen meistens schnell das Interesse.
-- Mittel, stark: Muss jeden Tag an einen anderen Ort ziehen.
+- Mittel, leicht: Langweilt sich bei Wiederholungen schnell, macht aber manchmal Ausnahmen.
+- Mittel, moderat: Wechselt aus Langeweile meistens bald das Thema, den Ort oder die Gesellschaft.
+- Mittel, stark: Erträgt keinen Augenblick Ruhe und muss immer weiter.
 
 1. Ich ertrage es nicht, eine Geschichte noch einmal zu hören, die ich schon kenne.
    - leicht: Bei einer besonders guten gelingt es mir trotzdem.
@@ -358,9 +358,9 @@
 
 **Negative Seite: ausdauernd, routineliebend, monotoniesüchtig**
 
-- Mittel, leicht: Bleibt gern länger bei einer Sache.
-- Mittel, moderat: Trifft meistens dieselben Leute am selben Ort.
-- Mittel, stark: Will jeden Abend die gleiche Geschichte hören, Wort für Wort.
+- Mittel, leicht: Mag Vertrautes und Gleichmäßiges, freut sich aber auch über Abwechslung.
+- Mittel, moderat: Hält meistens an festen Abläufen und vertrauten Leuten fest.
+- Mittel, stark: Will jeden Tag genau dasselbe erleben, bis in jede Einzelheit.
 
 1. Manche Geschichten genieße ich auch beim zweiten oder dritten Mal.
    - leicht: Dazwischen brauche ich allerdings etwas Abstand.

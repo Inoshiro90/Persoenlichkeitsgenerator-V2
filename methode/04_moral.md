@@ -31,9 +31,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: mitfühlend, barmherzig, engelhaft**
 
-- Mittel, leicht: Tröstet andere, wenn sie leiden.
-- Mittel, moderat: Hilft Notleidenden meistens ohne Zögern.
-- Mittel, stark: Pflegt selbst den schlimmsten Feind.
+- Mittel, leicht: Hält Mitgefühl mit Leidenden für wichtig, aber nicht immer für das Wichtigste.
+- Mittel, moderat: Fühlt meistens mit Leidenden und bietet ihnen Hilfe an.
+- Mittel, stark: Opfert alles für Leidende und tröstet sogar den schlimmsten Feind.
 
 1. Es ist eine wichtige Tugend, sich um Leute zu kümmern, die gelitten haben.
    - leicht: Habe ich gerade eine dringende Pflicht, müssen sie allerdings etwas warten.
@@ -62,9 +62,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: abgehärtet, mitleidlos, grausam**
 
-- Mittel, leicht: Lässt sich von fremdem Leid wenig beeindrucken.
-- Mittel, moderat: Hört Klagenden selten lange zu.
-- Mittel, stark: Tritt jeden, der vor Schmerzen jammert.
+- Mittel, leicht: Hält Mitgefühl meist für unnötig, hilft aber in besonderen Fällen.
+- Mittel, moderat: Fühlt selten mit Leidenden und tröstet sie kaum.
+- Mittel, stark: Quält und verspottet Leidende mit Freude.
 
 1. Wer sich um Leidende kümmert, verschwendet seine Zeit und Kraft.
    - leicht: Kindern in Not sollte man allerdings helfen.
@@ -95,9 +95,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: ausgleichend, besitzkritisch, gleichmacherisch**
 
-- Mittel, leicht: Findet große Unterschiede beim Lohn bedenklich.
-- Mittel, moderat: Hält großen Reichtum meistens für ungerecht.
-- Mittel, stark: Will alles einziehen und jedem dasselbe geben.
+- Mittel, leicht: Möchte, dass alle etwa gleich viel bekommen, duldet aber kleine Unterschiede.
+- Mittel, moderat: Hält große Unterschiede bei Lohn und Besitz meistens für ungerecht.
+- Mittel, stark: Will allen Besitz wegnehmen und völlig gleich verteilen.
 
 1. Die Welt wäre ein besserer Ort, wenn alle für ihre Arbeit gleich viel bekämen.
    - leicht: Wer eine gefährliche Aufgabe übernimmt, darf allerdings etwas mehr verdienen.
@@ -126,9 +126,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: standesbewusst, elitär, feudalistisch**
 
-- Mittel, leicht: Gesteht hohen Rängen gewisse Vorrechte zu.
-- Mittel, moderat: Traut vornehmen Leuten meistens mehr zu als einfachen.
-- Mittel, stark: Will das Volk ohne Bezahlung dienen lassen.
+- Mittel, leicht: Findet ungleichen Besitz richtig, will aber niemanden hungern lassen.
+- Mittel, moderat: Glaubt meistens, dass vornehmen Leuten mehr zusteht als einfachen.
+- Mittel, stark: Will, dass die meisten Leute ohne Rechte und ohne Lohn dienen.
 
 1. Bekämen alle den gleichen Lohn, würde das nur Schaden anrichten.
    - leicht: Genug zum Überleben sollte trotzdem jeder verdienen.
@@ -159,9 +159,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: zusammenhaltend, eingeschworen, fanatisch**
 
-- Mittel, leicht: Steht zur eigenen Gemeinschaft, ohne sie über alles zu stellen.
-- Mittel, moderat: Verteidigt die Heimat meistens gegen Kritik.
-- Mittel, stark: Will jeden Überläufer hinrichten lassen.
+- Mittel, leicht: Hält Treue zur eigenen Gemeinschaft für wichtig, erlaubt aber auch Kritik.
+- Mittel, moderat: Steht meistens fest zur eigenen Gemeinschaft und verteidigt sie.
+- Mittel, stark: Will jeden vernichten, der die eigene Gemeinschaft verrät oder beleidigt.
 
 1. Ich denke, man sollte Kinder dazu erziehen, ihrer Heimat treu zu sein.
    - leicht: Fremde Bräuche sollten sie jedoch auch kennenlernen.
@@ -190,9 +190,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: ungebunden, abtrünnig, verräterisch**
 
-- Mittel, leicht: Fühlt sich auch in der Fremde schnell wohl.
-- Mittel, moderat: Wechselt die Seite in der Regel ohne Bedauern.
-- Mittel, stark: Verkauft das eigene Land jederzeit an den Feind.
+- Mittel, leicht: Fühlt sich keiner Gemeinschaft verpflichtet, mag aber einzelne Leute daraus.
+- Mittel, moderat: Fühlt sich selten mit der Heimat oder einer Gruppe verbunden.
+- Mittel, stark: Liefert die eigene Heimat für jeden Vorteil dem Feind aus.
 
 1. Kinder sollten lernen, dass sie überall auf der Welt zu Hause sein können.
    - leicht: Hat man an einem Ort schöne Jahre verbracht, darf man ihm allerdings dankbar sein.
@@ -223,9 +223,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: respektvoll, gehorsam, untertänig**
 
-- Mittel, leicht: Hört auf Ältere, denkt aber selbst mit.
-- Mittel, moderat: Widerspricht Höhergestellten nur selten.
-- Mittel, stark: Wirft sich vor jedem Herrscher auf den Boden.
+- Mittel, leicht: Achtet Ältere, Herrschende und Traditionen, sieht aber auch deren Fehler.
+- Mittel, moderat: Befolgt Bräuche und Anweisungen von Höhergestellten meistens.
+- Mittel, stark: Unterwirft sich jedem Herrscher, egal wie grausam die Befehle sind.
 
 1. Ich denke, es ist wichtig, dass eine Gemeinschaft ihre überlieferten Werte pflegt.
    - leicht: Ist ein Brauch schädlich, darf sie ihn jedoch ändern.
@@ -254,9 +254,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: autoritätskritisch, widerspenstig, herrschaftsfeindlich**
 
-- Mittel, leicht: Fragt bei Anordnungen gern nach dem Grund.
-- Mittel, moderat: Tut meistens das Gegenteil dessen, was verlangt wird.
-- Mittel, stark: Will jede Regierung und jedes Gesetz abschaffen.
+- Mittel, leicht: Zweifelt an Herrschenden und Traditionen, lehnt aber nicht alles ab.
+- Mittel, moderat: Befolgt Befehle, Ratschläge und Bräuche nur selten.
+- Mittel, stark: Will alle Herrscher stürzen, egal wie gerecht sie sind.
 
 1. Eine Gemeinschaft sollte ihre alten Werte regelmäßig durch neue ersetzen.
    - leicht: Hat sich einer davon bewährt, kann sie ihn trotzdem behalten.
@@ -287,9 +287,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: züchtig, tugendhaft, sittenstreng**
 
-- Mittel, leicht: Kleidet und benimmt sich lieber anständig.
-- Mittel, moderat: Meidet meistens wilde Feste und derbe Reden.
-- Mittel, stark: Verurteilt schon jeden begehrlichen Blick.
+- Mittel, leicht: Möchte rein und keusch leben, schreibt es anderen aber nicht vor.
+- Mittel, moderat: Meidet meistens alles, was unanständig oder unrein erscheint.
+- Mittel, stark: Hält jede Lust und jedes derbe Wort für strafbar.
 
 1. Der eigene Körper ist heilig, und man sollte ihn rein halten.
    - leicht: Gutes Essen und etwas Alkohol darf man allerdings trotzdem genießen.
@@ -318,9 +318,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: freizügig, anstößig, tabulos**
 
-- Mittel, leicht: Redet recht offen über Sex.
-- Mittel, moderat: Benutzt häufig unanständige Worte.
-- Mittel, stark: Tut mit dem Körper alles, was andere widerlich finden.
+- Mittel, leicht: Lebt körperliche Freiheit ohne Scham, achtet aber auf andere.
+- Mittel, moderat: Redet und benimmt sich meistens ohne Scheu vor Unanständigem.
+- Mittel, stark: Tut mit dem eigenen Körper alles, auch wenn es andere ekelt.
 
 1. Mit dem eigenen Körper darf jeder machen, was er will.
    - leicht: Gefährdet er dadurch andere, hört diese Freiheit jedoch auf.
@@ -351,9 +351,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: honorierend, gerechtigkeitsliebend, aufrechnend**
 
-- Mittel, leicht: Findet, dass Fleiß belohnt werden sollte.
-- Mittel, moderat: Urteilt meistens danach, was jemand geleistet hat.
-- Mittel, stark: Zählt jede Münze und fordert genauen Ausgleich.
+- Mittel, leicht: Will andere nach ihrer Leistung belohnen, aber nicht übertrieben genau.
+- Mittel, moderat: Urteilt meistens danach, was jemand geleistet oder verschuldet hat.
+- Mittel, stark: Fordert für jede Leistung und jede Schuld einen genauen Ausgleich.
 
 1. Ich denke, wer härter arbeitet, sollte am Ende auch mehr bekommen.
    - leicht: Wer krank ist, sollte allerdings auch ohne Leistung versorgt werden.
@@ -382,9 +382,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: kulant, gönnerhaft, willkürlich**
 
-- Mittel, leicht: Drückt bei schwacher Leistung manchmal ein Auge zu.
-- Mittel, moderat: Beschenkt andere häufig ohne Anlass.
-- Mittel, stark: Lässt immer die Würfel über den Lohn entscheiden.
+- Mittel, leicht: Achtet bei Belohnungen wenig auf Leistung, lässt aber nicht alles zu.
+- Mittel, moderat: Beschenkt und verzeiht meistens, ohne nach der Leistung zu fragen.
+- Mittel, stark: Belohnt und bestraft ganz ohne Grund, nur nach Laune oder Zufall.
 
 1. Auch wer wenig arbeitet, sollte am Ende so viel bekommen wie jemand, der fleißig ist.
    - leicht: Bei allen, die sich mehr angestrengt haben, sollte man sich allerdings bedanken.

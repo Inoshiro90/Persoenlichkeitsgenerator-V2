@@ -79,9 +79,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: zuversichtlich, lebensfroh, realitätsfern**
 
-- Mittel, leicht: Sieht im Leben mehr Freude als Leid.
-- Mittel, moderat: Beginnt fast jeden Tag mit guter Laune.
-- Mittel, stark: Leugnet, dass es irgendwo Schmerz oder Böses gibt.
+- Mittel, leicht: Hält die Welt für überwiegend gut, sieht aber auch das Schlechte.
+- Mittel, moderat: Erwartet meistens Gutes und fühlt sich fast überall wohl.
+- Mittel, stark: Glaubt, dass es auf der Welt überhaupt nichts Schlechtes gibt.
 
 1. Das Leben bietet weit mehr Freude als Schmerz.
    - leicht: Dass manchmal auch Trauriges geschieht, weiß ich trotzdem.
@@ -110,9 +110,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: ernüchtert, leidgeprüft, verbittert**
 
-- Mittel, leicht: Erwartet vom Dasein nur wenig Gutes.
-- Mittel, moderat: Rechnet meistens mit neuem Kummer.
-- Mittel, stark: Hasst die Welt und alle Zufriedenen.
+- Mittel, leicht: Hält die Welt für überwiegend schlecht, erlebt aber auch Schönes.
+- Mittel, moderat: Rechnet meistens mit Kummer und Enttäuschung.
+- Mittel, stark: Hasst die Welt und jeden, der darin glücklich ist.
 
 1. Das Leben besteht in dieser Welt meistens aus Schmerz und Leid.
    - leicht: Hin und wieder erlebe ich jedoch auch etwas Schönes.
@@ -143,9 +143,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: geborgen, arglos, blauäugig**
 
-- Mittel, leicht: Hält die Welt für sicher, bis auf wenige Orte.
-- Mittel, moderat: Rechnet selten mit Gefahren.
-- Mittel, stark: Glaubt, dass niemandem je etwas zustößt.
+- Mittel, leicht: Hält die Welt für ziemlich sicher, bleibt in manchen Lagen aber vorsichtig.
+- Mittel, moderat: Rechnet selten mit Gefahr und misstraut kaum jemandem.
+- Mittel, stark: Glaubt, dass niemals jemandem etwas zustößt, auch nicht in größter Gefahr.
 
 1. Ich halte die Welt für ziemlich sicher.
    - leicht: Bin ich nachts unterwegs, sehe ich mich trotzdem etwas genauer um.
@@ -170,9 +170,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: hellhörig, wachsam, angstgetrieben**
 
-- Mittel, leicht: Achtet auf Bedrohungen, außer unter Freunden.
-- Mittel, moderat: Behält Fremde meistens im Blick.
-- Mittel, stark: Fürchtet überall und jederzeit einen Überfall.
+- Mittel, leicht: Hält die Welt für gefährlich, fürchtet sich aber nicht ständig.
+- Mittel, moderat: Rechnet meistens mit Gefahr und beobachtet die Umgebung genau.
+- Mittel, stark: Fürchtet in jedem Augenblick, überfallen oder getötet zu werden.
 
 1. Echte Gefahr ist überall, auch wenn man sie nicht bemerkt.
    - leicht: Bin ich bei Freunden, denke ich jedoch kaum daran.
@@ -199,9 +199,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: gemeinschaftlich, kooperativ, freigebig**
 
-- Mittel, leicht: Erledigt Aufgaben gern zusammen mit anderen.
-- Mittel, moderat: Bietet meistens von selbst Unterstützung an.
-- Mittel, stark: Verschenkt alles, auch das letzte Stück Brot.
+- Mittel, leicht: Glaubt, dass die meisten Leute einander helfen, aber nicht alle.
+- Mittel, moderat: Arbeitet meistens mit anderen zusammen und hilft auch ungefragt.
+- Mittel, stark: Vertraut ganz auf gegenseitige Hilfe und verschenkt allen Besitz.
 
 1. In der Welt gibt es viel mehr Vertrauen und Zusammenarbeit als Misstrauen und Wettstreit.
    - leicht: An einem Wettbewerb nehme ich allerdings trotzdem gern teil.
@@ -222,9 +222,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: konkurrenzbewusst, ellenbogenbereit, kampfbereit**
 
-- Mittel, leicht: Vergleicht sich mit Rivalen, bleibt aber anständig.
-- Mittel, moderat: Drängt sich in der Regel vor.
-- Mittel, stark: Greift jeden Gegner als Erster an.
+- Mittel, leicht: Hält das Leben für einen Kampf, vertraut aber einigen wenigen Leuten.
+- Mittel, moderat: Sieht in anderen meistens Rivalen und sorgt für den eigenen Vorteil.
+- Mittel, stark: Hält jeden für einen Feind und greift sofort an.
 
 1. Im Leben kämpft man brutal gegeneinander und muss alles tun, um zu überleben.
    - leicht: Einigen wenigen Leuten vertraue ich trotzdem.
@@ -247,9 +247,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: gefestigt, zukunftsgewiss, krisenblind**
 
-- Mittel, leicht: Glaubt, dass das meiste lange hält.
-- Mittel, moderat: Erwartet in schweren Zeiten meistens ein gutes Ende.
-- Mittel, stark: Sieht nie eine Gefahr, auch wenn alles einstürzt.
+- Mittel, leicht: Glaubt, dass das meiste lange hält, wenn man gut damit umgeht.
+- Mittel, moderat: Rechnet selten damit, dass etwas zerbricht oder plötzlich schlecht wird.
+- Mittel, stark: Glaubt, dass niemals etwas zerstört wird, auch wenn alles brennt.
 
 1. Es muss viel geschehen, bis etwas kaputtgeht oder zu Ende ist.
    - leicht: Mit zerbrechlichen Sachen gehe ich trotzdem vorsichtig um.
@@ -270,9 +270,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: vorgewarnt, krisenbewusst, untergangsgläubig**
 
-- Mittel, leicht: Rechnet manchmal mit plötzlichen Verschlechterungen.
-- Mittel, moderat: Vermutet hinter kleinen Schäden meistens größere.
-- Mittel, stark: Wartet täglich auf die Vernichtung der Welt.
+- Mittel, leicht: Hält das meiste für zerbrechlich, manches aber für haltbar oder zu reparieren.
+- Mittel, moderat: Rechnet meistens damit, dass bald etwas kaputtgeht oder misslingt.
+- Mittel, stark: Ist überzeugt, dass die ganze Welt sehr bald zerstört wird.
 
 1. Alles ist zerbrechlich und geht leicht zugrunde.
    - leicht: Behandelt man etwas vorsichtig, bleibt es jedoch länger erhalten.
@@ -295,9 +295,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: gerechtigkeitsgläubig, lohngewiss, schuldzuweisend**
 
-- Mittel, leicht: Hofft, dass Gutes meistens belohnt wird.
-- Mittel, moderat: Erwartet für ehrliche Mühe in der Regel einen Ausgleich.
-- Mittel, stark: Glaubt, dass Kranke und Arme ihr Elend immer verdienen.
+- Mittel, leicht: Glaubt, dass Gutes am Ende belohnt wird, aber nicht in jedem Fall.
+- Mittel, moderat: Erwartet für Fleiß und Freundlichkeit in der Regel eine Belohnung.
+- Mittel, stark: Glaubt, dass alle Armen und Kranken ihr Leid verdient haben.
 
 1. Was man bekommt, hat man meistens auch verdient.
    - leicht: Pech haben kann man allerdings trotzdem.
@@ -322,9 +322,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: zweifelnd, desillusioniert, verdrossen**
 
-- Mittel, leicht: Fragt sich oft, ob sich Anstand auszahlt.
-- Mittel, moderat: Rechnet selten mit einer fairen Behandlung.
-- Mittel, stark: Hält jede Anstrengung für vergeblich.
+- Mittel, leicht: Zweifelt an der Gerechtigkeit der Welt, erkennt aber Ausnahmen an.
+- Mittel, moderat: Erwartet selten, dass Anstand oder Fleiß belohnt werden.
+- Mittel, stark: Glaubt, dass es nirgends Gerechtigkeit gibt und Anstand niemals nützt.
 
 1. Meistens bekommt man etwas anderes, als man verdient hat.
    - leicht: Manchmal wird jemand für seine Mühe allerdings doch belohnt.
@@ -351,9 +351,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: optimistisch, fortschrittsgläubig, zukunftstrunken**
 
-- Mittel, leicht: Hofft trotz mancher Probleme auf schönere Zeiten.
-- Mittel, moderat: Begrüßt neue Erfindungen fast immer.
-- Mittel, stark: Erwartet bald eine Welt ohne Krankheit, Armut und Trauer.
+- Mittel, leicht: Glaubt, dass die Welt besser wird, trotz mancher Rückschläge.
+- Mittel, moderat: Erwartet von Neuem und von der Zukunft meistens Gutes.
+- Mittel, stark: Glaubt, dass bald alles Leid für immer verschwindet.
 
 1. Obwohl es viele Probleme gibt, wird die Welt eindeutig besser.
    - leicht: Manchmal verschlechtert sich eine Lage allerdings auch wieder.
@@ -374,9 +374,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: pessimistisch, schwarzseherisch, fortschrittsleugnend**
 
-- Mittel, leicht: Befürchtet, dass manches schlechter wird.
-- Mittel, moderat: Rechnet bei Neuigkeiten meistens mit Schlimmem.
-- Mittel, stark: Bestreitet, dass je etwas besser geworden ist.
+- Mittel, leicht: Glaubt, dass die Welt schlechter wird, sieht aber auch gute Entwicklungen.
+- Mittel, moderat: Erwartet von Neuem und von der Zukunft selten etwas Gutes.
+- Mittel, stark: Glaubt, dass niemals etwas besser geworden ist oder besser wird.
 
 1. Ich habe den Eindruck, dass die Welt immer schlechter wird.
    - leicht: Manchmal erfahre ich trotzdem etwas, das mir Hoffnung macht.
@@ -399,9 +399,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: hoffnungsvoll, heilungsgewiss, wundergläubig**
 
-- Mittel, leicht: Vertraut darauf, dass sich vieles wieder einrenkt.
-- Mittel, moderat: Rechnet bei Krankheit meistens mit Genesung.
-- Mittel, stark: Glaubt fest, dass sogar Tote zurückkehren.
+- Mittel, leicht: Glaubt, dass sich das meiste wieder bessert, wenn auch nicht alles.
+- Mittel, moderat: Rechnet bei Krankheit, Streit und Not meistens mit einem guten Ende.
+- Mittel, stark: Erwartet für jeden Rettung, sogar die Rückkehr der Toten.
 
 1. Manchmal wird eine Lage schlimmer, aber meistens bessert sie sich wieder.
    - leicht: Bis dahin zu warten, fällt mir allerdings schwer.
@@ -422,9 +422,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: sorgenvoll, verfallsbewusst, hoffnungslos**
 
-- Mittel, leicht: Befürchtet, dass kleine Schäden größer werden.
-- Mittel, moderat: Erwartet von den meisten Dingen, dass sie zerfallen.
-- Mittel, stark: Sieht für nichts und niemanden Rettung.
+- Mittel, leicht: Glaubt, dass das meiste von allein schlechter wird, manches aber zu retten ist.
+- Mittel, moderat: Erwartet selten, dass sich etwas von selbst bessert.
+- Mittel, stark: Glaubt, dass alles verloren ist und niemand mehr gerettet wird.
 
 1. Die meisten Dinge werden nach und nach schlimmer.
    - leicht: Bemerkt man einen Fehler früh genug, lässt sich jedoch einiges retten.
@@ -447,9 +447,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: neugierig, fasziniert, welthungrig**
 
-- Mittel, leicht: Entdeckt oft etwas Interessantes.
-- Mittel, moderat: Stellt zu fast allem viele Fragen.
-- Mittel, stark: Will jeden Ort sehen und alles erleben.
+- Mittel, leicht: Findet die Welt spannend, langweilt sich aber auch manchmal.
+- Mittel, moderat: Findet fast überall etwas Interessantes.
+- Mittel, stark: Will ununterbrochen Neues erleben und vergisst dabei Essen und Schlaf.
 
 1. Ich habe das Gefühl, dass es um uns herum ständig etwas Interessantes und Aufregendes gibt.
    - leicht: Ab und zu möchte ich trotzdem meine Ruhe haben.
@@ -474,9 +474,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: gelangweilt, abgestumpft, apathisch**
 
-- Mittel, leicht: Findet manches eintönig, aber nicht alles.
-- Mittel, moderat: Begeistert sich nur selten für etwas.
-- Mittel, stark: Empfindet bei nichts mehr irgendetwas.
+- Mittel, leicht: Findet das meiste langweilig, lässt sich aber manchmal begeistern.
+- Mittel, moderat: Interessiert sich selten für etwas, auch nicht für Neues.
+- Mittel, stark: Interessiert sich für überhaupt nichts mehr, auch nicht für sich selbst.
 
 1. Einiges ist interessant, aber das meiste ist ziemlich langweilig.
    - leicht: Hat jemand eine spannende Idee, höre ich ihm jedoch gern zu.
@@ -503,9 +503,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: angetan, begeistert, verzückt**
 
-- Mittel, leicht: Findet um sich herum vieles schön.
-- Mittel, moderat: Bewundert fast täglich Himmel, Farben oder Formen.
-- Mittel, stark: Weint beim Anblick jedes Grashalms vor Glück.
+- Mittel, leicht: Findet vieles auf der Welt schön, aber nicht alles.
+- Mittel, moderat: Entdeckt fast täglich etwas Schönes und bewundert es.
+- Mittel, stark: Weint oder jubelt vor Glück, selbst beim Anblick von Schmutz.
 
 1. Fast alles, was ich sehe, finde ich schön.
    - leicht: Manche Dinge finde ich jedoch nur nützlich.
@@ -530,8 +530,8 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unbeeindruckt, schönheitsblind, angewidert**
 
-- Mittel, leicht: Schwärmt selten, nicht einmal bei schöner Aussicht.
-- Mittel, moderat: Übersieht kunstvolle Verzierungen meistens.
+- Mittel, leicht: Findet das meiste hässlich, freut sich aber über seltene Schönheit.
+- Mittel, moderat: Achtet selten auf Schönes und empfindet dabei meistens nichts.
 - Mittel, stark: Ekelt sich vor allem, was zu sehen ist.
 
 1. Manches ist unglaublich schön, aber das meiste ist hässlich.
@@ -559,9 +559,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: unbeschwert, überflussgewohnt, verschwenderisch**
 
-- Mittel, leicht: Glaubt, dass meistens genug für alle da ist.
-- Mittel, moderat: Rechnet fast immer mit der nächsten guten Gelegenheit.
-- Mittel, stark: Wirft alles nach einem Bissen weg.
+- Mittel, leicht: Hält die Welt für reich an Gütern und Gelegenheiten, aber nicht für grenzenlos.
+- Mittel, moderat: Teilt gern und rechnet meistens damit, leicht Ersatz zu finden.
+- Mittel, stark: Verbraucht und verschenkt Geld, Essen und Besitz ohne jede Grenze.
 
 1. In dieser Welt gibt es von allem mehr als genug.
    - leicht: Essen schlecht werden zu lassen, finde ich trotzdem nicht richtig.
@@ -582,9 +582,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: sparsam, mangelbewusst, geizig**
 
-- Mittel, leicht: Geht vorsichtig mit Vorräten um.
-- Mittel, moderat: Hebt Reste in der Regel auf.
-- Mittel, stark: Gibt nicht einmal Hungernden etwas ab.
+- Mittel, leicht: Hält die Welt für arm und karg, findet aber trotzdem das Nötigste.
+- Mittel, moderat: Hebt meistens alles auf und gibt nur selten etwas her.
+- Mittel, stark: Gibt niemals etwas ab, nicht einmal an Hungernde.
 
 1. Die Welt kommt mir vor wie ein armer Ort mit wenigen Möglichkeiten.
    - leicht: Ein paar gute Gelegenheiten hatte ich trotzdem schon.
@@ -607,9 +607,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: erkundungsfreudig, entdeckungslustig, rastlos**
 
-- Mittel, leicht: Schaut sich unbekannte Orte gern näher an.
-- Mittel, moderat: Plant meistens schon den nächsten Ausflug.
-- Mittel, stark: Bleibt nirgends länger als eine Nacht.
+- Mittel, leicht: Findet Unbekanntes meist lohnend, sieht sich aber nicht alles an.
+- Mittel, moderat: Probiert Unbekanntes meistens sofort aus.
+- Mittel, stark: Zieht ohne Ruhe immer weiter, um alles zu erkunden.
 
 1. Ich finde, dass man alles ausprobieren, lernen oder weiter erforschen sollte.
    - leicht: Zwischendurch brauche ich allerdings Zeit, um mich auszuruhen.
@@ -630,9 +630,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: häuslich, stubenhockerisch, weltabgewandt**
 
-- Mittel, leicht: Schätzt Vertrautes mehr als Fremdes.
-- Mittel, moderat: Verlässt die Unterkunft nur selten.
-- Mittel, stark: Will von der Außenwelt nie wieder etwas hören.
+- Mittel, leicht: Bleibt lieber bei Vertrautem, wird aber manchmal doch neugierig.
+- Mittel, moderat: Bleibt meistens in der eigenen Unterkunft und reist ungern.
+- Mittel, stark: Schließt sich für immer ein und will nichts von der Welt hören.
 
 1. Das Vertraute hat mehr zu bieten als das meiste, was man noch erkunden könnte.
    - leicht: Schwärmt mir jemand von etwas Neuem vor, sehe ich es mir trotzdem manchmal an.
@@ -655,9 +655,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: wertschätzend, ehrfürchtig, sinnbesessen**
 
-- Mittel, leicht: Achtet auch auf Kleinigkeiten.
-- Mittel, moderat: Behandelt selbst einfache Dinge meistens mit Respekt.
-- Mittel, stark: Sucht in jedem Staubkorn nach einer Botschaft.
+- Mittel, leicht: Hält fast alles für wertvoll, manches aber für weniger wichtig.
+- Mittel, moderat: Behandelt auch Kleines und Einfaches meistens mit Respekt.
+- Mittel, stark: Sucht in jedem Staubkorn und jeder Handlung einen höheren Sinn.
 
 1. Fast alles, was es in dieser Welt gibt, ist wichtig.
    - leicht: Manches davon ist mir allerdings gleichgültiger als anderes.
@@ -678,9 +678,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: relativierend, sinnskeptisch, nihilistisch**
 
-- Mittel, leicht: Nimmt vieles nicht so wichtig.
-- Mittel, moderat: Glaubt selten an einen tieferen Zweck.
-- Mittel, stark: Hält Gut, Böse und jedes Leben für belanglos.
+- Mittel, leicht: Hält das meiste für bedeutungslos, hängt aber an einzelnen Dingen.
+- Mittel, moderat: Findet selten etwas wirklich wichtig oder sinnvoll.
+- Mittel, stark: Hält alles für sinnlos, sogar Leben und Tod.
 
 1. Im Grunde ist alles gleichgültig.
    - leicht: Einiges macht mir trotzdem Freude, zum Beispiel ein gutes Essen.
@@ -703,9 +703,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: tatkräftig, weltverbessernd, missionarisch**
 
-- Mittel, leicht: Packt Verbesserungen an, wenn sie machbar erscheinen.
-- Mittel, moderat: Geht gegen Missstände meistens sofort vor.
-- Mittel, stark: Redet auf jeden ein, bis alle mitmachen.
+- Mittel, leicht: Glaubt, dass sich fast alles verbessern lässt, aber nicht immer leicht.
+- Mittel, moderat: Versucht Missstände meistens sofort zu beheben.
+- Mittel, stark: Drängt ohne Pause alle dazu, bei der Verbesserung der Welt mitzumachen.
 
 1. Egal wer man ist, man kann die Welt um sich herum deutlich verbessern.
    - leicht: Zwischendurch muss man sich trotzdem ausruhen.
@@ -730,9 +730,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: realistisch, resigniert, fatalistisch**
 
-- Mittel, leicht: Schätzt nüchtern ein, was sich ändern lässt.
-- Mittel, moderat: Sieht in großen Plänen meistens keine Aussicht auf Erfolg.
-- Mittel, stark: Glaubt, dass alles unabwendbar feststeht.
+- Mittel, leicht: Hält das meiste für unveränderlich, versucht es aber manchmal trotzdem.
+- Mittel, moderat: Hält Mühe meistens für vergeblich und gibt früh auf.
+- Mittel, stark: Glaubt, dass alles vorherbestimmt ist und niemand etwas ändern kann.
 
 1. Die meisten Situationen bleiben so schlecht, wie sie sind.
    - leicht: Einen Versuch ist es mir manchmal trotzdem wert.
@@ -759,9 +759,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: heiter, humorvoll, albern**
 
-- Mittel, leicht: Sieht in vielem die komische Seite.
-- Mittel, moderat: Macht zu fast jedem Thema einen Scherz.
-- Mittel, stark: Schneidet selbst auf Beerdigungen Grimassen.
+- Mittel, leicht: Findet vieles auf der Welt komisch, aber nicht das Traurige.
+- Mittel, moderat: Lacht und scherzt über fast alles.
+- Mittel, stark: Nimmt überhaupt nichts ernst, weder Krieg noch Tod.
 
 1. An allem gibt es etwas Komisches.
    - leicht: Leidet jemand sehr, mache ich darüber allerdings keine Scherze.
@@ -782,9 +782,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: ernst, humorlos, griesgrämig**
 
-- Mittel, leicht: Lacht eher selten und nur mit gutem Grund.
-- Mittel, moderat: Geht selten auf Späße ein.
-- Mittel, stark: Verbietet jedem das Kichern.
+- Mittel, leicht: Hält die Welt für eine ernste Sache, lacht aber gelegentlich.
+- Mittel, moderat: Versteht Scherze meistens nicht oder geht nicht darauf ein.
+- Mittel, stark: Erträgt kein Lachen und will es allen verbieten.
 
 1. Manches ist komisch, aber meistens ist die Welt eine ernste Sache.
    - leicht: Bin ich mit Freunden zusammen, lache ich allerdings gern.
@@ -807,9 +807,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: ahnungsvoll, schicksalsgläubig, vorsehungshörig**
 
-- Mittel, leicht: Vermutet hinter manchen Ereignissen eine Absicht.
-- Mittel, moderat: Hält Begegnungen selten für Zufall.
-- Mittel, stark: Sieht in jedem fallenden Blatt den Befehl einer höheren Macht.
+- Mittel, leicht: Vermutet hinter Ereignissen eine Absicht, ist sich aber nicht in allem sicher.
+- Mittel, moderat: Hält Ereignisse meistens für vorherbestimmt und selten für Zufall.
+- Mittel, stark: Hält jedes Ereignis für den Befehl einer höheren Macht.
 
 1. Was in der Welt geschieht, soll genau so geschehen.
    - leicht: Was ich als Nächstes tue, entscheide ich trotzdem selbst.
@@ -834,9 +834,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: diesseitig, vernunftgeleitet, spöttisch**
 
-- Mittel, leicht: Hält das meiste für natürlich verursacht.
-- Mittel, moderat: Sucht bei Seltsamem gewöhnlich nach einer logischen Erklärung.
-- Mittel, stark: Lacht jeden aus, der an Schicksal glaubt.
+- Mittel, leicht: Glaubt nicht an eine höhere Absicht, ist sich aber nicht völlig sicher.
+- Mittel, moderat: Erklärt Ereignisse meistens mit Zufall oder natürlichen Ursachen.
+- Mittel, stark: Verspottet jeden, der an Schicksal oder eine höhere Macht glaubt.
 
 1. Der Welt ist es egal, ob etwas so oder anders ausgeht.
    - leicht: Mir selbst ist das jedoch wichtig.
@@ -863,9 +863,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: verantwortungsvoll, berufen, sendungsbewusst**
 
-- Mittel, leicht: Übernimmt wichtige Aufgaben, wenn niemand sonst bereitsteht.
-- Mittel, moderat: Sieht im eigenen Tun meistens eine Bestimmung.
-- Mittel, stark: Will im Auftrag einer höheren Macht alle retten.
+- Mittel, leicht: Glaubt, für die Welt wichtig zu sein, aber nicht unersetzlich.
+- Mittel, moderat: Fühlt sich meistens zu wichtigen Aufgaben bestimmt.
+- Mittel, stark: Glaubt, die ganze Welt allein retten zu müssen.
 
 1. Die Welt braucht mich für etwas Wichtiges.
    - leicht: Andere sind jedoch genauso nötig wie ich.
@@ -886,9 +886,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: ersetzbar, überflüssig, selbstaufgebend**
 
-- Mittel, leicht: Glaubt, dass vieles auch ohne eigenes Zutun gelingt.
-- Mittel, moderat: Fühlt sich meistens von niemandem gebraucht.
-- Mittel, stark: Kümmert sich nicht mehr um das eigene Schicksal.
+- Mittel, leicht: Hält das eigene Leben für die Welt unwichtig, aber nicht für wertlos.
+- Mittel, moderat: Fühlt sich meistens nicht gebraucht und unwichtig für andere.
+- Mittel, stark: Gibt sich völlig auf und verlangt nichts mehr vom Leben.
 
 1. Mir kommt es vor, als könnte die Welt leicht auf mich verzichten.
    - leicht: Meinen Freunden bin ich jedoch wichtig.
@@ -911,9 +911,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: zeichengläubig, abergläubisch, egozentrisch**
 
-- Mittel, leicht: Deutet manche Zufälle als Hinweis.
-- Mittel, moderat: Achtet meistens auf Dinge, die Unglück bringen.
-- Mittel, stark: Bezieht jedes Ereignis auf sich, sogar das Wetter.
+- Mittel, leicht: Bezieht vieles, was geschieht, auf sich, zweifelt aber auch daran.
+- Mittel, moderat: Deutet Ereignisse meistens als Botschaft oder Warnung für sich.
+- Mittel, stark: Glaubt, dass alles auf der Welt nur wegen der eigenen Person geschieht.
 
 1. Ich habe oft das Gefühl, dass Ereignisse um mich herum mit mir oder meinen Taten zu tun haben.
    - leicht: Manche davon halte ich allerdings für Zufall.
@@ -938,9 +938,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: außenstehend, unangesprochen, abgekoppelt**
 
-- Mittel, leicht: Fühlt sich von vielem nicht betroffen.
-- Mittel, moderat: Vermutet selten, dass etwas persönlich gemeint ist.
-- Mittel, stark: Hat zu dieser Welt keinerlei Verbindung.
+- Mittel, leicht: Bezieht Ereignisse kaum auf sich, schließt es aber nicht ganz aus.
+- Mittel, moderat: Vermutet selten, dass etwas mit der eigenen Person zu tun hat.
+- Mittel, stark: Fühlt sich von der ganzen Welt vollkommen getrennt.
 
 1. Wenn um mich herum etwas geschieht, denke ich zuerst, dass es andere betrifft.
    - leicht: Spricht mich jemand direkt an, höre ich ihm trotzdem zu.
@@ -967,9 +967,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: eingebunden, ganzheitlich, entgrenzt**
 
-- Mittel, leicht: Spürt oft, dass vieles zusammengehört.
-- Mittel, moderat: Bedenkt bei Problemen meistens das große Ganze.
-- Mittel, stark: Kennt zwischen sich und der Welt keine Trennung.
+- Mittel, leicht: Glaubt, dass alles zusammenhängt, erkennt aber nicht immer, wie.
+- Mittel, moderat: Bedenkt meistens, wie etwas mit allem anderen zusammenhängt.
+- Mittel, stark: Fühlt sich vollkommen eins mit der ganzen Welt.
 
 1. Alles, was es gibt, ist mit allem anderen verbunden.
    - leicht: Manches ist mir trotzdem näher als anderes.
@@ -990,9 +990,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: abgrenzend, isoliert, entfremdet**
 
-- Mittel, leicht: Betrachtet manches lieber einzeln.
-- Mittel, moderat: Behält Gedanken und Gefühle meistens für sich.
-- Mittel, stark: Bleibt allen Leuten für immer fremd.
+- Mittel, leicht: Betrachtet die meisten Dinge einzeln, sieht aber manche Zusammenhänge.
+- Mittel, moderat: Sieht selten Verbindungen zwischen Dingen oder zu anderen Leuten.
+- Mittel, stark: Fühlt sich mit nichts und niemandem verbunden, nicht einmal mit sich selbst.
 
 1. Die meisten Dinge stehen einzeln für sich.
    - leicht: Einige beeinflussen sich allerdings doch gegenseitig.
@@ -1015,9 +1015,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: rangbewusst, titelgläubig, kriecherisch**
 
-- Mittel, leicht: Beachtet, wer über wem steht.
-- Mittel, moderat: Lässt sich gewöhnlich von hohen Ämtern beeindrucken.
-- Mittel, stark: Küsst jedem Mächtigen die Füße.
+- Mittel, leicht: Ordnet fast alles nach Wert und Rang, lässt aber Zweifel und Änderungen zu.
+- Mittel, moderat: Behandelt andere meistens nach Rang und Titel.
+- Mittel, stark: Wirft sich vor jedem Mächtigen auf den Boden.
 
 1. Leute, Tiere, Pflanzen und fast alles andere kann man danach ordnen, wie wichtig oder gut sie sind.
    - leicht: Bei manchen weiß ich jedoch nicht, welcher Platz ihnen zusteht.
@@ -1042,9 +1042,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: partnerschaftlich, egalitär, respektlos**
 
-- Mittel, leicht: Begegnet den meisten auf Augenhöhe.
-- Mittel, moderat: Behandelt Bettler und Herrscher fast immer gleich.
-- Mittel, stark: Verhöhnt jeden Herrscher ins Gesicht.
+- Mittel, leicht: Hält alle Lebewesen für gleich viel wert, erkennt aber Unterschiede an.
+- Mittel, moderat: Behandelt Leute mit hohem und niedrigem Rang fast immer gleich.
+- Mittel, stark: Verspottet und beleidigt jeden, der einen hohen Rang hat.
 
 1. Das meiste auf der Welt steht auf derselben Stufe.
    - leicht: Muss eine Gruppe schnell handeln, sollte trotzdem jemand die Führung übernehmen.
@@ -1071,9 +1071,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: wechselhaft, wandlungsfreudig, haltlos**
 
-- Mittel, leicht: Ändert manchmal Pläne und Ansichten.
-- Mittel, moderat: Stellt sich gewöhnlich schnell auf Neues ein.
-- Mittel, stark: Findet weder an Orten noch an Überzeugungen Halt.
+- Mittel, leicht: Glaubt, dass sich fast alles verändert, behält aber manches Vertraute bei.
+- Mittel, moderat: Stellt sich meistens schnell auf Veränderungen ein.
+- Mittel, stark: Ändert ständig Wohnort, Freunde und Überzeugungen.
 
 1. Mir kommt es vor, als würde sich alles ständig verändern.
    - leicht: Auf gute Freunde kann man sich trotzdem verlassen.
@@ -1098,9 +1098,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: beharrend, unbeweglich, verknöchert**
 
-- Mittel, leicht: Bleibt gern bei dem, was vertraut ist.
-- Mittel, moderat: Lebt meistens jeden Tag wie den vorigen.
-- Mittel, stark: Verlangt, dass alles für immer unverändert ist.
+- Mittel, leicht: Glaubt, dass das meiste gleich bleibt, erlebt aber auch Überraschungen.
+- Mittel, moderat: Hält meistens an Gewohnheiten fest und wartet bei Neuem ab.
+- Mittel, stark: Lehnt jede Veränderung ab und will alles für immer gleich lassen.
 
 1. Das meiste bleibt über lange Zeit ziemlich gleich.
    - leicht: Kleine Veränderungen bemerke ich jedoch ab und zu.
@@ -1127,9 +1127,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: einverstanden, abgeklärt, teilnahmslos**
 
-- Mittel, leicht: Nimmt vieles hin, wie es kommt.
-- Mittel, moderat: Beschwert sich nur selten.
-- Mittel, stark: Bleibt bei jeder Katastrophe völlig ungerührt.
+- Mittel, leicht: Nimmt die Welt meist, wie sie ist, ändert aber manchmal etwas.
+- Mittel, moderat: Findet sich mit den meisten Situationen ab und beschwert sich selten.
+- Mittel, stark: Nimmt jedes Unglück ohne Gefühl und ohne Gegenwehr hin.
 
 1. Es ist meistens besser, eine Situation hinzunehmen, als sie ändern zu wollen.
    - leicht: Leidet jemand unter großem Unrecht, greife ich allerdings ein.
@@ -1150,9 +1150,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unzufrieden, anklagend, aufrührerisch**
 
-- Mittel, leicht: Findet manches verbesserungswürdig.
-- Mittel, moderat: Benennt bei Unrecht meistens offen die Schuldigen.
-- Mittel, stark: Ruft alle zu den Waffen gegen die Herrschenden.
+- Mittel, leicht: Will die Welt verbessern, nimmt manches aber trotzdem hin.
+- Mittel, moderat: Spricht Missstände und Schuldige meistens offen an.
+- Mittel, stark: Will die alte Ordnung mit Gewalt zerstören.
 
 1. Die meisten Situationen im Leben muss man verbessern, statt sie hinzunehmen.
    - leicht: Kleine Mängel lasse ich trotzdem manchmal so, wie sie sind.
@@ -1175,9 +1175,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: verständig, durchblickend, besserwisserisch**
 
-- Mittel, leicht: Begreift vieles, wenn etwas Zeit bleibt.
-- Mittel, moderat: Erkennt Zusammenhänge meistens schnell.
-- Mittel, stark: Verbessert jeden, sogar Gelehrte.
+- Mittel, leicht: Hält die Welt für leicht verständlich, braucht aber manchmal eine Erklärung.
+- Mittel, moderat: Versteht auch Schwieriges meistens schnell und kann es anderen erklären.
+- Mittel, stark: Glaubt, klüger zu sein als jeder Gelehrte.
 
 1. Wie die Welt funktioniert, ist leicht genug zu verstehen.
    - leicht: Manchmal überrascht sie mich trotzdem noch.
@@ -1198,9 +1198,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: ratlos, überfordert, orientierungslos**
 
-- Mittel, leicht: Steht manchmal vor einem Rätsel.
-- Mittel, moderat: Kann schwierigen Erklärungen meistens kaum folgen.
-- Mittel, stark: Versteht überhaupt nichts und weiß nie wohin.
+- Mittel, leicht: Findet die Welt verwirrend, kommt mit alltäglichen Aufgaben aber zurecht.
+- Mittel, moderat: Versteht Schwieriges meistens nur mit großer Mühe.
+- Mittel, stark: Versteht überhaupt nichts und findet sich nirgends zurecht.
 
 1. Vieles ist so verwirrend, dass man es kaum verstehen oder lernen kann.
    - leicht: Erklärt mir jemand etwas geduldig, begreife ich es jedoch manchmal.

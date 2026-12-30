@@ -31,9 +31,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: lösungsorientiert, zupackend, unaufhaltsam**
 
-- Mittel, leicht: Sucht bei Problemen gern nach einem Weg.
-- Mittel, moderat: Handelt meistens sofort, statt abzuwarten.
-- Mittel, stark: Macht trotz Hunger, Müdigkeit und Gefahr immer weiter.
+- Mittel, leicht: Geht Probleme mit ganzer Kraft an, macht zwischendurch aber Pausen.
+- Mittel, moderat: Beginnt meistens sofort damit, ein Problem zu lösen.
+- Mittel, stark: Arbeitet an einem Problem, bis es gelöst ist, trotz Hunger und Lebensgefahr.
 
 1. Wenn ich ein Problem habe, verwende ich meine ganze Kraft darauf, etwas dagegen zu tun.
    - leicht: Zwischendurch brauche ich trotzdem eine Pause.
@@ -86,9 +86,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: träge, untätig, aussitzend**
 
-- Mittel, leicht: Lässt manche Schwierigkeit erst einmal liegen.
-- Mittel, moderat: Gibt nach einem Fehlschlag gewöhnlich auf.
-- Mittel, stark: Bleibt sitzen, auch wenn das Dach einstürzt.
+- Mittel, leicht: Schiebt Probleme auf, kümmert sich am Ende aber meist darum.
+- Mittel, moderat: Unternimmt selten etwas gegen Probleme und wartet lieber ab.
+- Mittel, stark: Tut niemals etwas gegen ein Problem, auch nicht bei Lebensgefahr.
 
 1. Ein Problem lasse ich einfach so, wie es ist.
    - leicht: Wenn mich jemand drängt, kümmere ich mich allerdings darum.
@@ -143,9 +143,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: ratsuchend, mitteilsam, hilfsbedürftig**
 
-- Mittel, leicht: Fragt bei schwierigen Entscheidungen gern nach.
-- Mittel, moderat: Bespricht Probleme meistens ausführlich mit anderen.
-- Mittel, stark: Kann nicht einmal das Essen allein auswählen.
+- Mittel, leicht: Sucht bei Problemen Rat und Trost, belästigt andere aber nicht damit.
+- Mittel, moderat: Erzählt anderen fast immer von eigenen Sorgen und fragt sie um Rat.
+- Mittel, stark: Kann ohne andere nichts entscheiden und keinen Kummer ertragen.
 
 1. Ich frage jemanden um Rat, wenn ich nicht weiß, was ich tun soll.
    - leicht: Entscheiden möchte ich jedoch selbst.
@@ -182,9 +182,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: selbstgenügsam, hilfescheu, einzelkämpferisch**
 
-- Mittel, leicht: Löst vieles ohne fremdes Zutun.
-- Mittel, moderat: Bittet nur selten um Auskunft.
-- Mittel, stark: Irrt lieber jahrelang umher, als jemanden zu fragen.
+- Mittel, leicht: Löst Probleme lieber allein, nimmt aber manchmal einen Rat an.
+- Mittel, moderat: Verschweigt eigene Sorgen meistens und bittet selten um Hilfe.
+- Mittel, stark: Nimmt niemals Hilfe an, auch nicht in größter Not.
 
 1. Was ich tun soll, entscheide ich allein.
    - leicht: Wenn ich krank bin, frage ich trotzdem jemanden um Rat.
@@ -223,9 +223,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: akzeptierend, ergeben, widerstandslos**
 
-- Mittel, leicht: Gewöhnt sich mit der Zeit an das Unvermeidliche.
-- Mittel, moderat: Klagt nach einem Unglück selten.
-- Mittel, stark: Lässt sich schlagen und vertreiben, ohne sich zu wehren.
+- Mittel, leicht: Nimmt hin, was nicht zu ändern ist, braucht dafür aber etwas Zeit.
+- Mittel, moderat: Findet sich mit einem Unglück meistens ab, ohne lange zu klagen.
+- Mittel, stark: Lässt alles mit sich geschehen, ohne sich jemals zu wehren.
 
 1. Wenn etwas Schlimmes passiert ist, gewöhne ich mich daran.
    - leicht: Bis es so weit ist, vergeht allerdings einige Zeit.
@@ -246,9 +246,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: hadernd, aufbegehrend, verbohrt**
 
-- Mittel, leicht: Ärgert sich eine Weile über das, was passiert ist.
-- Mittel, moderat: Will schlimme Ereignisse meistens nicht hinnehmen.
-- Mittel, stark: Kämpft bis zum Tod gegen längst Entschiedenes.
+- Mittel, leicht: Findet sich mit einem Unglück lange nicht ab, wird aber irgendwann ruhiger.
+- Mittel, moderat: Wird nach einem Unglück meistens wütend und lehnt sich dagegen auf.
+- Mittel, stark: Kämpft bis zum Tod gegen etwas, das längst geschehen ist.
 
 1. Wenn etwas Schlimmes passiert ist, erscheint es mir noch lange unbegreiflich.
    - leicht: Nach vielen Jahren verstehe ich es jedoch etwas besser.
@@ -271,9 +271,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: wegsehend, verdrängend, wirklichkeitsblind**
 
-- Mittel, leicht: Verschließt vor Schlimmem manchmal die Augen.
-- Mittel, moderat: Schiebt böse Ahnungen meistens schnell beiseite.
-- Mittel, stark: Leugnet jedes Unglück, selbst direkt davor.
+- Mittel, leicht: Will Schlimmes zuerst nicht glauben, gibt aber irgendwann nach.
+- Mittel, moderat: Schiebt Gedanken und Gespräche über Schlimmes meistens weg.
+- Mittel, stark: Leugnet jedes Unglück, auch wenn es vor den eigenen Augen geschieht.
 
 1. Wenn etwas Schlimmes passiert, sage ich mir, dass es nicht wahr ist.
    - leicht: Am nächsten Tag glaube ich es allerdings.
@@ -294,9 +294,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: klarsichtig, wirklichkeitsnah, tatsachenhungrig**
 
-- Mittel, leicht: Nennt auch Unangenehmes beim Namen, wenn es sein muss.
-- Mittel, moderat: Macht sich selten etwas vor.
-- Mittel, stark: Verlangt jede Einzelheit, auch die grausamste.
+- Mittel, leicht: Stellt sich einer schlimmen Wahrheit, auch wenn es schwerfällt.
+- Mittel, moderat: Will fast immer die Wahrheit hören, auch wenn sie schlimm ist.
+- Mittel, stark: Verlangt bei jedem Unglück alle Einzelheiten, auch die grausamsten.
 
 1. Wenn etwas Schlimmes passiert, will ich sofort die Wahrheit wissen.
    - leicht: Leicht fällt mir das jedoch nicht.
@@ -319,9 +319,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: zerstreuungsfreudig, weltflüchtig, überbeschäftigt**
 
-- Mittel, leicht: Lenkt sich bei Kummer gern ein wenig ab.
-- Mittel, moderat: Flüchtet sich meistens in Tagträume oder Arbeit.
-- Mittel, stark: Tut in jeder wachen Minute etwas, bis zum Umfallen.
+- Mittel, leicht: Lenkt sich von Problemen ab, denkt später aber doch daran.
+- Mittel, moderat: Beschäftigt sich bei Belastung meistens mit Arbeit, Träumen oder Geschichten.
+- Mittel, stark: Gönnt sich niemals Ruhe, um nicht an Probleme zu denken.
 
 1. Wenn mich etwas belastet, arbeite ich viel, damit ich nicht daran denke.
    - leicht: Nachts fällt es mir allerdings wieder ein.
@@ -342,9 +342,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: konzentriert, vertieft, fixiert**
 
-- Mittel, leicht: Behält ein Problem meist im Auge.
-- Mittel, moderat: Lässt sich beim Grübeln selten unterbrechen.
-- Mittel, stark: Nimmt außer der Belastung nichts mehr wahr.
+- Mittel, leicht: Denkt bei Problemen fast nur daran, schafft den Alltag aber trotzdem.
+- Mittel, moderat: Denkt meistens lange über Probleme nach und lässt sich selten ablenken.
+- Mittel, stark: Denkt nur noch an das Problem und bemerkt nicht einmal Hunger.
 
 1. Auch während der Arbeit denke ich an das, was mich belastet.
    - leicht: Fertig werde ich mit ihr allerdings rechtzeitig.
@@ -367,9 +367,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: trinkfreudig, rauschbedürftig, selbstbetäubend**
 
-- Mittel, leicht: Vertreibt Sorgen manchmal mit etwas Alkohol.
-- Mittel, moderat: Braucht nach schweren Tagen meistens ein Mittel zum Vergessen.
-- Mittel, stark: Trinkt jedes Mal, bis nichts mehr zu spüren ist.
+- Mittel, leicht: Trinkt bei Kummer Alkohol oder nimmt anderes, aber nicht jeden Tag.
+- Mittel, moderat: Greift nach Streit oder Ärger meistens zu Alkohol oder anderen Rauschmitteln.
+- Mittel, stark: Betäubt sich mit Rauschmitteln, bis überhaupt kein Gefühl mehr da ist.
 
 1. Ich trinke Alkohol oder nehme andere Rauschmittel, damit es mir besser geht.
    - leicht: An Arbeitstagen verzichte ich allerdings darauf.
@@ -390,9 +390,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: klarköpfig, rauschfern, abstinent**
 
-- Mittel, leicht: Leert einen Becher nur zum Vergnügen, nicht aus Kummer.
-- Mittel, moderat: Erträgt Probleme in der Regel nüchtern.
-- Mittel, stark: Rührt niemals ein Rauschmittel an.
+- Mittel, leicht: Trinkt nicht aus Kummer, manchmal aber beim Feiern.
+- Mittel, moderat: Lehnt Rauschmittel meistens ab und erträgt Kummer nüchtern.
+- Mittel, stark: Hat noch nie im Leben ein Rauschmittel probiert.
 
 1. Auch in schlechten Zeiten bleibe ich nüchtern.
    - leicht: Auf einer Feier trinke ich jedoch ein Glas mit.
