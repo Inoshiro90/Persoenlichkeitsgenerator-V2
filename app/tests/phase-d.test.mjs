@@ -86,6 +86,8 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     await chip('Krieger').click();
     await page.getByText('Der Krieger setzt sich ein Ziel').waitFor();
     assert.deepEqual([await pills.count(), await wishes.count()], [1, 15]);
+    const boxOf = title => page.locator('m3e-card').filter({ has: page.getByRole('heading', { name: title, exact: true }) }).boundingBox();
+    if (device === 'desktop') assert.ok((await boxOf('Figur speichern')).y < 400, 'Speichern steht oben neben den Reglern');
     await audit(page, `${device}-formen-baukasten`);
     await page.getByRole('button', { name: 'ehrlich entfernen' }).click();
     assert.deepEqual([await pills.count(), await wishes.count()], [0, 14]);
@@ -111,6 +113,10 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     await press(page, 'Starten');
     await page.getByText('Frage 1 von 3').waitFor();
     await audit(page, `${device}-formen-frage`);
+    if (device === 'desktop') {
+      const [question, save, effects] = [await boxOf('Frage 1 von 3: Fairness'), await boxOf('Figur speichern'), await boxOf('Das ändert sich mit')];
+      assert.ok(save.y - question.y - question.height < 20 && save.x === question.x && save.x + save.width < effects.x, 'Speichern steht direkt unter der Frage, links neben den Folgen');
+    }
     for (const n of [1, 2, 3]) {
       await page.getByText(`Frage ${n} von 3`).waitFor();
       await press(page, 'Egal, würfeln');

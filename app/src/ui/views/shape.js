@@ -231,7 +231,7 @@ function quiz(paint) {
   };
   const view = card('', box);
   view.querySelector('h2').replaceWith(title);
-  return { update, views: [h('p', { class: 'wide' }, t('shape.quiz.lead')), h('div', { class: 'double' }, view)] };
+  return { update, views: [h('p', { class: 'wide' }, t('shape.quiz.lead')), h('div', { class: 'double column' }, view)] };
 }
 
 const choose = () => [h('p', {}, t('shape.lead')), h('div', { class: 'ways' }, Object.entries(WAYS).map(([way, symbol]) => h('a', { class: 'way', href: `#/shape/${way}` }, icon(symbol),
@@ -266,9 +266,11 @@ export function renderShape(main, signal, { param, setTitle }) {
     main.replaceChildren();
     renderShape(main, signal, { param, setTitle });
   };
-  main.append(h('a', { href: '#/shape' }, t('shape.back')), h('div', { class: 'shape' }, way.views, result.view),
-    h('form', { onsubmit: e => { e.preventDefault(); submit(); } }, card(t('shape.finish'),
+  const form = h('form', { onsubmit: e => { e.preventDefault(); submit(); } }, card(t('shape.finish'),
       h('m3e-form-field', {}, h('label', { slot: 'label', for: 'name' }, t('create.name')), name),
-      h('div', { class: 'actions' }, save, button(t('shape.reroll'), reroll), button(t('shape.clear'), clear, 'text')))));
+      h('div', { class: 'actions' }, save, button(t('shape.reroll'), reroll), button(t('shape.clear'), clear, 'text'))));
+  // Unter den Fragen ist Platz. Die Reglerlisten der anderen Wege sind lang, dort steht das Speichern oben neben ihnen
+  if (param === 'quiz') way.views.at(-1).append(form);
+  main.append(h('a', { href: '#/shape' }, t('shape.back')), h('div', { class: 'shape' }, way.views, param === 'quiz' ? result.view : h('div', { class: 'column' }, form, result.view)));
   paint();
 }

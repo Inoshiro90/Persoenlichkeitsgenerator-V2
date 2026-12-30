@@ -1,5 +1,8 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.8.1', date: '30.12.2026', points: [
+    '„Figur speichern“ steht beim gezielten Formen nicht mehr ganz unten, sondern unter den Fragen oder neben den Reglern.',
+  ] },
   { version: '0.8.0', date: '30.12.2026', points: [
     'Du kannst eine neue Figur gezielt formen, auf drei Wegen: Entweder oder, Baukasten und Mischpult.',
     'Im Baukasten beginnst du mit einem von zwölf Archetypen, einem MBTI-Typ oder einzelnen Adjektiven.',
