@@ -163,12 +163,14 @@ m3e-search-bar { width: 100%; }
 .steps i:nth-child(4) { margin-left: 6px; }
 .steps i:nth-child(4)::before { content: ""; position: absolute; top: -4px; left: -6px; width: 2px; height: 16px; background: var(--md-sys-color-outline); }   /* die Mitte */
 .steps .at { z-index: 1; }
-.steps .at::after { content: ""; position: absolute; top: -3px; right: 1px;   /* innen am äußeren Ende des Segments, die Lücke bleibt frei */
+.steps :is(.at, .was) { border-radius: 2px 4px 4px 2px; }   /* rund wie der Kreis, sonst schaut die Ecke darunter hervor */
+.steps :is(.at, .was):nth-child(-n + 3) { border-radius: 4px 2px 2px 4px; }
+.steps .at::after { content: ""; position: absolute; top: -3px; right: 0;   /* innen am äußeren Ende des Segments, die Lücke bleibt frei */
   width: 14px; height: 14px; border-radius: 50%; background: inherit; box-shadow: 0 0 0 2px var(--md-sys-color-surface); }
 .poles .ends > * { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 .poles .ends > :last-child { text-align: end; }
-.steps .was::after { content: ""; position: absolute; z-index: 1; top: -3px; right: 1px; width: 14px; height: 14px; border: 2px solid var(--md-sys-color-outline); border-radius: 50%; background: var(--md-sys-color-surface); }
-.steps :is(.at, .was):nth-child(-n + 3)::after { right: auto; left: 1px; }
+.steps .was::after { content: ""; position: absolute; z-index: 1; top: -3px; right: 0; width: 14px; height: 14px; border: 2px solid var(--md-sys-color-outline); border-radius: 50%; background: var(--md-sys-color-surface); }
+.steps :is(.at, .was):nth-child(-n + 3)::after { right: auto; left: 0; }
 /* Farbe je Stufe. Rand, weil Gelb allein auf hellem Grund kaum zu sehen ist */
 .colored [data-level="-3"] { --level: light-dark(#c01f1f, #ff4d4d); }
 .colored [data-level="-2"] { --level: light-dark(#f07800, #ff9326); }

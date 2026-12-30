@@ -252,7 +252,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     close(values.rings, circle.map(place));
     /** Abstand des Kreises zum äußeren Ende seines Segments, negativ ragte er in die Lücke. */
     const inside = await page.locator('[data-area="2"] .at').evaluateAll(all => all.map(e => { const s = getComputedStyle(e, '::after'), [left, width] = [s.left, s.width].map(parseFloat); return e.matches(':nth-child(n + 4)') ? e.offsetWidth - left - width : left; }));
-    assert.ok(inside.every(x => x >= .4 && x <= 2), `der Kreis sitzt am äußeren Ende und lässt die Lücke frei: ${inside}`);
+    assert.ok(inside.every(x => Math.abs(x) < .6), `der Kreis schließt mit dem Segment ab: ${inside}`);
     await unfold(page, 'das Weltbild');
     const [world] = await drawn(3);
     assert.deepEqual([world.bars, world.names, world.rings], [traits[3].map(x => place(x.id)), traits[3].map(x => x.name), []]);

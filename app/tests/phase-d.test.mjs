@@ -135,8 +135,8 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     assert.deepEqual(levels, ['-3', '-2', '-1', '1', '2', '3'], 'Tasten springen über die Mitte');
     for (let i = 0; i < 5; i++) await page.keyboard.press('ArrowLeft');
     assert.equal(await level(), '-3', 'und zurück');
-    /** Abstand zwischen der Mitte des sichtbaren Kreises, 8 px im Segment, und dem durchsichtigen Griff. */
-    const apart = await page.evaluate(() => { const at = document.querySelector('.segments .at').getBoundingClientRect(), grip = document.querySelector('m3e-slider-thumb').getBoundingClientRect(); return Math.abs(at.left + 8 - (grip.left + grip.right) / 2); });
+    /** Abstand zwischen der Mitte des sichtbaren Kreises, 7 px im Segment, und dem durchsichtigen Griff. */
+    const apart = await page.evaluate(() => { const at = document.querySelector('.segments .at').getBoundingClientRect(), grip = document.querySelector('m3e-slider-thumb').getBoundingClientRect(); return Math.abs(at.left + 7 - (grip.left + grip.right) / 2); });
     assert.ok(apart < 4, `Kreis und Griff liegen ${apart} px auseinander`);
     await audit(page, `${device}-formen-mischpult`);
 
