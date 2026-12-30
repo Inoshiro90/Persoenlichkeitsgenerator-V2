@@ -11,11 +11,11 @@ const place = level => (level < 0 ? level + 4 : level + 3);
 const average = values => values.reduce((a, b) => a + b, 0) / values.length;
 const numbered = items => items.map((item, i) => ({ ...item, n: i + 1 }));
 
-/** Leiste zwischen den stärksten Adjektiven beider Seiten, gefüllt von der Mitte bis zur Stufe. */
+/** Leiste zwischen den stärksten Adjektiven beider Seiten: ein Segment je Stufe, gefüllt von der Mitte bis zur erreichten. */
 function poles(ends, level) {
-  const at = (place(level) - 1) / (STEPS - 1) * 100;
+  const at = place(level), kind = step => (step === at ? 'on at' : (level > 0 ? step > STEPS / 2 && step < at : step <= STEPS / 2 && step > at) && 'on');
   return h('div', { class: 'poles', 'data-level': level, role: 'img', 'aria-label': t('chart.poles', { left: ends[0], right: ends[1], level: t(`level.${level}`) }) },
-    h('div', { class: 'line' }, h('i', { class: 'reach', style: `left: ${Math.min(at, 50)}%; width: ${Math.abs(at - 50)}%` }), h('i', { class: 'new', style: `left: ${at}%` })),
+    h('div', { class: 'steps' }, Array.from({ length: STEPS }, (_, i) => h('i', { class: kind(i + 1) }))),
     h('div', { class: 'ends' }, ends.map(end => h('span', {}, end))));
 }
 

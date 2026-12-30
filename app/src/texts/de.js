@@ -242,7 +242,7 @@ export default {
   'figure.allLocked': 'Hier sind alle Würfel gesperrt.',
 
   'chart.poles': 'Zwischen {left} und {right}: {level}',
-  'chart.hint': 'Die Leisten reichen vom stärksten Adjektiv der negativen zum stärksten der positiven Seite. In den runden Diagrammen heißt innen wenig davon, außen viel. Die gestrichelte Linie ist die Mitte.',
+  'chart.hint': 'Die Leisten reichen vom stärksten Adjektiv der negativen zum stärksten der positiven Seite, mit einem Segment je Stufe. In den runden Diagrammen heißt innen wenig davon, außen viel. Die gestrichelte Linie ist die Mitte.',
   'chart.factors': 'Die sechs Dimensionen',
   'chart.apart': 'Außerhalb der sechs Dimensionen',
   'chart.mean': '{mean} von 6',

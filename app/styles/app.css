@@ -157,9 +157,13 @@ m3e-search-bar { width: 100%; }
 .line i { position: absolute; top: -2px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; }
 .line .old { border: 2px solid var(--md-sys-color-outline); }
 .line .new { background: var(--md-sys-color-primary); }
-.line .reach { top: 0; height: 100%; margin: 0; border-radius: 0; background: var(--md-sys-color-primary); }
 .poles { margin: 4px 0 8px; }
-.poles .line::after { content: ""; position: absolute; top: -4px; left: calc(50% - 1px); width: 2px; height: 16px; background: var(--md-sys-color-outline); }   /* die Mitte */
+.steps { display: flex; gap: 4px; margin: 8px 0 4px; }
+.steps i { position: relative; flex: 1; height: 8px; border-radius: 2px; background: var(--md-sys-color-outline-variant); }
+.steps .on { background: var(--level, var(--md-sys-color-primary)); }
+.steps i:nth-child(4) { margin-left: 6px; }
+.steps i:nth-child(4)::before { content: ""; position: absolute; top: -4px; left: -6px; width: 2px; height: 16px; background: var(--md-sys-color-outline); }   /* die Mitte */
+.steps .at::after { content: ""; position: absolute; top: -3px; left: calc(50% - 7px); width: 14px; height: 14px; border-radius: 50%; background: inherit; box-shadow: 0 0 0 2px var(--md-sys-color-surface); }
 .poles .ends > * { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 .poles .ends > :last-child { text-align: end; }
 /* Farbe je Stufe. Rand, weil Gelb allein auf hellem Grund kaum zu sehen ist */
@@ -169,7 +173,8 @@ m3e-search-bar { width: 100%; }
 .colored [data-level="1"] { --level: light-dark(#2e8b37, #5cc863); }
 .colored [data-level="2"] { --level: light-dark(#1565c0, #4d9fff); }
 .colored [data-level="3"] { --level: light-dark(#8326b0, #c77dff); }
-.colored .poles :is(.reach, .new) { background: var(--level); box-shadow: 0 0 0 1px var(--md-sys-color-outline); }
+.colored .steps .on { box-shadow: 0 0 0 1px var(--md-sys-color-outline); }
+.colored .steps .at::after { box-shadow: 0 0 0 1px var(--md-sys-color-outline); }
 .controls { display: flex; flex-wrap: wrap; gap: 12px 24px; }
 .controls > .field { align-content: start; max-width: 100%; }
 .chart { width: 100%; padding: 12px; border-radius: 12px; color: var(--md-sys-color-on-surface); background: var(--md-sys-color-surface); }

@@ -206,7 +206,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     /** Diagramme eines Bereichs, aus der Zeichnung zurückgerechnet auf Plätze von 0 bis 5. */
     const drawn = area => page.locator(`[data-area="${area}"]`).evaluate(p => [...p.querySelectorAll('.chart')].map(c => ({
       title: c.querySelector('h3')?.textContent, numbers: [...c.querySelectorAll('li')].map(e => e.value), names: [...c.querySelectorAll('.row > :first-child')].map(e => e.textContent),
-      bars: [...c.querySelectorAll('.poles .new')].map(e => Math.round(parseFloat(e.style.left) / 20)),
+      bars: [...c.querySelectorAll('.steps')].map(e => [...e.children].findIndex(i => i.matches('.at'))), filled: [...c.querySelectorAll('.steps')].map(e => e.querySelectorAll('.on').length),
       rings: [...c.querySelectorAll('circle')].map(e => Math.hypot(e.getAttribute('cx'), e.getAttribute('cy')) / 100 * 6 - 1),
     })));
     const close = (rings, expected) => { assert.equal(rings.length, expected.length); rings.forEach((r, i) => assert.ok(Math.abs(r - expected[i]) < .02, `Achse ${i + 1}: ${r} statt ${expected[i]}`)); };
@@ -222,13 +222,14 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     await unfold(page, 'die Werte');
     const [values] = await drawn(2);
     assert.deepEqual(values.bars, circle.map(place));
+    assert.deepEqual(values.filled, circle.map(id => Math.abs(results[id].level)), 'von der Mitte aus so viele Segmente wie die Stärke');
     close(values.rings, circle.map(place));
     await unfold(page, 'das Weltbild');
     const [world] = await drawn(3);
     assert.deepEqual([world.bars, world.names, world.rings], [traits[3].map(x => place(x.id)), traits[3].map(x => x.name), []]);
 
     /** Farbe je Stufe, an allen gezeigten Leisten abgelesen. */
-    const colors = () => page.locator('.areas:visible').evaluate(e => [...e.querySelectorAll('.poles')].reduce((all, p) => ({ ...all, [p.dataset.level]: [...new Set([...(all[p.dataset.level] ?? []), ...[...p.querySelectorAll('i')].map(i => getComputedStyle(i).backgroundColor)])] }), {}));
+    const colors = () => page.locator('.areas:visible').evaluate(e => [...e.querySelectorAll('.poles')].reduce((all, p) => ({ ...all, [p.dataset.level]: [...new Set([...(all[p.dataset.level] ?? []), ...[...p.querySelectorAll('.on')].map(i => getComputedStyle(i).backgroundColor)])] }), {}));
     const colored = Object.values(await colors());
     assert.ok(colored.every(c => c.length === 1) && new Set(colored.flat()).size === 6, 'sechs Stufen, sechs Farben');
     await page.getByText('Leisten nach Stufe färben').click();
