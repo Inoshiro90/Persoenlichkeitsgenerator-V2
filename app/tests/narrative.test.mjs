@@ -195,7 +195,13 @@ test('Antworten: die auffälligste Eigenschaft kommt immer vor, höchstens drei 
     }
     assert.deepEqual(checkCharacter(structuredClone(c)), c);
     const { traits, texts } = show(c), [first] = heads;
-    assert.deepEqual([traits, texts.map(x => x.entry.id)], [[], heads.map(e => e.id)]);
+    assert.deepEqual([traits, texts.map(x => x.entry.id)], [[], Object.keys(rules.sections).flatMap(s => found.filter(e => e.category === s).slice(0, 2)).map(e => e.id)]);
+    const [one, two] = texts;
+    if (two?.category === one.category) {
+      const swapped = show({ ...c, pins: { [two.place]: one.entry.id } }).texts;
+      assert.deepEqual([swapped[0].entry.id, swapped[1].entry.id], [two.entry.id, one.entry.id], 'kein Text steht doppelt');
+      assert.deepEqual(checkCharacter({ ...c, pins: { [two.place]: one.entry.id } }).pins, { [two.place]: one.entry.id });
+    }
     const out = narrativeEntries({ ...c, narrative: changeNarrative(c.narrative, 'unfit', { ...first, original: first.text }) });
     assert.equal(out.find(e => e.id === first.id).status, 'unfit');
     assert.notEqual(out.find(e => e.category === first.category && !e.status)?.id, first.id, 'die nächste rückt nach');

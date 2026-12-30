@@ -11,6 +11,8 @@ import { act, ask, button, card, disclosure } from '../parts.js';
 export function portraitTab(figure) {
   const { method, names, signal } = figure;
   const about = id => describe(method.version, id, figure.current.character.results[id].level);
+  const sectionsOf = texts => [...new Set(texts.map(x => x.category))].map(category => ({ category, items: texts.filter(x => x.category === category && x.entry) }));
+  const adjectives = items => items.filter(x => x.entry.trait).map(x => about(x.entry.trait).short).join(', ');
   const read = () => {
     const { character, calculated } = figure.current, entries = narrativeEntries(character);
     return { ...portrait(method, character, calculated, entries), entries };
@@ -30,15 +32,18 @@ export function portraitTab(figure) {
     if (ok && select.value !== now) await pin(slot, select.value);
   }
 
-  async function swapText(category) {
-    const now = figure.current.character.pins[category] ?? '';
-    const options = [{ id: '', text: t('portrait.auto') }, ...read().entries.filter(e => e.category === category && !e.status)];
+  /** Zur Wahl stehen die Texte der Rubrik, die nicht schon auf dem anderen Platz stehen. */
+  const choices = ({ category, place }, { texts, entries }) => entries.filter(e => e.category === category && !e.status && !texts.some(x => x.place !== place && x.entry === e));
+
+  async function swapText(item) {
+    const { category, place } = item, now = figure.current.character.pins[place] ?? '';
+    const options = [{ id: '', text: t('portrait.auto') }, ...choices(item, read())];
     const picked = options.some(o => o.id === now) ? now : '';
     let chosen = picked;
     const group = h('m3e-radio-group', { 'aria-label': t(`category.${category}`), class: 'options' }, options.map(({ id, text }) =>
       h('label', { class: 'option' }, h('m3e-radio', { value: id || 'auto', checked: id === picked, 'aria-label': text }), h('span', {}, text))));
     group.addEventListener('change', e => { chosen = e.target.value === 'auto' ? '' : e.target.value; });
-    if (await choose(group) && chosen !== picked) await pin(category, chosen);
+    if (await choose(group) && chosen !== picked) await pin(place, chosen);
   }
 
   /** Die Karte liegt neben der App und ist nur beim Drucken zu sehen. Das Geheimnis fehlt, weil die Karte offen auf dem Tisch liegt. */
@@ -48,7 +53,7 @@ export function portraitTab(figure) {
     sheet?.remove();
     sheet = h('article', { class: 'sheet' }, h('h1', {}, character.name), role && h('p', { class: 'role' }, role), look && h('p', { class: 'narrative' }, look),
       traits.length > 0 && h('h2', {}, t('portrait.is')), traits.length > 0 && h('dl', {}, traits.flatMap(id => [h('dt', {}, about(id).short, h('small', {}, names.get(id))), h('dd', {}, about(id).medium)])),
-      h('h2', {}, t('portrait.says')), h('dl', {}, texts.filter(x => x.entry).flatMap(({ category, entry }) => [h('dt', {}, t(`category.${category}`), entry.trait && h('small', {}, about(entry.trait).short)), h('dd', { class: 'narrative' }, entry.text)])));
+      h('h2', {}, t('portrait.says')), h('dl', {}, sectionsOf(texts).filter(s => s.items.length).flatMap(({ category, items }) => [h('dt', {}, t(`category.${category}`), h('small', {}, adjectives(items))), h('dd', {}, items.map(x => h('p', { class: 'narrative' }, x.entry.text)))])));
     document.body.append(sheet);
   }
   addEventListener('beforeprint', buildSheet, { signal });   // auch über das Menü des Browsers
@@ -61,19 +66,19 @@ export function portraitTab(figure) {
     paint();
   })));
   const paint = () => {
-    const { character } = figure.current, { traits, texts, entries } = read(), { role, look } = character.notes;
+    const { character } = figure.current, now = read(), { traits, texts } = now, { role, look } = character.notes;
     profile.hidden = !role && !look;
     profile.replaceChildren(...[role && h('p', {}, h('strong', {}, role)), look && h('p', { class: 'narrative' }, look)].filter(Boolean));
     traitList.replaceChildren(...traits.map((id, slot) => h('li', { class: 'row' },
       h('div', {}, h('p', {}, h('strong', {}, about(id).short), ' ', h('span', { class: 'meta' }, names.get(id))), h('p', {}, about(id).medium)),
       Object.keys(character.results).length > traits.length && swap(names.get(id), slot, () => swapTrait(slot)))));
-    const line = ({ category, entry }, title) => h('div', { class: 'row' },
-      h('div', {}, title, h('p', { class: 'narrative' }, entry?.text ?? t('analyse.none'))),
-      entries.filter(e => e.category === category && !e.status).length > 1 && swap(t(`category.${category}`), category, () => swapText(category)));
+    const line = (item, title) => h('div', { class: 'row' },
+      h('div', {}, title, h('p', { class: 'narrative' }, item.entry?.text ?? t('analyse.none'))),
+      choices(item, now).length > 1 && swap(item.entry?.trait ? about(item.entry.trait).short : t(`category.${item.category}`), item.place, () => swapText(item)));
     folds.hidden = traits.length > 0;   // nur mit Eigenschaft daneben sagt ein zugeklappter Abschnitt etwas
-    textList.replaceChildren(...texts.map(item => {
-      const { category, entry } = item, name = t(`category.${category}`);
-      return h('li', {}, traits.length ? line(item, h('h3', {}, name)) : disclosure(open, category, h('h3', {}, name, ...(entry.trait ? [': ', h('strong', {}, about(entry.trait).short)] : [])), () => [line(item)]));
+    textList.replaceChildren(...sectionsOf(texts).map(({ category, items }) => {
+      const name = t(`category.${category}`), short = adjectives(items);
+      return h('li', {}, traits.length ? line(texts.find(x => x.category === category), h('h3', {}, name)) : disclosure(open, category, h('h3', {}, name, ...(short ? [': ', h('strong', {}, short)] : [])), () => items.map(x => line(x))));
     }));
     first.hidden = !traits.length && profile.hidden;
     first.querySelector('h2').textContent = t(traits.length ? 'portrait.is' : 'notes.title');

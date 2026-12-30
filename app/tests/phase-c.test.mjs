@@ -33,20 +33,20 @@ for (const [device, width, height, colorScheme, version] of [['smartphone', 390,
     if (version === 6) {
       const sentences = page.locator('.portrait .narrative:visible');
       assert.equal(await sentences.count(), 0, 'anfangs zugeklappt');
-      assert.match(await items.nth(1).innerText(), /^Bedürfnisse: \S+$/);
+      assert.match(await items.nth(1).innerText(), /^Bedürfnisse: \S+, \S+$/);
       await audit(page, `${device}-zugeklappt`);
       await press(page, 'Alle aufklappen');
-      await sentences.nth(last).waitFor();
+      await sentences.nth(15).waitFor();
       await press(page, 'Alle einklappen');
       await page.waitForFunction(() => !document.querySelector('.portrait details[open]'));
       await items.nth(1).locator('summary').click();
       await sentences.first().waitFor();
-      assert.equal(await sentences.count(), 1, 'einzeln aufklappbar');
+      assert.equal(await sentences.count(), 2, 'einzeln aufklappbar');
       await items.nth(1).locator('summary').click();
     }
     const pages = await page.evaluate(() => { const main = document.querySelector('main'); return main.scrollHeight / main.clientHeight; });
     assert.ok(pages <= 2, `${pages} Bildschirme`);
-    const unfoldAll = async () => { if (version === 6) { await press(page, 'Alle aufklappen'); await page.locator('.portrait .narrative:visible').nth(last).waitFor(); } };
+    const unfoldAll = async () => { if (version === 6) { await press(page, 'Alle aufklappen'); await page.locator('.portrait .narrative:visible').nth(15).waitFor(); } };
     await unfoldAll();
     const old = await items.allTextContents();
     await page.reload();
@@ -62,10 +62,10 @@ for (const [device, width, height, colorScheme, version] of [['smartphone', 390,
       await saved(page, 'pins', { 1: 'KB1' });
       await page.waitForFunction(() => !document.querySelector('m3e-dialog'));
     }
-    await items.nth(at).locator('m3e-icon-button').click();
+    await items.nth(at).locator('m3e-icon-button').first().click();
     await audit(page, `${device}-austauschen`);
-    await dialog(page).locator('.option').nth(3).click();
-    const text = await dialog(page).locator('.option').nth(3).textContent();
+    await dialog(page).locator('.option').nth(version === 6 ? 2 : 3).click();
+    const text = await dialog(page).locator('.option').nth(version === 6 ? 2 : 3).textContent();
     await dialog(page).getByText('Übernehmen', { exact: true }).click();
     await items.nth(at).getByText(text).waitFor();
     assert.deepEqual(Object.keys((await stored(page))[0].pins).filter(k => k !== '1'), [fixed]);
@@ -97,7 +97,7 @@ for (const [device, width, height, colorScheme, version] of [['smartphone', 390,
 
 test('Spielkarte: eine Seite A4 ohne Geheimnis, im Druck steht nur sie', async t => {
   const { page } = await open(t, { init: () => { window.print = () => { window.printed = true; }; } });
-  await mira(page, { notes: { role: 'R'.repeat(100), look: 'Aussehen mit Worten. '.repeat(23), secret: 'Verrat', text: 'Privat' } });
+  await mira(page, { notes: { role: 'Wirtin an der Grenze '.repeat(5).slice(0, 100), look: 'Aussehen mit Worten. '.repeat(23), secret: 'Verrat', text: 'Privat' } });
   await press(page, 'Spielkarte drucken');
   assert.ok(await page.evaluate(() => window.printed));
   await page.emulateMedia({ media: 'print' });
@@ -250,8 +250,9 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     assert.deepEqual(values.bars, circle.map(place));
     assert.deepEqual(values.filled, circle.map(id => Math.abs(results[id].level)), 'von der Mitte aus so viele Segmente wie die Stärke');
     close(values.rings, circle.map(place));
-    const offset = await page.locator('[data-area="2"] .at').evaluateAll(all => all.map(e => { const s = getComputedStyle(e, '::after'), [left, width] = [s.left, s.width].map(parseFloat); return left + width / 2 - (e.matches(':nth-child(n + 4)') ? e.offsetWidth : 0); }));
-    assert.ok(offset.every(x => Math.abs(x) <= 1), `der Kreis sitzt am äußeren Ende: ${offset}`);
+    /** Abstand des Kreises zum äußeren Ende seines Segments, negativ ragte er in die Lücke. */
+    const inside = await page.locator('[data-area="2"] .at').evaluateAll(all => all.map(e => { const s = getComputedStyle(e, '::after'), [left, width] = [s.left, s.width].map(parseFloat); return e.matches(':nth-child(n + 4)') ? e.offsetWidth - left - width : left; }));
+    assert.ok(inside.every(x => x >= .4 && x <= 2), `der Kreis sitzt am äußeren Ende und lässt die Lücke frei: ${inside}`);
     await unfold(page, 'das Weltbild');
     const [world] = await drawn(3);
     assert.deepEqual([world.bars, world.names, world.rings], [traits[3].map(x => place(x.id)), traits[3].map(x => x.name), []]);

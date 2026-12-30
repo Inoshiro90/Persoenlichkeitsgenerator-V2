@@ -192,7 +192,7 @@ export default {
   'about.texts': 'Erzähltexte und Kurzporträt',
   'about.texts.1': 'Jede Eigenschaft gehört zu genau einem von acht Abschnitten. Dort antworten die drei auffälligsten, also die am weitesten von der Mitte entfernten. Teilen sich zwei viele Würfel, zählt nur die auffälligere. Nur die mögliche Entwicklung verbindet mehrere Eigenschaften nach festen Regeln. Keine künstliche Intelligenz schreibt mit.',
   'about.texts.2': '„Passt sehr gut“, „Passt gut“ und „Idee“ sagen, wie stimmig ein Text zu dieser Figur ist. Ein Beleg ist das nicht.',
-  'about.texts.3': 'Das Kurzporträt zeigt je Abschnitt die auffälligste Eigenschaft. Ältere Figuren behalten ihre bisherigen Texte, bis du die neuen Erzählregeln übernimmst.',
+  'about.texts.3': 'Das Kurzporträt zeigt je Abschnitt die zwei auffälligsten Eigenschaften. Ältere Figuren behalten ihre bisherigen Texte, bis du die neuen Erzählregeln übernimmst.',
   'about.limits': 'Grenzen',
   'about.limits.1': 'Die App ist für erfundene Figuren gedacht. Über echte Personen sagt sie nichts aus.',
   'about.limits.2': 'Die Eigenschaften und Sätze lehnen sich an Fragebögen der Psychologie an. Ein geprüfter Test ist die App nicht, und Vergleichswerte aus der Bevölkerung gibt es nicht.',

@@ -2,7 +2,7 @@
 export const CHANGES = [
   { version: '0.10.0', date: '30.12.2026', points: [
     'Die Erzähltexte sind neu geordnet: In acht Abschnitten antworten jeweils die auffälligsten Eigenschaften der Figur. Neu sind Überzeugungen, Selbstbild und Liebe. Die inneren Konflikte entfallen.',
-    'Das Kurzporträt zeigt je Abschnitt die auffälligste Eigenschaft mit einem Satz der Figur. Die Abschnitte lassen sich einzeln oder alle zusammen auf- und einklappen.',
+    'Das Kurzporträt zeigt je Abschnitt die zwei auffälligsten Eigenschaften mit je einem Satz der Figur. Die Abschnitte lassen sich einzeln oder alle zusammen auf- und einklappen.',
     'Vorhandene Figuren behalten ihre Texte, bis du auf ihrer Seite die neuen Erzählregeln übernimmst.',
   ] },
   { version: '0.9.0', date: '30.12.2026', points: [
