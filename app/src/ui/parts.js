@@ -18,6 +18,13 @@ export function choice(name) {
   return h('div', { class: 'field' }, h('span', { 'aria-hidden': 'true' }, t(`look.${name}`)), buttons);
 }
 
+/** Wie `choice`, als Auswahlliste für längere Beschriftungen. */
+export function dropdown(name) {
+  const select = h('select', { id: name }, OPTIONS[name].map(value => h('option', { value, selected: getSettings()[name] === value }, t(`${name}.${value}`))));
+  select.addEventListener('change', () => setSetting(name, select.value));
+  return h('div', { class: 'field' }, h('label', { for: name }, t(`look.${name}`)), select);
+}
+
 /** Wie `choice`, aber kombinierbar. `every` wählt alle Werte, ohne Auswahl gilt es ebenfalls. */
 export function combine(name, every) {
   const chips = [every, ...every].map(value => h('m3e-filter-chip', { value }, t(`look.${value}`)));
@@ -105,9 +112,9 @@ export function areaGrid(panels) {
     return { places, total: Math.max(...ends) - GAP };
   };
   const even = places => {
-    const open = items.flatMap(({ panel, body }, i) => (panel.open ? [{ top: places[i].top, traits: [...body.querySelectorAll('.trait')], chart: [...body.querySelectorAll('.radar')] }] : []));
-    open.forEach(({ traits, chart }) => stretch([...traits, ...chart], ''));
-    const rows = Object.values(Object.groupBy(open, ({ top }) => Math.round(top))).filter(row => row.length > 1).flatMap(row => [row.map(o => o.chart), row.map(o => o.traits)]);
+    const open = items.flatMap(({ panel, body }, i) => (panel.open ? [{ top: places[i].top, traits: [...body.querySelectorAll('.trait')] }] : []));
+    open.forEach(({ traits }) => stretch(traits, ''));
+    const rows = Object.values(Object.groupBy(open, ({ top }) => Math.round(top))).filter(row => row.length > 1).map(row => row.map(o => o.traits));
     const pairs = rows.flatMap(row => Array.from({ length: Math.max(...row.map(traits => traits.length)) }, (_, i) => row.map(traits => traits[i]).filter(Boolean)));
     pairs.map(pair => [pair, Math.max(...pair.map(height))]).forEach(([pair, max]) => stretch(pair, `${max}px`));
   };

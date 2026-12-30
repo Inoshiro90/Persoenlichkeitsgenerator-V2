@@ -160,18 +160,24 @@ m3e-search-bar { width: 100%; }
 .line .reach { top: 0; height: 100%; margin: 0; border-radius: 0; background: var(--md-sys-color-primary); }
 .poles { margin: 4px 0 8px; }
 .poles .line::after { content: ""; position: absolute; top: -4px; left: calc(50% - 1px); width: 2px; height: 16px; background: var(--md-sys-color-outline); }   /* die Mitte */
-.poles .ends { margin-top: 6px; }
 .poles .ends > * { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 .poles .ends > :last-child { text-align: end; }
-.radar { width: 100%; padding: 12px; border-radius: 12px; color: var(--md-sys-color-on-surface); background: var(--md-sys-color-surface); }
-.radar svg { display: block; width: 100%; max-width: 22rem; margin: 0 auto; }
-.radar .grid { fill: none; stroke: var(--md-sys-color-outline-variant); }
-.radar .middle { fill: none; stroke: var(--md-sys-color-outline); stroke-width: 1.5; stroke-dasharray: 4 3; }
-.radar .shape-area { fill: var(--md-sys-color-primary); fill-opacity: .25; stroke: var(--md-sys-color-primary); stroke-width: 2; stroke-linejoin: round; }
-.radar circle { fill: var(--md-sys-color-primary); stroke: var(--md-sys-color-surface); stroke-width: 1.5; }
-.radar text { font-size: 11px; text-anchor: middle; dominant-baseline: central; fill: var(--md-sys-color-on-surface); }
-.radar ol { margin: 8px 0; padding-left: 1.5rem; font-size: .875rem; }
-.radar .row { align-items: baseline; gap: 8px; hyphens: auto; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.controls > .field { align-content: start; max-width: 100%; }
+.chart { width: 100%; padding: 12px; border-radius: 12px; color: var(--md-sys-color-on-surface); background: var(--md-sys-color-surface); }
+.chart svg { display: block; width: 100%; max-width: 20rem; margin: 0 auto; }
+.chart .grid { fill: none; stroke: var(--md-sys-color-outline-variant); }
+.chart .middle { fill: none; stroke: var(--md-sys-color-outline); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.chart .reached { fill: var(--md-sys-color-primary); fill-opacity: .25; stroke: var(--md-sys-color-primary); stroke-width: 2; stroke-linejoin: round; }
+.chart circle { fill: var(--md-sys-color-primary); stroke: var(--md-sys-color-surface); stroke-width: 1.5; }
+.chart text { font-size: 11px; text-anchor: middle; dominant-baseline: central; fill: var(--md-sys-color-on-surface); }
+.chart ol { margin: 0; }
+.chart ol:not(.plain) { padding-left: 1.5rem; }
+.chart ol + .meta { margin-top: 8px; }
+.chart .row { align-items: baseline; gap: 8px; hyphens: auto; }
+.chart .row > :last-child { flex-shrink: 1; min-width: 0; overflow-wrap: anywhere; text-align: end; }
+.bars > li + li { margin-top: 12px; }
+.poles .ends { margin-top: 6px; }
 .big { font-size: 2rem; line-height: 1.1; color: var(--md-sys-color-primary); }
 .duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; width: 100%; }
 .duo button { min-height: 120px; padding: 8px; border: 0; border-radius: 16px; font: inherit; font-size: 1.25rem; font-weight: 500; overflow-wrap: anywhere; cursor: pointer;

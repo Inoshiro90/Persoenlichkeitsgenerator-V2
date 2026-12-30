@@ -23,3 +23,10 @@ export function connections(method, instrumentIds, results) {
   });
   return found.sort((x, y) => Math.abs(y.shared) - Math.abs(x.shared));
 }
+
+const MIDDLE = 31.5;   // Summe genau zwischen leicht negativ und leicht positiv
+const SCORE = { positive: x => -x.sum, negative: x => x.sum, strong: x => -Math.abs(x.sum - MIDDLE) };
+/** Sortiert nach der Summe der Würfel, sie ordnet auch innerhalb einer Stufe. Ohne bekannte Sortierung bleibt die Reihenfolge der Methode. */
+export const sorted = (items, sort) => (SCORE[sort] ? items.toSorted((a, b) => SCORE[sort](a) - SCORE[sort](b)) : items);
+/** Passt eine Stufe zu den gewählten Stärken und zur gewählten Richtung? */
+export const fitsFilter = ({ level }, { strengths, side }) => strengths.includes(Math.abs(level)) && (side === 'both' || (side === 'positive') === (level > 0));

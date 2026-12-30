@@ -3,13 +3,14 @@ import { applyReroll, rerollCharacter, setLocks, setSentence } from '../../appli
 import { adjectiveList } from '../../application/document.js';
 import { emit } from '../../core/events.js';
 import { capitalize, count, t } from '../../core/text.js';
+import { fitsFilter, sorted } from '../../domain/analysis.js';
 import { dependents, fieldsOf, lockedFields, ownFields } from '../../domain/engine.js';
 import { describe, descriptionLines, sentenceCount } from '../../domain/methods.js';
 import { getSettings, setSetting } from '../../infrastructure/settings.js';
-import { poles, radar } from '../charts.js';
+import { areaCharts } from '../charts.js';
 import { h } from '../dom.js';
 import { icon } from '../icons.js';
-import { act, areaGrid, ask, button, card, choice, combine, disclosure, levelButton } from '../parts.js';
+import { act, areaGrid, ask, button, card, choice, combine, disclosure, dropdown, levelButton } from '../parts.js';
 
 export function traitsTab(figure) {
   const { method, names, signal, save } = figure, { instruments } = figure.current.character;
@@ -76,7 +77,6 @@ export function traitsTab(figure) {
         diceButton(trait.name, ownFields(trait), `roll ${trait.id}`),
         lockButton(trait.name, [trait.id], { selected: figure.current.character.locks.includes(trait.id), key: `lock ${trait.id}` })),
       levelButton(t('figure.level', { level: t(`level.${result.level}`), sum: result.sum }), signal),
-      poles([method.levels[0], method.levels.at(-1)].map(({ level }) => adjective(trait.id, level)), result.level, method.levels),
       h('p', {}, h('strong', {}, text.short)),
       descriptionLines(text, textLength).map(line => h('p', {}, line)),
       textLength === 'long' && sentenceCount(method.version, trait.id, result.level) > 1 && h('m3e-button', { class: 'sentence',
@@ -88,17 +88,22 @@ export function traitsTab(figure) {
   const panels = areas.map(area => {
     const body = h('div', { class: 'stack' });
     const ids = area.traits.map(trait => trait.id);
-    const panel = h('m3e-expansion-panel', { 'data-area': area.id },
-      h('span', { slot: 'header', class: 'area' }, capitalize(area.subject), h('small', {}, `${count('size.traits', ids.length)} · ${area.name}`)), body);
+    const size = h('small');
+    const panel = h('m3e-expansion-panel', { 'data-area': area.id }, h('span', { slot: 'header', class: 'area' }, capitalize(area.subject), size), body);
     const paint = () => {   // geschlossene Bereiche bleiben leer, sonst wären es bis zu 190 Eigenschaften auf einmal
+      const { results } = figure.current.character, settings = getSettings(), fits = trait => fitsFilter(results[trait.id], settings);
+      const kept = sorted(area.traits.filter(fits).map(trait => ({ ...trait, sum: results[trait.id].sum })), settings.sort);
+      size.textContent = `${kept.length < ids.length ? t('figure.shownOf', { n: kept.length, all: count('size.traits', ids.length) }) : count('size.traits', ids.length)} · ${area.name}`;
       if (!panel.open) return body.replaceChildren();
+      const none = kept.length ? [] : [h('p', { class: 'chart' }, t('figure.noneFits'))];
+      if (settings.view === 'charts') return body.replaceChildren(...areaCharts(area, { results, adjective, fits, sort: settings.sort,
+        ends: trait => [method.levels[0], method.levels.at(-1)].map(({ level }) => adjective(trait, level)) }), ...none);
       const locked = ids.every(trait => figure.current.character.locks.includes(trait));
       body.replaceChildren(
         h('div', { class: 'actions' },
           button(t('figure.rollArea'), () => roll([...new Set(area.traits.flatMap(ownFields))]), 'filled'),
           h('m3e-button', { variant: 'outlined', 'data-key': `area ${area.id}`, onclick: act(() => lock(ids, !locked)) }, t(locked ? 'figure.unlockArea' : 'figure.lockArea'))),
-        ...[radar(area, id => figure.current.character.results[id].level, method.levels)].filter(Boolean),
-        ...area.traits.map(traitView));
+        ...kept.map(traitView), ...none);
     };
     panel.addEventListener('opening', () => queueMicrotask(paint));
     panel.addEventListener('closed', paint);
@@ -110,7 +115,12 @@ export function traitsTab(figure) {
   const traitNames = h('label', { class: 'option' }, toggle, h('span', {}, t('figure.traitNames')));
 
   const overview = h('p'), shown = h('p', { class: 'meta', role: 'status' }), adjectives = h('p', { class: 'adjectives' });
+  const texts = [card(t('figure.adjectives'), combine('adjectives', '123'), traitNames, shown, adjectives), button(t('figure.rollAll'), () => roll(fields), 'filled'), choice('textLength')];   // fehlen in der Ansicht der Diagramme
+  const chartHint = h('p', { class: 'meta' }, t('chart.hint'));
   const paint = () => {
+    const charts = getSettings().view === 'charts';
+    texts.forEach(el => { el.hidden = charts; });
+    chartHint.hidden = !charts;
     const { character, calculated } = figure.current;
     overview.textContent = [count('size.instruments', areas.length), count('size.traits', calculated.length), count('size.dice', fields.length),
       count('size.locked', fields.filter(f => lockedFields(method, character.locks).has(f)).length), Object.keys(character.origin).length > 0 && count('size.shaped', Object.keys(character.origin).length)].filter(Boolean).join(' · ');
@@ -121,7 +131,7 @@ export function traitsTab(figure) {
   };
 
   return { paint, content: [
-    card(t('figure.adjectives'), combine('adjectives', '123'), traitNames, shown, adjectives),
-    h('h2', {}, t('figure.areas')), overview, button(t('figure.rollAll'), () => roll(fields), 'filled'), choice('textLength'),
+    choice('view'), texts[0], h('h2', {}, t('figure.areas')), overview, texts[1], texts[2],
+    h('div', { class: 'controls' }, dropdown('sort'), combine('strengths', '123'), choice('side')), chartHint,
     areaGrid(panels.map(p => p.panel))] };
 }

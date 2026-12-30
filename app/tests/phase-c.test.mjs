@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
+import { fitsFilter, sorted } from '../src/domain/analysis.js';
 import { audit, base, dialog, engine, open, press, stored, tab, unfold } from './browser.mjs';
 
 /** Speichert eine Figur mit den Würfeln der ersten Referenzfigur und öffnet sie. */
@@ -194,37 +195,60 @@ test('1000 Figuren: erste Einträge unter einer Sekunde, Suche findet nach Namen
 });
 
 for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'dark'], ['desktop', 1280, 900, 'light']]) {
-  test(`Diagramme auf ${device}: jeder Punkt entspricht der gewürfelten Stufe, nur passende Bereiche haben ein Radialdiagramm`, async t => {
+  test(`Diagramme auf ${device}: eigene Ansicht, jeder Punkt entspricht der Stufe, je Dimension ein Diagramm, sortieren und filtern`, async t => {
     const { page } = await open(t, { viewport: { width, height }, colorScheme });
     await mira(page);
     await tab(page, 'Eigenschaften');
     const [{ results }] = await stored(page), place = id => [-3, -2, -1, 1, 2, 3].indexOf(results[id].level);
-    /** Leisten und Ringe eines Bereichs, aus der Zeichnung zurückgerechnet auf Plätze von 0 bis 5. */
-    const drawn = async (name, area) => {
-      await unfold(page, name);
-      return page.locator(`[data-area="${area}"]`).evaluate(p => ({
-        bars: [...p.querySelectorAll('.poles .new')].map(e => Math.round(parseFloat(e.style.left) / 20)),
-        rings: [...p.querySelectorAll('.radar circle')].map(c => Math.hypot(c.getAttribute('cx'), c.getAttribute('cy')) / 100 * 6 - 1),
-        list: [...p.querySelectorAll('.radar li')].map(e => e.textContent),
-      }));
-    };
+    const traits = Object.fromEntries(await page.evaluate(async () => (await import('./src/domain/methods.js')).currentMethod.instruments.map(i => [i.id, i.traits])));
+    await page.locator('m3e-button-segment').getByText('Diagramme', { exact: true }).click();
+    await page.locator('.adjectives').waitFor({ state: 'hidden' });
+    /** Diagramme eines Bereichs, aus der Zeichnung zurückgerechnet auf Plätze von 0 bis 5. */
+    const drawn = area => page.locator(`[data-area="${area}"]`).evaluate(p => [...p.querySelectorAll('.chart')].map(c => ({
+      title: c.querySelector('h3')?.textContent, numbers: [...c.querySelectorAll('li')].map(e => e.value), names: [...c.querySelectorAll('.row > :first-child')].map(e => e.textContent),
+      bars: [...c.querySelectorAll('.poles .new')].map(e => Math.round(parseFloat(e.style.left) / 20)),
+      rings: [...c.querySelectorAll('circle')].map(e => Math.hypot(e.getAttribute('cx'), e.getAttribute('cy')) / 100 * 6 - 1),
+    })));
     const close = (rings, expected) => { assert.equal(rings.length, expected.length); rings.forEach((r, i) => assert.ok(Math.abs(r - expected[i]) < .02, `Achse ${i + 1}: ${r} statt ${expected[i]}`)); };
-    const ids = Object.fromEntries(await page.evaluate(async () => (await import('./src/domain/methods.js')).currentMethod.instruments.map(i => [i.id, i.traits.map(trait => trait.id)])));
 
-    const temper = await drawn('das Temperament', 1);
-    assert.deepEqual(temper.bars, ids[1].map(place));
-    close(temper.rings, [...'HEXACO'].map(f => [1, 2, 3, 4].reduce((sum, n) => sum + place(f + n), 0) / 4));
+    await unfold(page, 'das Temperament');
+    const [all, ...factors] = await drawn(1);
+    close(all.rings, [...'HEXACO'].map(f => [1, 2, 3, 4].reduce((sum, n) => sum + place(f + n), 0) / 4));
+    assert.equal(factors.length, 7, 'sechs Dimensionen und Altruismus');
+    [...'HEXACO'].forEach((f, i) => { const own = [1, 2, 3, 4].map(n => place(f + n)); assert.deepEqual([factors[i].title, factors[i].bars], [all.names[i], own]); close(factors[i].rings, own); });
+    assert.deepEqual([factors[6].bars, factors[6].rings], [[place('I1')], []]);
     await audit(page, `${device}-diagramm-temperament`);
-    const values = await drawn('die Werte', 2);
-    assert.deepEqual(values.bars, ids[2].map(place));
-    close(values.rings, 'DE HA ST HE LE DO RE AN SP SG TR KR KZ DM VE FS GE NA TO OB'.split(' ').map(place));
-    const motives = await drawn('die Motive', 11);
-    close(motives.rings, ids[11].map(place));
-    assert.match(motives.list[0], /^Machtstreben(stark|moderat|leicht) (negativ|positiv)$/);
-    for (const [name, area] of [['das Weltbild', 3], ['der Selbstwert', 6]]) {
-      const { bars, rings } = await drawn(name, area);
-      assert.deepEqual([bars, rings], [ids[area].map(place), []]);
-    }
-    await audit(page, `${device}-diagramme`);
+    const circle = 'DE HA ST HE LE DO RE AN SP SG TR KR KZ DM VE FS GE NA TO OB'.split(' ');
+    await unfold(page, 'die Werte');
+    const [values] = await drawn(2);
+    assert.deepEqual(values.bars, circle.map(place));
+    close(values.rings, circle.map(place));
+    await unfold(page, 'das Weltbild');
+    const [world] = await drawn(3);
+    assert.deepEqual([world.bars, world.names, world.rings], [traits[3].map(x => place(x.id)), traits[3].map(x => x.name), []]);
+
+    await page.getByLabel('Reihenfolge in den Bereichen').selectOption('Stark positiv zuerst');
+    const bySum = circle.toSorted((a, b) => results[b].sum - results[a].sum), names = ids => ids.map(id => traits[2].find(x => x.id === id).name);
+    const [ranked] = await drawn(2);
+    assert.deepEqual([ranked.names, ranked.numbers], [names(bySum), bySum.map(id => circle.indexOf(id) + 1)], 'die Nummern gehören weiter zu ihren Achsen');
+    close(ranked.rings, circle.map(place));
+    await page.locator('m3e-button-segment').getByText('Negativ', { exact: true }).click();
+    const negative = bySum.filter(id => results[id].level < 0);
+    assert.deepEqual((await drawn(2))[0].names, names(negative));
+    await page.locator('.area').getByText(`${negative.length} von 20 Eigenschaften`).waitFor();
+    await audit(page, `${device}-diagramme-gefiltert`);
+
+    await page.locator('m3e-button-segment').getByText('Texte', { exact: true }).click();
+    assert.deepEqual(await page.locator('[data-area="2"] .trait h3').allTextContents(), names(bySum.filter(id => results[id].level < 0).sort((a, b) => results[b].sum - results[a].sum)), 'gilt auch für die Texte');
+    assert.equal(await page.locator('.chart svg').count(), 0);
+    await page.reload();
+    assert.equal(await page.getByLabel('Reihenfolge in den Bereichen').inputValue(), 'positive', 'bleibt auf dem Gerät gemerkt');
   });
 }
+
+test('Sortieren und filtern: nach Summe, auch innerhalb einer Stufe', () => {
+  const items = [['a', 30, -1], ['b', 40, 3], ['c', 20, -3], ['d', 39, 3]].map(([id, sum, level]) => ({ id, sum, level })), ids = list => list.map(x => x.id).join('');
+  assert.deepEqual(['method', 'positive', 'negative', 'strong'].map(sort => ids(sorted(items, sort))), ['abcd', 'bdac', 'cadb', 'cbda']);
+  assert.equal(ids(items.filter(x => fitsFilter(x, { strengths: '13', side: 'negative' }))), 'ac');
+  assert.equal(ids(items.filter(x => fitsFilter(x, { strengths: '3', side: 'both' }))), 'bcd');
+});
