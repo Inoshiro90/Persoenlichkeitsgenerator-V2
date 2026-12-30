@@ -158,14 +158,17 @@ m3e-search-bar { width: 100%; }
 .line .old { border: 2px solid var(--md-sys-color-outline); }
 .line .new { background: var(--md-sys-color-primary); }
 .poles { margin: 4px 0 8px; }
-.steps { display: flex; gap: 4px; margin: 8px 0 4px; }
+.steps { display: flex; gap: 4px; margin: 8px 7px 4px; }
 .steps i { position: relative; flex: 1; height: 8px; border-radius: 2px; background: var(--md-sys-color-outline-variant); }
 .steps .on { background: var(--level, var(--md-sys-color-primary)); }
 .steps i:nth-child(4) { margin-left: 6px; }
 .steps i:nth-child(4)::before { content: ""; position: absolute; top: -4px; left: -6px; width: 2px; height: 16px; background: var(--md-sys-color-outline); }   /* die Mitte */
-.steps .at::after { content: ""; position: absolute; top: -3px; left: calc(50% - 7px); width: 14px; height: 14px; border-radius: 50%; background: inherit; box-shadow: 0 0 0 2px var(--md-sys-color-surface); }
+.steps .at { z-index: 1; }
+.steps .at::after { content: ""; position: absolute; top: -3px; right: -7px;   /* am äußeren Ende des Segments */
+  width: 14px; height: 14px; border-radius: 50%; background: inherit; box-shadow: 0 0 0 2px var(--md-sys-color-surface); }
 .poles .ends > * { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 .poles .ends > :last-child { text-align: end; }
+.steps .at:nth-child(-n + 3)::after { right: auto; left: -7px; }
 /* Farbe je Stufe. Rand, weil Gelb allein auf hellem Grund kaum zu sehen ist */
 .colored [data-level="-3"] { --level: light-dark(#c01f1f, #ff4d4d); }
 .colored [data-level="-2"] { --level: light-dark(#f07800, #ff9326); }

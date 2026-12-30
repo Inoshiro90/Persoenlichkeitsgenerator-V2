@@ -224,6 +224,8 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     assert.deepEqual(values.bars, circle.map(place));
     assert.deepEqual(values.filled, circle.map(id => Math.abs(results[id].level)), 'von der Mitte aus so viele Segmente wie die Stärke');
     close(values.rings, circle.map(place));
+    const offset = await page.locator('[data-area="2"] .at').evaluateAll(all => all.map(e => { const s = getComputedStyle(e, '::after'), [left, width] = [s.left, s.width].map(parseFloat); return left + width / 2 - (e.matches(':nth-child(n + 4)') ? e.offsetWidth : 0); }));
+    assert.ok(offset.every(x => Math.abs(x) <= 1), `der Kreis sitzt am äußeren Ende: ${offset}`);
     await unfold(page, 'das Weltbild');
     const [world] = await drawn(3);
     assert.deepEqual([world.bars, world.names, world.rings], [traits[3].map(x => place(x.id)), traits[3].map(x => x.name), []]);
