@@ -227,6 +227,15 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     const [world] = await drawn(3);
     assert.deepEqual([world.bars, world.names, world.rings], [traits[3].map(x => place(x.id)), traits[3].map(x => x.name), []]);
 
+    /** Farbe je Stufe, an allen gezeigten Leisten abgelesen. */
+    const colors = () => page.locator('.areas:visible').evaluate(e => [...e.querySelectorAll('.poles')].reduce((all, p) => ({ ...all, [p.dataset.level]: [...new Set([...(all[p.dataset.level] ?? []), ...[...p.querySelectorAll('i')].map(i => getComputedStyle(i).backgroundColor)])] }), {}));
+    const colored = Object.values(await colors());
+    assert.ok(colored.every(c => c.length === 1) && new Set(colored.flat()).size === 6, 'sechs Stufen, sechs Farben');
+    await page.getByText('Leisten nach Stufe färben').click();
+    await page.waitForFunction(() => !document.querySelector('.colored'));
+    assert.equal(new Set(Object.values(await colors()).flat()).size, 1);
+    await page.getByText('Leisten nach Stufe färben').click();
+
     await page.getByLabel('Reihenfolge in den Bereichen').selectOption('Stark positiv zuerst');
     const bySum = circle.toSorted((a, b) => results[b].sum - results[a].sum), names = ids => ids.map(id => traits[2].find(x => x.id === id).name);
     const [ranked] = await drawn(2);

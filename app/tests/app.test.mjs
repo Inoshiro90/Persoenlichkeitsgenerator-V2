@@ -392,10 +392,11 @@ test('Nur mit der Tastatur: Figur würfeln, Bereich öffnen, sperren, neu würfe
       const at = await page.evaluate(() => {
         let el = document.activeElement;
         while (el?.shadowRoot?.activeElement) el = el.shadowRoot.activeElement;
-        const host = document.activeElement, box = host.getBoundingClientRect();
-        return { label: host.getAttribute('aria-label') ?? host.textContent.trim(), seen: box.bottom > 0 && box.top < innerHeight };
+        const host = document.activeElement;
+        return host.getAttribute('aria-label') ?? host.textContent.trim();
       });
-      if (at.label.startsWith(label)) { assert.ok(at.seen, `${label} ist nicht zu sehen`); return; }
+      if (!at.startsWith(label)) continue;
+      return page.waitForFunction(() => { const box = document.activeElement.getBoundingClientRect(); return box.bottom > 0 && box.top < innerHeight; });   // WebKit blättert erst kurz nach dem Fokus dorthin
     }
     assert.fail(`${label} ist mit Tab nicht erreichbar`);
   };

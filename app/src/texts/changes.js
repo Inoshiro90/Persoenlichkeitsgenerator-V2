@@ -2,6 +2,7 @@
 export const CHANGES = [
   { version: '0.9.0', date: '30.12.2026', points: [
     'Unter „Eigenschaften“ gibt es eine eigene Ansicht mit Diagrammen: je Eigenschaft eine Leiste zwischen den beiden stärksten Adjektiven und runde Diagramme für Bereiche mit drei bis neun Eigenschaften und für die Werte.',
+    'Die Leisten sind nach Stufe gefärbt, von Rot für stark negativ bis Violett für stark positiv. Das lässt sich abschalten.',
     'Beim Temperament zeigt ein rundes Diagramm die sechs Dimensionen als Mittelwerte, darunter hat jede Dimension ein eigenes mit ihren Facetten.',
     'In beiden Ansichten lassen sich die Eigenschaften aller Bereiche sortieren und nach Stärke und Richtung filtern.',
   ] },

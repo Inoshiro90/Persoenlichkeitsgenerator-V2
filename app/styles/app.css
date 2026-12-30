@@ -162,6 +162,14 @@ m3e-search-bar { width: 100%; }
 .poles .line::after { content: ""; position: absolute; top: -4px; left: calc(50% - 1px); width: 2px; height: 16px; background: var(--md-sys-color-outline); }   /* die Mitte */
 .poles .ends > * { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 .poles .ends > :last-child { text-align: end; }
+/* Farbe je Stufe. Rand, weil Gelb allein auf hellem Grund kaum zu sehen ist */
+.colored [data-level="-3"] { --level: light-dark(#c01f1f, #ff4d4d); }
+.colored [data-level="-2"] { --level: light-dark(#f07800, #ff9326); }
+.colored [data-level="-1"] { --level: light-dark(#f5cc00, #ffe14a); }
+.colored [data-level="1"] { --level: light-dark(#2e8b37, #5cc863); }
+.colored [data-level="2"] { --level: light-dark(#1565c0, #4d9fff); }
+.colored [data-level="3"] { --level: light-dark(#8326b0, #c77dff); }
+.colored .poles :is(.reach, .new) { background: var(--level); box-shadow: 0 0 0 1px var(--md-sys-color-outline); }
 .controls { display: flex; flex-wrap: wrap; gap: 12px 24px; }
 .controls > .field { align-content: start; max-width: 100%; }
 .chart { width: 100%; padding: 12px; border-radius: 12px; color: var(--md-sys-color-on-surface); background: var(--md-sys-color-surface); }

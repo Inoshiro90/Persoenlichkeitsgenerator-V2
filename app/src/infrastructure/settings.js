@@ -10,6 +10,7 @@ export const OPTIONS = Object.freeze({
   traitNames: ['shown', 'hidden'],
   adjectives: ['123', '12', '13', '23', '1', '2', '3'],   // gezeigte Stärken: 1 schwach, 2 moderat, 3 stark
   view: ['texts', 'charts'],
+  levelColors: ['shown', 'hidden'],
   sort: ['method', 'positive', 'negative', 'strong'],
   strengths: ['123', '12', '13', '23', '1', '2', '3'],   // wie adjectives, für die Eigenschaften der Bereiche
   side: ['both', 'positive', 'negative'],

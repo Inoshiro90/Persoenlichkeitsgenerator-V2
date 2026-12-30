@@ -14,7 +14,7 @@ const numbered = items => items.map((item, i) => ({ ...item, n: i + 1 }));
 /** Leiste zwischen den stärksten Adjektiven beider Seiten, gefüllt von der Mitte bis zur Stufe. */
 function poles(ends, level) {
   const at = (place(level) - 1) / (STEPS - 1) * 100;
-  return h('div', { class: 'poles', role: 'img', 'aria-label': t('chart.poles', { left: ends[0], right: ends[1], level: t(`level.${level}`) }) },
+  return h('div', { class: 'poles', 'data-level': level, role: 'img', 'aria-label': t('chart.poles', { left: ends[0], right: ends[1], level: t(`level.${level}`) }) },
     h('div', { class: 'line' }, h('i', { class: 'reach', style: `left: ${Math.min(at, 50)}%; width: ${Math.abs(at - 50)}%` }), h('i', { class: 'new', style: `left: ${at}%` })),
     h('div', { class: 'ends' }, ends.map(end => h('span', {}, end))));
 }

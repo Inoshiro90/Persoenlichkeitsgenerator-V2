@@ -216,6 +216,7 @@ export default {
   'figure.json': 'Sicherung (.json)',
   'figure.copied': 'Text kopiert.',
   'figure.traitNames': 'Eigenschaften in Klammern zeigen',
+  'figure.levelColors': 'Leisten nach Stufe färben',
   'figure.delete': 'Löschen',
   'figure.deleted': 'Figur gelöscht.',
   'figure.undo': 'Rückgängig',
