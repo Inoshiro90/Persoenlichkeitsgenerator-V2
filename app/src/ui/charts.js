@@ -11,13 +11,16 @@ const place = level => (level < 0 ? level + 4 : level + 3);
 const average = values => values.reduce((a, b) => a + b, 0) / values.length;
 const numbered = items => items.map((item, i) => ({ ...item, n: i + 1 }));
 
-/** Leiste zwischen den stärksten Adjektiven beider Seiten: ein Segment je Stufe, gefüllt von der Mitte bis zur erreichten. */
-function poles(ends, level) {
-  const at = place(level), kind = step => (step === at ? 'on at' : (level > 0 ? step > STEPS / 2 && step < at : step <= STEPS / 2 && step > at) && 'on');
-  return h('div', { class: 'poles', 'data-level': level, role: 'img', 'aria-label': t('chart.poles', { left: ends[0], right: ends[1], level: t(`level.${level}`) }) },
-    h('div', { class: 'steps' }, Array.from({ length: STEPS }, (_, i) => h('i', { class: kind(i + 1) }))),
-    h('div', { class: 'ends' }, ends.map(end => h('span', {}, end))));
+/** Leiste mit einem Segment je Stufe, gefüllt von der Mitte bis zur erreichten. `before` markiert zusätzlich eine frühere Stufe. */
+export function steps(level, before) {
+  const at = place(level), middle = STEPS / 2, on = step => (level > 0 ? step > middle && step <= at : step <= middle && step >= at);
+  return h('div', { class: 'steps', 'data-level': level, 'aria-hidden': 'true' }, Array.from({ length: STEPS }, (_, i) => i + 1).map(step =>
+    h('i', { class: [on(step) && 'on', step === at && 'at', before && before !== level && step === place(before) && 'was'].filter(Boolean).join(' ') })));
 }
+
+/** Leiste zwischen den stärksten Adjektiven beider Seiten. */
+const poles = (ends, level) => h('div', { class: 'poles', role: 'img', 'aria-label': t('chart.poles', { left: ends[0], right: ends[1], level: t(`level.${level}`) }) },
+  steps(level), h('div', { class: 'ends' }, ends.map(end => h('span', {}, end))));
 
 /** Radialdiagramm. Die Achsen tragen die Nummern der Liste darunter, weil lange Namen auf dem Smartphone nicht daneben passen. Herausgefilterte haben keine Nummer. */
 function radar(places, shown = places.map((_, i) => i + 1)) {

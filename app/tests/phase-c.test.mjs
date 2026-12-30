@@ -231,7 +231,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     assert.deepEqual([world.bars, world.names, world.rings], [traits[3].map(x => place(x.id)), traits[3].map(x => x.name), []]);
 
     /** Farbe je Stufe, an allen gezeigten Leisten abgelesen. */
-    const colors = () => page.locator('.areas:visible').evaluate(e => [...e.querySelectorAll('.poles')].reduce((all, p) => ({ ...all, [p.dataset.level]: [...new Set([...(all[p.dataset.level] ?? []), ...[...p.querySelectorAll('.on')].map(i => getComputedStyle(i).backgroundColor)])] }), {}));
+    const colors = () => page.locator('.areas:visible').evaluate(e => [...e.querySelectorAll('.steps')].reduce((all, p) => ({ ...all, [p.dataset.level]: [...new Set([...(all[p.dataset.level] ?? []), ...[...p.querySelectorAll('.on')].map(i => getComputedStyle(i).backgroundColor)])] }), {}));
     const colored = Object.values(await colors());
     assert.ok(colored.every(c => c.length === 1) && new Set(colored.flat()).size === 6, 'sechs Stufen, sechs Farben');
     await page.getByText('Leisten nach Stufe färben').click();

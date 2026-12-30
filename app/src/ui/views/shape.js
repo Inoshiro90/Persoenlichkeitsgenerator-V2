@@ -6,9 +6,10 @@ import { rollDice } from '../../domain/engine.js';
 import { currentMethod as method } from '../../domain/methods.js';
 import { adjective, ARCHETYPES, effects, LEVELS, levelIn, MBTI, openQuestions, searchAdjectives, sideFrom, solve, suggest, toDice, toList, traitName, withSources } from '../../domain/shape.js';
 import { keepStorage } from '../../infrastructure/files.js';
+import { steps } from '../charts.js';
 import { h } from '../dom.js';
 import { icon } from '../icons.js';
-import { act, ask, button, card } from '../parts.js';
+import { act, ask, button, card, switchFor } from '../parts.js';
 
 const WAYS = { quiz: 'split', kit: 'blocks', mixer: 'sliders-vertical' };
 const COUNTS = [10, 20, 40];
@@ -46,7 +47,8 @@ function single(label, values, current, choose) {
 /** Regler einer Eigenschaft. `update` zeigt den Stand, ohne ihn neu aufzubauen, sonst entglitte er beim Ziehen. */
 function slider(id, paint) {
   const name = traitName(id), now = h('p', { class: 'now' }), why = h('p', { class: 'meta' });
-  const thumb = h('m3e-slider-thumb', { 'aria-label': name }), track = h('m3e-slider', { min: 0, max: LEVELS.length - 1, step: 1, discrete: true }, thumb);
+  const thumb = h('m3e-slider-thumb', { 'aria-label': name }), track = h('m3e-slider', { min: LEVELS[0], max: LEVELS.at(-1), step: 1 }, thumb);
+  const segments = h('div', { class: 'segments' }, steps(LEVELS[0]), track);   // der Regler selbst ist durchsichtig, zu sehen sind die Segmente
   const drop = h('m3e-button', { size: 'extra-small', 'aria-label': t('shape.dropFor', { name }), onclick: () => {
     const wishes = new Map(state.wishes);
     wishes.delete(id);
@@ -54,7 +56,7 @@ function slider(id, paint) {
     paint();
     thumb.focus();
   } }, t('shape.drop'));
-  const view = h('section', { class: 'trait shaped' }, h('div', { class: 'row title' }, h('h3', {}, name), drop), why, now, track,
+  const view = h('section', { class: 'trait shaped' }, h('div', { class: 'row title' }, h('h3', {}, name), drop), why, now, segments,
     h('div', { class: 'ends', 'aria-hidden': 'true' }, h('span', {}, adjective(id, LEVELS[0])), h('span', {}, adjective(id, LEVELS.at(-1)))));
   const update = () => {
     const level = levelIn(state.dice, id), wish = state.wishes.get(id), word = adjective(id, level);
@@ -63,12 +65,17 @@ function slider(id, paint) {
     why.hidden = !wish?.why;
     why.textContent = wish?.why ?? '';
     now.textContent = `${word} · ${t(`level.${level}`)}`;
-    thumb.value = LEVELS.indexOf(level);
+    segments.firstChild.replaceWith(steps(level));
+    thumb.value = level;
     thumb.setAttribute('aria-valuetext', word);
   };
+  let byKey;
+  track.addEventListener('keydown', () => { byKey = true; }, true);
+  track.addEventListener('pointerdown', () => { byKey = false; }, true);
   track.addEventListener('input', () => {
-    const level = LEVELS[Math.round(thumb.value)], old = state.wishes.get(id);
-    if (level !== levelIn(state.dice, id)) apply(new Map(state.wishes).set(id, { lo: level, hi: level, picked: old?.picked }));
+    const now = levelIn(state.dice, id), old = state.wishes.get(id);
+    const level = Math.round(thumb.value) || (byKey ? -Math.sign(now) : now);   // die Mitte ist keine Stufe: Tasten springen darüber, beim Ziehen bleibt es bis zur nächsten
+    if (level !== now) apply(new Map(state.wishes).set(id, { lo: level, hi: level, picked: old?.picked }));
     paint();
   });
   update();
@@ -77,7 +84,7 @@ function slider(id, paint) {
 
 /** Gewürfelte und neue Stufe auf einer Linie. */
 const change = ({ id, before, after }) => h('li', {}, h('strong', {}, traitName(id)), h('small', {}, t('shape.becomes', { before: adjective(id, before), after: adjective(id, after) })),
-  h('div', { class: 'line', 'aria-hidden': 'true' }, [['old', before], ['new', after]].map(([kind, level]) => h('i', { class: kind, style: `left: ${LEVELS.indexOf(level) * 20}%` }))));
+  steps(after, before));
 
 const SHOWN = 8;
 function effectsCard() {
@@ -93,7 +100,7 @@ function effectsCard() {
       dice > 0 && h('p', { class: 'meta' }, t('shape.dice', { rest: all.length - flips, dice, all: state.dice.length })),
       all.length > 0 && list(all.slice(0, SHOWN)), more].filter(Boolean));
   };
-  return { view: card(t('shape.effects'), box), update };
+  return { view: card(t('shape.effects'), box, switchFor('levelColors')), update };
 }
 
 /** Archetyp, MBTI-Typ und Adjektive, daneben die Vorgaben mit Reglern. */

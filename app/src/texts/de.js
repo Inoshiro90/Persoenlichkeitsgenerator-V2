@@ -40,7 +40,7 @@ export default {
   'shape.mixer': 'Mischpult',
   'shape.mixer.text': 'Stelle jede Eigenschaft mit einem Regler ein und sieh zu, wie die anderen mitwandern.',
   'shape.mixer.good': 'Gut, wenn du alles selbst bestimmen willst.',
-  'shape.mixer.lead': 'Jede Eigenschaft hat einen Regler. Was du anfasst, bleibt stehen und wird farbig. Die übrigen Regler wandern mit.',
+  'shape.mixer.lead': 'Jede Eigenschaft hat einen Regler. Was du anfasst, bleibt stehen und bekommt eine farbige Kopfzeile. Die übrigen Regler wandern mit.',
   'shape.note': 'Hinweis:',
   'shape.disputed': 'PMAI (die Archetypen) und MBTI sind als psychometrische Erhebungsinstrumente umstritten. Sie dienen hier als Einstieg, weil viele diese Konzepte kennen. Deine Auswahl wird in ein System übertragen, das geprüfte Erhebungsinstrumente verwendet.',
   'shape.archetype': 'Archetyp',

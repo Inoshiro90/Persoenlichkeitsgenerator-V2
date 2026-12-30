@@ -130,6 +130,14 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     await page.mouse.move(track.x + 3, track.y + track.height / 2, { steps: 4 });
     await page.mouse.up();
     assert.equal(await thumb.getAttribute('aria-valuetext'), 'heuchlerisch', 'mit der Maus gezogen');
+    const levels = [], level = () => page.locator('.segments .steps').first().getAttribute('data-level');
+    for (let i = 0; i < 6; i++) { levels.push(await level()); await page.keyboard.press('ArrowRight'); }
+    assert.deepEqual(levels, ['-3', '-2', '-1', '1', '2', '3'], 'Tasten springen über die Mitte');
+    for (let i = 0; i < 5; i++) await page.keyboard.press('ArrowLeft');
+    assert.equal(await level(), '-3', 'und zurück');
+    /** Abstand zwischen dem sichtbaren Kreis und dem durchsichtigen Griff. */
+    const apart = await page.evaluate(() => { const at = document.querySelector('.segments .at').getBoundingClientRect(), grip = document.querySelector('m3e-slider-thumb').getBoundingClientRect(); return Math.abs(at.left - (grip.left + grip.right) / 2); });
+    assert.ok(apart < 4, `Kreis und Griff liegen ${apart} px auseinander`);
     await audit(page, `${device}-formen-mischpult`);
 
     await page.getByText('Andere Art wählen').click();

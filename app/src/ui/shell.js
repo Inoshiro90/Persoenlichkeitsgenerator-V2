@@ -39,8 +39,9 @@ export function mountShell(root) {
   const dark = matchMedia('(prefers-color-scheme: dark)'), printing = matchMedia('print');
   const paint = () => {
     if (printing.matches) return;
-    const { scheme: wanted, contrast } = getSettings(), scheme = wanted === 'auto' ? (dark.matches ? 'dark' : 'light') : wanted;
+    const { scheme: wanted, contrast, levelColors } = getSettings(), scheme = wanted === 'auto' ? (dark.matches ? 'dark' : 'light') : wanted;
     Object.assign(theme, { scheme, contrast });
+    theme.classList.toggle('colored', levelColors === 'shown');
     document.documentElement.style.colorScheme = scheme;
   };
   paint();

@@ -148,15 +148,14 @@ m3e-search-bar { width: 100%; }
 .shaped:not(.set) > .title { color: var(--md-sys-color-on-surface); background: var(--md-sys-color-surface-container-highest); }
 .shaped > .title { min-height: 48px; }
 .shaped .title m3e-button { --md-sys-color-primary: currentColor; }
-.shaped m3e-slider { display: block; width: 100%; margin-top: 8px; }
+.segments { display: grid; align-items: center; margin-top: 4px; }
+.segments > * { grid-area: 1 / 1; }
+.segments .steps { margin-block: 0; }
+.segments m3e-slider { z-index: 2; min-width: 0; --m3e-slider-active-track-color: transparent; --m3e-slider-inactive-track-color: transparent; --m3e-slider-thumb-color: transparent; --m3e-slider-tick-active-color: transparent; --m3e-slider-tick-inactive-color: transparent; }
 .now { font-weight: 500; text-align: center; }
 .ends { display: flex; justify-content: space-between; gap: 12px; font-size: .875rem; color: var(--md-sys-color-on-surface-variant); }
 .changes > li { padding: 8px 0; }
 .changes > li + li { border-top: 1px solid var(--md-sys-color-outline-variant); }
-.line { position: relative; height: 8px; margin: 6px 6px 2px; border-radius: 4px; background: var(--md-sys-color-outline-variant); }
-.line i { position: absolute; top: -2px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; }
-.line .old { border: 2px solid var(--md-sys-color-outline); }
-.line .new { background: var(--md-sys-color-primary); }
 .poles { margin: 4px 0 8px; }
 .steps { display: flex; gap: 4px; margin: 8px 7px 4px; }
 .steps i { position: relative; flex: 1; height: 8px; border-radius: 2px; background: var(--md-sys-color-outline-variant); }
@@ -168,7 +167,8 @@ m3e-search-bar { width: 100%; }
   width: 14px; height: 14px; border-radius: 50%; background: inherit; box-shadow: 0 0 0 2px var(--md-sys-color-surface); }
 .poles .ends > * { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 .poles .ends > :last-child { text-align: end; }
-.steps .at:nth-child(-n + 3)::after { right: auto; left: -7px; }
+.steps .was::after { content: ""; position: absolute; z-index: 1; top: -3px; right: -7px; width: 14px; height: 14px; border: 2px solid var(--md-sys-color-outline); border-radius: 50%; background: var(--md-sys-color-surface); }
+.steps :is(.at, .was):nth-child(-n + 3)::after { right: auto; left: -7px; }
 /* Farbe je Stufe. Rand, weil Gelb allein auf hellem Grund kaum zu sehen ist */
 .colored [data-level="-3"] { --level: light-dark(#c01f1f, #ff4d4d); }
 .colored [data-level="-2"] { --level: light-dark(#f07800, #ff9326); }

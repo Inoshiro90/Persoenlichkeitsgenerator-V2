@@ -10,7 +10,7 @@ import { getSettings, setSetting } from '../../infrastructure/settings.js';
 import { areaCharts } from '../charts.js';
 import { h } from '../dom.js';
 import { icon } from '../icons.js';
-import { act, areaGrid, ask, button, card, choice, combine, disclosure, dropdown, levelButton } from '../parts.js';
+import { act, areaGrid, ask, button, card, choice, combine, disclosure, dropdown, levelButton, switchFor } from '../parts.js';
 
 export function traitsTab(figure) {
   const { method, names, signal, save } = figure, { instruments } = figure.current.character;
@@ -110,20 +110,14 @@ export function traitsTab(figure) {
     return { panel, paint };
   });
 
-  const switchFor = name => {
-    const toggle = h('m3e-switch', { checked: getSettings()[name] === 'shown', 'aria-label': t(`figure.${name}`) });
-    toggle.addEventListener('change', () => setSetting(name, toggle.checked ? 'shown' : 'hidden'));
-    return h('label', { class: 'option' }, toggle, h('span', {}, t(`figure.${name}`)));
-  };
 
   const overview = h('p'), shown = h('p', { class: 'meta', role: 'status' }), adjectives = h('p', { class: 'adjectives' });
   const texts = [card(t('figure.adjectives'), combine('adjectives', '123'), switchFor('traitNames'), shown, adjectives), button(t('figure.rollAll'), () => roll(fields), 'filled'), choice('textLength')];   // fehlen in der Ansicht der Diagramme
-  const charts = [switchFor('levelColors'), h('p', { class: 'meta' }, t('chart.hint'))], grid = areaGrid(panels.map(p => p.panel));
+  const charts = [switchFor('levelColors'), h('p', { class: 'meta' }, t('chart.hint'))];
   const paint = () => {
-    const { view, levelColors } = getSettings();
+    const { view } = getSettings();
     texts.forEach(el => { el.hidden = view === 'charts'; });
     charts.forEach(el => { el.hidden = view !== 'charts'; });
-    grid.classList.toggle('colored', levelColors === 'shown');
     const { character, calculated } = figure.current;
     overview.textContent = [count('size.instruments', areas.length), count('size.traits', calculated.length), count('size.dice', fields.length),
       count('size.locked', fields.filter(f => lockedFields(method, character.locks).has(f)).length), Object.keys(character.origin).length > 0 && count('size.shaped', Object.keys(character.origin).length)].filter(Boolean).join(' · ');
@@ -136,5 +130,5 @@ export function traitsTab(figure) {
   return { paint, content: [
     choice('view'), texts[0], h('h2', {}, t('figure.areas')), overview, texts[1], texts[2],
     h('div', { class: 'controls' }, dropdown('sort'), combine('strengths', '123'), choice('side')), ...charts,
-    grid] };
+    areaGrid(panels.map(p => p.panel))] };
 }

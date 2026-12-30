@@ -18,6 +18,13 @@ export function choice(name) {
   return h('div', { class: 'field' }, h('span', { 'aria-hidden': 'true' }, t(`look.${name}`)), buttons);
 }
 
+/** Schalter für eine Geräteeinstellung mit den Werten `shown` und `hidden`. */
+export function switchFor(name) {
+  const toggle = h('m3e-switch', { checked: getSettings()[name] === 'shown', 'aria-label': t(`figure.${name}`) });
+  toggle.addEventListener('change', () => setSetting(name, toggle.checked ? 'shown' : 'hidden'));
+  return h('label', { class: 'option' }, toggle, h('span', {}, t(`figure.${name}`)));
+}
+
 /** Wie `choice`, als Auswahlliste für längere Beschriftungen. */
 export function dropdown(name) {
   const select = h('select', { id: name }, OPTIONS[name].map(value => h('option', { value, selected: getSettings()[name] === value }, t(`${name}.${value}`))));
