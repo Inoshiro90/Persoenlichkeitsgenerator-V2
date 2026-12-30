@@ -1,5 +1,11 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.8.0', date: '30.12.2026', points: [
+    'Du kannst eine neue Figur gezielt formen, auf drei Wegen: Entweder oder, Baukasten und Mischpult.',
+    'Im Baukasten beginnst du mit einem von zwölf Archetypen, einem MBTI-Typ oder einzelnen Adjektiven.',
+    'Die App ändert dafür möglichst wenige Würfel und zeigt, was sich dadurch mit ändert. Die gewürfelten Augenzahlen bleiben gespeichert.',
+    'Sicherungen aus dieser Version lassen sich in älteren Versionen nicht einlesen, ältere hier weiterhin.',
+  ] },
   { version: '0.7.3', date: '30.12.2026', points: [
     'Alle mittleren Beschreibungen sind neu gefasst. Sie folgen dem Kern der jeweiligen Skala, passen zu allen Aussagen ihrer Stufe und sind wörtlich zu verstehen.',
   ] },

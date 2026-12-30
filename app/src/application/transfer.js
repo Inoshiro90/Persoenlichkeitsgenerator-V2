@@ -5,7 +5,7 @@ import { download } from '../infrastructure/files.js';
 import { markSaved, readSaved } from '../infrastructure/settings.js';
 import { checkCharacter, NAME_MAX, putCharacters } from './characters.js';
 
-const FORMAT = 'persoenlichkeitsgenerator', FORMAT_VERSION = 4;   // 2: mit Erzähltexten, 3: mit gemerkten Kernsätzen, 4: mit Notizen und Kurzporträt
+const FORMAT = 'persoenlichkeitsgenerator', FORMAT_VERSION = 5;   // 2: mit Erzähltexten, 3: mit gemerkten Kernsätzen, 4: mit Notizen und Kurzporträt, 5: mit Ursprung angepasster Würfel
 export const FILE_MAX = 50_000_000;   // rund 5.000 vollständige Figuren
 
 export const exportText = characters => JSON.stringify({ format: FORMAT, formatVersion: FORMAT_VERSION, exportedAt: Date.now(), characters }, null, 1);
@@ -32,7 +32,7 @@ export function parseFile(text) {
 }
 
 /** Alles außer den Zeitpunkten. Die Reihenfolge der Würfel, Instrumente und Sperren ist unerheblich. */
-const content = c => JSON.stringify([c.name, c.methodVersion, c.instruments.toSorted((a, b) => a - b), Object.entries(c.dice).sort(), Object.entries(c.sentences ?? {}).sort(), c.locks.toSorted(), c.narrative, Object.entries(c.notes ?? {}).sort(), Object.entries(c.pins ?? {}).sort()]);
+const content = c => JSON.stringify([c.name, c.methodVersion, c.instruments.toSorted((a, b) => a - b), Object.entries(c.dice).sort(), Object.entries(c.sentences ?? {}).sort(), c.locks.toSorted(), c.narrative, Object.entries(c.notes ?? {}).sort(), Object.entries(c.pins ?? {}).sort(), Object.entries(c.origin ?? {}).sort()]);
 
 /** Vergleicht mit dem Bestand, ohne etwas zu schreiben. `stored` nennt den Bestand nach Kennung. */
 export async function planImport(list) {

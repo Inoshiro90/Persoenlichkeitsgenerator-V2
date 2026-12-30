@@ -118,6 +118,50 @@ a { color: var(--md-sys-color-primary); }
 select { width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--md-sys-color-outline); border-radius: 8px; font: inherit; color: inherit; background: var(--md-sys-color-surface); }
 m3e-search-bar { width: 100%; }
 
+/* Figur gezielt formen */
+.ways, .counts { display: grid; gap: 12px; width: 100%; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.counts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); }
+.way { display: flex; gap: 16px; align-items: flex-start; padding: 16px; border: 0; border-radius: 16px; font: inherit; text-align: start; text-decoration: none; cursor: pointer;
+  color: var(--md-sys-color-on-secondary-container); background: var(--md-sys-color-secondary-container); }
+.way svg { flex: none; }
+.way > span { display: grid; gap: 4px; }
+.way small { color: inherit; }
+.shape { display: grid; gap: 16px; align-items: start; }
+.shape > *, .column > * { min-width: 0; }
+.column { display: grid; gap: 16px; }
+@media (min-width: 720px) { .shape { grid-template-columns: repeat(2, minmax(0, 1fr)); } .wide, .double { grid-column: 1 / -1; } }
+@media (min-width: 1200px) { .shape { grid-template-columns: repeat(3, minmax(0, 1fr)); } .double { grid-column: span 2; } }
+.note { padding: 12px 16px; border-radius: 12px; background: var(--md-sys-color-surface-container-high); }
+.types { display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); gap: 8px; width: 100%; }
+.letters { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 0; }
+.letters dt { font-weight: 700; }
+.letters dd { margin: 0; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill { display: inline-flex; align-items: center; padding-left: 16px; border-radius: 24px; color: var(--md-sys-color-on-secondary-container); background: var(--md-sys-color-secondary-container); }
+.pill m3e-icon-button { --md-sys-color-on-surface-variant: var(--md-sys-color-error); }
+.pill svg { stroke-width: 3; }
+.mixer { display: grid; gap: 12px; width: 100%; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); }
+.shaped:not(.set) > .title { color: var(--md-sys-color-on-surface); background: var(--md-sys-color-surface-container-highest); }
+.shaped > .title { min-height: 48px; }
+.shaped .title m3e-button { --md-sys-color-primary: currentColor; }
+.shaped m3e-slider { display: block; width: 100%; margin-top: 8px; }
+.now { font-weight: 500; text-align: center; }
+.ends { display: flex; justify-content: space-between; gap: 12px; font-size: .875rem; color: var(--md-sys-color-on-surface-variant); }
+.changes > li { padding: 8px 0; }
+.changes > li + li { border-top: 1px solid var(--md-sys-color-outline-variant); }
+.line { position: relative; height: 8px; margin: 6px 6px 2px; border-radius: 4px; background: var(--md-sys-color-outline-variant); }
+.line i { position: absolute; top: -2px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; }
+.line .old { border: 2px solid var(--md-sys-color-outline); }
+.line .new { background: var(--md-sys-color-primary); }
+.big { font-size: 2rem; line-height: 1.1; color: var(--md-sys-color-primary); }
+.duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; width: 100%; }
+.duo button { min-height: 120px; padding: 8px; border: 0; border-radius: 16px; font: inherit; font-size: 1.25rem; font-weight: 500; overflow-wrap: anywhere; cursor: pointer;
+  color: var(--md-sys-color-on-primary-container); background: var(--md-sys-color-primary-container); }
+.own { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.own m3e-form-field { width: 14rem; }
+.stack > .field { width: 100%; }
+.field > select { justify-self: stretch; }
+
 /* Spielkarte: steht neben der App und erscheint nur auf Papier */
 .sheet { display: none; }
 @media print {

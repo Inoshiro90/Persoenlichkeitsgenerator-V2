@@ -54,12 +54,12 @@ export function traitsTab(figure) {
 
   const openDice = new Set();
   function dice({ id: traitId, parts }) {
-    const { locks } = figure.current.character;
+    const { locks, origin } = figure.current.character;
     return [h('p', { class: 'meta' }, t('figure.diceHint')), h('ul', { class: 'plain' }, parts.map(({ field, mirrored, rolled, value }) => {
       const name = fieldName(field), users = dependents(method, instruments, [field]);
       const holders = users.filter(trait => locks.includes(trait.id)).map(trait => trait.name);
       return h('li', { class: 'row' },
-        h('span', {}, `${name}: ${t(mirrored ? 'figure.mirrored' : 'figure.value', { rolled, value })}`,
+        h('span', {}, `${name}: ${t(mirrored ? 'figure.mirrored' : 'figure.value', { rolled, value })}${field in origin ? t('figure.origin', { n: origin[field] }) : ''}`,
           h('small', {}, count('figure.usedBy', users.length), holders.length > 0 && ` · ${t('figure.lockedBy', { names: holders.join(', ') })}`)),
         // Hält eine gesperrte Eigenschaft den Würfel fest, lässt er sich nur dort lösen
         lockButton(name, [field], { selected: locks.includes(field) || holders.length > 0, disabled: holders.length > 0, key: `lock ${traitId} ${field}` }),
@@ -110,7 +110,7 @@ export function traitsTab(figure) {
   const paint = () => {
     const { character, calculated } = figure.current;
     overview.textContent = [count('size.instruments', areas.length), count('size.traits', calculated.length), count('size.dice', fields.length),
-      count('size.locked', fields.filter(f => lockedFields(method, character.locks).has(f)).length)].join(' · ');
+      count('size.locked', fields.filter(f => lockedFields(method, character.locks).has(f)).length), Object.keys(character.origin).length > 0 && count('size.shaped', Object.keys(character.origin).length)].filter(Boolean).join(' · ');
     const list = adjectiveList(figure.current, getSettings());
     shown.textContent = t('figure.shown', { n: list.length, all: calculated.length });
     adjectives.textContent = list.join(', ');

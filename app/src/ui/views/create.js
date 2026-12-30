@@ -46,5 +46,6 @@ export function renderCreate(main) {
   });
   main.append(h('form', { onsubmit: e => { e.preventDefault(); submit(); } }, card(t('create.title'),
     h('m3e-form-field', {}, h('label', { slot: 'label', for: 'name' }, t('create.name')), name),
-    h('h3', {}, t('create.scope')), scopes, custom, roll, h('p', { class: 'meta' }, t('create.hint'), ' ', h('a', { href: '#/about' }, t('about.link'))))));
+    h('h3', {}, t('create.scope')), scopes, custom, roll, h('p', { class: 'meta' }, t('create.hint'), ' ', h('a', { href: '#/about' }, t('about.link'))))),
+    card(t('shape.open'), h('p', {}, t('shape.intro')), h('m3e-button', { variant: 'tonal', href: '#/shape' }, t('shape.open'))));
 }

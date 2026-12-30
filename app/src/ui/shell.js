@@ -11,10 +11,12 @@ import { renderConfigure } from './views/configure.js';
 import { renderCreate } from './views/create.js';
 import { renderFigure } from './views/figure.js';
 import { renderManage } from './views/manage.js';
+import { renderShape } from './views/shape.js';
 
 /** Module der Oberfläche. `render(main, signal, { param, tab, setTitle })` füllt den Bereich, `signal` endet beim Verlassen, `param` und `tab` stehen in der Adresse dahinter. */
 const AREAS = [
   { id: 'create', icon: 'dices', render: renderCreate },
+  { id: 'shape', parent: 'create', render: renderShape },
   { id: 'manage', icon: 'users', render: renderManage },
   { id: 'figure', parent: 'manage', render: renderFigure },
   { id: 'configure', icon: 'settings', render: renderConfigure },

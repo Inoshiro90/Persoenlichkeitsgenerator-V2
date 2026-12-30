@@ -14,15 +14,21 @@ const BACKUPS_MAX = 20;   // je Figur
 export const NOTES = Object.freeze({ role: 100, look: 500, secret: 1000, text: 10_000 });
 const summary = results => Object.fromEntries(results.map(({ id, sum, level }) => [id, { sum, level }]));
 
-/** Würfelt eine neue Figur, ohne sie zu speichern. */
-export function generateCharacter(name, instruments, die) {
-  const dice = rollDice(currentMethod, instruments, die), createdAt = Date.now(), calculated = calculate(currentMethod, instruments, dice);
+function newCharacter(name, instruments, dice, origin = {}) {
+  const createdAt = Date.now(), calculated = calculate(currentMethod, instruments, dice);
   return {
     id: crypto.randomUUID(), name, createdAt, changedAt: createdAt,
     methodVersion: currentMethod.version, instruments: [...instruments], locks: [], dice,
-    results: summary(calculated), sentences: chooseSentences(currentMethod.version, calculated), narrative: emptyNarrative(currentMethod.version), notes: {}, pins: {},
+    results: summary(calculated), sentences: chooseSentences(currentMethod.version, calculated), narrative: emptyNarrative(currentMethod.version), notes: {}, pins: {}, origin,
   };
 }
+
+/** Würfelt eine neue Figur, ohne sie zu speichern. */
+export const generateCharacter = (name, instruments, die) => newCharacter(name, instruments, rollDice(currentMethod, instruments, die));
+
+/** Neue vollständige Figur aus gezielt geänderten Würfeln, ohne sie zu speichern. `origin` behält die gewürfelte Augenzahl jedes geänderten Würfels. */
+export const shapeCharacter = (name, rolled, dice) =>
+  newCharacter(name, currentMethod.scopes.full, dice, Object.fromEntries(Object.entries(rolled).filter(([field, value]) => dice[field] !== value)));
 
 /** Rechnet eine Figur mit ihrer eigenen Methodenversion nach. Weicht etwas vom Gespeicherten ab, wird sie nicht angezeigt. */
 export function calculateCharacter({ id, methodVersion, instruments, dice, results, sentences }) {
@@ -39,7 +45,7 @@ export function checkCharacter(raw) {
   const need = (ok, what) => ok || fail('error.character.damaged', what);
   const isTime = n => Number.isSafeInteger(n) && n >= 0 && n <= 8.64e15;
   need(raw && typeof raw === 'object', 'keine Figur');
-  const { id, name, createdAt, changedAt = createdAt, methodVersion, instruments, locks = [], dice, results, notes = {}, pins = {} } = raw;   // Notizen und Austausch im Kurzporträt gibt es ab JSON-Format 4
+  const { id, name, createdAt, changedAt = createdAt, methodVersion, instruments, locks = [], dice, results, notes = {}, pins = {}, origin = {} } = raw;   // Notizen und Austausch im Kurzporträt gibt es ab JSON-Format 4, den Ursprung geänderter Würfel ab 5
   need(typeof id === 'string' && /^[\w-]{1,64}$/.test(id), 'Kennung');
   need(typeof name === 'string' && name.trim() && name.length <= NAME_MAX, 'Name');
   need(isTime(createdAt) && isTime(changedAt), 'Zeitpunkt');
@@ -47,10 +53,11 @@ export function checkCharacter(raw) {
   const method = getMethod(methodVersion), narrative = checkNarrative(raw.narrative === undefined ? { ...emptyNarrative(methodVersion), version: methodVersion } : raw.narrative);   // JSON-Format 1: das erste Regelwerk der Methode
   need(getRules(narrative.version).method === methodVersion, 'Erzählregeln passen nicht zur Methode');
   for (const list of [instruments, locks]) need(Array.isArray(list) && new Set(list).size === list.length, 'Liste');
-  for (const part of [dice, results, notes, pins]) need(part && typeof part === 'object' && !Array.isArray(part), 'Würfel, Ergebnisse oder Notizen');
+  for (const part of [dice, results, notes, pins, origin]) need(part && typeof part === 'object' && !Array.isArray(part), 'Würfel, Ergebnisse oder Notizen');
   need(Object.entries(notes).every(([key, text]) => Object.hasOwn(NOTES, key) && typeof text === 'string' && text && text.length <= NOTES[key]), 'Notizen');
   const fields = fieldsOf(method, instruments), traits = traitsOf(method, instruments);
   need(Object.keys(dice).length === fields.length, 'Würfel');
+  need(Object.entries(origin).every(([field, value]) => fields.includes(field) && Number.isInteger(value) && value >= 1 && value <= 6 && value !== dice[field]), 'Ursprung der Würfel');
   need(locks.every(l => fields.includes(l) || traits.some(t => t.id === l)), 'Sperren');
   need(Object.entries(pins).every(([place, pin]) => (PORTRAIT_TRAITS.includes(Number(place)) ? traits.some(t => t.id === pin) : PORTRAIT_TEXTS.includes(place) && typeof pin === 'string' && /^[\w-]{1,64}$/.test(pin))), 'Kurzporträt');
   const sentences = raw.sentences === undefined ? oldSentences(methodVersion, calculate(method, instruments, dice)) : raw.sentences;   // bis JSON-Format 2
@@ -58,7 +65,7 @@ export function checkCharacter(raw) {
     id, name, createdAt, changedAt, methodVersion, instruments: [...instruments], locks: [...locks],
     dice: Object.fromEntries(fields.map(f => [f, dice[f]])),
     results: summary(calculateCharacter({ ...raw, sentences })), sentences: Object.fromEntries(traits.map(({ id }) => [id, sentences[id]])), narrative,
-    notes: { ...notes }, pins: { ...pins },
+    notes: { ...notes }, pins: { ...pins }, origin: { ...origin },
   };
 }
 
@@ -74,7 +81,7 @@ export async function saveNewCharacter(character) {
 
 /** Figur mit nachgerechneten Ergebnissen, `undefined` wenn es sie nicht gibt. */
 export async function loadCharacter(id) {
-  const stored = await db.get('characters', id), character = stored && { notes: {}, pins: {}, ...stored };   // Figuren vor Version 0.7 haben beides nicht
+  const stored = await db.get('characters', id), character = stored && { notes: {}, pins: {}, origin: {}, ...stored };   // fehlt bei Figuren vor Version 0.7 und 0.8
   return character && { character, calculated: calculateCharacter(character) };
 }
 
@@ -142,11 +149,12 @@ export function rerollCharacter(base, fields, die = rollDie) {
   for (const { id, level } of calculated) if (level * base.results[id].level > 0) sentences[id] = base.sentences[id];
   const changes = dependents(method, base.instruments, rolled.filter(f => dice[f] !== base.dice[f]))
     .map(({ id, name }) => ({ id, name, before: base.results[id], after: results[id] }));
-  return { dice, results, sentences, rolled, locked: fields.length - rolled.length, changes };
+  const origin = Object.fromEntries(Object.entries(base.origin ?? {}).filter(([field]) => !rolled.includes(field)));   // neu gewürfelt ist nicht mehr angepasst
+  return { dice, results, sentences, origin, rolled, locked: fields.length - rolled.length, changes };
 }
 
 /** Übernimmt neu gewürfelte Augenzahlen. Der bisherige Stand bleibt als früherer Stand erhalten. */
-export const applyReroll = (base, { dice, results, sentences }) => update(base, { dice, results, sentences }, 'reroll');
+export const applyReroll = (base, { dice, results, sentences, origin }) => update(base, { dice, results, sentences, origin }, 'reroll');
 
 export async function deleteCharacter(base) {
   await db.write(['characters', 'backups'], async tx => {

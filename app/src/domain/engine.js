@@ -2,7 +2,7 @@
 // Abhängigkeiten haben genau eine Ebene: Feld zu Eigenschaft. Darum braucht es keine Reihenfolge, und Zyklen sind ausgeschlossen.
 import { fail } from './errors.js';
 
-const parse = ref => (ref.startsWith('-') ? { field: ref.slice(1), mirrored: true } : { field: ref, mirrored: false });
+export const parse = ref => (ref.startsWith('-') ? { field: ref.slice(1), mirrored: true } : { field: ref, mirrored: false });
 
 /** Die neun Felder einer Eigenschaft, ohne Vorzeichen. */
 export const ownFields = trait => trait.fields.map(ref => parse(ref).field);
