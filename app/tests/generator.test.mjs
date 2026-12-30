@@ -22,9 +22,9 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'li
     const levels = Object.values((await stored(page))[0].results).map(r => String(Math.abs(r.level)));
     // Antippen schaltet um: moderat und stark, nur stark, schwach und stark, alle, moderat und stark, nur stark, keine Auswahl = alle
     for (const [tap, chosen] of [['1', '23'], ['2', '3'], ['1', '13'], ['123', '123'], ['1', '23'], ['2', '3'], ['3', '123']]) {
-      await page.locator(`m3e-filter-chip[value="${tap}"]`).click();
+      await page.locator(`[aria-label="Gezeigte Adjektive"] m3e-filter-chip[value="${tap}"]`).click();
       await page.getByText(`${levels.filter(l => chosen.includes(l)).length} von 191 gezeigt`).waitFor();
-      const lit = await page.locator('m3e-filter-chip').evaluateAll(all => all.filter(s => s.selected).map(s => s.value));
+      const lit = await page.locator('[aria-label="Gezeigte Adjektive"] m3e-filter-chip').evaluateAll(all => all.filter(s => s.selected).map(s => s.value));
       assert.deepEqual(lit, chosen === '123' ? ['123', '1', '2', '3'] : [...chosen]);
     }
     await page.getByText('Eigenschaften in Klammern zeigen').click();
