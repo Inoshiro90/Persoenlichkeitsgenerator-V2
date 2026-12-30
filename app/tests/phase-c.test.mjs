@@ -26,15 +26,32 @@ const saved = (page, check, value) => page.waitForFunction(async ({ check, value
 for (const [device, width, height, colorScheme, version] of [['smartphone', 390, 844, 'dark', 6], ['desktop', 1280, 800, 'light', 6], ['desktop-alt', 1280, 800, 'light', 4]]) {   // Regelwerk 4 haben ältere Figuren
   test(`Kurzporträt und Notizen auf ${device}: höchstens zwei Bildschirme, austauschen, von selbst speichern, Würfel bleiben`, async t => {
     const { page } = await open(t, { viewport: { width, height }, colorScheme });
-    const last = version === 6 ? 8 : 9, fixed = version === 6 ? 'love' : 'motive', at = version === 6 ? 6 : 5;
+    const last = version === 6 ? 7 : 9, fixed = version === 6 ? 'love' : 'motive', at = version === 6 ? 6 : 5;
     await mira(page, { narrative: { version, edits: {}, own: [], log: [] } });
     const [before] = await stored(page), items = page.locator('.portrait > li:visible');
     await items.nth(last).waitFor();
+    if (version === 6) {
+      const sentences = page.locator('.portrait .narrative:visible');
+      assert.equal(await sentences.count(), 0, 'anfangs zugeklappt');
+      assert.match(await items.nth(1).innerText(), /^Bedürfnisse: \S+$/);
+      await audit(page, `${device}-zugeklappt`);
+      await press(page, 'Alle aufklappen');
+      await sentences.nth(last).waitFor();
+      await press(page, 'Alle einklappen');
+      await page.waitForFunction(() => !document.querySelector('.portrait details[open]'));
+      await items.nth(1).locator('summary').click();
+      await sentences.first().waitFor();
+      assert.equal(await sentences.count(), 1, 'einzeln aufklappbar');
+      await items.nth(1).locator('summary').click();
+    }
     const pages = await page.evaluate(() => { const main = document.querySelector('main'); return main.scrollHeight / main.clientHeight; });
     assert.ok(pages <= 2, `${pages} Bildschirme`);
+    const unfoldAll = async () => { if (version === 6) { await press(page, 'Alle aufklappen'); await page.locator('.portrait .narrative:visible').nth(last).waitFor(); } };
+    await unfoldAll();
     const old = await items.allTextContents();
     await page.reload();
     await items.nth(last).waitFor();
+    await unfoldAll();
     assert.deepEqual(await items.allTextContents(), old, 'gleiche Figur, gleiches Kurzporträt');
 
     if (version === 4) {
@@ -87,7 +104,7 @@ test('Spielkarte: eine Seite A4 ohne Geheimnis, im Druck steht nur sie', async t
   assert.deepEqual(await page.evaluate(() => [...document.body.children].filter(e => e.getClientRects().length).map(e => e.className)), ['sheet']);
   const card = await page.locator('.sheet').innerText();
   assert.ok(card.startsWith('Mira') && !/Verrat|Privat/.test(card));
-  assert.equal(await page.locator('.sheet dd').count(), 9);
+  assert.equal(await page.locator('.sheet dd').count(), 8);
   if (engine === 'chromium') assert.equal((await page.pdf({ preferCSSPageSize: true })).toString('latin1').match(/\/Type\s*\/Page\b/g).length, 1);   // nur dort lässt sich ein PDF erzeugen
   await page.emulateMedia({ media: 'screen' });
   await page.goto(base + '#/manage');
@@ -154,6 +171,9 @@ test('Neue Erzählregeln gelten für ältere Figuren nur auf Wunsch, der alte St
   await dialog(page).getByText('Übernehmen', { exact: true }).click();
   await saved(page, 'narrative', { ...narrative, version: 6, edits: {} });
   await page.getByRole('button', { name: 'Änderungen ansehen' }).waitFor({ state: 'hidden' });
+  await tab(page, 'Erzähltexte');
+  await page.locator('.area:visible').getByText('Überzeugungen').waitFor();
+  assert.equal(await page.locator('.area:visible').getByText('Innere Konflikte').count(), 0);
   assert.deepEqual(await page.evaluate(async () => (await (await import('./src/application/characters.js')).listBackups()).states.map(s => [s.reason, s.character.narrative.version])), [['rules', 2]]);
 });
 

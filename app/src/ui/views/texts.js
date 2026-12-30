@@ -70,7 +70,8 @@ export function textsTab(figure) {
       ]));
   }
 
-  const panels = getRules(now().narrative.version).categories.map(category => {
+  /** Die Abschnitte hängen vom Regelwerk ab und werden beim Umstellen neu gebaut. */
+  const build = ({ categories, retired = [] }) => categories.map(category => {
     const body = h('div', { class: 'stack' }), info = h('small');
     const panel = h('m3e-expansion-panel', { 'data-area': category }, h('span', { slot: 'header', class: 'area' }, t(`category.${category}`), info), body);
     let entries = [];
@@ -83,7 +84,7 @@ export function textsTab(figure) {
     ] : []));
     panel.addEventListener('opening', () => queueMicrotask(fill));
     panel.addEventListener('closed', fill);
-    return { panel, paint: all => { entries = all.filter(e => e.category === category); info.textContent = count('size.texts', entries.length); fill(); } };
+    return { panel, paint: all => { entries = all.filter(e => e.category === category); panel.hidden = retired.includes(category) && !entries.length; info.textContent = count('size.texts', entries.length); fill(); } };
   });
 
   const pair = ({ a, b, shared }) => h('li', {}, t('analyse.pair', { a: names.get(a), aText: about(a).short, b: names.get(b), bText: about(b).short }),
@@ -100,11 +101,19 @@ export function textsTab(figure) {
     })];
   }
 
+  let built, panels;
+  const areas = h('div');
   const summary = h('p', { role: 'status' }), linkBox = h('div', { class: 'stack' }), sorted = h('div', { class: 'stack' }), log = h('div', { class: 'stack' });
   const paint = () => {
     const all = narrativeEntries(now()), visible = visibleEntries(all, getSettings().evidence), out = all.filter(e => e.status);
     const filtered = all.length - visible.length - out.length;
     summary.textContent = [count('size.texts', visible.length), filtered > 0 && t('analyse.filtered', { n: filtered })].filter(Boolean).join(' · ');
+    const rules = getRules(now().narrative.version);
+    if (rules !== built) {
+      built = rules;
+      panels = build(rules);
+      areas.replaceChildren(areaGrid(panels.map(p => p.panel)));
+    }
     panels.forEach(p => p.paint(visible));
     linkBox.replaceChildren(...links());
     sorted.replaceChildren(h('p', {}, t('analyse.sortedHint')), fold('sorted', t('analyse.sorted', { n: out.length }), () => [h('ul', { class: 'plain' }, out.map(e => h('li', { class: 'row' },
@@ -117,6 +126,6 @@ export function textsTab(figure) {
 
   return { paint, content: [
     card(t('analyse.title'), h('p', {}, t('analyse.hint')), summary, choice('evidence')),
-    areaGrid(panels.map(p => p.panel)),
+    areas,
     h('div', { class: 'cards' }, card(t('analyse.links'), linkBox), card(t('analyse.sortedTitle'), sorted), card(t('analyse.logTitle'), log))] };
 }

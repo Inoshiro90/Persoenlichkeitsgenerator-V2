@@ -30,7 +30,7 @@ for (const [version, number] of [[1, 3], [2, 4], [1, 5], [2, 6]]) test(`Regelwer
   }
   for (const scope of [quick, balanced, full]) {   // jeder Umfang kann jede Rubrik füllen
     const own = new Set(traitsOf(method, scope).map(trait => trait.id));
-    for (const c of rules.categories.filter(c => !rules.sections?.[c])) assert.ok(all.some(r => r.category === c && r.when.every(w => own.has(w.id))), c);
+    for (const c of rules.categories.filter(c => !rules.sections?.[c] && !rules.retired?.includes(c))) assert.ok(all.some(r => r.category === c && r.when.every(w => own.has(w.id))), c);
   }
 });
 
@@ -46,8 +46,8 @@ test('Evidenzstufen folgen Ausprägung und Bestätigung', () => {
   assert.equal(evidence({ U1: 2, X3: -2, DO: 3, LE: -2 }, 'DO LE'), 'plausible');
 });
 
-for (const version of [1, 2]) test(`Methode ${version}: Ableitungen nennen ihre Gründe und ändern keine Ergebnisse, Entwicklung bleibt Hypothese`, async () => {
-  const method = getMethod(version), rules = rulesFor(version);
+for (const [version, number] of [[1, 3], [2, 4]]) test(`Methode ${version}: Ableitungen nennen ihre Gründe und ändern keine Ergebnisse, Entwicklung bleibt Hypothese`, async () => {
+  const method = getMethod(version), rules = getRules(number);
   for (const { dice } of JSON.parse(await readFile(new URL(`reference-${version}.json`, import.meta.url), 'utf8'))) {
     const results = Object.fromEntries(calculate(method, full, dice).map(r => [r.id, r])), before = structuredClone(results);
     const derived = derive(rules, results);
@@ -195,7 +195,7 @@ test('Antworten: die auffälligste Eigenschaft kommt immer vor, höchstens drei 
     }
     assert.deepEqual(checkCharacter(structuredClone(c)), c);
     const { traits, texts } = show(c), [first] = heads;
-    assert.deepEqual([traits, texts.filter(x => x.category !== 'conflict').map(x => x.entry.id)], [[], heads.map(e => e.id)]);
+    assert.deepEqual([traits, texts.map(x => x.entry.id)], [[], heads.map(e => e.id)]);
     const out = narrativeEntries({ ...c, narrative: changeNarrative(c.narrative, 'unfit', { ...first, original: first.text }) });
     assert.equal(out.find(e => e.id === first.id).status, 'unfit');
     assert.notEqual(out.find(e => e.category === first.category && !e.status)?.id, first.id, 'die nächste rückt nach');
@@ -211,12 +211,14 @@ test('Bearbeitete Antwort: bleibt gespeichert und geprüft, nach einem Seitenwec
   assert.throws(() => checkNarrative({ ...narrative, edits: { 'T-XX-p': { text: 'x' } } }), { key: 'error.character.damaged' });
 });
 
-test('Umstellung auf neue Regeln: bearbeitete Texte entfallener Regeln werden eigene, Konflikte behalten ihre Änderung', () => {
+test('Umstellung auf neue Regeln: bearbeitete Texte entfallener Regeln werden eigene, auch Konflikte, Entwicklung behält ihre Änderung', () => {
   const c = generateCharacter('Alt', full);
   let old = changeNarrative(start(), 'edit', { id: 'M01', text: 'Mein Motiv' });
-  old = changeNarrative(changeNarrative(old, 'hide', { id: 'S01' }), 'edit', { id: 'K01', text: 'Mein Konflikt' });
+  old = changeNarrative(changeNarrative(old, 'hide', { id: 'S01' }), 'edit', { id: 'E01', text: 'Meine Entwicklung' });
+  old = changeNarrative(changeNarrative(old, 'edit', { id: 'K01', text: 'Mein Konflikt' }), 'add', { id: 'eigen', category: 'conflict', text: 'Selbst' });
   const news = newerRules({ ...c, narrative: old }), { version, edits, own } = checkNarrative(news.narrative);
-  assert.deepEqual({ version, edits, own }, { version: 6, edits: { K01: { text: 'Mein Konflikt' } }, own: [{ id: 'alt-M01', category: 'motive', text: 'Mein Motiv' }] });
+  assert.deepEqual({ version, edits, own }, { version: 6, edits: { E01: { text: 'Meine Entwicklung' } },
+    own: [{ id: 'eigen', category: 'conflict', text: 'Selbst' }, { id: 'alt-M01', category: 'motive', text: 'Mein Motiv' }, { id: 'alt-K01', category: 'conflict', text: 'Mein Konflikt' }] });
   assert.ok(news.added.length > 0 && news.removed.length > 0);
   assert.equal(newerRules({ ...c, narrative: news.narrative }), undefined);
 });

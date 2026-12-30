@@ -6,7 +6,7 @@ import { describe } from '../../domain/methods.js';
 import { portrait } from '../../domain/portrait.js';
 import { h } from '../dom.js';
 import { icon } from '../icons.js';
-import { act, ask, button, card } from '../parts.js';
+import { act, ask, button, card, disclosure } from '../parts.js';
 
 export function portraitTab(figure) {
   const { method, names, signal } = figure;
@@ -56,6 +56,10 @@ export function portraitTab(figure) {
 
   const profile = h('div', { class: 'stack' }), traitList = h('ul', { class: 'plain portrait' }), textList = h('ul', { class: 'plain portrait' }), reset = h('m3e-button', { onclick: act(() =>
     figure.save(() => setPins(figure.current.character, Object.fromEntries(Object.keys(figure.current.character.pins).map(place => [place, '']))))) }, t('portrait.reset'));
+  const open = new Set(), folds = h('div', { class: 'actions' }, [['portrait.unfold', true], ['portrait.fold', false]].map(([key, all]) => button(t(key), () => {
+    for (const { category } of read().texts) open[all ? 'add' : 'delete'](category);
+    paint();
+  })));
   const paint = () => {
     const { character } = figure.current, { traits, texts, entries } = read(), { role, look } = character.notes;
     profile.hidden = !role && !look;
@@ -63,9 +67,14 @@ export function portraitTab(figure) {
     traitList.replaceChildren(...traits.map((id, slot) => h('li', { class: 'row' },
       h('div', {}, h('p', {}, h('strong', {}, about(id).short), ' ', h('span', { class: 'meta' }, names.get(id))), h('p', {}, about(id).medium)),
       Object.keys(character.results).length > traits.length && swap(names.get(id), slot, () => swapTrait(slot)))));
-    textList.replaceChildren(...texts.map(({ category, entry }) => h('li', { class: 'row' },
-      h('div', {}, h('h3', {}, t(`category.${category}`), entry?.trait && `: ${about(entry.trait).short}`), h('p', { class: 'narrative' }, entry?.text ?? t('analyse.none'))),
-      entries.filter(e => e.category === category && !e.status).length > 1 && swap(t(`category.${category}`), category, () => swapText(category)))));
+    const line = ({ category, entry }, title) => h('div', { class: 'row' },
+      h('div', {}, title, h('p', { class: 'narrative' }, entry?.text ?? t('analyse.none'))),
+      entries.filter(e => e.category === category && !e.status).length > 1 && swap(t(`category.${category}`), category, () => swapText(category)));
+    folds.hidden = traits.length > 0;   // nur mit Eigenschaft daneben sagt ein zugeklappter Abschnitt etwas
+    textList.replaceChildren(...texts.map(item => {
+      const { category, entry } = item, name = t(`category.${category}`);
+      return h('li', {}, traits.length ? line(item, h('h3', {}, name)) : disclosure(open, category, h('h3', {}, name, ...(entry.trait ? [': ', h('strong', {}, about(entry.trait).short)] : [])), () => [line(item)]));
+    }));
     first.hidden = !traits.length && profile.hidden;
     first.querySelector('h2').textContent = t(traits.length ? 'portrait.is' : 'notes.title');
     reset.hidden = !Object.keys(character.pins).length;
@@ -73,7 +82,7 @@ export function portraitTab(figure) {
 
   const first = card(t('portrait.is'), profile, traitList);
   return { paint, content: [
-    h('div', { class: 'cards' }, first, card(t('portrait.says'), textList)),
+    h('div', { class: 'cards' }, first, card(t('portrait.says'), folds, textList)),
     h('div', { class: 'actions' }, button(t('portrait.print'), () => { buildSheet(); print(); }, 'tonal'), reset),
     h('p', { class: 'meta' }, t('portrait.hint'))] };
 }

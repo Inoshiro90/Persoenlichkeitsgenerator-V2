@@ -1,4 +1,4 @@
-// Kurzporträt nach fester Regel: je Abschnitt die auffälligste Eigenschaft mit ihrem Text und ein innerer Konflikt. Bis Regelwerk 4 fünf Eigenschaften und fünf Texte. Gleiche Figur, gleiches Porträt.
+// Kurzporträt nach fester Regel: je Abschnitt die auffälligste Eigenschaft mit ihrem Text. Bis Regelwerk 4 fünf Eigenschaften und fünf Texte. Gleiche Figur, gleiches Porträt.
 import { related } from './analysis.js';
 import { MIDDLE, traitsOf } from './engine.js';
 import { getRules } from './narrative.js';
@@ -29,7 +29,7 @@ export function portrait(method, { instruments, narrative, pins = {} }, calculat
     return { category, entry: own.find(e => e.id === pins[category]) ?? own[0] };
   };
   const { sections } = getRules(narrative.version);
-  if (sections) return { traits: [], texts: [...Object.keys(sections), 'conflict'].map(text).filter(x => x.entry) };
+  if (sections) return { traits: [], texts: Object.keys(sections).map(text).filter(x => x.entry) };
   const pinned = PORTRAIT_TRAITS.map(slot => pins[slot]).filter(Boolean), auto = strongest(method, instruments, calculated, PORTRAIT_TRAITS.length * 2);
   const spare = auto.slice(PORTRAIT_TRAITS.length).filter(id => !pinned.includes(id));
   return {

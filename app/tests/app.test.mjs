@@ -202,7 +202,7 @@ test('Eigene Auswahl, einzelner Würfel, Bereich, Verwerfen, Umbenennen, Textlä
   assert.deepEqual([first.instruments, Object.keys(first.dice).length], [[40], 9]);
 
   await unfold(page, 'die Ehre');
-  await page.locator('summary').click();
+  await page.locator('summary:visible').click();
   await press(page, 'Aufrichtigkeit, Platz 5 sperren');
   await page.getByText('9 Würfel · 1 gesperrt').waitFor();
   await press(page, 'Aufrichtigkeit, Platz 5 neu würfeln');
