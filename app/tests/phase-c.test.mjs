@@ -107,10 +107,17 @@ test('Bereiche füllen freien Platz: der Reihe nach, mit Bewegung, ohne Überlap
   await mira(page);
   await tab(page, 'Eigenschaften');
   const grid = page.locator('.areas:visible').first();
-  const places = async () => {
-    await page.waitForTimeout(500);
-    return grid.evaluate(e => { const top = e.getBoundingClientRect().top; return [...e.children].map(p => p.getBoundingClientRect()).map(b => ({ left: Math.round(b.left), right: b.right, top: Math.round(b.top - top), bottom: b.bottom - top })); });
-  };
+  /** Plätze im Raster, sobald sich eine halbe Sekunde lang nichts bewegt. */
+  const places = () => grid.evaluate(async e => {
+    const read = () => { const { left, top } = e.getBoundingClientRect(); return [...e.children].map(p => p.getBoundingClientRect()).map(b => ({ left: Math.round(b.left - left), right: b.right - left, top: Math.round(b.top - top), bottom: b.bottom - top })); };
+    for (let old = '', still = 0; still < 5;) {
+      await new Promise(done => setTimeout(done, 100));
+      const now = JSON.stringify(read());
+      still = now === old ? still + 1 : 0;
+      old = now;
+    }
+    return read();
+  });
   const closed = await places();
   assert.deepEqual(closed.slice(3, 6).map(p => p.left), closed.slice(0, 3).map(p => p.left), 'zu stehen immer drei in einer Reihe');
   await grid.evaluate(e => e.addEventListener('transitionrun', x => { if (x.propertyName === 'translate') window.moved = true; }));

@@ -34,9 +34,9 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'li
     await page.locator('summary').getByText('Würfel zu Fairness').click();
     for (const [wide, columns] of { smartphone: [[width, 1], [719, 1]], tablet: [[width, 2], [720, 2], [1199, 2]], desktop: [[width, 3], [1200, 3]] }[device]) {
       await page.setViewportSize({ width: wide, height });
-      const boxes = await page.evaluate(() => [...document.querySelector('.areas:has(.trait)').children].map(p => p.getBoundingClientRect()).map(b => [Math.round(b.width), b.left]));
-      assert.equal(new Set(boxes.map(b => b[0])).size, 1, `offen und zu gleich breit bei ${wide}`);
-      assert.equal(new Set(boxes.map(b => b[1])).size, columns, `${columns} nebeneinander bei ${wide}`);
+      await page.waitForFunction(columns => new Set([...document.querySelector('.areas:has(.trait)').children].map(p => Math.round(p.getBoundingClientRect().left))).size === columns, columns);   // nach der Bewegung
+      const boxes = await page.evaluate(() => [...document.querySelector('.areas:has(.trait)').children].map(p => p.getBoundingClientRect()).map(b => Math.round(b.width)));
+      assert.equal(new Set(boxes).size, 1, `offen und zu gleich breit bei ${wide}`);
       if (wide === 720 || wide === 1200) await audit(page, `breite-${wide}`);
     }
     await page.setViewportSize({ width, height });
