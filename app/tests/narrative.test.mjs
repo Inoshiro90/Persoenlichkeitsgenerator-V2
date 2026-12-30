@@ -10,6 +10,7 @@ import { calculate, rollDice, traitsOf } from '../src/domain/engine.js';
 import { currentMethod as method, getMethod } from '../src/domain/methods.js';
 import { answers, derive, getRules, rulesFor } from '../src/domain/narrative.js';
 import { portrait } from '../src/domain/portrait.js';
+import similar from '../src/domain/similar.js';
 
 const { quick, balanced, full } = method.scopes, start = () => ({ ...emptyNarrative(method.version), version: 4 });   // Regeltexte aller Rubriken gibt es bis Version 4
 const levels = values => Object.fromEntries(Object.entries(values).map(([id, level]) => [id, { level }]));
@@ -191,7 +192,7 @@ test('Antworten: die auffälligste Eigenschaft kommt immer vor, höchstens drei 
       const own = found.filter(e => e.category === s);
       assert.ok(own.length <= 3 && (own.length > 0) === ids.some(id => c.results[id]), s);
       assert.ok(own.every((e, n) => !n || distance(own[n - 1].trait) >= distance(e.trait)), 'die auffälligste zuerst');
-      assert.ok(own.every((a, n) => own.slice(n + 1).every(b => !related(byId.get(a.trait), byId.get(b.trait)))));
+      assert.ok(own.every((a, n) => own.slice(n + 1).every(b => !related(byId.get(a.trait), byId.get(b.trait)) && !similar.some(p => p.includes(a.trait) && p.includes(b.trait)))));
     }
     assert.deepEqual(checkCharacter(structuredClone(c)), c);
     const { traits, texts } = show(c), [first] = heads;
@@ -227,4 +228,10 @@ test('Umstellung auf neue Regeln: bearbeitete Texte entfallener Regeln werden ei
     own: [{ id: 'eigen', category: 'conflict', text: 'Selbst' }, { id: 'alt-M01', category: 'motive', text: 'Mein Motiv' }, { id: 'alt-K01', category: 'conflict', text: 'Mein Konflikt' }] });
   assert.ok(news.added.length > 0 && news.removed.length > 0);
   assert.equal(newerRules({ ...c, narrative: news.narrative }), undefined);
+});
+
+test('Ähnliche Eigenschaften: jedes Paar einmal, im selben Abschnitt, nicht schon über die Würfel erkannt', () => {
+  const byId = new Map(traitsOf(method, full).map(trait => [trait.id, trait])), { sections } = rulesFor(method.version);
+  assert.equal(new Set(similar.map(p => p.toSorted().join())).size, similar.length);
+  for (const [a, b] of similar) assert.ok(a !== b && Object.values(sections).some(ids => ids.includes(a) && ids.includes(b)) && !related(byId.get(a), byId.get(b)), `${a} ${b}`);
 });

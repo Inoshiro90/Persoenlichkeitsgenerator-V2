@@ -9,6 +9,7 @@ import rules3 from './rules-3.js';
 import rules4 from './rules-4.js';
 import rules5 from './rules-5.js';
 import rules6 from './rules-6.js';
+import similar from './similar.js';
 
 /** Von schwach nach stark gestützt. */
 export const EVIDENCE = Object.freeze(['possible', 'plausible', 'strong']);
@@ -62,7 +63,7 @@ export const answerCategory = (rules, id) => {
 
 /**
  * Je Abschnitt antworten die auffälligsten Eigenschaften mit ihrem Kernsatz, die auffälligste zuerst.
- * Zuerst bekommt jeder Abschnitt eine Antwort, danach bis zu zwei weitere. Eigenschaften, die sich viele Würfel mit einer schon gewählten teilen, werden übersprungen, weil sie fast dasselbe sagen.
+ * Zuerst bekommt jeder Abschnitt eine Antwort, danach bis zu zwei weitere. Eigenschaften, die sich viele Würfel mit einer schon gewählten teilen, werden übersprungen, weil sie fast dasselbe sagen, ebenso ähnliche aus similar.js.
  * Was der Nutzer aussortiert hat (`dismissed`), steht am Ende und nimmt keinem anderen den Platz.
  */
 export function answers(method, rules, { instruments, results, sentences }, dismissed = new Set()) {
@@ -70,10 +71,11 @@ export function answers(method, rules, { instruments, results, sentences }, dism
   const idOf = ({ id }) => answerId(id, results[id].level), sectionOf = new Map(Object.entries(rules.sections).flatMap(([category, ids]) => ids.map(id => [id, category])));
   const distance = ({ id }) => Math.abs(results[id].sum - MIDDLE), all = traitsOf(method, instruments).toSorted((a, b) => distance(b) - distance(a));
   const free = all.filter(trait => !dismissed.has(idOf(trait))), chosen = Object.fromEntries(Object.keys(rules.sections).map(category => [category, []]));
+  const same = (a, b) => a === b || related(a, b) || similar.some(pair => pair.includes(a.id) && pair.includes(b.id));
   const fill = max => {
     for (const trait of free) {
       const own = chosen[sectionOf.get(trait.id)];
-      if (own.length < max && !Object.values(chosen).flat().some(c => c === trait || related(c, trait))) own.push(trait);
+      if (own.length < max && !Object.values(chosen).flat().some(c => same(c, trait))) own.push(trait);
     }
   };
   fill(1);
