@@ -23,7 +23,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     const panel = page.locator('m3e-expansion-panel[data-area=motive]'), texts = panel.locator('.narrative'), [before] = await stored(page);
     await unfold(page, 'Motive');
     await panel.locator('summary').first().click();
-    await panel.getByText('Voraussetzung', { exact: false }).first().waitFor();
+    await panel.getByText(/^Eine der auffälligsten von 20 Eigenschaften/).first().waitFor();
     await panel.locator('summary').first().scrollIntoViewIfNeeded();
     await audit(page, `${device}-begruendung`);
     const all = await texts.count(), first = await texts.first().textContent();
@@ -42,7 +42,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     await press2('Zurücksetzen');
     await page.waitForFunction(text => document.querySelector('.narrative').textContent === text, first);
     await press2('Passt nicht');
-    await page.waitForFunction(n => document.querySelectorAll('.narrative').length === n, all - 1);
+    await page.waitForFunction(n => document.querySelectorAll('.narrative').length === n, all);   // die nächste Eigenschaft rückt nach
     await page.locator('summary').getByText('Aussortierte Texte (1)').click();
     await page.getByText('Motive · als unpassend markiert').waitFor();
     await page.locator('m3e-button').getByText('Wieder aufnehmen').click();

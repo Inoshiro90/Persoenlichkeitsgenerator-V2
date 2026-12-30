@@ -8,17 +8,17 @@ import { changeNarrative, checkNarrative, emptyNarrative, narrativeEntries, newe
 import { connections, related } from '../src/domain/analysis.js';
 import { calculate, rollDice, traitsOf } from '../src/domain/engine.js';
 import { currentMethod as method, getMethod } from '../src/domain/methods.js';
-import { derive, getRules, rulesFor } from '../src/domain/narrative.js';
+import { answers, derive, getRules, rulesFor } from '../src/domain/narrative.js';
 import { portrait } from '../src/domain/portrait.js';
 
-const { quick, balanced, full } = method.scopes, start = () => emptyNarrative(method.version);
+const { quick, balanced, full } = method.scopes, start = () => ({ ...emptyNarrative(method.version), version: 4 });   // Regeltexte aller Rubriken gibt es bis Version 4
 const levels = values => Object.fromEntries(Object.entries(values).map(([id, level]) => [id, { level }]));
 const rule = (support = '') => ({ speculative: ['growth'], rules: [{ id: 'T1', category: 'motive', when: [{ id: 'U1', side: 1 }, { id: 'X3', side: -1 }],
   support: support ? support.split(' ').map(id => ({ id, side: 1 })) : [], text: 'x' }] });
 const evidence = (values, support) => derive(rule(support), levels(values))[0]?.evidence;
 
-for (const version of [1, 2]) test(`Regeln zu Methode ${version}: nur vorhandene Eigenschaften, eindeutige Kennungen, Sprachregeln`, () => {
-  const method = getMethod(version), rules = rulesFor(version);
+for (const [version, number] of [[1, 3], [2, 4], [1, 5], [2, 6]]) test(`Regelwerk ${number}: nur vorhandene Eigenschaften, eindeutige Kennungen, Sprachregeln`, () => {
+  const method = getMethod(version), rules = getRules(number);
   const ids = new Set(traitsOf(method, full).map(trait => trait.id)), all = rules.rules;
   assert.equal(new Set(all.map(r => r.id)).size, all.length);
   assert.equal(new Set(all.map(r => r.text)).size, all.length);
@@ -30,7 +30,7 @@ for (const version of [1, 2]) test(`Regeln zu Methode ${version}: nur vorhandene
   }
   for (const scope of [quick, balanced, full]) {   // jeder Umfang kann jede Rubrik füllen
     const own = new Set(traitsOf(method, scope).map(trait => trait.id));
-    for (const c of rules.categories) assert.ok(all.some(r => r.category === c && r.when.every(w => own.has(w.id))), c);
+    for (const c of rules.categories.filter(c => !rules.sections?.[c])) assert.ok(all.some(r => r.category === c && r.when.every(w => own.has(w.id))), c);
   }
 });
 
@@ -71,7 +71,7 @@ test('Zusammenhänge: gemeinsame Würfel mit Vorzeichen, nur zwischen Bereichen'
 
 test('Redaktion: ändern, ausblenden, zurücksetzen, ergänzen, löschen, alles im Protokoll', () => {
   const results = levels({ U1: 2 }), entry = n => narrativeEntries({ narrative: n, results }).find(e => e.id === 'M01');
-  const start = Object.freeze(emptyNarrative(method.version));
+  const start = Object.freeze({ ...emptyNarrative(method.version), version: 4 });
   let n = changeNarrative(start, 'edit', { id: 'M01', text: 'Neu' });
   assert.deepEqual([entry(n).text, entry(n).origin], ['Neu', 'edited']);
   n = changeNarrative(n, 'unfit', { id: 'M01' });
@@ -88,7 +88,7 @@ test('Redaktion: ändern, ausblenden, zurücksetzen, ergänzen, löschen, alles 
   assert.deepEqual(n.own, [{ id: 'eigen', category: 'need', text: 'Besser' }]);
   n = changeNarrative(n, 'remove', { id: 'eigen' });
   assert.deepEqual([n.own, n.log.map(l => l.action), n.log.at(-1).before], [[], ['edit', 'unfit', 'restore', 'reset', 'add', 'change', 'remove'], 'Besser']);
-  assert.deepEqual(start, emptyNarrative(method.version));
+  assert.deepEqual(start, { ...emptyNarrative(method.version), version: 4 });
   for (let i = 0; i < 250; i++) n = changeNarrative(n, i % 2 ? 'restore' : 'hide', { id: 'M01' });
   assert.equal(n.log.length, 200);
 });
@@ -104,7 +104,7 @@ test('Fremde Erzähltexte werden vollständig geprüft, alte Figuren bekommen le
     change(bad);
     assert.throws(() => checkNarrative(bad), { key: 'error.character.damaged' }, String(change));
   }
-  assert.throws(() => checkNarrative({ ...good, version: 5 }), { key: 'error.character.method' });
+  assert.throws(() => checkNarrative({ ...good, version: 99 }), { key: 'error.character.method' });
   const { narrative, ...old } = generateCharacter('Alt', quick);
   assert.deepEqual(checkCharacter(old).narrative, { ...start(), version: 2 });
 });
@@ -123,7 +123,7 @@ test('Textausgabe: Filter, Kennzeichnung und unschädliches Markdown', () => {
 });
 
 test('Ausschlüsse: 3000 Zufallsfiguren ohne widersprüchliches Paar, alte Regelwerke bleiben gleich', () => {
-  const rules = rulesFor(method.version), old = getRules(2), ids = new Set(rules.rules.map(r => r.id));
+  const rules = getRules(4), old = getRules(2), ids = new Set(rules.rules.map(r => r.id));
   assert.ok(rules.excludes.length > 0 && rules.excludes.every(pair => pair.length === 2 && pair[0] !== pair[1] && pair.every(id => ids.has(id))));
   assert.equal(new Set(rules.excludes.map(pair => pair.toSorted().join())).size, rules.excludes.length);
   let dropped = 0;
@@ -141,16 +141,13 @@ test('Von zwei Widersprüchen bleibt der besser gestützte, ein aussortierter ma
   const results = levels({ KM1: 2, V1: 2, E1: 2 }), of = narrative => narrativeEntries({ narrative, results }).map(e => [e.id, e.status]);
   assert.deepEqual(of(start()).filter(([id]) => ['S19', 'S20'].includes(id)), [['S19', undefined]]);
   assert.deepEqual(of(changeNarrative(start(), 'unfit', { id: 'S19' })).filter(([id]) => ['S19', 'S20'].includes(id)).sort(), [['S19', 'unfit'], ['S20', undefined]]);
-  const character = { methodVersion: 2, results, narrative: { ...start(), version: 2 } }, news = newerRules(character);
-  assert.deepEqual([news.narrative.version, news.removed, news.added], [4, ['Wird es brenzlig, halte ich mich hinter den anderen.'], []]);
-  assert.equal(newerRules({ ...character, narrative: news.narrative }), undefined);
 });
 
 test('Kurzporträt: gleiche Figur, gleiches Porträt, verschiedene Eigenschaften, Austausch wirkt nur an seinem Platz', () => {
   const area = new Map(method.instruments.flatMap(i => i.traits.map(trait => [trait.id, i.id]))), byId = new Map(traitsOf(method, full).map(trait => [trait.id, trait]));
   const show = c => portrait(method, c, calculate(method, c.instruments, c.dice), narrativeEntries(c));
   for (const scope of [quick, balanced, full, [40]]) for (let i = 0; i < 100; i++) {
-    const c = generateCharacter('Test', scope), { traits, texts } = show(c);
+    const c = { ...generateCharacter('Test', scope), narrative: start() }, { traits, texts } = show(c);
     assert.deepEqual(show(structuredClone(c)), { traits, texts });
     assert.equal(new Set(traits).size, scope[0] === 40 ? 1 : 5);
     assert.deepEqual(texts.map(x => x.category), ['motive', 'need', 'conflict', 'stress', 'social']);
@@ -177,4 +174,49 @@ test('Notizen und Austausch werden geprüft, ältere Figuren bekommen leere, der
   const text = markdown => documentText({ character: good, calculated: calculate(method, quick, good.dice) }, { textLength: 'short', traitNames: 'shown', adjectives: '123', evidence: 'possible' }, markdown);
   assert.ok(text(false).startsWith('Test\n\nRolle\n\nWirtin\n\nGeheimnis\n\nKennt den Weg\n\nWeitere Notizen\n\nZeile 1\nZeile <b>2</b>\n\nAdjektive'));
   assert.ok(text(true).includes('Zeile \\<b\\>2\\</b\\>'));
+});
+
+for (const version of [1, 2]) test(`Methode ${version}: jede Eigenschaft gehört zu genau einem Abschnitt`, () => {
+  const known = traitsOf(getMethod(version), full).map(trait => trait.id), listed = Object.values(rulesFor(version).sections).flat().filter(id => version === 2 || id !== 'M6');   // M6 gibt es erst ab Methode 2
+  assert.deepEqual(listed.toSorted(), known.toSorted());
+});
+
+test('Antworten: die auffälligste Eigenschaft kommt immer vor, höchstens drei je Abschnitt, keine zwei fast gleichen', () => {
+  const byId = new Map(traitsOf(method, full).map(trait => [trait.id, trait])), rules = rulesFor(method.version);
+  for (const scope of [quick, balanced, full, [40]]) for (let i = 0; i < 100; i++) {
+    const c = generateCharacter('Test', scope), found = answers(method, rules, c), distance = id => Math.abs(c.results[id].sum - 31.5), show = c => portrait(method, c, calculate(method, c.instruments, c.dice), narrativeEntries(c));
+    const heads = Object.keys(rules.sections).map(s => found.find(e => e.category === s)).filter(Boolean);
+    assert.ok(heads.some(e => distance(e.trait) === Math.max(...Object.keys(c.results).map(distance))));
+    for (const [s, ids] of Object.entries(rules.sections)) {
+      const own = found.filter(e => e.category === s);
+      assert.ok(own.length <= 3 && (own.length > 0) === ids.some(id => c.results[id]), s);
+      assert.ok(own.every((e, n) => !n || distance(own[n - 1].trait) >= distance(e.trait)), 'die auffälligste zuerst');
+      assert.ok(own.every((a, n) => own.slice(n + 1).every(b => !related(byId.get(a.trait), byId.get(b.trait)))));
+    }
+    assert.deepEqual(checkCharacter(structuredClone(c)), c);
+    const { traits, texts } = show(c), [first] = heads;
+    assert.deepEqual([traits, texts.filter(x => x.category !== 'conflict').map(x => x.entry.id)], [[], heads.map(e => e.id)]);
+    const out = narrativeEntries({ ...c, narrative: changeNarrative(c.narrative, 'unfit', { ...first, original: first.text }) });
+    assert.equal(out.find(e => e.id === first.id).status, 'unfit');
+    assert.notEqual(out.find(e => e.category === first.category && !e.status)?.id, first.id, 'die nächste rückt nach');
+  }
+});
+
+test('Bearbeitete Antwort: bleibt gespeichert und geprüft, nach einem Seitenwechsel als veraltet', () => {
+  const c = generateCharacter('Test', full), entry = narrativeEntries(c)[0], other = { ...c.results, [entry.trait]: { sum: 63 - c.results[entry.trait].sum, level: -c.results[entry.trait].level } };
+  const narrative = checkNarrative(changeNarrative(c.narrative, 'edit', { ...entry, text: 'Neu' })), of = c => narrativeEntries(c).find(e => e.id === entry.id);
+  assert.deepEqual([of({ ...c, narrative }).text, of({ ...c, narrative }).original, narrative.log[0].before], ['Neu', entry.text, entry.text]);
+  assert.deepEqual([of({ ...c, narrative, results: other }).text, of({ ...c, narrative, results: other }).stale], ['Neu', true]);
+  assert.deepEqual(changeNarrative(narrative, 'reset', { ...of({ ...c, narrative }) }).edits, {});
+  assert.throws(() => checkNarrative({ ...narrative, edits: { 'T-XX-p': { text: 'x' } } }), { key: 'error.character.damaged' });
+});
+
+test('Umstellung auf neue Regeln: bearbeitete Texte entfallener Regeln werden eigene, Konflikte behalten ihre Änderung', () => {
+  const c = generateCharacter('Alt', full);
+  let old = changeNarrative(start(), 'edit', { id: 'M01', text: 'Mein Motiv' });
+  old = changeNarrative(changeNarrative(old, 'hide', { id: 'S01' }), 'edit', { id: 'K01', text: 'Mein Konflikt' });
+  const news = newerRules({ ...c, narrative: old }), { version, edits, own } = checkNarrative(news.narrative);
+  assert.deepEqual({ version, edits, own }, { version: 6, edits: { K01: { text: 'Mein Konflikt' } }, own: [{ id: 'alt-M01', category: 'motive', text: 'Mein Motiv' }] });
+  assert.ok(news.added.length > 0 && news.removed.length > 0);
+  assert.equal(newerRules({ ...c, narrative: news.narrative }), undefined);
 });

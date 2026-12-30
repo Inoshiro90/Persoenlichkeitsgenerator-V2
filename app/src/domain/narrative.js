@@ -1,16 +1,21 @@
 // Leitet aus den Stufen einer Figur Erzähltexte ab. Liest die Ergebnisse nur, jede Ableitung nennt Regel und Gründe.
+import { related } from './analysis.js';
+import { MIDDLE, traitsOf } from './engine.js';
 import { fail } from './errors.js';
+import { describe } from './methods.js';
 import rules1 from './rules-1.js';
 import rules2 from './rules-2.js';
 import rules3 from './rules-3.js';
 import rules4 from './rules-4.js';
+import rules5 from './rules-5.js';
+import rules6 from './rules-6.js';
 
 /** Von schwach nach stark gestützt. */
 export const EVIDENCE = Object.freeze(['possible', 'plausible', 'strong']);
 
 const refs = text => text.split(' ').map(ref => ({ id: ref.replace('-', ''), side: ref.startsWith('-') ? -1 : 1 }));
 /** Jedes Regelwerk gehört zu einer Version der Methode, weil es deren Eigenschaften nennt. */
-const RULESETS = [[1, rules1], [2, rules2], [1, rules3], [2, rules4]].map(([method, set]) => ({ ...set, method, rules: set.rules.map(([id, category, when, support, text]) => ({ id, category, when: refs(when), support: refs(support), text })) }));
+const RULESETS = [[1, rules1], [2, rules2], [1, rules3], [2, rules4], [1, rules5], [2, rules6]].map(([method, set]) => ({ ...set, method, rules: set.rules.map(([id, category, when, support, text]) => ({ id, category, when: refs(when), support: refs(support), text })) }));
 
 /** Das neueste Regelwerk zu einer Version der Methode. */
 export const rulesFor = methodVersion => RULESETS.findLast(r => r.method === methodVersion);
@@ -44,4 +49,39 @@ export function derive(rules, results, dismissed = new Set()) {
     else kept.push(entry);
   }
   return kept;
+}
+
+const ANSWERS_MAX = 3;   // je Abschnitt
+const answerId = (id, side) => `T-${id}-${side > 0 ? 'p' : 'n'}`;   // „T-“, weil eine Regel und eine Eigenschaft gleich heißen können (S10)
+
+/** Der Abschnitt zu einer Kennung aus `answers`, `undefined` wenn es keine ist. */
+export const answerCategory = (rules, id) => {
+  const trait = /^T-(\w+)-[pn]$/.exec(id)?.[1];
+  return trait && Object.keys(rules.sections ?? {}).find(category => rules.sections[category].includes(trait));
+};
+
+/**
+ * Je Abschnitt antworten die auffälligsten Eigenschaften mit ihrem Kernsatz, die auffälligste zuerst.
+ * Zuerst bekommt jeder Abschnitt eine Antwort, danach bis zu zwei weitere. Eigenschaften, die sich viele Würfel mit einer schon gewählten teilen, werden übersprungen, weil sie fast dasselbe sagen.
+ * Was der Nutzer aussortiert hat (`dismissed`), steht am Ende und nimmt keinem anderen den Platz.
+ */
+export function answers(method, rules, { instruments, results, sentences }, dismissed = new Set()) {
+  if (!rules.sections) return [];
+  const idOf = ({ id }) => answerId(id, results[id].level), sectionOf = new Map(Object.entries(rules.sections).flatMap(([category, ids]) => ids.map(id => [id, category])));
+  const distance = ({ id }) => Math.abs(results[id].sum - MIDDLE), all = traitsOf(method, instruments).toSorted((a, b) => distance(b) - distance(a));
+  const free = all.filter(trait => !dismissed.has(idOf(trait))), chosen = Object.fromEntries(Object.keys(rules.sections).map(category => [category, []]));
+  const fill = max => {
+    for (const trait of free) {
+      const own = chosen[sectionOf.get(trait.id)];
+      if (own.length < max && !Object.values(chosen).flat().some(c => c === trait || related(c, trait))) own.push(trait);
+    }
+  };
+  fill(1);
+  for (const [category, own] of Object.entries(chosen)) if (!own.length) own.push(...free.filter(trait => sectionOf.get(trait.id) === category).slice(0, 1));
+  fill(ANSWERS_MAX);
+  return [...Object.values(chosen).flat(), ...all.filter(trait => dismissed.has(idOf(trait)))].map(trait => {
+    const { id } = trait, { level } = results[id], category = sectionOf.get(id);
+    return { id: idOf(trait), trait: id, category, text: describe(method.version, id, level, sentences[id]).long, evidence: EVIDENCE[Math.abs(level) - 1],
+      reasons: [{ id, level, role: 'required' }], of: all.filter(other => sectionOf.get(other.id) === category).length };
+  });
 }

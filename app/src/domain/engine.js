@@ -2,6 +2,7 @@
 // Abhängigkeiten haben genau eine Ebene: Feld zu Eigenschaft. Darum braucht es keine Reihenfolge, und Zyklen sind ausgeschlossen.
 import { fail } from './errors.js';
 
+export const MIDDLE = 31.5;   // Mitte der Summen von 9 bis 54
 export const parse = ref => (ref.startsWith('-') ? { field: ref.slice(1), mirrored: true } : { field: ref, mirrored: false });
 
 /** Die neun Felder einer Eigenschaft, ohne Vorzeichen. */

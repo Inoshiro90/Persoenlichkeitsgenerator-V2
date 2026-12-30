@@ -34,13 +34,18 @@ export function textsTab(figure) {
 
   function why(entry) {
     if (entry.origin === 'own') return [];
+    if (entry.trait) return [
+      h('p', { class: 'meta' }, t('analyse.answer', { n: entry.of })),
+      h('div', { class: 'row' }, h('span', {}, about(entry.trait).medium), levelButton(t(`level.${entry.reasons[0].level}`), signal)),
+      entry.origin === 'edited' && h('p', { class: 'meta' }, t('analyse.original', { text: entry.original })),
+    ].filter(Boolean);
     return [
       h('p', { class: 'meta' }, t(entry.stale ? 'analyse.staleHint' : `evidence.${entry.evidence}.hint`)),
       entry.reasons.length > 0 && h('ul', { class: 'plain reasons' }, entry.reasons.toSorted((a, b) => place(a) - place(b)).map(r => h('li', {},
         `${names.get(r.id)}: ${about(r.id).short}`, h('div', { class: 'row' }, levelButton(t(`level.${r.level}`), signal), h('small', {}, t(`reason.${r.role}`))), h('small', {}, about(r.id).medium)))),
       entry.displaced && h('p', { class: 'meta' }, t('analyse.displaced', { texts: entry.displaced.map(text => `„${text}“`).join(' ') })),
       entry.origin === 'edited' && h('p', { class: 'meta' }, t('analyse.original', { text: entry.original })),
-      h('p', { class: 'meta' }, t('analyse.rule', { id: entry.id, version: now().narrative.version })),
+      !entry.id.startsWith('T-') && h('p', { class: 'meta' }, t('analyse.rule', { id: entry.id, version: now().narrative.version })),
     ].filter(Boolean);
   }
 
@@ -48,13 +53,14 @@ export function textsTab(figure) {
     const own = entry.origin === 'own';
     const edit = async () => {
       const text = await write(t('analyse.edit'), entry.text);
-      if (text) await change(own ? 'change' : text === entry.original ? 'reset' : 'edit', { id: entry.id, text });
+      if (text) await change(own ? 'change' : text === entry.original ? 'reset' : 'edit', { ...entry, text });
     };
     const remove = async () => {
       await change('remove', entry);
       emit('notice', { key: 'analyse.removed', action: 'figure.undo', run: act(() => change('add', entry)) });
     };
     return h('section', { class: 'trait' },
+      entry.trait && h('h3', {}, about(entry.trait).short, ' ', h('span', { class: 'meta' }, names.get(entry.trait))),
       h('p', { class: 'narrative' }, entry.text), h('p', { class: 'meta' }, labels(entry)),
       fold(`why ${entry.id}`, t(own ? 'analyse.manage' : 'analyse.why'), () => [
         ...why(entry),

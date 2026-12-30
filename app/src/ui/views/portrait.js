@@ -1,4 +1,4 @@
-// Reiter „Kurzporträt“: fünf Eigenschaften und fünf Texte zum Spielen, austauschbar und als Spielkarte druckbar.
+// Reiter „Kurzporträt“: was die Figur in jedem Abschnitt am stärksten prägt, austauschbar und als Spielkarte druckbar.
 import { setPins } from '../../application/characters.js';
 import { narrativeEntries } from '../../application/narrative.js';
 import { capitalize, t } from '../../core/text.js';
@@ -47,8 +47,8 @@ export function portraitTab(figure) {
     const { character } = figure.current, { traits, texts } = read(), { role, look } = character.notes;
     sheet?.remove();
     sheet = h('article', { class: 'sheet' }, h('h1', {}, character.name), role && h('p', { class: 'role' }, role), look && h('p', { class: 'narrative' }, look),
-      h('h2', {}, t('portrait.is')), h('dl', {}, traits.flatMap(id => [h('dt', {}, about(id).short, h('small', {}, names.get(id))), h('dd', {}, about(id).medium)])),
-      h('h2', {}, t('portrait.says')), h('dl', {}, texts.filter(x => x.entry).flatMap(({ category, entry }) => [h('dt', {}, t(`category.${category}`)), h('dd', { class: 'narrative' }, entry.text)])));
+      traits.length > 0 && h('h2', {}, t('portrait.is')), traits.length > 0 && h('dl', {}, traits.flatMap(id => [h('dt', {}, about(id).short, h('small', {}, names.get(id))), h('dd', {}, about(id).medium)])),
+      h('h2', {}, t('portrait.says')), h('dl', {}, texts.filter(x => x.entry).flatMap(({ category, entry }) => [h('dt', {}, t(`category.${category}`), entry.trait && h('small', {}, about(entry.trait).short)), h('dd', { class: 'narrative' }, entry.text)])));
     document.body.append(sheet);
   }
   addEventListener('beforeprint', buildSheet, { signal });   // auch über das Menü des Browsers
@@ -64,13 +64,16 @@ export function portraitTab(figure) {
       h('div', {}, h('p', {}, h('strong', {}, about(id).short), ' ', h('span', { class: 'meta' }, names.get(id))), h('p', {}, about(id).medium)),
       Object.keys(character.results).length > traits.length && swap(names.get(id), slot, () => swapTrait(slot)))));
     textList.replaceChildren(...texts.map(({ category, entry }) => h('li', { class: 'row' },
-      h('div', {}, h('h3', {}, t(`category.${category}`)), h('p', { class: 'narrative' }, entry?.text ?? t('analyse.none'))),
+      h('div', {}, h('h3', {}, t(`category.${category}`), entry?.trait && `: ${about(entry.trait).short}`), h('p', { class: 'narrative' }, entry?.text ?? t('analyse.none'))),
       entries.filter(e => e.category === category && !e.status).length > 1 && swap(t(`category.${category}`), category, () => swapText(category)))));
+    first.hidden = !traits.length && profile.hidden;
+    first.querySelector('h2').textContent = t(traits.length ? 'portrait.is' : 'notes.title');
     reset.hidden = !Object.keys(character.pins).length;
   };
 
+  const first = card(t('portrait.is'), profile, traitList);
   return { paint, content: [
-    h('div', { class: 'cards' }, card(t('portrait.is'), profile, traitList), card(t('portrait.says'), textList)),
+    h('div', { class: 'cards' }, first, card(t('portrait.says'), textList)),
     h('div', { class: 'actions' }, button(t('portrait.print'), () => { buildSheet(); print(); }, 'tonal'), reset),
     h('p', { class: 'meta' }, t('portrait.hint'))] };
 }

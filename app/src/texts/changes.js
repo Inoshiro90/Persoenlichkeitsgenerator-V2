@@ -1,5 +1,10 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.10.0', date: '30.12.2026', points: [
+    'Die Erzähltexte sind neu geordnet: In acht Abschnitten antworten jeweils die auffälligsten Eigenschaften der Figur. Neu sind Überzeugungen, Selbstbild und Liebe, dazu bleiben innere Konflikte und mögliche Entwicklung.',
+    'Das Kurzporträt zeigt je Abschnitt die auffälligste Eigenschaft mit einem Satz der Figur.',
+    'Vorhandene Figuren behalten ihre Texte, bis du auf ihrer Seite die neuen Erzählregeln übernimmst.',
+  ] },
   { version: '0.9.0', date: '30.12.2026', points: [
     'Unter „Eigenschaften“ gibt es eine eigene Ansicht mit Diagrammen: je Eigenschaft eine Leiste mit sechs Segmenten zwischen den beiden stärksten Adjektiven und runde Diagramme für Bereiche mit drei bis neun Eigenschaften und für die Werte.',
     'Auch beim gezielten Formen haben Regler und Folgen die Segmente.',

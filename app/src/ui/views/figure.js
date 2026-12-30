@@ -10,7 +10,7 @@ import { getMethod } from '../../domain/methods.js';
 import { download } from '../../infrastructure/files.js';
 import { getSettings } from '../../infrastructure/settings.js';
 import { h } from '../dom.js';
-import { act, ask, button, formatDate, keepFocus } from '../parts.js';
+import { act, ask, button, disclosure, formatDate, keepFocus } from '../parts.js';
 import { notesTab } from './notes.js';
 import { portraitTab } from './portrait.js';
 import { textsTab } from './texts.js';
@@ -68,11 +68,11 @@ export async function renderFigure(main, signal, { param: id, tab, setTitle }) {
 
   /** Neue Regelwerke gelten für vorhandene Figuren nur auf Wunsch und nach einer Vorschau. */
   async function updateRules() {
-    const base = current.character, { narrative, removed, added } = newerRules(base), list = texts => h('ul', {}, texts.map(text => h('li', {}, text)));
+    const base = current.character, { narrative, removed, added } = newerRules(base), open = new Set();
+    const list = (key, texts) => texts.length > 0 && disclosure(open, key, count(`rules.${key}`, texts.length), () => [h('ul', {}, texts.map(text => h('li', {}, text)))]);
     const ok = await ask({ title: t('rules.title'), confirm: t('rules.apply'), cancel: t('import.cancel'), signal, body: [
       h('p', {}, t(removed.length || added.length ? 'rules.hint' : 'rules.same')),
-      removed.length > 0 && h('p', {}, count('rules.removed', removed.length)), removed.length > 0 && list(removed),
-      added.length > 0 && h('p', {}, count('rules.added', added.length)), added.length > 0 && list(added),
+      list('added', added), list('removed', removed),
     ] });
     if (ok) await figure.save(() => applyRules(base, narrative));
   }

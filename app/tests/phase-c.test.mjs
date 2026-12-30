@@ -23,32 +23,37 @@ const saved = (page, check, value) => page.waitForFunction(async ({ check, value
   return JSON.stringify(c[check]) === JSON.stringify(value);
 }, { check, value });
 
-for (const [device, width, height, colorScheme] of [['smartphone', 390, 844, 'dark'], ['desktop', 1280, 800, 'light']]) {
+for (const [device, width, height, colorScheme, version] of [['smartphone', 390, 844, 'dark', 6], ['desktop', 1280, 800, 'light', 6], ['desktop-alt', 1280, 800, 'light', 4]]) {   // Regelwerk 4 haben ältere Figuren
   test(`Kurzporträt und Notizen auf ${device}: höchstens zwei Bildschirme, austauschen, von selbst speichern, Würfel bleiben`, async t => {
     const { page } = await open(t, { viewport: { width, height }, colorScheme });
-    await mira(page);
-    const [before] = await stored(page), items = page.locator('.portrait > li');
-    await items.nth(9).waitFor();
+    const last = version === 6 ? 8 : 9, fixed = version === 6 ? 'love' : 'motive', at = version === 6 ? 6 : 5;
+    await mira(page, { narrative: { version, edits: {}, own: [], log: [] } });
+    const [before] = await stored(page), items = page.locator('.portrait > li:visible');
+    await items.nth(last).waitFor();
     const pages = await page.evaluate(() => { const main = document.querySelector('main'); return main.scrollHeight / main.clientHeight; });
     assert.ok(pages <= 2, `${pages} Bildschirme`);
     const old = await items.allTextContents();
     await page.reload();
-    await items.nth(9).waitFor();
+    await items.nth(last).waitFor();
     assert.deepEqual(await items.allTextContents(), old, 'gleiche Figur, gleiches Kurzporträt');
 
-    await items.nth(1).locator('m3e-icon-button').click();
+    if (version === 4) {
+      await items.nth(1).locator('m3e-icon-button').click();
+      await audit(page, `${device}-austauschen-eigenschaft`);
+      await dialog(page).locator('select').selectOption('KB1');
+      await dialog(page).getByText('Übernehmen', { exact: true }).click();
+      await saved(page, 'pins', { 1: 'KB1' });
+      await page.waitForFunction(() => !document.querySelector('m3e-dialog'));
+    }
+    await items.nth(at).locator('m3e-icon-button').click();
     await audit(page, `${device}-austauschen`);
-    await dialog(page).locator('select').selectOption('KB1');
-    await dialog(page).getByText('Übernehmen', { exact: true }).click();
-    await saved(page, 'pins', { 1: 'KB1' });
-    await page.waitForFunction(() => !document.querySelector('m3e-dialog'));
-    await items.nth(5).locator('m3e-icon-button').click();
     await dialog(page).locator('.option').nth(3).click();
     const text = await dialog(page).locator('.option').nth(3).textContent();
     await dialog(page).getByText('Übernehmen', { exact: true }).click();
-    await items.nth(5).getByText(text).waitFor();
+    await items.nth(at).getByText(text).waitFor();
+    assert.deepEqual(Object.keys((await stored(page))[0].pins).filter(k => k !== '1'), [fixed]);
     const now = await items.allTextContents();
-    assert.deepEqual(now.map((x, i) => x !== old[i]), old.map((_, i) => i === 1 || i === 5), 'nur die ausgetauschten Plätze ändern sich');
+    assert.deepEqual(now.map((x, i) => x !== old[i]), old.map((_, i) => (version === 4 && i === 1) || i === at), 'nur die ausgetauschten Plätze ändern sich');
 
     await tab(page, 'Notizen');
     await page.getByLabel('Rolle').fill('Wirtin im Grenzdorf');
@@ -82,7 +87,7 @@ test('Spielkarte: eine Seite A4 ohne Geheimnis, im Druck steht nur sie', async t
   assert.deepEqual(await page.evaluate(() => [...document.body.children].filter(e => e.getClientRects().length).map(e => e.className)), ['sheet']);
   const card = await page.locator('.sheet').innerText();
   assert.ok(card.startsWith('Mira') && !/Verrat|Privat/.test(card));
-  assert.equal(await page.locator('.sheet dd').count(), 10);
+  assert.equal(await page.locator('.sheet dd').count(), 9);
   if (engine === 'chromium') assert.equal((await page.pdf({ preferCSSPageSize: true })).toString('latin1').match(/\/Type\s*\/Page\b/g).length, 1);   // nur dort lässt sich ein PDF erzeugen
   await page.emulateMedia({ media: 'screen' });
   await page.goto(base + '#/manage');
@@ -139,14 +144,15 @@ test('Neue Erzählregeln gelten für ältere Figuren nur auf Wunsch, der alte St
   const edits = { M01: { status: 'hidden' } }, narrative = { version: 2, edits, own: [], log: [] };
   await mira(page, { narrative });
   await press(page, 'Änderungen ansehen');
-  await dialog(page).getByText(/^\d+ Texte? entf(ällt|allen):$/).waitFor();
+  await dialog(page).getByText(/^\d+ Texte? entf(ällt|allen)$/).click();
+  await dialog(page).locator('li').nth(5).waitFor();
   await audit(page, 'regeln-vorschau');
   await dialog(page).getByText('Abbrechen').click();
   await page.waitForFunction(() => !document.querySelector('m3e-dialog'));
   assert.deepEqual((await stored(page))[0].narrative, narrative);
   await press(page, 'Änderungen ansehen');
   await dialog(page).getByText('Übernehmen', { exact: true }).click();
-  await saved(page, 'narrative', { ...narrative, version: 4 });
+  await saved(page, 'narrative', { ...narrative, version: 6, edits: {} });
   await page.getByRole('button', { name: 'Änderungen ansehen' }).waitFor({ state: 'hidden' });
   assert.deepEqual(await page.evaluate(async () => (await (await import('./src/application/characters.js')).listBackups()).states.map(s => [s.reason, s.character.narrative.version])), [['rules', 2]]);
 });

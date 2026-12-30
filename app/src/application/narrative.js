@@ -1,7 +1,8 @@
 // Erzähltexte einer Figur: automatische Ableitungen zusammen mit dem, was von Hand geändert oder ergänzt wurde.
 // Gespeichert wird nur das Redaktionelle. Die Ableitungen entstehen jedes Mal neu aus den Ergebnissen.
 import { fail } from '../domain/errors.js';
-import { derive, EVIDENCE, getRules, rulesFor } from '../domain/narrative.js';
+import { getMethod } from '../domain/methods.js';
+import { answerCategory, answers, derive, EVIDENCE, getRules, rulesFor } from '../domain/narrative.js';
 
 export const TEXT_MAX = 2000;
 const LOG_MAX = 200, OWN_MAX = 500;
@@ -13,13 +14,15 @@ export const emptyNarrative = methodVersion => ({ version: rulesFor(methodVersio
  * Alle Texte einer Figur: `{ id, category, text, original, origin, evidence, reasons, status, stale }`.
  * `origin` ist auto, edited oder own. `stale` heißt: von Hand bearbeitet, aber die Regel trifft nach dem Neuwürfeln nicht mehr zu.
  */
-export function narrativeEntries({ narrative: { version, edits, own }, results }) {
+export function narrativeEntries(character) {
+  const { narrative: { version, edits, own }, results } = character;
   const rules = getRules(version), dismissed = new Set(Object.keys(edits).filter(id => edits[id].status));
-  const derived = derive(rules, results, dismissed), ids = new Set(derived.map(d => d.id));
+  const derived = [...answers(getMethod(rules.method), rules, character, dismissed), ...derive(rules, results, dismissed)], ids = new Set(derived.map(d => d.id));
   const view = (entry, { text, status } = {}) => ({ ...entry, original: entry.text, text: text ?? entry.text, origin: text == null ? 'auto' : 'edited', status });
   return [
     ...derived.map(d => view(d, edits[d.id])),
     ...rules.rules.filter(r => !ids.has(r.id) && edits[r.id]?.text != null).map(({ id, category, text }) => ({ ...view({ id, category, text, reasons: [] }, edits[id]), stale: true })),
+    ...Object.keys(edits).filter(id => !ids.has(id) && edits[id].text != null && answerCategory(rules, id)).map(id => ({ ...view({ id, category: answerCategory(rules, id), reasons: [] }, edits[id]), stale: true })),
     ...own.map(o => ({ ...o, origin: 'own', reasons: [] })),
   ];
 }
@@ -32,14 +35,19 @@ export const visibleEntries = (entries, evidence) =>
 export function newerRules(character) {
   const { version } = rulesFor(character.methodVersion);
   if (version === character.narrative.version) return;
-  const narrative = { ...character.narrative, version }, texts = c => narrativeEntries(c).filter(e => !e.stale && !e.status).map(e => e.text);
+  const { edits, own } = character.narrative, rules = getRules(version).rules, old = getRules(character.narrative.version).rules, kept = id => rules.some(r => r.id === id);
+  const narrative = { ...character.narrative, version,
+    edits: Object.fromEntries(Object.entries(edits).filter(([id]) => kept(id))),
+    own: [...own, ...old.filter(({ id }) => !kept(id) && edits[id]?.text != null && !edits[id].status).map(({ id, category }) => ({ id: `alt-${id}`, category, text: edits[id].text }))] };   // die Regel gibt es nicht mehr, der bearbeitete Text bleibt
+  const texts = c => narrativeEntries(c).filter(e => !e.stale && !e.status).map(e => e.text);
   const before = texts(character), after = texts({ ...character, narrative });
   return { narrative, removed: before.filter(x => !after.includes(x)), added: after.filter(x => !before.includes(x)) };
 }
 
 /** Wendet eine redaktionelle Änderung an und protokolliert sie. Gibt den neuen Stand zurück, der alte bleibt unberührt. */
-export function changeNarrative(narrative, action, { id, text, category }, at = Date.now()) {
-  const own = narrative.own.find(o => o.id === id), rule = getRules(narrative.version).rules.find(r => r.id === id);
+export function changeNarrative(narrative, action, { id, text, category, original }, at = Date.now()) {
+  const own = narrative.own.find(o => o.id === id), rules = getRules(narrative.version), answer = answerCategory(rules, id);
+  const rule = answer ? { category: answer, text: original } : rules.rules.find(r => r.id === id);
   const old = narrative.edits[id] ?? {}, before = own?.text ?? old.text ?? rule?.text;
   const withEdit = edit => {
     const { [id]: _, ...rest } = narrative.edits;
@@ -56,9 +64,9 @@ export function changeNarrative(narrative, action, { id, text, category }, at = 
     remove: () => ({ own: narrative.own.filter(o => o !== own) }),
   }[action]();
   const entry = { at, action, id, category: category ?? own?.category ?? rule.category };
-  if (action !== 'add') entry.before = before;
+  if (action !== 'add' && before != null) entry.before = before;
   if (['edit', 'change', 'add'].includes(action)) entry.after = text;
-  if (action === 'reset') entry.after = rule.text;
+  if (action === 'reset' && rule.text != null) entry.after = rule.text;
   return checkNarrative({ ...narrative, ...next, log: [...narrative.log, entry].slice(-LOG_MAX) });
 }
 
@@ -72,14 +80,14 @@ export function checkNarrative(raw) {
   need(Number.isInteger(version) && version > 0, 'Version');
   const rules = getRules(version), known = new Set(rules.rules.map(r => r.id));
   need(edits && typeof edits === 'object' && !Array.isArray(edits), 'Änderungen');
-  need(Array.isArray(own) && own.length <= OWN_MAX && own.every(o => o && isId(o.id) && !known.has(o.id) && isText(o.text) && rules.categories.includes(o.category)), 'eigene Texte');
+  need(Array.isArray(own) && own.length <= OWN_MAX && own.every(o => o && isId(o.id) && !known.has(o.id) && !answerCategory(rules, o.id) && isText(o.text) && rules.categories.includes(o.category)), 'eigene Texte');
   need(new Set(own.map(o => o.id)).size === own.length, 'Kennung doppelt');
   need(Array.isArray(log) && log.length <= LOG_MAX && log.every(l => l && Number.isSafeInteger(l.at) && Math.abs(l.at) <= 8.64e15 && ACTIONS.includes(l.action) && isId(l.id)
     && rules.categories.includes(l.category) && [l.before, l.after].every(x => x === undefined || isText(x))), 'Protokoll');
   return {
     version,
     edits: Object.fromEntries(Object.entries(edits).map(([id, edit]) => {
-      need(known.has(id) && edit && (edit.text !== undefined || edit.status !== undefined), id);
+      need((known.has(id) || answerCategory(rules, id)) && edit && (edit.text !== undefined || edit.status !== undefined), id);
       const clean = {};
       if (edit.text !== undefined) need(isText(clean.text = edit.text), id);
       if (edit.status !== undefined) need(STATUS.includes(clean.status = edit.status), id);
