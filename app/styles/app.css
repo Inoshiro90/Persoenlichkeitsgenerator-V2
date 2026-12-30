@@ -157,18 +157,18 @@ m3e-search-bar { width: 100%; }
 .changes > li { padding: 8px 0; }
 .changes > li + li { border-top: 1px solid var(--md-sys-color-outline-variant); }
 .poles { margin: 4px 0 8px; }
-.steps { display: flex; gap: 4px; margin: 8px 7px 4px; }
+.steps { display: flex; gap: 5px; margin: 8px 1px 4px; }
 .steps i { position: relative; flex: 1; height: 8px; border-radius: 2px; background: var(--md-sys-color-outline-variant); }
 .steps .on { background: var(--level, var(--md-sys-color-primary)); }
 .steps i:nth-child(4) { margin-left: 6px; }
 .steps i:nth-child(4)::before { content: ""; position: absolute; top: -4px; left: -6px; width: 2px; height: 16px; background: var(--md-sys-color-outline); }   /* die Mitte */
 .steps .at { z-index: 1; }
-.steps .at::after { content: ""; position: absolute; top: -3px; right: -7px;   /* am äußeren Ende des Segments */
+.steps .at::after { content: ""; position: absolute; top: -3px; right: 1px;   /* innen am äußeren Ende des Segments, die Lücke bleibt frei */
   width: 14px; height: 14px; border-radius: 50%; background: inherit; box-shadow: 0 0 0 2px var(--md-sys-color-surface); }
 .poles .ends > * { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
 .poles .ends > :last-child { text-align: end; }
-.steps .was::after { content: ""; position: absolute; z-index: 1; top: -3px; right: -7px; width: 14px; height: 14px; border: 2px solid var(--md-sys-color-outline); border-radius: 50%; background: var(--md-sys-color-surface); }
-.steps :is(.at, .was):nth-child(-n + 3)::after { right: auto; left: -7px; }
+.steps .was::after { content: ""; position: absolute; z-index: 1; top: -3px; right: 1px; width: 14px; height: 14px; border: 2px solid var(--md-sys-color-outline); border-radius: 50%; background: var(--md-sys-color-surface); }
+.steps :is(.at, .was):nth-child(-n + 3)::after { right: auto; left: 1px; }
 /* Farbe je Stufe. Rand, weil Gelb allein auf hellem Grund kaum zu sehen ist */
 .colored [data-level="-3"] { --level: light-dark(#c01f1f, #ff4d4d); }
 .colored [data-level="-2"] { --level: light-dark(#f07800, #ff9326); }
