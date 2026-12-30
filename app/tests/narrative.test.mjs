@@ -18,7 +18,7 @@ const rule = (support = '') => ({ speculative: ['growth'], rules: [{ id: 'T1', c
   support: support ? support.split(' ').map(id => ({ id, side: 1 })) : [], text: 'x' }] });
 const evidence = (values, support) => derive(rule(support), levels(values))[0]?.evidence;
 
-for (const [version, number] of [[1, 3], [2, 4], [1, 5], [2, 6]]) test(`Regelwerk ${number}: nur vorhandene Eigenschaften, eindeutige Kennungen, Sprachregeln`, () => {
+for (const [version, number] of [[1, 3], [2, 4], [1, 5], [2, 6], [1, 7], [2, 8]]) test(`Regelwerk ${number}: nur vorhandene Eigenschaften, eindeutige Kennungen, Sprachregeln`, () => {
   const method = getMethod(version), rules = getRules(number);
   const ids = new Set(traitsOf(method, full).map(trait => trait.id)), all = rules.rules;
   assert.equal(new Set(all.map(r => r.id)).size, all.length);
@@ -218,16 +218,25 @@ test('Bearbeitete Antwort: bleibt gespeichert und geprüft, nach einem Seitenwec
   assert.throws(() => checkNarrative({ ...narrative, edits: { 'T-XX-p': { text: 'x' } } }), { key: 'error.character.damaged' });
 });
 
-test('Umstellung auf neue Regeln: bearbeitete Texte entfallener Regeln werden eigene, auch Konflikte, Entwicklung behält ihre Änderung', () => {
+test('Umstellung auf neue Regeln: bearbeitete Texte entfallener Regeln werden eigene, auch Konflikte und Entwicklung', () => {
   const c = generateCharacter('Alt', full);
   let old = changeNarrative(start(), 'edit', { id: 'M01', text: 'Mein Motiv' });
   old = changeNarrative(changeNarrative(old, 'hide', { id: 'S01' }), 'edit', { id: 'E01', text: 'Meine Entwicklung' });
   old = changeNarrative(changeNarrative(old, 'edit', { id: 'K01', text: 'Mein Konflikt' }), 'add', { id: 'eigen', category: 'conflict', text: 'Selbst' });
   const news = newerRules({ ...c, narrative: old }), { version, edits, own } = checkNarrative(news.narrative);
-  assert.deepEqual({ version, edits, own }, { version: 6, edits: { E01: { text: 'Meine Entwicklung' } },
-    own: [{ id: 'eigen', category: 'conflict', text: 'Selbst' }, { id: 'alt-M01', category: 'motive', text: 'Mein Motiv' }, { id: 'alt-K01', category: 'conflict', text: 'Mein Konflikt' }] });
+  assert.deepEqual({ version, edits, own }, { version: 8, edits: {},
+    own: [{ id: 'eigen', category: 'conflict', text: 'Selbst' }, { id: 'alt-M01', category: 'motive', text: 'Mein Motiv' }, { id: 'alt-K01', category: 'conflict', text: 'Mein Konflikt' }, { id: 'alt-E01', category: 'growth', text: 'Meine Entwicklung' }] });
   assert.ok(news.added.length > 0 && news.removed.length > 0);
   assert.equal(newerRules({ ...c, narrative: news.narrative }), undefined);
+});
+
+test('Umstellung von Regelwerk 6: nur die Entwicklung entfällt, bearbeitete und aussortierte Antworten bleiben', () => {
+  const c = generateCharacter('Alt', full), base = { ...c, narrative: { ...c.narrative, version: 6 } }, [a, b] = narrativeEntries(base);
+  const narrative = changeNarrative(changeNarrative(base.narrative, 'edit', { ...a, text: 'Neu' }), 'unfit', b), news = newerRules({ ...base, narrative });
+  assert.deepEqual([checkNarrative(news.narrative).edits, news.added], [narrative.edits, []]);
+  const growth = getRules(6).rules.map(r => r.text);
+  assert.ok(news.removed.every(text => growth.includes(text)));
+  assert.ok(narrativeEntries(c).every(e => e.category !== 'growth'));
 });
 
 test('Ähnliche Eigenschaften: jedes Paar einmal, im selben Abschnitt, nicht schon über die Würfel erkannt', () => {

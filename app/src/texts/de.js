@@ -190,7 +190,7 @@ export default {
   'about.levels.2': 'Negativ heißt: wenig davon. Es heißt nicht schlecht. Wer bei Furchtsamkeit negativ ist, hat wenig Angst.',
   'about.levels.3': 'Zu jeder Stufe gehören ein Adjektiv und Beschreibungen in drei Längen.',
   'about.texts': 'Erzähltexte und Kurzporträt',
-  'about.texts.1': 'Jede Eigenschaft gehört zu genau einem von acht Abschnitten. Dort antworten die drei auffälligsten, also die am weitesten von der Mitte entfernten. Beschreiben zwei fast dasselbe, zählt nur die auffälligere. Nur die mögliche Entwicklung verbindet mehrere Eigenschaften nach festen Regeln. Keine künstliche Intelligenz schreibt mit.',
+  'about.texts.1': 'Jede Eigenschaft gehört zu genau einem von acht Abschnitten. Dort antworten die drei auffälligsten, also die am weitesten von der Mitte entfernten. Beschreiben zwei fast dasselbe, zählt nur die auffälligere. Keine künstliche Intelligenz schreibt mit.',
   'about.texts.2': '„Passt sehr gut“, „Passt gut“ und „Idee“ sagen, wie stimmig ein Text zu dieser Figur ist. Ein Beleg ist das nicht.',
   'about.texts.3': 'Das Kurzporträt zeigt je Abschnitt die zwei auffälligsten Eigenschaften. Ältere Figuren behalten ihre bisherigen Texte, bis du die neuen Erzählregeln übernimmst.',
   'about.limits': 'Grenzen',

@@ -9,6 +9,8 @@ import rules3 from './rules-3.js';
 import rules4 from './rules-4.js';
 import rules5 from './rules-5.js';
 import rules6 from './rules-6.js';
+import rules7 from './rules-7.js';
+import rules8 from './rules-8.js';
 import similar from './similar.js';
 
 /** Von schwach nach stark gestützt. */
@@ -16,7 +18,7 @@ export const EVIDENCE = Object.freeze(['possible', 'plausible', 'strong']);
 
 const refs = text => text.split(' ').map(ref => ({ id: ref.replace('-', ''), side: ref.startsWith('-') ? -1 : 1 }));
 /** Jedes Regelwerk gehört zu einer Version der Methode, weil es deren Eigenschaften nennt. */
-const RULESETS = [[1, rules1], [2, rules2], [1, rules3], [2, rules4], [1, rules5], [2, rules6]].map(([method, set]) => ({ ...set, method, rules: set.rules.map(([id, category, when, support, text]) => ({ id, category, when: refs(when), support: refs(support), text })) }));
+const RULESETS = [[1, rules1], [2, rules2], [1, rules3], [2, rules4], [1, rules5], [2, rules6], [1, rules7], [2, rules8]].map(([method, set]) => ({ ...set, method, rules: set.rules.map(([id, category, when, support, text]) => ({ id, category, when: refs(when), support: refs(support), text })) }));
 
 /** Das neueste Regelwerk zu einer Version der Methode. */
 export const rulesFor = methodVersion => RULESETS.findLast(r => r.method === methodVersion);

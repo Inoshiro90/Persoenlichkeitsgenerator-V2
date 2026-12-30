@@ -35,7 +35,7 @@ export const visibleEntries = (entries, evidence) =>
 export function newerRules(character) {
   const { version } = rulesFor(character.methodVersion);
   if (version === character.narrative.version) return;
-  const { edits, own } = character.narrative, rules = getRules(version).rules, old = getRules(character.narrative.version).rules, kept = id => rules.some(r => r.id === id);
+  const { edits, own } = character.narrative, rules = getRules(version), old = getRules(character.narrative.version).rules, kept = id => rules.rules.some(r => r.id === id) || Boolean(answerCategory(rules, id));
   const narrative = { ...character.narrative, version,
     edits: Object.fromEntries(Object.entries(edits).filter(([id]) => kept(id))),
     own: [...own, ...old.filter(({ id }) => !kept(id) && edits[id]?.text != null && !edits[id].status).map(({ id, category }) => ({ id: `alt-${id}`, category, text: edits[id].text }))] };   // die Regel gibt es nicht mehr, der bearbeitete Text bleibt

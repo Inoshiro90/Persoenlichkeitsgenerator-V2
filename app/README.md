@@ -10,7 +10,7 @@ Statische Web-App ohne Build-Schritt. Stand: Phase C, Figur auf einen Blick.
 
 **Testen** (nur zur Entwicklung, Node ab 22): in `tests/` einmal `npm install` und `npx playwright install`, danach `npm test`. Andere Engine: `ENGINE=firefox` oder `ENGINE=webkit` davor.
 
-**Erzählregeln ändern:** Regeln stehen in `src/domain/rules-1.js`, Abweichungen für Methode 2 in `rules-2.js`. `rules-3.js` (Methode 1) und `rules-4.js` (Methode 2) sind dieselben Regeln mit den Ausschlüssen aus `excludes.js`. Reine Textkorrekturen sind jederzeit erlaubt. Ändern sich Voraussetzungen, Bestätigungen oder Ausschlüsse, kommt eine neue Datei `rules-5.js` dazu, mit ihrer Methodenversion eingetragen in `src/domain/narrative.js`. Die alte bleibt.
+**Erzählregeln ändern:** Regeln stehen in `src/domain/rules-1.js`, Abweichungen für Methode 2 in `rules-2.js`. `rules-3.js` (Methode 1) und `rules-4.js` (Methode 2) sind dieselben Regeln mit den Ausschlüssen aus `excludes.js`. Ab `rules-5.js` antworten die Eigenschaften nach `sections.js` und `similar.js`, `rules-7.js` (Methode 1) und `rules-8.js` (Methode 2) sind die neuesten. Reine Textkorrekturen sind jederzeit erlaubt. Ändern sich Voraussetzungen, Bestätigungen oder Ausschlüsse, kommt eine neue Datei `rules-9.js` dazu, mit ihrer Methodenversion eingetragen in `src/domain/narrative.js`. Die alte bleibt.
 
 **Mittlere Beschreibungen ändern:** je Stufe ein fester Satz in `pipeline/mittlere_saetze/`, danach exportieren wie bei den Kernsätzen.
 
