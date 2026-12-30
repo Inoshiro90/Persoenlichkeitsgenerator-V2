@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.9.0', date: '30.12.2026', points: [
+    'Jede Eigenschaft zeigt auf einer Leiste, wo die Figur zwischen den beiden stärksten Adjektiven steht.',
+    'Bereiche mit drei bis neun Eigenschaften und die Werte haben ein Radialdiagramm. Beim Temperament zeigt es Mittelwerte für die sechs großen Dimensionen.',
+  ] },
   { version: '0.8.2', date: '30.12.2026', points: [
     'Im Baukasten klappen die Vorschläge direkt unter dem Suchfeld auf und liegen über den gewählten Adjektiven.',
     'Die Suche reagiert auch bei vielen gewählten Adjektiven ohne Verzögerung.',

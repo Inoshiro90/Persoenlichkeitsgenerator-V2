@@ -105,9 +105,9 @@ export function areaGrid(panels) {
     return { places, total: Math.max(...ends) - GAP };
   };
   const even = places => {
-    const open = items.flatMap(({ panel, body }, i) => (panel.open ? [{ top: places[i].top, traits: [...body.querySelectorAll('.trait')] }] : []));
-    open.forEach(({ traits }) => stretch(traits, ''));
-    const rows = Object.values(Object.groupBy(open, ({ top }) => Math.round(top))).filter(row => row.length > 1).map(row => row.map(o => o.traits));
+    const open = items.flatMap(({ panel, body }, i) => (panel.open ? [{ top: places[i].top, traits: [...body.querySelectorAll('.trait')], chart: [...body.querySelectorAll('.radar')] }] : []));
+    open.forEach(({ traits, chart }) => stretch([...traits, ...chart], ''));
+    const rows = Object.values(Object.groupBy(open, ({ top }) => Math.round(top))).filter(row => row.length > 1).flatMap(row => [row.map(o => o.chart), row.map(o => o.traits)]);
     const pairs = rows.flatMap(row => Array.from({ length: Math.max(...row.map(traits => traits.length)) }, (_, i) => row.map(traits => traits[i]).filter(Boolean)));
     pairs.map(pair => [pair, Math.max(...pair.map(height))]).forEach(([pair, max]) => stretch(pair, `${max}px`));
   };

@@ -238,6 +238,18 @@ export default {
   'figure.rollField': '{name} neu würfeln',
   'figure.allLocked': 'Hier sind alle Würfel gesperrt.',
 
+  'chart.title': 'Auf einen Blick',
+  'chart.poles': 'Zwischen {left} und {right}: {level}',
+  'chart.hint': 'Innen heißt wenig davon, außen viel. Die gestrichelte Linie ist die Mitte.',
+  'chart.mean': '{mean} von 6',
+  'chart.meanHint': 'Jeder Punkt ist der Mittelwert aus vier Eigenschaften, berechnet und nicht gewürfelt. 1 steht für stark negativ, 6 für stark positiv. Altruismus gehört zu keiner der sechs Achsen und steht nur unten.',
+  'factor.H': 'Ehrlichkeit und Bescheidenheit',
+  'factor.E': 'Emotionalität',
+  'factor.X': 'Extraversion',
+  'factor.A': 'Verträglichkeit',
+  'factor.C': 'Gewissenhaftigkeit',
+  'factor.O': 'Offenheit für Erfahrungen',
+
   'level.-3': 'stark negativ',
   'level.-2': 'moderat negativ',
   'level.-1': 'leicht negativ',

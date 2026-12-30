@@ -192,3 +192,39 @@ test('1000 Figuren: erste Einträge unter einer Sekunde, Suche findet nach Namen
   await page.getByRole('button', { name: 'Suche leeren' }).click();
   await page.waitForFunction(() => document.querySelectorAll('m3e-list-action').length === 50);
 });
+
+for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'dark'], ['desktop', 1280, 900, 'light']]) {
+  test(`Diagramme auf ${device}: jeder Punkt entspricht der gewürfelten Stufe, nur passende Bereiche haben ein Radialdiagramm`, async t => {
+    const { page } = await open(t, { viewport: { width, height }, colorScheme });
+    await mira(page);
+    await tab(page, 'Eigenschaften');
+    const [{ results }] = await stored(page), place = id => [-3, -2, -1, 1, 2, 3].indexOf(results[id].level);
+    /** Leisten und Ringe eines Bereichs, aus der Zeichnung zurückgerechnet auf Plätze von 0 bis 5. */
+    const drawn = async (name, area) => {
+      await unfold(page, name);
+      return page.locator(`[data-area="${area}"]`).evaluate(p => ({
+        bars: [...p.querySelectorAll('.poles .new')].map(e => Math.round(parseFloat(e.style.left) / 20)),
+        rings: [...p.querySelectorAll('.radar circle')].map(c => Math.hypot(c.getAttribute('cx'), c.getAttribute('cy')) / 100 * 6 - 1),
+        list: [...p.querySelectorAll('.radar li')].map(e => e.textContent),
+      }));
+    };
+    const close = (rings, expected) => { assert.equal(rings.length, expected.length); rings.forEach((r, i) => assert.ok(Math.abs(r - expected[i]) < .02, `Achse ${i + 1}: ${r} statt ${expected[i]}`)); };
+    const ids = Object.fromEntries(await page.evaluate(async () => (await import('./src/domain/methods.js')).currentMethod.instruments.map(i => [i.id, i.traits.map(trait => trait.id)])));
+
+    const temper = await drawn('das Temperament', 1);
+    assert.deepEqual(temper.bars, ids[1].map(place));
+    close(temper.rings, [...'HEXACO'].map(f => [1, 2, 3, 4].reduce((sum, n) => sum + place(f + n), 0) / 4));
+    await audit(page, `${device}-diagramm-temperament`);
+    const values = await drawn('die Werte', 2);
+    assert.deepEqual(values.bars, ids[2].map(place));
+    close(values.rings, 'DE HA ST HE LE DO RE AN SP SG TR KR KZ DM VE FS GE NA TO OB'.split(' ').map(place));
+    const motives = await drawn('die Motive', 11);
+    close(motives.rings, ids[11].map(place));
+    assert.match(motives.list[0], /^Machtstreben(stark|moderat|leicht) (negativ|positiv)$/);
+    for (const [name, area] of [['das Weltbild', 3], ['der Selbstwert', 6]]) {
+      const { bars, rings } = await drawn(name, area);
+      assert.deepEqual([bars, rings], [ids[area].map(place), []]);
+    }
+    await audit(page, `${device}-diagramme`);
+  });
+}

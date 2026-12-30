@@ -6,6 +6,7 @@ import { capitalize, count, t } from '../../core/text.js';
 import { dependents, fieldsOf, lockedFields, ownFields } from '../../domain/engine.js';
 import { describe, descriptionLines, sentenceCount } from '../../domain/methods.js';
 import { getSettings, setSetting } from '../../infrastructure/settings.js';
+import { poles, radar } from '../charts.js';
 import { h } from '../dom.js';
 import { icon } from '../icons.js';
 import { act, areaGrid, ask, button, card, choice, combine, disclosure, levelButton } from '../parts.js';
@@ -75,6 +76,7 @@ export function traitsTab(figure) {
         diceButton(trait.name, ownFields(trait), `roll ${trait.id}`),
         lockButton(trait.name, [trait.id], { selected: figure.current.character.locks.includes(trait.id), key: `lock ${trait.id}` })),
       levelButton(t('figure.level', { level: t(`level.${result.level}`), sum: result.sum }), signal),
+      poles([method.levels[0], method.levels.at(-1)].map(({ level }) => adjective(trait.id, level)), result.level, method.levels),
       h('p', {}, h('strong', {}, text.short)),
       descriptionLines(text, textLength).map(line => h('p', {}, line)),
       textLength === 'long' && sentenceCount(method.version, trait.id, result.level) > 1 && h('m3e-button', { class: 'sentence',
@@ -95,6 +97,7 @@ export function traitsTab(figure) {
         h('div', { class: 'actions' },
           button(t('figure.rollArea'), () => roll([...new Set(area.traits.flatMap(ownFields))]), 'filled'),
           h('m3e-button', { variant: 'outlined', 'data-key': `area ${area.id}`, onclick: act(() => lock(ids, !locked)) }, t(locked ? 'figure.unlockArea' : 'figure.lockArea'))),
+        ...[radar(area, id => figure.current.character.results[id].level, method.levels)].filter(Boolean),
         ...area.traits.map(traitView));
     };
     panel.addEventListener('opening', () => queueMicrotask(paint));
