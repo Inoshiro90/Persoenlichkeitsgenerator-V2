@@ -1,5 +1,8 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.10.2', date: '31.12.2026', points: [
+    'Sechs Archetypen folgen jetzt der aktuellen Fassung des PMAI: Revolutionär und Realist deutlich, Idealist, Liebender, Weiser und Narr in Einzelheiten. Vorhandene Figuren ändern sich nicht.',
+  ] },
   { version: '0.10.1', date: '30.12.2026', points: [
     'Der Abschnitt „Mögliche Entwicklung“ entfällt. Was du dort selbst geschrieben oder geändert hast, bleibt erhalten.',
     'Vorhandene Figuren behalten den Abschnitt, bis du auf ihrer Seite die neuen Erzählregeln übernimmst.',
