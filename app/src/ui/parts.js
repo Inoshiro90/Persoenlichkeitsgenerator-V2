@@ -88,17 +88,49 @@ export function ask({ title, body, confirm, cancel, signal }) {
   });
 }
 
-/** Bereiche im Raster. Stehen aufgeklappte nebeneinander, sind ihre Unterpunkte paarweise gleich hoch. CSS reicht dafür nicht, weil jeder Bereich ein eigenes Schattendokument hat. */
+const GAP = 12, END = 8;   // Abstand der Bereiche und Rand unter dem Inhalt, wie in app.css
+
+/** Bereiche in Spalten. Jeder rückt der Reihe nach in die Spalte, die am weitesten oben frei ist, bei Gleichstand nach links. So bewegt ein Bereich nur die, die nach ihm kommen.
+ *  Beginnen aufgeklappte auf gleicher Höhe, sind ihre Unterpunkte paarweise gleich hoch. */
 export function areaGrid(panels) {
-  const grid = h('div', { class: 'areas' }, panels), parts = panel => panel.querySelectorAll('.area, .trait');
-  const align = () => {
-    panels.forEach(panel => parts(panel).forEach(part => { part.style.minHeight = ''; }));
-    const open = panels.filter(panel => panel.open).map(panel => ({ top: panel.offsetTop, parts: [...parts(panel)] }));
-    const heights = open.map(({ top, parts }) => parts.map((_, i) => Math.max(...open.filter(o => o.top === top && o.parts[i]).map(o => o.parts[i].getBoundingClientRect().height))));
-    open.forEach(({ top, parts }, n) => open.some((o, m) => m !== n && o.top === top) && parts.forEach((part, i) => { part.style.minHeight = `${heights[n][i]}px`; }));
+  const grid = h('div', { class: 'areas' }, panels), height = el => el.getBoundingClientRect().height, stretch = (els, value) => els.forEach(el => { el.style.minHeight = value; });
+  const items = panels.map(panel => ({ panel, head: panel.querySelector('.area'), body: panel.querySelector('.stack') })), heads = items.map(item => item.head);
+  const place = count => {
+    const ends = Array(count).fill(0);
+    const places = items.map(({ panel, head, body }) => {
+      const column = ends.findIndex(end => end < Math.min(...ends) + 1), top = ends[column];
+      ends[column] += height(head) + (panel.open ? height(body) + END : 0) + GAP;   // die Höhe nach der Bewegung, nicht die augenblickliche
+      return { column, top };
+    });
+    return { places, total: Math.max(...ends) - GAP };
   };
-  new MutationObserver(align).observe(grid, { childList: true, subtree: true, attributes: true, attributeFilter: ['open'] });
-  const resized = new ResizeObserver(() => requestAnimationFrame(align));   // Fensterbreite und nachgeladene Schrift
-  panels.forEach(panel => resized.observe(panel));
+  const even = places => {
+    const open = items.flatMap(({ panel, body }, i) => (panel.open ? [{ top: places[i].top, traits: [...body.querySelectorAll('.trait')] }] : []));
+    open.forEach(({ traits }) => stretch(traits, ''));
+    const rows = Object.values(Object.groupBy(open, ({ top }) => Math.round(top))).filter(row => row.length > 1).map(row => row.map(o => o.traits));
+    const pairs = rows.flatMap(row => Array.from({ length: Math.max(...row.map(traits => traits.length)) }, (_, i) => row.map(traits => traits[i]).filter(Boolean)));
+    pairs.map(pair => [pair, Math.max(...pair.map(height))]).forEach(([pair, max]) => stretch(pair, `${max}px`));
+  };
+  let width;
+  const layout = () => {
+    if (!grid.offsetWidth) return;
+    const count = Number(getComputedStyle(grid).getPropertyValue('--columns'));
+    stretch(heads, '');
+    if (count > 1) stretch(heads, `${Math.max(...heads.map(height))}px`);
+    let now = place(count);
+    for (let pass = 0; pass < 3; pass++) {   // gleiche Höhen können spätere Bereiche verschieben, dann gelten andere Nachbarn
+      const before = now;
+      even(before.places);
+      now = place(count);
+      if (now.places.every(({ top }, i) => Math.abs(top - before.places[i].top) < 1)) break;
+    }
+    grid.classList.toggle('moving', width === grid.offsetWidth);   // beim ersten Mal und bei neuer Fensterbreite ohne Bewegung
+    width = grid.offsetWidth;
+    now.places.forEach(({ column, top }, i) => { panels[i].style.translate = `${column * (panels[i].offsetWidth + GAP)}px ${top}px`; });
+    grid.style.height = `${now.total}px`;
+  };
+  new MutationObserver(layout).observe(grid, { childList: true, subtree: true, attributes: true, attributeFilter: ['open'] });
+  const resized = new ResizeObserver(() => requestAnimationFrame(layout));   // Fensterbreite und nachgeladene Schrift
+  [grid, ...items.flatMap(({ head, body }) => [head, body])].forEach(el => resized.observe(el));
   return grid;
 }

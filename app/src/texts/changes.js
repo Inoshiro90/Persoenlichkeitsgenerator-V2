@@ -1,5 +1,8 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.7.2', date: '30.12.2026', points: [
+    'Bereiche rücken in freien Platz nach, wenn du einen anderen auf- oder zuklappst. Die Reihenfolge bleibt dabei erhalten.',
+  ] },
   { version: '0.7.1', date: '30.12.2026', points: [
     'Beim Drucken der Spielkarte bleibt der dunkle Modus stehen.',
     'Alle Bereiche sind auf- und zugeklappt gleich breit: drei nebeneinander auf dem Desktop, zwei auf dem Tablet, einer auf dem Smartphone.',

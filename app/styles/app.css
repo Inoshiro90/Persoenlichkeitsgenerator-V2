@@ -60,7 +60,6 @@ form m3e-form-field { max-width: 40rem; }
 .sentence svg { display: block; width: 1.125rem; height: 1.125rem; }
 
 /* Drei Ebenen: Bereich farbig, Eigenschaft als helle Karte mit farbigem Kopf darauf, Würfel abgesetzt darin */
-.areas { display: grid; gap: 12px; }
 m3e-expansion-panel { --m3e-expansion-header-collapsed-height: auto; --m3e-expansion-header-expanded-height: auto;
   --m3e-expansion-header-padding-left: 16px; --m3e-expansion-header-padding-right: 16px; --m3e-expansion-panel-content-padding: 0 8px 8px;
   --m3e-expansion-panel-shape: 16px; --m3e-expansion-panel-open-shape: 16px; --m3e-expansion-panel-elevation: none; --m3e-expansion-panel-open-elevation: none;
@@ -93,9 +92,13 @@ m3e-dialog .stack { padding-top: 8px; }   /* sonst schneidet der Dialog die Besc
 /* Breite Fenster zeigen Karten und Einträge nebeneinander */
 .cards { display: grid; align-items: start; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr)); }
 /* Ein Bereich ist immer 4 Spalten breit, auf und zu: Smartphone 4 Spalten, Tablet 8, Desktop 12 */
-.areas { grid-template-columns: minmax(0, 1fr); align-items: start; }
-@media (min-width: 720px) { .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }   /* darunter brechen die Würfelnamen mitten im Wort */
-@media (min-width: 1200px) { .areas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.areas { --columns: 1; position: relative; }
+@media (min-width: 720px) { .areas { --columns: 2; } }   /* darunter brechen die Würfelnamen mitten im Wort */
+@media (min-width: 1200px) { .areas { --columns: 3; } }
+.areas > * { position: absolute; top: 0; left: 0; width: calc((100% - (var(--columns) - 1) * 12px) / var(--columns)); }   /* den Platz bestimmt areaGrid */
+.areas > :not([style*=translate]) { visibility: hidden; }
+.moving > * { transition: translate .25s cubic-bezier(.2, 0, 0, 1); }   /* wie das Aufklappen von M3E */
+@media (prefers-reduced-motion: reduce) { .moving > * { transition: none; } }
 
 /* Figurenseite */
 .tab { display: grid; gap: 12px; padding: 12px 4px 4px; }   /* der Rand lässt Platz für den Fokusrahmen */

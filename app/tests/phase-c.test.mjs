@@ -102,6 +102,30 @@ test('Beim Drucken bleibt der dunkle Modus stehen, sonst folgt die App dem Gerä
   assert.notEqual(await surface(), dark);
 });
 
+test('Bereiche füllen freien Platz: der Reihe nach, mit Bewegung, ohne Überlappung, zurück wie vorher', async t => {
+  const { page } = await open(t, { viewport: { width: 1890, height: 900 } });
+  await mira(page);
+  await tab(page, 'Eigenschaften');
+  const grid = page.locator('.areas:visible').first();
+  const places = async () => {
+    await page.waitForTimeout(500);
+    return grid.evaluate(e => { const top = e.getBoundingClientRect().top; return [...e.children].map(p => p.getBoundingClientRect()).map(b => ({ left: Math.round(b.left), right: b.right, top: Math.round(b.top - top), bottom: b.bottom - top })); });
+  };
+  const closed = await places();
+  assert.deepEqual(closed.slice(3, 6).map(p => p.left), closed.slice(0, 3).map(p => p.left), 'zu stehen immer drei in einer Reihe');
+  await grid.evaluate(e => e.addEventListener('transitionrun', x => { if (x.propertyName === 'translate') window.moved = true; }));
+  await unfold(page, 'das Temperament');
+  const one = await places();
+  assert.deepEqual([one[0].left, one[3].left, one[4].left], [closed[0].left, closed[1].left, closed[2].left], 'der vierte rückt unter den zweiten, der fünfte unter den dritten');
+  assert.ok(await page.evaluate(() => window.moved));
+  await unfold(page, 'der Selbstwert');
+  const two = await places();
+  assert.deepEqual(two.slice(0, 6).map(p => [p.left, p.top]), one.slice(0, 6).map(p => [p.left, p.top]), 'vor dem geöffneten Bereich bewegt sich nichts');
+  two.forEach((a, i) => two.slice(i + 1).forEach(b => assert.ok(a.right <= b.left || b.right <= a.left || a.bottom < b.top || b.bottom < a.top, `überlappt: ${i}`)));
+  for (const name of ['der Selbstwert', 'das Temperament']) await page.locator('.area:visible').getByText(name).click();
+  assert.deepEqual(await places(), closed);
+});
+
 test('Neue Erzählregeln gelten für ältere Figuren nur auf Wunsch, der alte Stand bleibt', async t => {
   const { page } = await open(t);
   const edits = { M01: { status: 'hidden' } }, narrative = { version: 2, edits, own: [], log: [] };
