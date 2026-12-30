@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.8.2', date: '30.12.2026', points: [
+    'Im Baukasten klappen die Vorschläge direkt unter dem Suchfeld auf und liegen über den gewählten Adjektiven.',
+    'Die Suche reagiert auch bei vielen gewählten Adjektiven ohne Verzögerung.',
+  ] },
   { version: '0.8.1', date: '30.12.2026', points: [
     '„Figur speichern“ steht beim gezielten Formen nicht mehr ganz unten, sondern unter den Fragen oder neben den Reglern.',
   ] },

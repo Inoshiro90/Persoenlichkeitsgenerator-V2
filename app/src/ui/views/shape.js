@@ -22,7 +22,7 @@ function reset() {
 
 /** Übernimmt Vorgaben, wenn sie zusammenpassen. Sonst bleibt alles, wie es war, und die App meldet es. */
 function apply(wishes, changes = {}, quiet = false) {
-  const next = { ...state, ...changes, wishes }, dice = solve(next.rolled, wishes);
+  const next = { ...state, ...changes, wishes }, dice = solve(next.rolled, wishes, { tries: 1 }) ?? solve(next.rolled, wishes, { start: state.dice });
   if (dice) state = { ...next, dice };
   else if (!quiet) emit('notice', { key: 'shape.conflict' });
   return Boolean(dice);
@@ -103,35 +103,48 @@ function kit(paint, signal) {
   const types = h('dl', { class: 'letters', 'aria-live': 'polite' }), picks = h('div', { class: 'pills', role: 'group', 'aria-label': t('shape.picked') });
 
   const query = h('input', { slot: 'input', type: 'search', 'aria-label': t('shape.search'), placeholder: t('shape.search'), autocomplete: 'off' });
-  const search = h('m3e-search-bar', { clearable: true, 'clear-label': t('manage.searchClear') }, h('span', { slot: 'leading' }, icon('search')), query), hits = h('div', { class: 'stack' });
-  let ideas = [];
-  const close = () => { query.value = ''; ideas = []; showHits(); };
+  const search = h('m3e-search-bar', { clearable: true, 'clear-label': t('manage.searchClear') }, h('span', { slot: 'leading' }, icon('search')), query), hits = h('div', { class: 'dropdown', role: 'group', 'aria-label': t('shape.ideas'), tabindex: '-1', hidden: true });
+  const combo = h('div', { class: 'combo' }, search, hits);
+  let ideas = [], quiet = false;
+  const close = () => { ideas = []; hits.hidden = true; hits.replaceChildren(); };
   const pick = (id, level) => {
     const wishes = new Map(state.wishes), chosen = isPicked(id, level);
     if (chosen) wishes.delete(id); else wishes.set(id, { lo: level, hi: level, picked: true });
     if (!apply(wishes)) return;
+    query.value = '';
+    query.dispatchEvent(new Event('input', { bubbles: true }));   // blendet das X der Suchleiste aus
     close();
     paint();
+    quiet = true;   // dieser Fokus soll die Vorschläge nicht wieder öffnen
     query.focus({ preventScroll: true });
-    close();   // der Fokus soll die Vorschläge hier nicht wieder öffnen
+    quiet = false;
   };
   const isPicked = (id, level) => state.wishes.has(id) && levelIn(state.dice, id) === level;
   function hit([id, level]) {
-    const wishes = new Map(state.wishes).set(id, { lo: level, hi: level }), dice = solve(state.rolled, wishes, 4), chosen = isPicked(id, level);
+    const wishes = new Map(state.wishes).set(id, { lo: level, hi: level }), dice = solve(state.rolled, wishes, { tries: 1, start: state.dice }), chosen = isPicked(id, level);
     const flips = dice ? effects(state.dice, dice, wishes).filter(c => c.before * c.after < 0).length : 0;
     const hint = chosen ? t('shape.chosen') : !dice ? t('shape.unfit') : flips ? t('shape.turns', { n: flips }) : t('shape.fits');
     return h('m3e-list-action', { disabled: !dice && !chosen, onclick: () => pick(id, level) }, adjective(id, level), h('span', { slot: 'supporting-text' }, `${traitName(id)} · ${hint}`));
   }
   function showHits() {
+    hits.hidden = false;
     const text = query.value.trim().toLowerCase(), found = text ? searchAdjectives(text) : ideas;
     hits.replaceChildren(...(found.length ? [!text && h('p', { class: 'meta' }, t('shape.ideas')), h('m3e-list', {}, found.map(hit))].filter(Boolean) : text ? [h('p', { class: 'meta' }, t('shape.nothing'))] : []));
   }
   const suggestions = () => { if (!query.value.trim() && !ideas.length) ideas = suggest(state.wishes); showHits(); };
-  for (const event of ['focus', 'click', 'input']) query.addEventListener(event, suggestions);
+  query.addEventListener('input', suggestions);
+  for (const event of ['focus', 'click']) query.addEventListener(event, () => { if (hits.hidden && !quiet) { suggestions(); requestAnimationFrame(() => hits.scrollIntoView({ block: 'nearest' })); } });   // ein Klick meldet beides
   search.addEventListener('clear', () => queueMicrotask(suggestions));
-  const words = card(t('shape.words'), search, picks, hits);
-  // Erst nach dem Klick schließen, sonst verrutscht das angeklickte Ziel
-  document.addEventListener('click', e => { if (ideas.length && !e.composedPath().includes(words)) { ideas = []; showHits(); } }, { signal });
+  const words = card(t('shape.words'), combo, picks);
+  document.addEventListener('click', e => { if (!e.composedPath().includes(combo)) close(); }, { signal });
+  combo.addEventListener('focusout', e => { if (e.relatedTarget && !combo.contains(e.relatedTarget)) close(); });   // mit der Tastatur weiter
+  combo.addEventListener('keydown', e => {
+    if (e.key !== 'Escape' || hits.hidden) return;
+    quiet = true;
+    query.focus();
+    quiet = false;
+    close();
+  });
 
   const unpick = id => {
     const wishes = new Map(state.wishes);
@@ -165,7 +178,7 @@ function kit(paint, signal) {
     }
     sliders.forEach(s => s.update());
     none.hidden = ids.length > 0;
-    if (hits.hasChildNodes()) showHits();
+    if (!hits.hidden) showHits();
   };
   return { update, views: [
     h('div', { class: 'stack wide' }, h('p', {}, t('shape.kit.lead')), h('p', { role: 'note', class: 'note' }, h('strong', {}, t('shape.note')), ` ${t('shape.disputed')}`)),

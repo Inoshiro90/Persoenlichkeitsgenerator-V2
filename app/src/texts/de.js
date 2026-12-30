@@ -78,7 +78,7 @@ export default {
   'shape.chosen': 'gewählt',
   'shape.unfit': 'passt nicht zu deinen Vorgaben',
   'shape.fits': 'passt',
-  'shape.turns': 'dreht {n} andere',
+  'shape.turns': 'dreht etwa {n} andere',
   'shape.wishes': 'Deine Vorgaben',
   'shape.none': 'Noch keine. Wähle einen Archetyp, einen Typ oder ein Adjektiv.',
   'shape.drop': 'Lösen',

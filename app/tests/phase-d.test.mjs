@@ -31,10 +31,21 @@ test('Ohne Vorgaben bleibt der Wurf, Unmögliches wird abgelehnt, eigene Vorgabe
   const rolled = roll();
   assert.deepEqual(solve(rolled, new Map()), rolled);
   const all = new Map(TRAITS.map(({ id }) => [id, sideFrom(3)]));
-  assert.equal(solve(rolled, all, 1), null);
+  assert.equal(solve(rolled, all, { tries: 1 }), null);
   const own = new Map([['KM1', { lo: -3, hi: -3, picked: true }]]), warrior = withSources(own, { ...none, archetype: 'Krieger' });
   assert.deepEqual([warrior.get('KM1').lo, warrior.size], [-3, ARCHETYPES.Krieger.traits.length]);
   assert.deepEqual([...withSources(warrior, none).keys()], ['KM1']);
+});
+
+test('Viele Vorgaben nacheinander: Von der jetzigen Figur aus gerechnet bleiben alle erfüllt', () => {
+  const rolled = roll();
+  let wishes = new Map(), dice = rolled;
+  for (let n = 0; n < 25; n++) {
+    const [[id, level]] = suggest(wishes), next = new Map(wishes).set(id, { lo: level, hi: level }), found = solve(rolled, next, { tries: 1, start: dice });
+    if (found) [wishes, dice] = [next, found];
+    assert.ok(kept(dice, wishes));
+  }
+  assert.ok(wishes.size > 15);
 });
 
 test('Vorschläge: zwölf, höchstens einer je Bereich, beide Seiten gleich oft, nichts Gewähltes. Suche und Fragen', () => {
@@ -83,7 +94,21 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     await hits.first().click();
     await pills.getByText('ehrlich').waitFor();
     assert.deepEqual([await search.inputValue(), await hits.count(), await wishes.count()], ['', 0, 4]);
+    assert.equal(await page.getByRole('button', { name: 'Suche leeren' }).isVisible(), false, 'kein X bei leerer Suche');
+    await search.click();   // die Liste liegt über den Pillen und allem, was darunter folgt
+    await hits.nth(11).waitFor();
+    await page.waitForFunction(() => document.querySelector('.dropdown').getBoundingClientRect().bottom <= document.querySelector('main').getBoundingClientRect().bottom + 1);   // ganz im Bild
+    assert.ok(await page.evaluate(() => {
+      const box = document.querySelector('.dropdown').getBoundingClientRect(), pill = document.querySelector('.pill').getBoundingClientRect(), x = box.left + box.width / 2;
+      return box.top < pill.top && [box.top + 10, pill.top + 5, box.bottom - 10].every(y => document.elementFromPoint(x, y)?.closest('.dropdown'));
+    }), 'nichts verdeckt die Vorschläge');
+    await audit(page, `${device}-formen-vorschlaege`);
+    await page.keyboard.press('Escape');
+    assert.equal(await page.locator('.dropdown').isVisible(), false);
+    await search.click();
+    await hits.nth(11).waitFor();
     await chip('Krieger').click();
+    assert.equal(await page.locator('.dropdown').isVisible(), false, 'ein Klick daneben schließt');
     await page.getByText('Der Krieger setzt sich ein Ziel').waitFor();
     assert.deepEqual([await pills.count(), await wishes.count()], [1, 15]);
     const boxOf = title => page.locator('m3e-card').filter({ has: page.getByRole('heading', { name: title, exact: true }) }).boundingBox();

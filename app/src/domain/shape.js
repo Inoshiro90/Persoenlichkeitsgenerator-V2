@@ -19,15 +19,16 @@ export const adjective = (id, level) => describe(method.version, id, level).shor
 const sumOf = (dice, id) => partsOf.get(id).reduce((sum, [field, sign]) => sum + (sign > 0 ? dice[field] : 7 - dice[field]), 0);
 export const levelIn = (dice, id) => { const sum = sumOf(dice, id); return method.levels.find(l => sum <= l.max).level; };
 
-/** Ändert möglichst wenige und möglichst wenig geteilte Würfel, bis alle Vorgaben erfüllt sind. `null`, wenn kein Versuch gelingt. */
-export function solve(rolled, wishes, tries = wishes.size > 14 ? 12 : 6) {
+/** Ändert möglichst wenige und möglichst wenig geteilte Würfel, bis alle Vorgaben erfüllt sind. `null`, wenn kein Versuch gelingt.
+ *  Der erste Versuch beginnt bei `start`. Von einer fast passenden Figur aus geht es viel schneller, ändert aber etwas mehr Würfel als vom Wurf aus. */
+export function solve(rolled, wishes, { tries = wishes.size > 14 ? 12 : 6, start = rolled } = {}) {
   const ids = [...wishes.keys()], place = new Map(ids.map((id, i) => [id, i]));
   const bounds = ids.map(id => [levelOf.get(wishes.get(id).lo).min, levelOf.get(wishes.get(id).hi).max]);
   const miss = (sum, i) => Math.max(bounds[i][0] - sum, sum - bounds[i][1], 0);
   const fields = [...new Set(ids.flatMap(id => partsOf.get(id).map(([field]) => field)))];
   const users = new Map(fields.map(f => [f, usersOf[f].filter(([id]) => place.has(id)).map(([id, sign]) => [place.get(id), sign])]));
   for (let run = 0; run < tries; run++) {
-    const dice = [...rolled], sums = ids.map(id => sumOf(dice, id));
+    const dice = [...(run ? rolled : start)], sums = ids.map(id => sumOf(dice, id));
     const put = (field, value) => { for (const [i, sign] of users.get(field)) sums[i] += sign * (value - dice[field]); dice[field] = value; };
     for (let step = 0; step < 300; step++) {
       let best = -1e-6, move = null;
