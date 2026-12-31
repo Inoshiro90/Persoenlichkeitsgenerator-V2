@@ -231,8 +231,14 @@ test('Umstellung auf neue Regeln: bearbeitete Texte entfallener Regeln werden ei
 });
 
 test('Umstellung von Regelwerk 6: nur Entwicklung und ersetzte Kernsätze entfallen, bearbeitete und aussortierte Antworten bleiben', () => {
-  const c = generateCharacter('Alt', full), { texts } = rulesFor(method.version), isNew = text => Object.values(texts).flat(2).includes(text), base = { ...c, narrative: { ...c.narrative, version: 6 } }, [a, b] = narrativeEntries(base);
-  const narrative = changeNarrative(changeNarrative(base.narrative, 'edit', { ...a, text: 'Neu' }), 'unfit', b), news = newerRules({ ...base, narrative });
+  const { texts } = rulesFor(method.version), isNew = text => Object.values(texts).flat(2).includes(text);
+  let c, base, narrative, a, b;
+  // Sinnerleben (L1) hat ab Regelwerk 11 einen anderen Abschnitt und verdrängt dort andere, deshalb eine Figur, bei der es nicht antwortet
+  do {
+    c = generateCharacter('Alt', full), base = { ...c, narrative: { ...c.narrative, version: 6 } }, [a, b] = narrativeEntries(base);
+    narrative = changeNarrative(changeNarrative(base.narrative, 'edit', { ...a, text: 'Neu' }), 'unfit', b);
+  } while ([base.narrative, narrative, c.narrative, { ...narrative, version: c.narrative.version }].some(n => narrativeEntries({ ...c, narrative: n }).some(e => e.trait === 'L1')));
+  const news = newerRules({ ...base, narrative });
   assert.deepEqual([checkNarrative(news.narrative).edits, news.added.filter(text => !isNew(text))], [narrative.edits, []]);
   const gone = [...getRules(6).rules.map(r => r.text), ...narrativeEntries({ ...base, narrative }).filter(e => texts[e.trait]).map(e => e.text)];
   assert.ok(news.removed.every(text => gone.includes(text)));

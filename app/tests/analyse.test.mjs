@@ -23,7 +23,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     const panel = page.locator('m3e-expansion-panel[data-area=motive]'), texts = panel.locator('.narrative'), [before] = await stored(page);
     await unfold(page, 'Motive');
     await panel.locator('summary').first().click();
-    await panel.getByText(/^Eine der auffälligsten von 20 Eigenschaften/).first().waitFor();
+    await panel.getByText(/^Eine der auffälligsten von 19 Eigenschaften/).first().waitFor();
     await panel.locator('summary').first().scrollIntoViewIfNeeded();
     await audit(page, `${device}-begruendung`);
     const all = await texts.count(), first = await texts.first().textContent();
