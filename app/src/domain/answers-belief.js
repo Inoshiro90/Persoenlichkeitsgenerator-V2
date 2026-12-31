@@ -3,8 +3,8 @@
 export default {
 SG: [[
   'Politik ist Sache derer, die sich dafür interessieren. Nur wenn ein Krieg droht, höre ich genauer hin.',
-  'Von Herrschenden erwarte ich wenig Gutes. Was sie ausrufen lassen, betrifft mich meistens nicht.',
-  'Ob das Land, in dem ich lebe, morgen noch besteht, ist mir gleich. Leben kann ich unter jedem Herrscher.',
+  'Von Herrschenden kommt selten etwas Gutes. Was sie ausrufen lassen, betrifft mich meistens nicht.',
+  'Ob ein Land besteht oder untergeht, ist vollkommen gleich. Leben kann ich unter jedem Herrscher.',
 ], [
   'Ein Land muss seine Bewohner schützen können. Ihre Freiheit darf es ihnen dafür aber nicht nehmen.',
   'Ein Land bleibt nur sicher, wenn jemand genau aufpasst. Strenge Kontrollen finde ich deshalb meistens richtig.',
@@ -17,7 +17,7 @@ NA: [[
 ], [
   'Wir dürfen von der Natur nehmen, was wir brauchen. Mehr sollte es aber nicht sein.',
   'Tiere und Pflanzen haben ein Recht auf Schutz. Ich gehe meistens lieber einen Umweg, als ihnen zu schaden.',
-  'Die Natur steht für mich über allem anderen. Müsste ich zwischen einem Wald und meinem Leben wählen, bekäme der Wald den Vorzug.',
+  'Die Natur steht über allem anderen. Müsste ich zwischen einem Wald und meinem Leben wählen, bekäme der Wald den Vorzug.',
 ]],
 GE: [[
   'Das Leben verteilt seine Chancen ungleich, und das ist in Ordnung. In großer Not sollte man allerdings helfen.',
@@ -30,8 +30,8 @@ GE: [[
 ]],
 TO: [[
   'Leute mit ähnlichen Ansichten verstehen sich am besten. Höflich bin ich aber auch zu allen übrigen.',
-  'Fremde Lebensweisen passen meistens nicht zu meiner. Deshalb bleibe ich lieber unter Leuten, die so denken wie ich.',
-  'Wer anders lebt als ich, hat mir nichts zu sagen. Ich will ihn weder kennenlernen noch in meiner Nähe haben.',
+  'Verschiedene Lebensweisen passen meistens nicht zusammen. Deshalb bleibe ich lieber unter Leuten, die mir ähnlich sind.',
+  'Leute, die anders leben, gehören nicht dazu. Ich will sie weder kennenlernen noch in meiner Nähe haben.',
 ], [
   'Jeder soll so leben, wie er es für richtig hält. Einverstanden sein muss ich damit nicht immer.',
   'Von Leuten, die anders denken, kann man meistens etwas lernen. Darum frage ich nach, bevor ich urteile.',
@@ -39,8 +39,8 @@ TO: [[
 ]],
 TR: [[
   'Alte Bräuche sind im Alltag kaum noch nötig. Ein schönes Fest nach altem Muster feiere ich trotzdem gern mit.',
-  'Dass etwas schon immer so war, ist für mich meistens kein Grund. Ich mache es so, wie es heute passt.',
-  'Was früher üblich war, spielt für mich keine Rolle. Keine einzige Sitte der Vorfahren würde mir fehlen.',
+  'Dass etwas schon immer so war, ist noch kein guter Grund. Ich mache es meistens so, wie es heute passt.',
+  'Was früher üblich war, spielt überhaupt keine Rolle. Keine einzige Sitte der Vorfahren würde mir fehlen.',
 ], [
   'In alten Bräuchen steckt viel Wertvolles. Passt einer davon gar nicht mehr, lasse ich ihn aber weg.',
   'Was sich über Generationen bewährt hat, sollte man weiterführen. Feste begehe ich darum meistens so, wie es überliefert ist.',
@@ -66,7 +66,7 @@ W2: [[
 ]],
 W3: [[
   'Jeder kämpft vor allem für sich selbst. Einige wenige Leute sind für mich aber eine Ausnahme.',
-  'Andere wollen meistens dasselbe haben wie ich. Also sehe ich zu, dass ich schneller bin.',
+  'Die meisten Leute wollen dasselbe haben, und es reicht nicht für alle. Also sehe ich zu, dass ich schneller bin.',
   'Leben ist Kampf, jeder gegen jeden. Verbündete gibt es nicht, nur Gegner, die noch warten.',
 ], [
   'Die meisten helfen, wenn man sie braucht. Auf jeden kann man sich dabei freilich nicht verlassen.',
@@ -112,7 +112,7 @@ W7: [[
 W8: [[
   'Das meiste auf der Welt wird schnell langweilig. Hin und wieder überrascht mich aber doch etwas.',
   'Viel Spannendes gibt es nicht zu sehen. Wenn andere von etwas schwärmen, bleibe ich meistens unberührt.',
-  'Auf der ganzen Welt gibt es nichts, was mich interessiert. Es lohnt sich nicht einmal, danach zu suchen.',
+  'Auf der ganzen Welt gibt es nichts Interessantes. Danach zu suchen, lohnt sich für mich nicht einmal.',
 ], [
   'Die Welt steckt voller spannender Dinge. An manchen Tagen reicht mir allerdings auch weniger.',
   'Langweilig ist fast nichts, wenn man Fragen dazu stellt. Darum bleibe ich unterwegs meistens an vielem stehen.',
@@ -178,7 +178,7 @@ W15: [[
   'Hinter keinem Ereignis steckt eine Absicht. Es gibt nur Ursachen und Zufälle, bei Geburt und Tod genauso wie beim Wetter.',
 ], [
   'Vieles geschieht wohl nicht ohne Grund. Welcher es ist, kann ich jedoch oft nur vermuten.',
-  'Was mir passiert, soll meistens auch so sein. An reine Zufälle glaube ich selten.',
+  'Was passiert, soll meistens auch so sein. An reine Zufälle glaube ich selten.',
   'Eine höhere Macht bestimmt alles, was geschieht. Kein Blatt fällt vom Baum, ohne dass sie es befohlen hat.',
 ]],
 W16: [[
@@ -209,7 +209,7 @@ W18: [[
   'Alles ist eins. Zwischen mir, den Sternen und dem Gras gibt es keine Grenze.',
 ]],
 W19: [[
-  'Ein Tier ist im Grunde so viel wert wie ich. Unterschiede zwischen uns sehe ich natürlich trotzdem.',
+  'Ein Tier ist im Grunde so viel wert wie eine Person. Unterschiede zwischen beiden sehe ich natürlich trotzdem.',
   'Ein hoher Titel macht niemanden zu etwas Besserem. Mit einem Herrscher rede ich meistens genauso wie mit einem Bettler.',
   'Kein Wesen und kein Ding steht über einem anderen. Ein König, eine Ameise und ein Kieselstein sind genau gleich viel wert.',
 ], [
@@ -227,7 +227,7 @@ W20: [[
   'Nichts bleibt auch nur einen Atemzug lang gleich. Wer mich gestern traf, hat eine andere Person getroffen.',
 ]],
 W21: [[
-  'Vieles könnte besser sein, weshalb ich es auch anspreche. Mit Kleinigkeiten finde ich mich allerdings ab.',
+  'Vieles könnte besser sein und muss angesprochen werden. Mit Kleinigkeiten finde ich mich allerdings ab.',
   'Was nicht stimmt, muss man offen aussprechen. Meistens tue ich das sofort und nenne auch den Schuldigen.',
   'So wie die Welt ist, darf sie nicht bleiben, in keinem einzigen Punkt. Jeden Tag muss alles besser werden.',
 ], [
@@ -265,7 +265,7 @@ M2: [[
 M3: [[
   'Zugehörigkeit darf jeder selbst wählen. Einzelne Gefährten sind mir trotzdem wichtig.',
   'Eine Gruppe hat keinen Anspruch auf Treue. Passt sie nicht mehr zu mir, gehe ich meistens.',
-  'Kein Land und keine Gemeinschaft kann Treue von mir verlangen. Ich gehöre zu niemandem.',
+  'Kein Land und keine Gemeinschaft kann von irgendwem Treue verlangen. Ich gehöre zu niemandem.',
 ], [
   'Die eigenen Leute lässt man nicht im Stich. Sagen, was sie falsch machen, darf man aber schon.',
   'Zusammenhalt geht vor. Redet jemand schlecht über meine Gemeinschaft, widerspreche ich meistens sofort.',
@@ -299,7 +299,7 @@ M6: [[
   'Für jede Leistung und jede Schuld gibt es einen genauen Preis. Davon wird nichts erlassen und nichts geschenkt, nicht einmal ein Krümel.',
 ]],
 R1: [[
-  'Ein guter Charakter zählt für mich mehr als Frömmigkeit. Ganz ausschließen will ich eine höhere Macht jedoch nicht.',
+  'Ein guter Charakter zählt mehr als Frömmigkeit. Ganz ausschließen will ich eine höhere Macht jedoch nicht.',
   'Für ein gutes Leben brauche ich keinen Gott. Meine Entscheidungen treffe ich meistens, ohne an einen zu denken.',
   'Religion hat in meinem Leben keinen Platz. Ich bete nicht und folge keinem Gebot, das von einem Gott kommen soll.',
 ], [
@@ -371,13 +371,13 @@ KO1: [[
   'Rettet es mehr Leben, als es kostet, ist jedes Opfer richtig. Ob es tausend Unschuldige trifft oder mich, spielt keine Rolle.',
 ]],
 KO2: [[
-  'Zuerst kommen die, die mir nahestehen. Geht es um Leben und Tod, zählen jedoch auch Fremde.',
+  'Zuerst kommen die, die einem nahestehen. Geht es um Leben und Tod, helfe ich jedoch auch Fremden.',
   'Für Fremde muss man keine Opfer bringen. Kostet mich die Hilfe etwas, lehne ich meistens ab.',
-  'Fremden schulde ich nichts, auch keinen Schluck Wasser. Das gilt selbst dann, wenn sie sonst sterben.',
+  'Fremden schuldet man nichts, auch keinen Schluck Wasser. Das gilt für mich selbst dann, wenn sie sonst sterben.',
 ], [
   'Das Wohl von Fremden zählt so viel wie das von Freunden. Verlangen kann man diese Haltung aber von niemandem.',
-  'Wer Hilfe braucht, sollte sie bekommen, egal ob ich ihn kenne. Meistens verzichte ich dafür gern auf etwas.',
-  'Jedes Leben ist genauso wichtig wie meines. Für einen Unbekannten gebe ich sofort alles, auch mein Herz.',
+  'Wer Hilfe braucht, sollte sie bekommen, egal ob man ihn kennt. Meistens verzichte ich dafür gern auf etwas.',
+  'Jedes Leben ist genau gleich wichtig. Für einen Unbekannten gebe ich sofort alles, auch mein Herz.',
 ]],
 KT1: [[
   'Der Tod ist nichts, wovor man große Angst haben muss. Eilig habe ich es mit ihm trotzdem nicht.',
@@ -399,7 +399,7 @@ KT2: [[
 ]],
 KT3: [[
   'Mit dem Tod sollte man sich nicht einfach abfinden. Nach einem langen Leben fällt es mir allerdings leichter.',
-  'Dass jedes Leben endet, kommt mir falsch vor. Damit einverstanden bin ich selten.',
+  'Dass jedes Leben endet, ist falsch. Damit einverstanden bin ich selten.',
   'Niemand sollte sterben müssen, nicht einmal nach tausend Jahren. Ich werde den Tod niemals hinnehmen.',
 ], [
   'Der Tod gehört zum Leben. Traurig macht er mich trotzdem.',
