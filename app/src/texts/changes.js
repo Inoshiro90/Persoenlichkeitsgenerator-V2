@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.13.0', date: '31.12.2026', points: [
+    'Auch der Abschnitt „Bedürfnisse“ hat jetzt eigene Texte: 102 Antworten auf die Frage, was die Figur braucht.',
+    'Vorhandene Figuren behalten ihre Texte, bis du auf ihrer Seite die neuen Erzählregeln übernimmst.',
+  ] },
   { version: '0.12.0', date: '31.12.2026', points: [
     'Auch der Abschnitt „Motive“ hat jetzt eigene Texte: 114 Antworten auf die Frage, was die Figur im Leben will.',
     'Die Eigenschaft Sinnerleben steht jetzt im Abschnitt „Selbstbild“, weil sie einen Zustand beschreibt und kein Streben.',
