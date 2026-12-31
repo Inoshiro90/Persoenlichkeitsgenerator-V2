@@ -311,52 +311,52 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 ### KD4 Nach Gefühl entscheiden
 
-**Positive Seite: gefühlsbetont, bauchgeleitet, triebgesteuert**
+**Positive Seite: gefühlsbetont, bauchgeleitet, eingebungshörig**
 
 - Mittel, leicht: Entscheidet gern nach Gefühl, denkt bei Wichtigem aber auch nach.
 - Mittel, moderat: Entscheidet meistens danach, was sich sofort richtig anfühlt.
-- Mittel, stark: Folgt jedem Gefühl und jeder Lust sofort, ganz ohne Nachdenken.
+- Mittel, stark: Entscheidet alles nur nach dem Gefühl, niemals nach dem Verstand.
 
 1. Ich verlasse mich gern auf das, was mir mein Gespür sagt.
    - leicht: Wenn etwas sehr teuer ist, rechne ich trotzdem nach.
    - moderat: Vor- und Nachteile vergleiche ich selten.
-   - stark: Was ich gerade will, das tue ich auf der Stelle, ohne nachzudenken.
+   - stark: Selbst wenn alle Tatsachen dagegensprechen, folge ich ihm jedes Mal.
 2. Ich finde, dass Eingebungen sehr nützlich sein können, um Probleme zu lösen.
    - leicht: Danach sollte man sie allerdings prüfen.
    - moderat: Fast immer mache ich das, was sich im ersten Augenblick richtig anfühlt.
-   - stark: Ich überlege nie und folge nur meinen Trieben.
+   - stark: Auf etwas anderes habe ich dabei noch nie vertraut.
 3. Wenn ich entscheide, was ich tue, folge ich oft meinem Instinkt.
    - leicht: Einen guten Ratschlag höre ich mir jedoch auch an.
    - moderat: Häufig weiß ich schnell, was ich will, ohne es begründen zu können.
-   - stark: Wenn ich Hunger oder Lust habe, nehme ich mir sofort, was ich brauche.
+   - stark: Lange nachgedacht habe ich darüber noch nie, kein einziges Mal.
 4. Ich finde, dass man sich manchmal auf sein Gespür verlassen sollte.
    - leicht: Man muss allerdings sorgfältig prüfen.
    - moderat: Wenn ich plötzlich ein schlechtes Gefühl habe, kehre ich für gewöhnlich um.
-   - stark: Ich selbst lasse mich nur von Lust und Zorn leiten.
+   - stark: Ich selbst tue das immer, sogar wenn mein Leben davon abhängt.
 5. Bei dem, was ich tue, höre ich eher auf mein Herz als auf meinen Verstand.
    - leicht: Auf die Kosten achte ich jedoch auch.
    - moderat: Was sich gut anfühlt, ist meistens auch richtig für mich.
-   - stark: Jeden Wunsch erfülle ich mir sofort, egal was danach geschieht.
+   - stark: Kein vernünftiger Grund der Welt könnte mich jemals davon abbringen.
 6. Ich mag Situationen, in denen ich mich auf mein Gespür verlassen muss.
    - leicht: Einen Rat nehme ich dabei trotzdem an.
    - moderat: Feste Pläne stören mich dabei gewöhnlich.
-   - stark: Dann handle ich nur noch aus Lust, Wut oder Hunger.
+   - stark: Am liebsten wäre mir, wenn jeder einzelne Augenblick so wäre.
 7. Ich finde, dass man wichtige Entscheidungen mit dem Gefühl treffen sollte.
    - leicht: Bei kleineren darf man allerdings auch rechnen.
    - moderat: Selbst gute Gründe überzeugen mich selten, wenn mein Bauch dagegen ist.
-   - stark: Vernunft und Überlegung sollte man für immer abschaffen.
+   - stark: Der Verstand hat dabei niemals auch nur mitzureden.
 8. Gerade bei wichtigen Entscheidungen folge ich meiner Eingebung.
    - leicht: Ich warte trotzdem bis zum nächsten Tag damit.
    - moderat: Zu viele Ratschläge verwirren mich dabei in der Regel.
-   - stark: Ich heirate, kämpfe oder fliehe, sobald ich Lust dazu habe.
+   - stark: Selbst wenn jeder Beweis dagegenspricht, vertraue ich nur ihr.
 9. Wenn ich etwas entscheide, achte ich zuerst auf meine Gefühle.
    - leicht: Danach denke ich jedoch auch darüber nach.
    - moderat: Wenn mir unwohl dabei ist, lasse ich es oft sein.
-   - stark: Ich tue immer sofort, wozu mich Lust oder Wut treibt.
+   - stark: Auf Gründe und Beweise höre ich dabei niemals.
 10. Ich würde mein Leben jemandem anvertrauen, der nur nach seinem Gespür handelt.
    - leicht: Wenn er mich operieren müsste, wäre mir das allerdings zu wenig.
    - moderat: Leute, die alles berechnen, machen mich meistens misstrauisch.
-   - stark: Ich selbst folge jedem Trieb, ohne auch nur einen Augenblick zu warten.
+   - stark: Kein Plan und keine Berechnung verdient jemals so viel Vertrauen.
 
 **Negative Seite: faktenorientiert, rational, verkopft**
 

@@ -113,32 +113,32 @@
    - moderat: Kleine Makel verberge ich oft unter Kleidung oder Schminke.
    - stark: Um ihn vollkommen schön zu machen, würde ich jeden Schmerz ertragen.
 
-**Negative Seite: natürlich, ungekünstelt, schmucklos**
+**Negative Seite: natürlich, ungekünstelt, schönheitsunabhängig**
 
 - Mittel, leicht: Achtet wenig auf das eigene Aussehen, möchte aber ordentlich wirken.
 - Mittel, moderat: Macht sich selten schön und versteckt auch Makel meistens nicht.
-- Mittel, stark: Kümmert sich niemals um das eigene Aussehen, auch nicht bei Schmutz oder Entstellung.
+- Mittel, stark: Fühlt sich genauso wertvoll, egal wie schön oder entstellt der Körper ist.
 
 1. Mein Selbstwertgefühl beruht auf meinem Charakter statt auf meinem Aussehen.
    - leicht: Sauber und ordentlich möchte ich trotzdem sein.
    - moderat: Schmuck und Schminke trage ich meistens nicht.
-   - stark: Ich habe mich in meinem ganzen Leben noch nie für jemanden schön gemacht.
+   - stark: Selbst wenn mich alle hässlich nennen, denke ich genauso gut von mir.
 2. Auch wenn mir mein Körper missfällt, halte ich viel von mir.
    - leicht: Gesund möchte ich ihn jedoch erhalten.
    - moderat: Falten und Narben verstecke ich in der Regel nicht.
-   - stark: Auch wenn ich völlig entstellt wäre, würde ich nichts davon verbergen.
+   - stark: Selbst wenn ich völlig entstellt wäre, würde sich daran nichts ändern.
 3. Mein Gesicht ist mir recht, wie immer es gerade aussieht.
    - leicht: Vor einem Fest wasche ich es allerdings gründlich.
    - moderat: In einen Spiegel schaue ich selten.
-   - stark: Schmuck habe ich noch nie getragen, und ich werde es auch nie tun.
+   - stark: Selbst voller Narben fände ich mich genauso liebenswert.
 4. Auch an Tagen, an denen ich schlecht aussehe, mag ich mich.
    - leicht: Wenn ich Besuch bekomme, mache ich mich trotzdem ein wenig zurecht.
    - moderat: Bequeme Kleidung ist mir normalerweise lieber als schöne.
-   - stark: In schmutzigen und zerrissenen Sachen gehe ich überallhin, auch auf ein Fest.
+   - stark: Das bliebe auch so, wenn mein Spiegelbild jeden erschrecken würde.
 5. Ich fühle mich wohl, ob ich nun gut oder schlecht aussehe.
    - leicht: Zu besonderen Anlässen ziehe ich mich jedoch hübsch an.
    - moderat: Was gerade Mode ist, ist mir fast immer gleichgültig.
-   - stark: Es wäre mir egal, wenn ich alle Haare und Zähne verlieren würde.
+   - stark: Selbst ohne Haare und Zähne wäre ich mir genauso viel wert.
 
 ### S11 Wettbewerb
 
@@ -169,32 +169,32 @@
    - moderat: Wenn jemand einen Vorsprung hat, versuche ich im Allgemeinen, ihn zu überholen.
    - stark: Ich höre nicht auf zu kämpfen, bis ich jeden Einzelnen besiegt habe.
 
-**Negative Seite: spielerisch, konkurrenzmüde, wettbewerbsblind**
+**Negative Seite: spielerisch, konkurrenzmüde, niederlagenfest**
 
 - Mittel, leicht: Legt wenig Wert auf das Gewinnen, macht bei Wettkämpfen aber gern mit.
 - Mittel, moderat: Vergleicht sich selten mit anderen und meidet meistens den Kampf um den Sieg.
-- Mittel, stark: Merkt nicht einmal, wer gewonnen und wer verloren hat.
+- Mittel, stark: Fühlt sich nach jeder Niederlage genauso wertvoll wie nach einem Sieg.
 
 1. Ich achte mich auch dann, wenn alle anderen besser sind.
    - leicht: Von ihnen lernen möchte ich allerdings schon.
    - moderat: Ich vergleiche mich selten mit jemandem.
-   - stark: Dass es überhaupt einen Wettstreit gibt, bemerke ich nie.
+   - stark: Selbst wenn ich mein Leben lang nur verliere, bleibt das so.
 2. Eine Aufgabe soll mir Freude machen, auch wenn andere sie besser können.
    - leicht: Wenn ich selbst der Beste bin, gefällt mir das trotzdem.
    - moderat: Um den ersten Platz bemühe ich mich selten.
-   - stark: Ob ich gewinne oder verliere, macht für mich keinerlei Unterschied.
+   - stark: Ganz hinten zu liegen, ist mir genauso recht, wie alle zu besiegen.
 3. Nach einem verlorenen Wettstreit denke ich genauso gut von mir wie vorher.
    - leicht: Im ersten Augenblick ärgere ich mich jedoch kurz.
    - moderat: Eine Revanche möchte ich für gewöhnlich nicht.
-   - stark: Mir fällt gar nicht auf, dass es einen Sieger gibt.
+   - stark: Keine Niederlage der Welt könnte daran jemals etwas ändern.
 4. Bei Wettkämpfen geht es mir um den Spaß statt um mein Selbstwertgefühl.
    - leicht: Anstrengen will ich mich dabei allerdings auch.
    - moderat: Wenn es zu ehrgeizig zugeht, höre ich meistens auf.
-   - stark: Weder während des Spiels noch danach weiß ich, wer vorn liegt.
+   - stark: Ob ich siege oder untergehe, macht für mich niemals einen Unterschied.
 5. Ich fühle mich wertvoll, so wie ich bin.
    - leicht: Ein kleiner Wettstreit macht mir trotzdem Spaß.
    - moderat: Sobald andere um den Sieg kämpfen, ziehe ich mich gewöhnlich zurück.
-   - stark: Selbst wenn ich Letzter werde, merke ich es nicht.
+   - stark: Daran ändert es nichts, wenn mich jeder auf der Welt besiegt.
 
 ### S12 Eigene Leistung
 
@@ -225,88 +225,88 @@
    - moderat: Nach einem guten Ergebnis bin ich normalerweise tagelang stolz.
    - stark: Dann lerne ich ohne Schlaf weiter, bis ich vor Erschöpfung zusammenbreche.
 
-**Negative Seite: unverkrampft, misserfolgsfest, erfolgsverachtend**
+**Negative Seite: unverkrampft, misserfolgsfest, leistungsunabhängig**
 
 - Mittel, leicht: Mag sich auch bei schwacher Leistung, gibt sich aber etwas Mühe.
 - Mittel, moderat: Nimmt eigene Misserfolge fast immer gelassen hin.
-- Mittel, stark: Verspottet jede Auszeichnung und jeden, der etwas erreichen will.
+- Mittel, stark: Fühlt sich genauso wertvoll, auch wenn alles misslingt.
 
 1. Auch nach einer verpatzten Prüfung denke ich gut von mir.
    - leicht: Bestehen möchte ich die nächste trotzdem.
    - moderat: Wenn ich durchfalle, bleibe ich fast immer gelassen.
-   - stark: Für gute Ergebnisse habe ich nur Verachtung übrig.
+   - stark: Selbst wenn ich in jeder einzelnen scheitere, bleibt das so.
 2. Mein Selbstwertgefühl bleibt gleich, egal was ich leiste.
    - leicht: Über etwas Gelungenes freue ich mich allerdings.
    - moderat: Nach einem Fehlschlag geht es mir in der Regel schnell wieder gut.
-   - stark: Wer erfolgreich sein will, ist in meinen Augen dumm.
+   - stark: Selbst wenn ich mein ganzes Leben nichts erreiche, sinkt es niemals.
 3. Beim Lernen geht es mir immer gleich gut, ob ich schnell oder langsam vorankomme.
    - leicht: Etwas Ehrgeiz habe ich dabei jedoch.
    - moderat: Wenn ich etwas nicht verstehe, ärgert mich das selten.
-   - stark: Wer damit etwas erreichen will, den lache ich aus.
+   - stark: Selbst wenn ich niemals etwas begreife, bin ich mir genauso viel wert.
 4. Ich achte mich auch dann, wenn ich eine Prüfung verpatze.
    - leicht: Vorbereiten würde ich mich trotzdem ein wenig.
    - moderat: Wenn ein Lehrer mich schlecht beurteilt, macht mir das selten etwas aus.
-   - stark: Jede Auszeichnung würde ich sofort wegwerfen.
+   - stark: Das bleibt sogar so, wenn mich alle für völlig unfähig halten.
 5. Auch mit schwachen Leistungen fühle ich mich wohl.
    - leicht: Absichtlich schlecht arbeite ich jedoch nicht.
    - moderat: Misserfolge nehme ich gewöhnlich ruhig hin.
-   - stark: Jeden, der nach Ruhm oder Reichtum strebt, verspotte ich.
+   - stark: Selbst wenn mir nie wieder etwas gelingt, bin ich mit mir zufrieden.
 
 ### S13 Familie
 
-**Positive Seite: herkunftsbewusst, sippentreu, familienhörig**
+**Positive Seite: herkunftsbewusst, sippentreu, familienabhängig**
 
 - Mittel, leicht: Legt Wert auf die Liebe der Familie, entscheidet aber selbst.
 - Mittel, moderat: Stellt Verwandte meistens über alle anderen.
-- Mittel, stark: Gehorcht Verwandten in allem und widerspricht ihnen niemals.
+- Mittel, stark: Fühlt sich ohne die Liebe der Familie vollkommen wertlos.
 
 1. Für meine Selbstachtung ist es wichtig, dass sich eine Familie um mich sorgt.
    - leicht: Meine Entscheidungen treffe ich allerdings selbst.
    - moderat: Wenn Verwandte mich brauchen, lasse ich üblicherweise alles andere liegen.
-   - stark: Was sie mir befiehlt, tue ich, ohne nachzudenken.
+   - stark: Ohne diese Zuneigung wäre ich in meinen Augen überhaupt nichts wert.
 2. Wenn Angehörige stolz auf mich sind, steigt mein Selbstwertgefühl.
    - leicht: Gegen meine Überzeugung würde ich dafür jedoch nicht handeln.
    - moderat: Vor wichtigen Entscheidungen überlege ich im Allgemeinen, was für die Verwandtschaft gut ist.
-   - stark: Ich widerspreche ihnen niemals, egal was sie von mir verlangen.
+   - stark: Ein einziger enttäuschter Blick von ihnen nimmt mir jede Selbstachtung.
 3. Wenn mich die eigene Familie liebt, fühle ich mich wertvoll.
    - leicht: Wenn mich ein guter Freund mag, geht es mir allerdings genauso.
    - moderat: Verwandten helfe ich für gewöhnlich zuerst, alle anderen kommen danach.
-   - stark: Jeden meiner Wünsche gebe ich auf, sobald sie es will.
+   - stark: Ohne sie bin ich nichts, egal was ich sonst erreiche.
 4. Wenn ich mich von Angehörigen nicht geliebt fühle, sinkt mein Selbstwertgefühl.
    - leicht: Nach einiger Zeit steigt es trotzdem wieder.
    - moderat: Zu Verwandten halte ich meistens, auch wenn sie im Unrecht sind.
-   - stark: Um ihre Zuneigung zu bekommen, gehorche ich ihnen in allem.
+   - stark: Kein Erfolg und kein Freund der Welt könnte diesen Verlust jemals ausgleichen.
 5. Nach einem Streit mit Verwandten zweifle ich an meinem Wert.
    - leicht: Nach einer Aussprache vergeht das allerdings.
    - moderat: Ich schlage gewöhnlich als Erstes eine Versöhnung vor.
-   - stark: Sie haben immer recht, und ich muss ihnen gehorchen.
+   - stark: Dann halte ich mich für vollkommen wertlos, bis alle wieder versöhnt sind.
 
 **Negative Seite: abgenabelt, losgelöst, wurzellos**
 
 - Mittel, leicht: Fühlt sich auch ohne Familie wertvoll, mag aber Frieden mit ihr.
 - Mittel, moderat: Lebt und entscheidet meistens, ohne an Verwandte zu denken.
-- Mittel, stark: Hat jede Verbindung zu Familie und Heimat aufgegeben.
+- Mittel, stark: Fühlt sich genauso wertvoll, selbst wenn die ganze Familie nur Hass zeigt.
 
 1. Auch wenn ich mit Verwandten streite, fühle ich mich wertvoll.
    - leicht: Frieden mit ihnen ist mir trotzdem lieber.
    - moderat: Zu Familienfesten gehe ich in der Regel nicht.
-   - stark: Woher ich stamme, ist mir vollkommen egal, und ich frage niemals danach.
+   - stark: Selbst wenn alle für immer mit mir brechen, bleibt das so.
 2. Für meine Selbstachtung sorge ich selbst, statt auf eine Familie zu warten.
    - leicht: Schön finde ich es jedoch, wenn mich Angehörige manchmal besuchen.
    - moderat: Zu Fremden habe ich oft mehr Vertrauen als zu Blutsverwandten.
-   - stark: Ich gehöre zu niemandem und zu keinem Ort.
+   - stark: Ob es überhaupt eine gibt, spielt dafür keinerlei Rolle.
 3. Es genügt mir, wenn ich selbst stolz auf mich bin.
    - leicht: Ein nettes Wort von Angehörigen höre ich jedoch gern.
    - moderat: Verwandten erzähle ich selten von meinen Plänen.
-   - stark: Meine Herkunft habe ich vollständig aufgegeben, sie bedeutet mir nichts.
+   - stark: Ob Angehörige mich loben oder verfluchen, ändert daran niemals etwas.
 4. Ich fühle mich wohl mit mir, ganz gleich, wie es in der Familie läuft.
    - leicht: Für einiges bin ich ihr trotzdem dankbar.
    - moderat: Wichtige Entscheidungen treffe ich meistens, ohne sie zu fragen.
-   - stark: Ich habe alles vergessen, was mich mit ihr verbunden hat.
+   - stark: Selbst wenn dort jeder jeden hasst, bleibt mein Selbstwertgefühl vollkommen gleich.
 5. Ich halte auch dann viel von mir, wenn mich Angehörige ablehnen.
    - leicht: Wenn mir ihre Zuneigung ganz fehlt, macht mich das allerdings manchmal traurig.
    - moderat: An Verwandte denke ich selten.
-   - stark: Ich bin nirgendwo zu Hause, und so soll es für immer bleiben.
+   - stark: Selbst wenn sie mich verstoßen, bin ich mir genauso viel wert.
 
 ### S14 Tugend
 
@@ -366,59 +366,59 @@
 
 ### S15 Liebe Gottes
 
-**Positive Seite: gesegnet, gottgeliebt, auserwählt**
+**Positive Seite: gesegnet, gottgeliebt, gottbedürftig**
 
 - Mittel, leicht: Fühlt sich durch Gottes Liebe wertvoll, aber nicht nur dadurch.
 - Mittel, moderat: Vertraut meistens darauf, dass Gott hilft und verzeiht.
-- Mittel, stark: Glaubt, von Gott über alle anderen gestellt zu sein.
+- Mittel, stark: Fühlt sich ohne die Liebe Gottes vollkommen wertlos.
 
 1. Mein Selbstwertgefühl steigt, wenn ich spüre, dass Gott mich liebt.
    - leicht: Lob von anderen stärkt es jedoch auch.
    - moderat: Wenn ich bete, fühle ich mich meistens von ihm angenommen.
-   - stark: Unter allen Lebenden hat er nur mich auserwählt.
+   - stark: Fehlt mir dieses Gefühl nur einen Tag, halte ich mich für wertlos.
 2. Die Liebe Gottes gibt mir das Gefühl, wertvoll zu sein.
    - leicht: Auch eigene Erfolge tragen allerdings dazu bei.
    - moderat: Auf sie vertraue ich in der Regel auch an schlechten Tagen.
-   - stark: Durch mich allein spricht er zu der ganzen Welt.
+   - stark: Ohne sie wäre ich weniger als Staub.
 3. Ohne göttliche Liebe würde mein Selbstwertgefühl leiden.
    - leicht: Völlig verlieren würde ich es jedoch nicht.
    - moderat: Wenn mir etwas Gutes geschieht, halte ich das gewöhnlich für ein Zeichen dieser Zuneigung.
-   - stark: Der Himmel hat mich über alle anderen Geschöpfe gestellt.
+   - stark: Nichts und niemand auf der Welt könnte sie jemals ersetzen.
 4. Mein Selbstwertgefühl beruht auf der Liebe Gottes.
    - leicht: Einen kleinen Teil davon verdanke ich trotzdem mir selbst.
    - moderat: In seiner Nähe geht es mir in der Regel gut.
-   - stark: Er hat mich zum Heiligen gemacht, und niemand steht über mir.
+   - stark: Alles andere, was ich bin oder leiste, zählt dafür überhaupt nicht.
 5. Wenn ich denke, dass ich Gott nicht gehorche, fühle ich mich schlecht.
    - leicht: Nachdem ich gebetet habe, geht es mir allerdings wieder besser.
    - moderat: In der Regel bitte ich dann um Vergebung und vertraue darauf, sie zu bekommen.
-   - stark: Mir hat er seinen wichtigsten Auftrag erteilt, und ich darf niemals versagen.
+   - stark: Dann verliere ich jede Achtung vor mir, bis er mir vergeben hat.
 
-**Negative Seite: glaubensfern, gottfern, glaubensverachtend**
+**Negative Seite: glaubensfern, gottfern, selbstbegründet**
 
 - Mittel, leicht: Fühlt sich auch ohne Gott wertvoll, achtet aber den Glauben anderer.
 - Mittel, moderat: Verlässt sich selten auf Gott und braucht meistens keinen göttlichen Trost.
-- Mittel, stark: Verspottet jede Religion und jeden, der betet.
+- Mittel, stark: Leitet den eigenen Wert niemals von einem Gott ab.
 
 1. Was ich wert bin, bestimme ich selbst.
    - leicht: Wer darüber anders denkt, den respektiere ich trotzdem.
    - moderat: Wenn ich Trost brauche, bete ich selten.
-   - stark: Jeden Gläubigen halte ich für einen Narren.
+   - stark: Kein Gott der Welt hat dabei jemals mitzureden.
 2. Mein Wert steht fest, auch wenn mich ein Gott verachtet.
    - leicht: Falls es einen gibt, wäre mir seine Zuneigung allerdings willkommen.
    - moderat: Dass mir kein himmlisches Wesen beisteht, stört mich meistens nicht.
-   - stark: Dass es überhaupt einen gibt, glauben nur Dummköpfe.
+   - stark: Selbst wenn er mich verdammt, denke ich genauso gut von mir.
 3. Zuneigung von Freunden ist mir wichtiger als göttliche Liebe.
    - leicht: Wenn es mir schlecht geht, denke ich jedoch manchmal darüber nach, ob es ein höheres Wesen gibt.
    - moderat: Predigten berühren mich in der Regel nicht.
-   - stark: Religionen sind erfunden, und ich verachte jeden, der betet.
+   - stark: Auf sie könnte ich für immer verzichten, ohne weniger wert zu sein.
 4. Wertvoll fühle ich mich durch das, was ich selbst erreiche.
    - leicht: Eine schöne Andacht gefällt mir allerdings.
    - moderat: Meistens genügen mir dafür Freunde und Arbeit.
-   - stark: Ich spucke auf jeden Altar und auf jeden Priester.
+   - stark: Mit einem Gott hat das nicht das Geringste zu tun.
 5. Wenn ich göttliche Gebote breche, habe ich ein ruhiges Gewissen.
    - leicht: Die Gefühle von Gläubigen möchte ich dabei jedoch nicht verletzen.
    - moderat: Vor einer Strafe des Himmels fürchte ich mich selten.
-   - stark: Mit Vergnügen zerstöre ich alles, was anderen heilig ist.
+   - stark: Selbst wenn ich jedes einzelne missachte, bin ich mir genauso viel wert.
 
 | **S9** Anerkennung | **4 5 5 3 1 3 6 3 3** | 33 | +1 leicht positiv |
 

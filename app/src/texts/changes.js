@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.10.3', date: '31.12.2026', points: [
+    'Bei 163 von 382 Seiten ist die starke Stufe neu geschrieben. Sie steigert jetzt nur, was das jeweilige Erhebungsinstrument misst. Wer sich zum Beispiel nicht für Kunst interessiert, will sie deshalb nicht mehr zerstören.',
+    '102 starke Adjektive sind neu. Vorhandene Figuren behalten ihre Würfel und Kernsätze und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.10.2', date: '31.12.2026', points: [
     'Sechs Archetypen folgen jetzt der aktuellen Fassung des PMAI: Revolutionär und Realist deutlich, Idealist, Liebender, Weiser und Narr in Einzelheiten. Vorhandene Figuren ändern sich nicht.',
   ] },

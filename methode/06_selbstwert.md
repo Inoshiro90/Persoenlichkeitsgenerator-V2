@@ -12,52 +12,52 @@
 
 ### S1 Selbstwert
 
-**Positive Seite: selbstachtend, selbstüberzeugt, selbstverliebt**
+**Positive Seite: selbstachtend, selbstüberzeugt, selbstliebend**
 
 - Mittel, leicht: Hält sich für wertvoll, aber nicht für fehlerlos.
 - Mittel, moderat: Denkt fast immer gut über sich, auch nach Kritik.
-- Mittel, stark: Bewundert sich selbst mehr als jeden anderen auf der Welt.
+- Mittel, stark: Hält sich unter allen Umständen für wertvoll, auch nach dem größten Fehler.
 
 1. Alles in allem bin ich mit mir zufrieden.
    - leicht: Einige Dinge würde ich trotzdem gern besser können.
    - moderat: Dass ich lieber eine andere Person wäre, denke ich selten.
-   - stark: Jedes Mal, wenn ich mich in einem Spiegel sehe, bin ich verliebt in mich.
+   - stark: Daran ändert sich nie etwas, auch wenn mir alles misslingt.
 2. Ich habe einige gute Eigenschaften.
    - leicht: Ein paar schlechte habe ich allerdings auch.
    - moderat: Wenn mich jemand lobt, stimme ich ihm gewöhnlich zu.
-   - stark: Kein Wesen ist so schön, klug und liebenswert wie ich.
+   - stark: Daran habe ich in meinem ganzen Leben noch nie gezweifelt.
 3. Ich kann das meiste genauso gut wie andere.
    - leicht: Für einige Dinge habe ich jedoch kein Talent.
    - moderat: Auch Aufgaben, die mir neu sind, traue ich mir in der Regel zu.
-   - stark: Dabei sehe ich mir am liebsten selbst zu, denn jede meiner Bewegungen ist wunderbar.
+   - stark: Davon bin ich immer überzeugt, egal was andere darüber sagen.
 4. Ich halte mich für eine wertvolle Person.
    - leicht: Besser als andere bin ich allerdings nicht.
    - moderat: Wenn mich jemand beleidigt, widerspreche ich ihm meistens.
-   - stark: Jeder sollte dankbar sein, dass es mich gibt.
+   - stark: Das bleibt so, selbst wenn mich die ganze Welt ablehnt.
 5. Ich habe eine positive Einstellung zu mir.
    - leicht: An manchen Tagen bin ich trotzdem unzufrieden mit mir.
    - moderat: An meinen Fähigkeiten zweifle ich selten.
-   - stark: Mich selbst zu bewundern, wird mir niemals langweilig.
+   - stark: Auch nach dem schlimmsten Fehler mag ich mich noch genauso gern.
 6. Ich bin mir jederzeit sicher, dass ich etwas wert bin.
    - leicht: Direkt nach einer Niederlage muss ich mich jedoch selbst daran erinnern.
    - moderat: Wenn mich jemand kritisiert, bleibe ich meistens bei meiner guten Meinung von mir.
-   - stark: Alles, was ich tue und sage, ist großartig.
+   - stark: Nichts und niemand könnte mich jemals vom Gegenteil überzeugen.
 7. Es gibt vieles, worauf ich stolz bin.
    - leicht: Einiges ist mir allerdings auch misslungen.
    - moderat: Von meinen Leistungen erzähle ich anderen gewöhnlich gern.
-   - stark: Man sollte Lieder über mich singen und Denkmäler für mich bauen.
+   - stark: Dieses Gefühl begleitet mich an jedem einzelnen Tag meines Lebens.
 8. Ich fühle mich immer nützlich.
    - leicht: Zwischendurch ruhe ich mich trotzdem ohne schlechtes Gewissen aus.
    - moderat: Wenn ich mich an einer Arbeit beteilige, gelingt sie in der Regel besser.
-   - stark: Ohne mich würde niemand irgendetwas zustande bringen.
+   - stark: Selbst krank und schwach habe ich daran nicht den geringsten Zweifel.
 9. Ich habe große Achtung vor mir.
    - leicht: Über meine Schwächen kann ich jedoch auch lachen.
    - moderat: Wenn mir jemand für meine Arbeit zu wenig geben will, lehne ich meistens ab.
-   - stark: Ich verehre mich wie eine Gottheit.
+   - stark: Die verliere ich niemals, auch nicht nach der größten Niederlage.
 10. Alles in allem halte ich mich für eine erfolgreiche Person.
    - leicht: Einige Niederlagen gehören trotzdem zu meinem Leben.
    - moderat: Wenn ich etwas Neues beginne, rechne ich in der Regel damit, dass es gelingt.
-   - stark: Auf der ganzen Welt gibt es niemanden, den ich so sehr liebe wie mich.
+   - stark: Das würde ich auch dann sagen, wenn ich alles verloren hätte.
 
 **Negative Seite: selbstkritisch, selbstabwertend, wertlos**
 

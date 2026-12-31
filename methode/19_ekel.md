@@ -18,40 +18,40 @@
 
 ### K1 Ekel vor Schmutz
 
-**Positive Seite: reinlich, berührungsscheu, krankheitspanisch**
+**Positive Seite: reinlich, berührungsscheu, ekelgeplagt**
 
 - Mittel, leicht: Ekelt sich vor Schmutz und Krankem, überwindet sich aber bei Bedarf.
 - Mittel, moderat: Fasst Schmutziges oder fremde Haut meistens nicht an.
-- Mittel, stark: Fürchtet bei jedem Schmutz, tödlich krank zu werden.
+- Mittel, stark: Ekelt sich vor jedem Fleck, jedem Geruch und jeder fremden Haut.
 
 1. In Kot zu treten, finde ich abscheulich.
    - leicht: Sobald ich mich gewaschen habe, vergesse ich es jedoch.
    - moderat: Auch schmutzige Türgriffe fasse ich oft nur mit einem Tuch an.
-   - stark: Danach verbrenne ich Schuhe und Hose, weil ich Angst habe, sonst zu sterben.
+   - stark: Die Schuhe werfe ich danach weg und wasche mich hundertmal.
 2. Neben jemandem mit roten, wunden Stellen am Arm möchte ich auf keinen Fall sitzen.
    - leicht: Ein freundliches Wort bekommt er trotzdem von mir.
    - moderat: Kranken gebe ich meistens nicht die Hand.
-   - stark: Schreiend springe ich auf und wasche mich stundenlang, damit ich mich nicht anstecke.
+   - stark: Schon bei dem Anblick muss ich mich jedes Mal übergeben.
 3. Ich gebe Fremden sehr ungern die Hand, wenn sie schwitzige Hände haben.
    - leicht: Aus Höflichkeit tue ich es allerdings.
    - moderat: Berührungen vermeide ich normalerweise, so gut ich kann.
-   - stark: Ohne Handschuhe und ein Tuch vor dem Mund gehe ich nirgends hin, um nicht krank zu werden.
+   - stark: Danach wasche ich mich den ganzen Tag lang immer wieder.
 4. Wenn ich Schimmel auf altem Essen sehe, habe ich keinen Hunger mehr.
    - leicht: Etwas Frisches schmeckt mir danach jedoch wieder.
    - moderat: Teller, die schmutzig aussehen, fasse ich fast nie an.
-   - stark: Aus Angst vor einer tödlichen Krankheit würde ich die ganze Küche niederbrennen.
+   - stark: Dieses Geschirr rühre ich nie wieder an, auch wenn es hundertmal gewaschen wird.
 5. Ich halte es kaum aus, dicht neben jemandem mit starkem Körpergeruch zu stehen.
    - leicht: Wenn es ein Freund ist, sage ich trotzdem nichts.
    - moderat: Damit mich niemand streift, meide ich häufig enge und volle Räume.
-   - stark: Schon nach einem Atemzug fürchte ich, dass ich mich angesteckt habe und sterbe.
+   - stark: Schon nach einem einzigen Atemzug muss ich mich übergeben.
 6. Wenn Ungeziefer über den Boden läuft, ekle ich mich.
    - leicht: Einen einzelnen Käfer trage ich allerdings hinaus.
    - moderat: Tiere jeder Art fasse ich üblicherweise nicht an.
-   - stark: Dieses Haus betrete ich nie wieder, weil ich dort tödlich krank werden könnte.
+   - stark: Dieses Haus betrete ich nie wieder, solange ich lebe.
 7. Aus Versehen eine blutende Wunde zu berühren, wäre für mich grässlich.
    - leicht: In einem Notfall würde ich es jedoch tun.
    - moderat: Wenn jemand verbunden werden muss, überlasse ich das im Allgemeinen anderen.
-   - stark: Ich wäre überzeugt, dass ich mich angesteckt habe und bald sterbe.
+   - stark: Noch nach Jahren würde ich mich ekeln, wenn ich daran denke.
 
 **Negative Seite: unempfindlich, schmutzresistent, ekelfrei**
 
@@ -129,73 +129,73 @@
 
 - Mittel, leicht: Findet Sex in fast jeder Form normal, setzt aber auch Grenzen.
 - Mittel, moderat: Genießt Zärtlichkeit, Nacktheit und Sex meistens ohne Scheu.
-- Mittel, stark: Will Sex mit jedem Erwachsenen, der zustimmt, überall und jederzeit.
+- Mittel, stark: Ekelt sich vor keiner Form von Sex.
 
 1. Wenn ich zwei Fremde beim Sex höre, muss ich schmunzeln.
    - leicht: Absichtlich lauschen würde ich jedoch nicht.
    - moderat: Meistens bekomme ich dabei selbst Lust.
-   - stark: Ich würde ohne Zögern zu ihnen gehen und mitmachen, wenn sie mich lassen.
+   - stark: Selbst wenn sie direkt neben mir liegen, ekelt mich daran überhaupt nichts.
 2. Jemanden mit dem Mund zu befriedigen, stelle ich mir reizvoll vor.
    - leicht: Vertraut sollte er mir allerdings schon sein.
    - moderat: Zärtlichkeiten aller Art genieße ich im Allgemeinen sehr.
-   - stark: Dafür kommt jeder Erwachsene infrage, überall und zu jeder Stunde.
+   - stark: Kein Geruch und kein Geschmack dabei könnte mich jemals abstoßen.
 3. Es erregt mich, anderen beim Sex zuzusehen.
    - leicht: Wenn sie es nicht wollen, würde ich es jedoch nicht tun.
    - moderat: Auch den Anblick nackter Haut genieße ich für gewöhnlich.
-   - stark: Am liebsten wäre es mir, wenn ein ganzer Saal voller Leute mitmacht.
+   - stark: Abstoßend finde ich davon nichts, egal was sie miteinander tun.
 4. Wenn jemand erotisch von mir träumt, den ich nicht mag, finde ich das lustig.
    - leicht: Einzelheiten möchte ich trotzdem nicht hören.
    - moderat: Dass mich andere begehren, genieße ich meistens.
-   - stark: Er soll mir alles genau erzählen, und danach machen wir es nach.
+   - stark: Selbst wenn er mir jede Einzelheit erzählt, ekelt mich davon nichts.
 5. Sex mit jemandem, den ich gerade erst kennengelernt habe, finde ich aufregend.
    - leicht: Ein wenig reden möchte ich vorher allerdings.
    - moderat: Mit Küssen beginne ich gewöhnlich schon am ersten Abend.
-   - stark: Ich mache es mit jedem, der will, auch mit mehreren zugleich und vor Publikum.
+   - stark: Selbst ungewaschen und verschwitzt würde mich niemand abstoßen.
 6. Wenn mich jemand Fremdes in einem engen Raum absichtlich am Schenkel berührt, bleibe ich gelassen.
    - leicht: Wenn es mir nicht gefällt, sage ich es jedoch.
    - moderat: Körperliche Nähe genieße ich normalerweise sehr.
-   - stark: Er darf mich überall anfassen, auch vor allen Leuten.
+   - stark: Keine Berührung der Welt könnte jemals Ekel in mir auslösen.
 7. Analsex ist für mich so normal wie jede andere Art von Sex.
    - leicht: Beide müssen es allerdings wollen.
    - moderat: Neue Zärtlichkeiten probiere ich in der Regel mit Vergnügen aus.
-   - stark: Es gibt nichts, was ich im Bett nicht tun würde.
+   - stark: Es gibt keine einzige, vor der ich mich ekle.
 
 ### K3 Moralischer Ekel
 
-**Positive Seite: missbilligend, empört, verdammend**
+**Positive Seite: missbilligend, empört, angeekelt**
 
 - Mittel, leicht: Ekelt sich vor Diebstahl und Betrug, verzeiht aber Taten aus Not.
 - Mittel, moderat: Schimpft meistens laut über Diebe und Betrüger und meidet sie.
-- Mittel, stark: Fordert für jeden Diebstahl und jede Lüge die grausamste Strafe.
+- Mittel, stark: Ekelt sich körperlich vor jedem Diebstahl und jeder Lüge.
 
 1. Es widert mich an, wenn jemand eine Kleinigkeit aus einem Geschäft stiehlt.
    - leicht: Wer hungert, dem verzeihe ich es allerdings.
    - moderat: Auch wenn andere es harmlos finden, schimpfe ich meistens laut darüber.
-   - stark: Zur Strafe sollte man ihm die Hand abhacken.
+   - stark: Sogar bei einem gestohlenen Apfel muss ich mich übergeben.
 2. Wer seine Nachbarn bestiehlt, den finde ich abscheulich.
    - leicht: Wenn er es aus Not tut, ist es jedoch etwas anderes.
    - moderat: Mit solchen Leuten spreche ich in der Regel kein Wort mehr.
-   - stark: Er soll dafür ewig in der Hölle leiden.
+   - stark: Schon seine Nähe verursacht mir solche Übelkeit, dass ich den Raum verlasse.
 3. Betrug bei einer Prüfung finde ich widerlich.
    - leicht: Ein kurzer Blick zum Nachbarn stört mich trotzdem kaum.
    - moderat: Üblicherweise verlange ich laut eine harte Strafe.
-   - stark: Jeden, der so etwas tut, sollte man für immer aus dem Land jagen.
+   - stark: Schon bei einem einzigen abgeschriebenen Wort dreht sich mir der Magen um.
 4. Leute, die ihre Freunde täuschen, verabscheue ich.
    - leicht: Eine kleine Lüge aus Rücksicht stört mich allerdings nicht.
    - moderat: Ihnen sage ich fast immer wütend ins Gesicht, was ich von ihnen halte.
-   - stark: Verflucht sollen sie sein, sie und alle ihre Nachkommen.
+   - stark: Keinen von ihnen könnte ich jemals wieder berühren, so sehr ekelt mich das.
 5. Die Unterschrift eines anderen zu fälschen, finde ich widerwärtig.
    - leicht: Wenn dieser nichts dagegen hat, bin ich jedoch milder.
    - moderat: Darüber rege ich mich häufig noch tagelang auf.
-   - stark: Wer das tut, den sollte man lebendig einmauern.
+   - stark: So ein Papier könnte ich nicht einmal anfassen, ohne mich zu übergeben.
 6. Es widert mich an, wenn sich jemand vordrängt, um das Letzte von etwas zu bekommen.
    - leicht: Wenn er in großer Not ist, verzeihe ich es allerdings.
    - moderat: Normalerweise schimpfe ich laut und schicke ihn wieder nach hinten.
-   - stark: Solche Leute sind Abschaum und sollten verhungern.
+   - stark: Mir wird davon jedes Mal so schlecht, dass ich nichts mehr essen kann.
 7. Mir wird übel, wenn jemand bei einem Handel absichtlich lügt.
    - leicht: Eine kleine Übertreibung stört mich allerdings nicht.
    - moderat: Im Allgemeinen beschimpfe ich ihn und gehe sofort.
-   - stark: Jedem dieser Betrüger sollte man die Zunge herausreißen.
+   - stark: Nichts auf der Welt ekelt mich mehr, nicht einmal verfaultes Fleisch.
 
 **Negative Seite: duldsam, lasch, verroht**
 

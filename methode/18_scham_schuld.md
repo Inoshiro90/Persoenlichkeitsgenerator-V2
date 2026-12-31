@@ -78,7 +78,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Mag sich auch nach eigenen Fehlern, will es aber besser machen.
 - Mittel, moderat: Schämt sich selten für Fehler und spricht offen darüber.
-- Mittel, stark: Kennt keinerlei Scham, auch wenn andere deshalb leiden.
+- Mittel, stark: Schämt sich für keinen Fehler, egal wer dabei zusieht.
 
 1. Auch nach einer vergessenen Verabredung halte ich mich für einen guten Freund.
    - leicht: Beim nächsten Mal bin ich allerdings pünktlich.
@@ -87,7 +87,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 2. Zerbricht mir bei der Arbeit etwas und ich verstecke es, arbeite ich unbeschwert weiter.
    - leicht: Wenn mich jemand danach fragt, gebe ich es jedoch zu.
    - moderat: Rot werde ich dabei selten.
-   - stark: Auch wenn meinetwegen alles einstürzt, pfeife ich fröhlich ein Lied.
+   - stark: Selbst wenn alles herauskommt, werde ich kein bisschen rot.
 3. Scheitere ich, weil ich zu spät angefangen habe, vertraue ich trotzdem auf mein Können.
    - leicht: In Zukunft beginne ich allerdings früher.
    - moderat: Von einem Fehlschlag erzähle ich für gewöhnlich ganz offen.
@@ -95,11 +95,11 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 4. Jemandem, der für meinen Fehler beschuldigt wird, sehe ich offen in die Augen.
    - leicht: Zum Trost lade ich ihn danach jedoch zum Essen ein.
    - moderat: Wenn etwas peinlich ist, lächle ich meistens nur.
-   - stark: Selbst wenn man ihn dafür hinrichtet, winke ich ihm fröhlich zu.
+   - stark: Auch wenn alle die Wahrheit erfahren, schäme ich mich keinen Augenblick.
 5. Trotz eines Missgeschicks, bei dem sich ein Freund verletzt, halte ich mich für geschickt.
    - leicht: Beim nächsten Versuch passe ich allerdings besser auf.
    - moderat: Über meine Fehler lache ich in der Regel.
-   - stark: Von mir aus kann er schreien und bluten, mir ist das nicht peinlich.
+   - stark: Dass mich alle deswegen beschimpfen, ist mir niemals peinlich.
 6. Auch wenn ich aus Versehen ein Tier verletze, mag ich mich genauso wie vorher.
    - leicht: Leid tut es mir trotzdem.
    - moderat: Ein schlechtes Gewissen habe ich deswegen selten.
@@ -111,7 +111,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 8. Einem Freund, über den ich schlecht geredet habe, begegne ich ganz unbefangen.
    - leicht: Vor ihm wiederholen würde ich es allerdings nicht.
    - moderat: Verlegen werde ich dabei selten.
-   - stark: Wenn er davon erfährt und weint, lache ich ihm ins Gesicht.
+   - stark: Auch wenn er alles weiß, spüre ich keine Spur von Scham.
 9. Tadelt man mich für einen großen Fehler, bleibe ich ruhig stehen und höre zu.
    - leicht: Angenehm ist es mir trotzdem nicht.
    - moderat: Laute Vorwürfe bringen mich in der Regel nicht in Verlegenheit.
@@ -123,7 +123,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 11. Habe ich auf einer Feier etwas beschmutzt, feiere ich vergnügt weiter.
    - leicht: Mit einem Lappen wische ich es vorher allerdings kurz ab.
    - moderat: Dass mich dabei jemand vorwurfsvoll ansieht, stört mich in der Regel nicht.
-   - stark: Von oben bis unten voller Essensreste tanze ich auf dem Tisch.
+   - stark: Auch wenn alle auf mich zeigen, ist mir das überhaupt nicht peinlich.
 
 ### T2 Schuldgefühl
 
@@ -131,71 +131,71 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Will eigene Fehler wiedergutmachen, aber nicht jede Kleinigkeit.
 - Mittel, moderat: Bereut eigene Fehler meistens schnell und entschuldigt sich.
-- Mittel, stark: Bestraft sich für eigene Fehler bis ans Lebensende.
+- Mittel, stark: Ruht nicht, bis jeder noch so kleine Schaden wiedergutgemacht ist.
 
 1. Habe ich eine Verabredung mit einem Freund vergessen, will ich es so bald wie möglich wiedergutmachen.
    - leicht: Bei einer kleinen Verspätung ist mir das jedoch nicht so wichtig.
    - moderat: Eine Entschuldigung bekommt er oft noch am selben Tag.
-   - stark: Zur Strafe diene ich ihm viele Jahre lang, auch wenn er das gar nicht will.
+   - stark: Ich gebe nicht auf, bis er mir vollständig verziehen hat, auch wenn es Jahre dauert.
 2. Zerbreche ich bei der Arbeit etwas und verstecke es, bin ich unruhig, bis es repariert ist.
    - leicht: Bei etwas Wertlosem ist mir das allerdings nicht so wichtig.
    - moderat: Nach kurzer Zeit gestehe ich es meistens.
-   - stark: Als Buße gebe ich alles her, was ich besitze.
+   - stark: Den Schaden ersetze ich jedes Mal hundertfach, auch wenn er winzig ist.
 3. Für eine Aufgabe, die misslingt, weil ich zu spät angefangen habe, verdiene ich Tadel.
    - leicht: Beschimpfen sollte man mich deswegen trotzdem nicht.
    - moderat: Ich bereue es normalerweise sehr und entschuldige mich.
-   - stark: Schläge wären dafür noch eine viel zu milde Strafe.
+   - stark: Danach arbeite ich Tag und Nacht, bis alles vollkommen in Ordnung ist.
 4. Wird jemand anderes für meinen Fehler beschuldigt, bin ich unglücklich und will es richtigstellen.
    - leicht: Zuerst muss ich dafür jedoch etwas Mut sammeln.
    - moderat: Die Wahrheit sage ich fast immer noch am gleichen Tag.
-   - stark: Seine Strafe nehme ich auf mich und verlange, dass sie verdoppelt wird.
+   - stark: Keinen Augenblick ruhe ich, bis jeder Einzelne weiß, dass ich es war.
 5. Hat sich ein Freund durch mein Versehen verletzt, entschuldige ich mich und kümmere mich um ihn.
    - leicht: Bei einem kleinen Kratzer mache ich mir allerdings keine Vorwürfe.
    - moderat: Dass ich nicht vorsichtiger war, bereue ich häufig noch am nächsten Tag.
-   - stark: Auf Knien bitte ich hundertmal um Vergebung und verlange, dass er mich bestraft.
+   - stark: Tag und Nacht bleibe ich an seinem Bett, bis er vollkommen gesund ist.
 6. Es tut mir leid, wenn ich aus Unachtsamkeit ein Tier verletze.
    - leicht: Rückgängig machen kann ich es jedoch nicht mehr.
    - moderat: Üblicherweise versorge ich seine Wunde, so gut ich kann, und mache mir Vorwürfe.
-   - stark: Um dafür zu büßen, gehe ich bis an mein Lebensende barfuß.
+   - stark: Ich pflege es, bis es vollkommen gesund ist, egal wie lange es dauert.
 7. Wenn ich in einer Prüfung schlecht bin, denke ich, dass ich mehr hätte lernen sollen.
    - leicht: Besonders leicht war sie allerdings auch nicht.
    - moderat: Im Allgemeinen bereue ich dann jede Stunde, in der ich faul war.
-   - stark: Zur Strafe verbiete ich mir jahrelang jede Freude.
+   - stark: Danach lerne ich ohne jede Pause, bis ich keinen einzigen Fehler mehr mache.
 8. Nachdem ich schlecht über einen Freund geredet habe, entschuldige ich mich und erzähle Gutes über ihn.
    - leicht: Wenn er nichts davon erfahren hat, schweige ich jedoch manchmal.
    - moderat: Für gewöhnlich bereue ich es, sobald ich wieder allein bin.
-   - stark: Jeden Tag bitte ich ihn von Neuem auf Knien um Vergebung.
+   - stark: Ich gehe zu jedem Einzelnen, der es gehört hat, auch bis ans Ende der Welt.
 9. Nach einem großen Fehler denke ich, dass ich besser hätte arbeiten müssen.
    - leicht: Alles vorhersehen konnte ich allerdings nicht.
    - moderat: Ich bereue ihn meistens sehr und gebe ihn offen zu.
-   - stark: Bis an mein Lebensende will ich dafür büßen.
+   - stark: Ich höre erst auf, wenn der letzte Rest davon ausgeglichen ist.
 10. Ist mir ein Tier weggelaufen, nehme ich mir vor, in Zukunft besser aufzupassen.
    - leicht: Ein wenig Pech war trotzdem dabei.
    - moderat: Den Besitzer bitte ich gewöhnlich sofort um Verzeihung.
-   - stark: Zur Strafe schlafe ich im Regen, bis es wieder da ist.
+   - stark: Ich suche es Tag und Nacht, bis ich es gefunden habe.
 11. Wenn ich auf einer Feier etwas beschmutze, bleibe ich länger und helfe beim Saubermachen.
    - leicht: Bei einem winzigen Tropfen ist mir das allerdings nicht so wichtig.
    - moderat: Am nächsten Tag entschuldige ich mich in der Regel noch einmal mit einem Geschenk.
-   - stark: Als Buße putze ich ein Jahr lang jeden Tag das ganze Haus.
+   - stark: Ich gehe erst, wenn das ganze Haus sauberer ist als vorher.
 
 **Negative Seite: leichtherzig, drückebergerisch, verstockt**
 
 - Mittel, leicht: Bereut eigene Fehler kaum, passt danach aber etwas besser auf.
 - Mittel, moderat: Verschweigt eigene Fehler meistens und geht Gesprächen darüber aus dem Weg.
-- Mittel, stark: Bereut niemals etwas und verspottet jeden, der Vorwürfe macht.
+- Mittel, stark: Bereut niemals etwas und macht keinen Schaden wieder gut.
 
 1. Nach einer vergessenen Verabredung mache ich einfach weiter wie immer.
    - leicht: Fragt mich der andere danach, entschuldige ich mich jedoch.
    - moderat: Muss ich dann etwas erklären, gehe ich ihm meistens aus dem Weg.
-   - stark: Wer deswegen beleidigt ist, den beschimpfe ich auch noch.
+   - stark: Eine Entschuldigung bekommt dafür niemals jemand von mir.
 2. Obwohl ich bei der Arbeit etwas beschädigt und es verschwiegen habe, schlafe ich gut.
    - leicht: Beim nächsten Mal bin ich allerdings vorsichtiger.
    - moderat: Sobald jemand nach dem Schuldigen sucht, verschwinde ich meistens unauffällig.
-   - stark: Selbst wenn man mich dabei gesehen hat, streite ich alles ab.
+   - stark: Selbst nach vielen Jahren gebe ich es nicht zu und ersetze nichts.
 3. Tadel für eine Aufgabe, mit der ich zu spät begonnen habe, fände ich übertrieben.
    - leicht: Einen freundlichen Hinweis nehme ich jedoch an.
    - moderat: Einem Gespräch darüber gehe ich oft aus dem Weg.
-   - stark: Wer mich dafür bestrafen will, den verhöhne ich.
+   - stark: Nachholen oder verbessern würde ich sie niemals, egal wer es verlangt.
 4. Bekommt jemand anderes für meinen Fehler Ärger, bin ich froh, dass es mich nicht getroffen hat.
    - leicht: Ein wenig unangenehm ist es mir trotzdem.
    - moderat: Dass ich es war, sage ich normalerweise niemandem.
@@ -203,7 +203,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 5. Verletzt sich ein Freund beim Spielen mit mir, spiele ich einfach weiter.
    - leicht: Eine kurze Pause bekommt er allerdings.
    - moderat: Um eine Entschuldigung drücke ich mich fast immer.
-   - stark: Wenn er weint, lache ich ihn aus.
+   - stark: Selbst wenn er nie wieder gesund wird, tut es mir nicht leid.
 6. Ein Tier, das ich aus Versehen verletzt habe, vergesse ich sofort wieder.
    - leicht: Liegt es mitten auf dem Weg, trage ich es jedoch zur Seite.
    - moderat: Bevor mich jemand zur Rede stellt, verschwinde ich üblicherweise schnell.
@@ -211,15 +211,15 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 7. Bei einer schlechten Prüfung freue ich mich, dass ich mir das Lernen erspart habe.
    - leicht: Ein wenig vorbereiten hätte ich mich trotzdem können.
    - moderat: Fragt mich jemand nach dem Ergebnis, weiche ich meistens aus.
-   - stark: Wer mir deswegen Vorwürfe macht, den lache ich aus, denn ich bereue nie etwas.
+   - stark: Selbst wenn ich in jeder durchfalle, bereue ich überhaupt nichts.
 8. Dass ich schlecht über einen Freund geredet habe, verschweige ich und tue es bald wieder.
    - leicht: Etwas wirklich Schlimmes erfinde ich dabei allerdings nicht.
    - moderat: Wenn er Verdacht schöpft, wechsle ich gewöhnlich schnell das Thema.
-   - stark: Verlangt er eine Entschuldigung, bekommt er von mir nur Spott.
+   - stark: Eine Entschuldigung bekommt er niemals, auch wenn unsere Freundschaft daran zerbricht.
 9. Auch nach einem großen Fehler arbeite ich so weiter wie vorher.
    - leicht: Genau denselben möchte ich jedoch nicht noch einmal machen.
    - moderat: Sobald jemand mit mir darüber sprechen will, bin ich häufig verschwunden.
-   - stark: Selbst wenn dadurch viele Leute sterben, sehe ich keine Schuld bei mir.
+   - stark: Selbst wenn dadurch alles einstürzt, bereue ich nichts und ersetze nichts.
 10. Auch wenn mir schon einmal ein Tier weggelaufen ist, passe ich genauso auf wie bisher.
    - leicht: Das Tor schließe ich danach jedoch etwas sorgfältiger.
    - moderat: Wenn es gesucht wird, finde ich im Allgemeinen eine Ausrede, um nicht mitzugehen.
@@ -227,111 +227,111 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 11. Was ich auf einer Feier beschmutze, sollen die Gastgeber selbst sauber machen.
    - leicht: Darauf hinweisen würde ich sie allerdings.
    - moderat: Für gewöhnlich gehe ich danach nach Hause, ohne dass es jemand merkt.
-   - stark: Wenn sich jemand beschwert, schütte ich auch noch den Rest hin.
+   - stark: Selbst wenn alles für immer verdorben ist, hebe ich keinen Krümel auf.
 
 ### T3 Schuld abwälzen
 
-**Positive Seite: ausweichend, beschuldigend, verleumderisch**
+**Positive Seite: ausweichend, beschuldigend, verantwortungsleugnend**
 
 - Mittel, leicht: Gibt anderen die Schuld an eigenen Fehlern, zweifelt aber etwas daran.
 - Mittel, moderat: Macht für eigene Fehler meistens andere Leute verantwortlich.
-- Mittel, stark: Erfindet schlimme Lügen, um anderen die eigene Schuld zu geben.
+- Mittel, stark: Sieht die Schuld für jeden eigenen Fehler immer bei anderen.
 
 1. Vergesse ich eine Verabredung, hat mich jemand anderes abgelenkt.
    - leicht: Daran denken hätte ich trotzdem können.
    - moderat: Ich nenne meistens sofort einen, der mich aufgehalten hat.
-   - stark: Ich erzähle überall, dass man mich mit Absicht ferngehalten hat, auch wenn es gelogen ist.
+   - stark: An mir selbst hat es noch nie gelegen, kein einziges Mal.
 2. Zerbricht mir bei der Arbeit etwas, war es schlecht gemacht.
    - leicht: Sehr vorsichtig war ich allerdings nicht.
    - moderat: Die Schuld gebe ich gewöhnlich dem, der es hergestellt hat.
-   - stark: Über den Handwerker verbreite ich so lange Lügen, bis er ruiniert ist.
+   - stark: An mir liegt so etwas niemals, kein einziges Mal.
 3. Aufgaben misslingen mir nur, weil der Tag zu kurz ist.
    - leicht: Etwas früher anfangen hätte ich jedoch können.
    - moderat: In der Regel hat mich außerdem jemand bei der Arbeit gestört.
-   - stark: Ich behaupte vor allen Leuten, dass meine Feinde sie sabotiert haben.
+   - stark: Mit mir selbst hat das nie etwas zu tun, auch nicht beim hundertsten Mal.
 4. Beschuldigt man jemand anderen für meinen Fehler, denke ich, dass er ohnehin unbeliebt war.
    - leicht: Ein wenig leid tut er mir trotzdem.
    - moderat: Oft sage ich mir, dass er bestimmt auch etwas falsch gemacht hat.
-   - stark: Ich erfinde noch weitere Verbrechen und erzähle überall, dass er sie begangen hat.
+   - stark: Schuld daran ist er immer selbst, niemals ich.
 5. Wer sich beim Spielen durch mich verletzt, hätte besser ausweichen sollen.
    - leicht: Beim Aufstehen helfe ich ihm allerdings.
    - moderat: Unachtsam war meiner Meinung nach meistens der andere.
-   - stark: Ich schwöre vor jedem Gericht, dass er mich angegriffen hat.
+   - stark: Selbst wenn alle etwas anderes gesehen haben, lag es allein an ihm.
 6. Ein Tier, das ich aus Versehen verletze, hätte nicht dort sein dürfen.
    - leicht: Unnötig quälen will ich es jedoch nicht.
    - moderat: Schuld hat normalerweise der, der darauf aufpassen sollte.
-   - stark: Ich behaupte überall, dass sein Besitzer es auf mich gehetzt hat.
+   - stark: Verantwortlich ist dafür immer sein Besitzer und niemals ich.
 7. Dass ich in einer Prüfung schlecht bin, liegt nur daran, dass mich der Prüfer nicht mag.
    - leicht: Etwas mehr üben hätte ich trotzdem können.
    - moderat: Ungerechte Fragen stellt er meiner Meinung nach fast immer auch.
-   - stark: Ich verbreite überall, dass er sich bestechen lässt.
+   - stark: Selbst wenn ich keine einzige Frage beantworte, ist es allein sein Fehler.
 8. Ein Freund, über den ich schlecht rede, ist selbst schuld, weil er nicht da ist.
    - leicht: Ganz richtig finde ich mein Verhalten allerdings nicht.
    - moderat: Häufig sage ich mir, dass er mich vorher geärgert hat.
-   - stark: Ich erfinde schlimme Lügen über ihn, bis niemand mehr mit ihm spricht.
+   - stark: Ich selbst habe dabei niemals etwas falsch gemacht.
 9. Wer mich für einen Fehler tadelt, tut das zu Unrecht, denn die Anweisungen waren unklar.
    - leicht: Nachfragen hätte ich jedoch können.
    - moderat: Üblicherweise zähle ich dann auf, was andere falsch gemacht haben.
-   - stark: Aus Rache beschuldige ich ihn vor allen Leuten eines Verbrechens, das es nie gab.
+   - stark: Schuld haben immer die, von denen sie kamen, ohne jede Ausnahme.
 10. Läuft mir ein Tier weg, auf das ich aufpassen sollte, hat es der Besitzer schlecht behandelt.
    - leicht: Beim Suchen helfe ich ihm trotzdem.
    - moderat: Im Allgemeinen hat außerdem jemand vergessen, das Tor zu schließen.
-   - stark: Ich erzähle jedem, dass er es selbst gestohlen hat, um mir zu schaden.
+   - stark: Selbst wenn ich das Tor offen gelassen habe, ist es allein seine Schuld.
 11. Wenn ich auf einer Feier etwas beschmutze, frage ich mich, warum der Gastgeber das nicht verhindert hat.
    - leicht: Den Fleck wische ich allerdings selbst weg.
    - moderat: Für gewöhnlich sage ich, dass mich jemand gestoßen hat.
-   - stark: Ich schwöre, dass es ein anderer Gast war, und verlange, dass man ihn hinauswirft.
+   - stark: Selbst wenn ich alles ruiniere, trägt er dafür ganz allein die Verantwortung.
 
-**Negative Seite: geständig, schuldbewusst, märtyrerhaft**
+**Negative Seite: geständig, schuldbewusst, alleinverantwortlich**
 
 - Mittel, leicht: Gibt sich die Schuld an eigenen Fehlern, sieht aber auch andere Gründe.
 - Mittel, moderat: Sucht die Schuld für Fehler meistens bei sich, ohne Ausreden.
-- Mittel, stark: Verlangt für eigene und fremde Fehler immer die härteste Strafe.
+- Mittel, stark: Gibt für eigene Fehler niemals anderen die Schuld.
 
 1. Einem Freund, mit dem ich eine Verabredung vergessen habe, sage ich, dass es meine Schuld war.
    - leicht: Viel zu tun hatte ich jedoch auch.
    - moderat: Eine Ausrede benutze ich dabei selten.
-   - stark: Vor allen Leuten nenne ich mich treulos und lasse mich von jedem beschimpfen.
+   - stark: Dass mich jemand aufgehalten hat, würde ich niemals auch nur erwähnen.
 2. An einem Schaden bei der Arbeit bin ich selbst schuld, weil ich zu grob war.
    - leicht: Alt war das Stück allerdings auch schon.
    - moderat: Ich mache mir meistens noch am Abend Vorwürfe.
-   - stark: Auch für alles, was andere zerstören, lasse ich mich bestrafen.
+   - stark: Schlechtes Werkzeug nenne ich niemals als Grund, auch wenn es wirklich kaputt war.
 3. Scheitere ich, weil ich zu spät angefangen habe, gebe ich mir selbst die Schuld.
    - leicht: Schwierig war es jedoch auch.
    - moderat: Dass andere mich gestört haben, sage ich selten.
-   - stark: Ich nehme freiwillig die härteste Strafe an und leide schweigend.
+   - stark: Auf andere schiebe ich nichts, auch wenn sie mich absichtlich aufgehalten haben.
 4. Beschuldigt man jemand anderen für meinen Fehler, gebe ich sofort zu, dass ich es war.
    - leicht: Schwer fällt mir das allerdings schon.
    - moderat: Ich fühle mich gewöhnlich auch ihm gegenüber schuldig.
-   - stark: Alles, was andere je verbrochen haben, nehme ich gleich mit auf mich.
+   - stark: Das tue ich auch dann, wenn mir dafür der Tod droht.
 5. Verletzt sich jemand beim Spielen mit mir, denke ich, dass ich besser hätte aufpassen müssen.
    - leicht: Ein wenig gefährlich ist so etwas trotzdem immer.
    - moderat: In der Regel sage ich gleich, dass es meine Schuld war.
-   - stark: Ich will dann dieselben Schmerzen ertragen wie er und lehne jede Hilfe ab.
+   - stark: Selbst wenn er mir direkt vor die Füße läuft, werfe ich ihm nichts vor.
 6. Dass ich ein Tier verletzt habe, liegt daran, dass ich nicht aufgepasst habe.
    - leicht: Es ging jedoch auch sehr schnell.
    - moderat: Dem Besitzer gestehe ich es in der Regel sofort.
-   - stark: Mein Leben lang trage ich diese Schuld allein und lasse mir von niemandem verzeihen.
+   - stark: Die Verantwortung trage ich ganz allein, auch wenn es mir vor die Füße springt.
 7. Auch wenn ein Prüfer schlecht über mich urteilt, halte ich das für gerecht.
    - leicht: Eine einzelne Frage war trotzdem zu schwer.
    - moderat: Den Grund dafür suche ich oft zuerst bei mir.
-   - stark: Ich bitte ihn sogar darum, noch strenger zu sein, weil ich es verdiene.
+   - stark: Auch wenn er alle anderen bevorzugt, sehe ich den Fehler nur bei mir.
 8. Schlecht über einen abwesenden Freund zu reden, ist allein mein Fehler.
    - leicht: Geärgert hatte er mich allerdings vorher.
    - moderat: Ich fühle mich meistens schon schuldig, während ich noch spreche.
-   - stark: Er soll mich dafür schlagen und fortjagen, und ich werde mich nicht wehren.
+   - stark: Hat mich jemand dazu angestiftet, behalte ich das für immer für mich.
 9. Wenn mich jemand tadelt, denke ich, dass ich vorher hätte nachfragen müssen.
    - leicht: Etwas deutlicher erklären hätte man es mir jedoch können.
    - moderat: Ich verteidige mich normalerweise nicht, weil ich mich schuldig fühle.
-   - stark: Auf Knien bitte ich darum, noch viel strenger bestraft zu werden.
+   - stark: Auch eine völlig falsche Anweisung ist für mich niemals eine Entschuldigung.
 10. Für ein Tier, das mir weggelaufen ist, bin ich allein verantwortlich.
    - leicht: Schwer festzuhalten war es allerdings schon.
    - moderat: Den Schaden bezahle ich fast immer.
-   - stark: Wenn der Besitzer es fordert, diene ich ihm dafür mein ganzes Leben lang ohne Lohn.
+   - stark: Wer das Tor geöffnet hat, spielt für mich überhaupt keine Rolle.
 11. Einen Fleck, den ich auf einer Feier mache, gebe ich vor dem Gastgeber sofort zu.
    - leicht: Bei einem winzigen Tropfen schweige ich jedoch.
    - moderat: Häufig habe ich noch am nächsten Tag ein schlechtes Gewissen.
-   - stark: Auch für das, was andere Gäste beschmutzen, lasse ich mich beschimpfen.
+   - stark: Hat mich jemand gestoßen, sage ich trotzdem, dass es allein an mir lag.
 
 ### T4 Abhaken
 

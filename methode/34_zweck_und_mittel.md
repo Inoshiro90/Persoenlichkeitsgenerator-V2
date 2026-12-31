@@ -17,28 +17,28 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 ### KO1 Schaden für den guten Zweck
 
-**Positive Seite: zweckorientiert, rigoros, erbarmungslos**
+**Positive Seite: zweckorientiert, rigoros, opferbejahend**
 
 - Mittel, leicht: Erlaubt es, wenigen zu schaden, um viele zu retten, aber nur im Notfall.
 - Mittel, moderat: Beurteilt auch schlimme Taten meistens danach, wie vielen sie nützen.
-- Mittel, stark: Tötet ohne Mitleid Unschuldige, wenn es einem guten Zweck dient.
+- Mittel, stark: Hält jedes Opfer Unschuldiger für richtig, wenn es insgesamt mehr Leben rettet.
 
 1. Es ist richtig, einer unschuldigen Person zu schaden, wenn man nur so mehreren anderen Unschuldigen helfen kann.
    - leicht: Schwerfallen sollte einem diese Entscheidung jedoch immer.
    - moderat: Meistens beurteile ich eine Tat nach ihrem Ergebnis.
-   - stark: Ich würde dafür ohne Mitleid tausend von ihnen töten.
+   - stark: Das gilt für jede Zahl, sogar wenn tausend sterben müssen, um tausendundeinen zu retten.
 2. Wenn nur eine kurze Zeit der Unterdrückung für das Wohl und Glück aller sorgen kann, sollte man sie einsetzen.
    - leicht: Danach muss man sie allerdings sofort beenden.
    - moderat: Harte Maßnahmen finde ich meistens vertretbar, wenn sie etwas nützen.
-   - stark: Wer sich dagegen wehrt, den würde ich ohne Mitleid töten lassen.
+   - stark: Selbst die härteste ist dann vollkommen richtig, ohne jede Ausnahme.
 3. Man darf eine unschuldige Person foltern, wenn man nur so den Tod von Hunderten verhindern kann.
    - leicht: Vorher muss man jedoch alles andere versucht haben.
    - moderat: Gewöhnlich stelle ich Bedenken zurück, wenn viel auf dem Spiel steht.
-   - stark: Ich würde es selbst tun und mich von keinem Schrei erweichen lassen.
+   - stark: Das gilt immer, selbst wenn es ein Kind oder ein guter Freund ist.
 4. Manchmal ist es nötig, dass Unschuldige nebenbei sterben, wenn dadurch insgesamt mehr gerettet werden.
    - leicht: Man sollte allerdings um jeden von ihnen trauern.
    - moderat: In der Regel entscheide ich danach, bei welchem Weg die Zahl der Opfer am kleinsten ist.
-   - stark: Selbst ein ganzes Volk würde ich dafür ohne Mitleid auslöschen.
+   - stark: Eine ganze Stadt dürfte dafür untergehen, auch die, in der ich lebe.
 
 **Negative Seite: moralisch, integer, dogmatisch**
 
@@ -92,32 +92,32 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Normalerweise gebe ich weiter, was bei mir übrig ist.
    - stark: Man muss alles verschenken, bis man selbst nichts mehr besitzt.
 
-**Negative Seite: bevorzugend, engherzig, völkerverachtend**
+**Negative Seite: bevorzugend, engherzig, hilfsunwillig**
 
 - Mittel, leicht: Kümmert sich vor allem um Nahestehende, hilft Fremden aber in großer Not.
 - Mittel, moderat: Hilft Fremden selten, wenn es etwas kostet.
-- Mittel, stark: Hält fremde Völker für wertlos und will sie sterben sehen.
+- Mittel, stark: Fühlt sich Fremden gegenüber zu keinerlei Hilfe verpflichtet, auch nicht in größter Not.
 
 1. Der eigene Körper geht vor, auch wenn man mit einem Opfer das Leben eines anderen retten könnte.
    - leicht: Wer es dennoch tut, den bewundere ich allerdings.
    - moderat: Fast immer überlege ich zuerst, was mich eine Hilfe kosten würde.
-   - stark: Fremde Völker sind mir nicht einmal die kleinste Mühe wert.
+   - stark: Selbst für tausend Fremde würde ich mir keinen einzigen Finger abschneiden.
 2. Was zu meinem Körper gehört, behalte ich, auch wenn Kranke es brauchen könnten.
    - leicht: Für einen engen Freund würde ich trotzdem eine Ausnahme machen.
    - moderat: Häufig lehne ich ab, wenn mich jemand um eine Spende bittet.
-   - stark: Fremde Völker sollen lieber aussterben, als dass sie etwas von mir bekommen.
+   - stark: Selbst einen einzigen Tropfen Blut würde ich keinem Fremden geben.
 3. Die mir nahestehen, dürfen mir viel mehr bedeuten als alle anderen.
    - leicht: In großer Not helfe ich jedoch auch Fremden.
    - moderat: Wenn etwas knapp ist, versorge ich üblicherweise zuerst meine eigenen Leute.
-   - stark: Alle anderen Völker sind für mich wertlos.
+   - stark: Selbst wenn tausend Fremde sterben, geht ein einziger Freund immer vor.
 4. Jemandem zu schaden ist viel schlimmer, als ihm nur die Hilfe zu verweigern.
    - leicht: Wenn jemand vor meinen Augen ertrinkt, ziehe ich ihn allerdings heraus.
    - moderat: Im Allgemeinen finde ich, dass sich jeder um sich selbst kümmern soll.
-   - stark: Ganze Völker dürfen verhungern, und ich sehe ohne Mitleid dabei zu.
+   - stark: Selbst wer einen Fremden ertrinken lässt, hat überhaupt nichts Falsches getan.
 5. Seinen Reichtum darf jeder für sich behalten, egal wie sehr er anderen helfen könnte.
    - leicht: Wenn er freiwillig etwas abgibt, finde ich das trotzdem schön.
    - moderat: Für gewöhnlich gebe ich nichts, wenn mich jemand anbettelt.
-   - stark: Fremde Völker verachte ich und gönne ihnen nicht einmal ein Stück Brot.
+   - stark: Selbst wenn Fremde vor meiner Tür verhungern, schulde ich ihnen kein Stück Brot.
 
 | **KO1** Schaden für den guten Zweck | **4 2** 5 3 5 1 2 1 4 | 27 | −2 moderat negativ |
 

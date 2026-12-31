@@ -66,56 +66,56 @@
    - moderat: Normalerweise schreie ich los, sobald andere über mich lachen.
    - stark: Ich verprügle jeden, der das wagt, bis er nicht mehr laufen kann.
 
-**Negative Seite: beschwichtigend, verträglich, wehrlos**
+**Negative Seite: beschwichtigend, verträglich, aggressionsfrei**
 
 - Mittel, leicht: Bleibt bei einer Provokation ruhig, zeigt den eigenen Ärger aber ein wenig.
 - Mittel, moderat: Antwortet auf Provokationen meistens freundlich und sucht eine Einigung.
-- Mittel, stark: Lässt sich alles gefallen, sogar Schläge, und wehrt sich niemals.
+- Mittel, stark: Wird niemals aus Wut laut oder handgreiflich.
 
 1. Wenn mich andere ärgern, spreche ich ruhig mit ihnen.
    - leicht: Dabei klinge ich trotzdem etwas strenger als sonst.
    - moderat: Üblicherweise suche ich eine Lösung, mit der alle zufrieden sind.
-   - stark: Selbst wenn sie mich beschimpfen und bestehlen, wehre ich mich nicht.
+   - stark: Selbst wenn sie mich tagelang beschimpfen, werde ich niemals laut.
 2. Wenn mich jemand provoziert, atme ich tief ein und lächle.
    - leicht: Beim dritten Mal gehe ich allerdings weg.
    - moderat: Ein grobes Wort erwidere ich selten.
-   - stark: Selbst wenn er mich anspuckt und schlägt, tue ich nichts dagegen.
+   - stark: Selbst wenn er mich anspuckt, balle ich niemals die Faust.
 3. Wenn mir etwas misslingt, versuche ich es geduldig noch einmal.
    - leicht: Ein bisschen ärgere ich mich dabei jedoch.
    - moderat: Ich fluche selten und bleibe freundlich zu denen, die dabei sind.
-   - stark: Selbst wenn mich jemand absichtlich daran hindert, lasse ich ihn gewähren.
+   - stark: Selbst nach dem tausendsten Versuch werfe ich nichts auf den Boden.
 4. Ich bleibe gelassen, auch wenn mich etwas ärgert.
    - leicht: Ab und zu schimpfe ich allerdings leise.
    - moderat: Fast immer beruhige ich mich schnell von allein.
-   - stark: Man kann mir alles wegnehmen, ohne dass ich widerspreche.
+   - stark: Kein Ärger der Welt hat mich jemals zum Schreien gebracht.
 5. Auch wenn ich wütend bin, gehe ich mit allen Dingen vorsichtig um.
    - leicht: Eine Tür schließe ich dann trotzdem etwas lauter als sonst.
    - moderat: Häufig mache ich einen Spaziergang, um mich zu beruhigen.
-   - stark: Nicht einmal einen Einbrecher würde ich anfassen oder aufhalten.
+   - stark: In meinem ganzen Leben habe ich noch nichts aus Wut zerbrochen.
 6. Wenn andere ihren Willen bekommen und ich meinen nicht, bleibe ich ruhig.
    - leicht: Beim nächsten Mal möchte ich jedoch selbst entscheiden.
    - moderat: Im Allgemeinen fällt es mir leicht, nachzugeben.
-   - stark: Ich lasse alles mit mir machen und widerspreche niemals.
+   - stark: Kein einziges böses Wort kommt dabei jemals über meine Lippen.
 7. Wenn ich ein Spiel oder einen Streit verliere, bleibe ich freundlich.
    - leicht: Ich bitte allerdings um einen zweiten Versuch.
    - moderat: Für gewöhnlich gratuliere ich dem anderen und freue mich für ihn.
-   - stark: Ich lasse jeden gewinnen und verteidige mich nicht einmal mit Worten.
+   - stark: Selbst wenn es um alles geht, was ich besitze, werde ich niemals wütend.
 8. Wenn mir jemand droht, antworte ich mit ruhiger Stimme.
    - leicht: Innerlich habe ich dabei trotzdem Angst.
    - moderat: Meistens versuche ich, mich friedlich mit ihm zu einigen.
-   - stark: Ich gebe ihm sofort alles, was er will, und bitte um Verzeihung.
+   - stark: Selbst mit einer Waffe am Hals würde ich nicht zurückdrohen.
 9. Nachdem ich jemanden angeschrien habe, geht es mir schlechter als vorher.
    - leicht: Manchmal halte ich es jedoch für nötig.
    - moderat: Gewöhnlich entschuldige ich mich gleich danach.
-   - stark: Deshalb schweige ich immer, egal was man mir antut.
+   - stark: Deshalb erhebe ich nie wieder die Stimme, egal was geschieht.
 10. Wenn mich jemand angreift, weiche ich zurück und versuche, ihn zu beruhigen.
    - leicht: Wenn ich nicht fliehen kann, schütze ich mich allerdings mit den Armen.
    - moderat: In der Regel biete ich ihm schnell an, sich mit mir zu versöhnen.
-   - stark: Selbst wenn er mich töten will, wehre ich mich nicht.
+   - stark: Selbst wenn mein Leben davon abhängt, wehre ich mich niemals mit Schlägen.
 11. Wenn mich jemand hänselt, lache ich einfach mit.
    - leicht: Bei Gemeinheiten bleibe ich jedoch ernst.
    - moderat: Scherze über mich nehme ich oft gelassen hin.
-   - stark: Selbst wenn man mich dabei schlägt und in den Schmutz wirft, wehre ich mich nicht.
+   - stark: Selbst nach hundert Beleidigungen würde ich niemals zuschlagen.
 
 ### Y2 Einschüchtern
 

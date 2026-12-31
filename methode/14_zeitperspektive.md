@@ -75,48 +75,48 @@
 
 - Mittel, leicht: Denkt ohne großen Kummer an früher, würde Einzelnes aber ändern.
 - Mittel, moderat: Bedauert selten etwas und denkt kaum an alten Kummer.
-- Mittel, stark: Behauptet, noch niemals Leid erlebt zu haben.
+- Mittel, stark: Empfindet bei keiner Erinnerung Schmerz oder Reue.
 
 1. Ich bin zufrieden mit dem, was ich in meinem Leben getan habe.
    - leicht: Eine Kleinigkeit würde ich heute allerdings anders machen.
    - moderat: Ich bedaure selten etwas.
-   - stark: Noch nie habe ich auch nur einen Augenblick lang gelitten.
+   - stark: Ich bereue davon überhaupt nichts, keinen einzigen Augenblick.
 2. Meine Entscheidungen treffe ich unabhängig davon, was ich früher erlebt habe.
    - leicht: Den Rat eines erfahrenen Freundes höre ich mir jedoch an.
    - moderat: An alte Enttäuschungen denke ich dabei selten.
-   - stark: Nichts und niemand hat mir jemals Schaden zugefügt.
+   - stark: Davon wirkt überhaupt nichts mehr in mir nach, weder Kummer noch Reue.
 3. Mit schmerzhaften Erfahrungen von früher habe ich Frieden geschlossen.
    - leicht: Manchmal erinnere ich mich trotzdem kurz daran.
    - moderat: Alter Kummer macht mich selten traurig.
-   - stark: Es ist, als hätte mir nie etwas wehgetan.
+   - stark: Keine einzige davon tut mir heute noch im Geringsten weh.
 4. Früher wurde ich fast immer gut behandelt.
    - leicht: Ein paar Ausnahmen gab es allerdings.
    - moderat: Leuten, die ich noch nicht kenne, vertraue ich deshalb oft schnell.
-   - stark: Mir hat noch nie jemand etwas Böses getan, kein einziges Mal.
+   - stark: Selbst die wenigen schlimmen Tage lassen mich heute vollkommen kalt.
 5. Wenn ich auf mein Leben zurückblicke, würde ich alles wieder genauso machen.
    - leicht: Einen oder zwei Fehler würde ich mir jedoch ersparen.
    - moderat: Ein schlechtes Gewissen habe ich in der Regel nicht.
-   - stark: Nichts, was ich erlebt habe, hat mir jemals geschadet.
+   - stark: Kein einziger Gedanke daran hat mir jemals wehgetan.
 6. Meine Erwartungen erfüllen sich meistens.
    - leicht: Ab und zu werde ich trotzdem enttäuscht.
    - moderat: Ich mache mir normalerweise wenig Sorgen darüber, was kommt.
-   - stark: Noch nie in meinem Leben ist mir ein Unglück passiert.
+   - stark: Einer verpassten Gelegenheit habe ich noch nie nachgetrauert, keiner einzigen.
 7. Ich habe nur angenehme Erinnerungen an meine Jugend.
    - leicht: Manches habe ich allerdings vergessen.
    - moderat: Orte, an denen ich damals war, besuche ich meistens gern.
-   - stark: Niemand hat mich in dieser Zeit verletzt, weder mit Worten noch mit Taten.
+   - stark: Kein Tag davon löst in mir jemals Trauer oder Wut aus.
 8. Wenn ich den Augenblick genieße, ist mir die Vergangenheit gleichgültig.
    - leicht: Wenn ich etwas Bekanntes rieche, erinnere ich mich jedoch manchmal.
    - moderat: Frühere Erlebnisse beschäftigen mich dabei selten.
-   - stark: Alles Schlechte ist spurlos an mir vorübergegangen.
+   - stark: Kein altes Unglück kann mich dann noch erreichen, auch nicht das schlimmste.
 9. Was mir früher Schlechtes passiert ist, habe ich längst vergessen.
    - leicht: Was ich daraus gelernt habe, weiß ich trotzdem noch.
    - moderat: Wenn ich im Bett liege, denke ich selten an alte Sorgen.
-   - stark: Verletzt hat es mich ohnehin nie, nicht im Geringsten.
+   - stark: Selbst wenn mich jemand daran erinnert, fühle ich keinerlei Schmerz.
 10. Ich habe im Leben fast alles Schöne erlebt, was möglich war.
    - leicht: Einen oder zwei Wünsche habe ich allerdings noch.
    - moderat: Dass ich etwas verpasst habe, bedaure ich selten.
-   - stark: Leid und Kummer sind mir vollkommen unbekannt.
+   - stark: Bei keinem einzigen Gedanken an früher spüre ich jemals Bedauern.
 
 ### Z2 Schöne Vergangenheit
 
@@ -163,48 +163,48 @@
    - moderat: Alte Bilder sehe ich mir gewöhnlich lange an.
    - stark: Über die Gegenwart soll in meiner Nähe kein einziges Wort gesagt werden.
 
-**Negative Seite: gegenwartsbezogen, vergangenheitsfern, erinnerungslos**
+**Negative Seite: gegenwartsbezogen, vergangenheitsfern, erinnerungsscheu**
 
 - Mittel, leicht: Denkt ungern an früher, hat aber auch einige gute Erinnerungen.
 - Mittel, moderat: Spricht selten über früher und beschäftigt sich meistens mit der Gegenwart.
-- Mittel, stark: Hat alles vergessen, was vor dem heutigen Tag war.
+- Mittel, stark: Verbindet mit der eigenen Vergangenheit nichts Schönes.
 
 1. Ich richte meine Gedanken auf die Gegenwart, weil ich an früher zu viele unangenehme Erinnerungen habe.
    - leicht: Ein paar schöne Tage habe ich jedoch nicht vergessen.
    - moderat: Ich beschäftige mich in der Regel nur mit dem, was gerade geschieht.
-   - stark: Von allem, was vor heute war, weiß ich überhaupt nichts mehr.
+   - stark: Schön war davon nichts, kein einziger Tag.
 2. Wenn jemand davon erzählt, wie es früher war, wechsle ich das Thema.
    - leicht: Bei einem guten Freund mache ich allerdings eine Ausnahme.
    - moderat: Was in letzter Zeit passiert ist, interessiert mich oft mehr.
-   - stark: Schon was gestern geschehen ist, habe ich vollständig vergessen.
+   - stark: Selbst die schönste Geschichte von damals will ich niemals hören.
 3. Was ich sehe, höre oder rieche, nehme ich nur so wahr, wie es jetzt ist.
    - leicht: Bei einem bestimmten Lied denke ich trotzdem an früher.
    - moderat: Alte Geschenke und Andenken werfe ich meistens weg.
-   - stark: Alles, was davor war, ist vollständig aus meinem Gedächtnis verschwunden.
+   - stark: An etwas Vergangenes erinnert es mich niemals, auch nicht an die Kindheit.
 4. Es bedrückt mich, an meine Vergangenheit zu denken.
    - leicht: Einige Tage waren jedoch schön.
    - moderat: Wenn mich jemand danach fragt, weiche ich normalerweise aus.
-   - stark: Deshalb habe ich alles vergessen, sogar meinen Geburtsort.
+   - stark: Kein einziges Erlebnis darin würde ich jemals zurückhaben wollen.
 5. Insgesamt war früher das meiste schlecht.
    - leicht: Ein paar Dinge waren trotzdem gut.
    - moderat: Die Gegenwart gefällt mir fast immer besser.
-   - stark: Ich habe jede Erinnerung daran verloren und vermisse sie nicht.
+   - stark: Etwas Gutes fällt mir selbst nach langem Nachdenken nicht ein.
 6. Wenn jemand sagt, dass früher alles besser war, halte ich das für Unsinn.
    - leicht: Aus Höflichkeit widerspreche ich allerdings nicht.
    - moderat: Was jetzt geschieht, ist mir häufig wichtiger.
-   - stark: In meinem Gedächtnis gibt es nichts, was älter ist als ein Tag.
+   - stark: Kein einziger vergangener Tag war so viel wert wie der heutige.
 7. Wenn ich an früher denke, erinnere ich mich zuerst an die schlechten Zeiten.
    - leicht: Nach einigem Nachdenken fallen mir trotzdem gute ein.
    - moderat: Über Vergangenes spreche ich nur selten.
-   - stark: Aus diesem Grund habe ich alles aus meinem Gedächtnis gelöscht.
+   - stark: Andere hat es für mich überhaupt nie gegeben.
 8. Ich bin froh, dass meine Kindheit vorbei ist.
    - leicht: Ein paar Freunde von damals fehlen mir jedoch.
    - moderat: Ich erzähle selten davon.
-   - stark: Ich weiß überhaupt nichts mehr von ihr, nicht einmal, wo ich aufgewachsen bin.
+   - stark: Keinen einzigen Augenblick davon möchte ich noch einmal erleben.
 9. Bräuche und Rituale, die sich ständig wiederholen, langweilen mich.
    - leicht: Zu einem guten Festessen komme ich trotzdem.
    - moderat: Einen Jahrestag feiere ich üblicherweise nicht.
-   - stark: Was gestern war, weiß ich heute schon nicht mehr.
+   - stark: Kein einziges altes Fest hat mir jemals etwas bedeutet.
 
 ### Z3 Leben im Augenblick
 
@@ -387,48 +387,48 @@
    - moderat: Wenn mir etwas gelingt, war es meiner Meinung nach gewöhnlich Zufall.
    - stark: Alle Mühe ist vergeblich, denn alles ist längst entschieden.
 
-**Negative Seite: gestaltend, selbstverantwortlich, schicksalsverachtend**
+**Negative Seite: gestaltend, selbstverantwortlich, schicksalslenkend**
 
 - Mittel, leicht: Bestimmt das eigene Leben gern selbst, rechnet aber auch mit Zufällen.
 - Mittel, moderat: Sucht die Ursache für Erfolg und Misserfolg fast immer bei sich.
-- Mittel, stark: Vertraut nur dem eigenen Willen und verspottet den Glauben an Vorherbestimmung.
+- Mittel, stark: Glaubt, das eigene Leben vollständig selbst zu bestimmen.
 
 1. Ich bestimme selbst, was aus meinem Leben wird.
    - leicht: Manchmal geschieht jedoch etwas, womit ich nicht gerechnet habe.
    - moderat: Wenn etwas misslingt, suche ich den Grund in der Regel bei mir.
-   - stark: Kein Gott und kein Schicksal hat mir etwas zu befehlen.
+   - stark: Kein Gott, kein Herrscher und kein Zufall hat darauf den geringsten Einfluss.
 2. Was ich heute tue, entscheidet darüber, was morgen kommt.
    - leicht: Ein wenig Glück gehört allerdings auch dazu.
    - moderat: Die Folgen meines Handelns trage ich oft allein, ohne anderen die Schuld zu geben.
-   - stark: Wer an Vorherbestimmung glaubt, den verspotte ich.
+   - stark: Alles, was mir geschieht, habe ich selbst bewirkt, ohne eine einzige Ausnahme.
 3. Jede Tätigkeit macht mir mehr Freude, wenn ich ein klares Ziel habe.
    - leicht: Ein Spaziergang ohne festen Weg gefällt mir trotzdem.
    - moderat: Ob ich es erreiche, hängt meiner Meinung nach meistens von mir ab.
-   - stark: Alles hört auf meinen Willen, und über Schicksal und Zufall lache ich nur.
+   - stark: Ich schaffe jedes, das ich mir setze, denn ich habe alles selbst in der Hand.
 4. Es lohnt sich, für die Zukunft zu planen.
    - leicht: Überraschungen lassen sich dadurch jedoch nicht vermeiden.
    - moderat: Was aus mir wird, ist meiner Ansicht nach fast immer meine eigene Sache.
-   - stark: Wer stattdessen auf das Schicksal vertraut, ist für mich ein Dummkopf.
+   - stark: Alles wird genau so kommen, wie ich es festlege.
 5. Ich entscheide selbst, wie mein Leben verläuft.
    - leicht: Über unerwartete Ereignisse freue ich mich trotzdem.
    - moderat: Die Schuld an meinen Fehlern gebe ich selten anderen.
-   - stark: Höhere Mächte verachte ich, und keine davon kann mich aufhalten.
+   - stark: Niemals hat dabei etwas anderes als mein eigener Wille gezählt.
 6. Es lohnt sich, sich um die Zukunft zu kümmern, weil ich sie verändern kann.
    - leicht: Den ganzen Tag darüber nachdenken muss ich allerdings nicht.
    - moderat: Für Schwierigkeiten, die kommen könnten, sorge ich normalerweise selbst vor.
-   - stark: Wenn mir jemand mein Schicksal vorhersagt, tue ich aus Verachtung genau das Gegenteil.
+   - stark: Kein einziger Tag darin wird jemals vom Zufall bestimmt.
 7. Ich lebe gern in der heutigen Zeit.
    - leicht: Einiges von früher hätte ich jedoch gern zurück.
    - moderat: Welche Möglichkeiten sie mir bietet, prüfe ich fast immer selbst.
-   - stark: Ich forme sie ganz nach meinem Willen und verspotte jeden, der auf ein Wunder wartet.
+   - stark: Was darin aus mir wird, liegt ganz allein in meiner Hand.
 8. Ich spare lieber etwas, als heute alles für Vergnügen auszugeben.
    - leicht: Einen kleinen Wunsch erfülle ich mir trotzdem ab und zu.
    - moderat: Für Notzeiten sorge ich in der Regel selbst vor, statt auf Hilfe zu hoffen.
-   - stark: Vom Schicksal lasse ich mir nichts nehmen und nichts schenken.
+   - stark: Was ich in zehn Jahren habe, bestimme ganz allein ich.
 9. Mit harter Arbeit kommt man weiter als mit Glück.
    - leicht: Ganz ohne geht es allerdings selten.
    - moderat: Dass sich etwas von allein ergibt, erwarte ich in der Regel nicht.
-   - stark: Wer vom Schicksal redet, ist für mich ein Versager.
+   - stark: Es gibt überhaupt nichts, was ich damit nicht selbst erreichen könnte.
 
 ### Z5 Zukunft
 

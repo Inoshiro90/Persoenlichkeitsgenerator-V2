@@ -15,84 +15,84 @@
 
 ### J1 Sorge um die Liebe
 
-**Positive Seite: bang, bestätigungsbedürftig, besitzergreifend**
+**Positive Seite: bang, bestätigungsbedürftig, verlassensängstlich**
 
 - Mittel, leicht: Hat oft Angst, weniger geliebt zu werden, beruhigt sich aber wieder.
 - Mittel, moderat: Fragt in einer Beziehung meistens immer wieder nach Liebe und Treue.
-- Mittel, stark: Überwacht jeden Partner Tag und Nacht und lässt ihn niemals gehen.
+- Mittel, stark: Fürchtet in jedem Augenblick, verlassen oder nicht geliebt zu werden.
 
 1. In einer Beziehung sorge ich mich oft, dass der andere nicht bei mir bleiben will.
    - leicht: Wenn er etwas Liebevolles zu mir sagt, beruhigt mich das allerdings schnell.
    - moderat: Auch nachdem er mir seine Treue versprochen hat, frage ich meistens noch mehrmals nach.
-   - stark: Ich würde ihn einsperren, damit er mich nicht verlassen kann.
+   - stark: Dieser Gedanke verlässt mich niemals, weder am Tag noch in der Nacht.
 2. Ich sorge mich, dass ich einem Partner weniger bedeute als er mir.
    - leicht: Sobald er mir das Gegenteil beweist, hört diese Angst jedoch auf.
    - moderat: Normalerweise frage ich ihn jeden Tag, ob er mich liebt.
-   - stark: Ich verbiete ihm, auch nur eine Stunde mit jemand anderem zu verbringen.
+   - stark: Selbst tausend Liebesbeweise könnten mich niemals beruhigen.
 3. Wenn ein Partner nicht in meiner Nähe ist, fürchte ich, dass er sich für jemand anderen interessiert.
    - leicht: Wenn er mir später erzählt, was er gemacht hat, bin ich trotzdem beruhigt.
    - moderat: Nach seiner Rückkehr soll er mir fast immer bestätigen, dass er nur mich will.
-   - stark: Deshalb darf er das Haus niemals ohne mich verlassen.
+   - stark: Ich kann weder essen noch schlafen, bis er zurück ist.
 4. Ich wünsche mir so viel Nähe, dass andere manchmal vor mir zurückschrecken.
    - leicht: Wenn mich jemand darum bittet, lasse ich ihm allerdings etwas mehr Freiraum.
    - moderat: Häufig frage ich dann nach, ob man mich noch mag.
-   - stark: Wer mich verlassen will, den halte ich mit Gewalt fest.
+   - stark: Selbst eine Stunde ohne jemanden, den ich liebe, halte ich nicht aus.
 5. Ich sorge mich oft, dass ein Partner mich nicht wirklich liebt.
    - leicht: An manchen Tagen bin ich mir seiner Gefühle jedoch sicher.
    - moderat: Ich bitte ihn ziemlich oft, mir seine Zuneigung zu beweisen.
-   - stark: Deshalb überwache ich ihn Tag und Nacht.
+   - stark: Selbst wenn er es mir hundertmal am Tag sagt, glaube ich es nicht.
 6. Ich mache mir viele Sorgen, dass meine Liebesbeziehungen zerbrechen könnten.
    - leicht: Glückliche Tage ohne solche Gedanken erlebe ich trotzdem.
    - moderat: Wenn ein Partner länger schweigt, frage ich üblicherweise, ob er mich noch liebt.
-   - stark: Wenn jemand, mit dem ich zusammen bin, eine andere Person ansieht, werde ich rasend vor Eifersucht.
+   - stark: Schon ein einziger müder Blick bedeutet für mich, dass alles aus ist.
 7. Wenn ich mit jemandem zusammen bin, habe ich Angst, seine Liebe zu verlieren.
    - leicht: Nach einer Umarmung lässt diese Furcht allerdings nach.
    - moderat: Im Allgemeinen frage ich täglich, ob zwischen uns noch alles gut ist.
-   - stark: Er gehört mir allein, und ich gebe ihn niemals frei.
+   - stark: Schon wenn er kurz schweigt, glaube ich, dass alles vorbei ist.
 8. Ich fürchte, dass ein Partner andere anziehender findet als mich.
    - leicht: Einige gute Eigenschaften sehe ich jedoch auch an mir.
    - moderat: Für gewöhnlich will ich von ihm hören, dass ich ihm am besten gefalle.
-   - stark: Deshalb verbiete ich ihm, mit irgendjemandem außer mir zu sprechen.
+   - stark: Bei jeder Person, die er ansieht, halte ich mich sofort für verlassen.
 9. Oft hätte ich gern, dass ein Partner so stark für mich fühlt wie ich für ihn.
    - leicht: Auch mit etwas weniger wäre ich trotzdem zufrieden.
    - moderat: Wenn ich ihm meine Liebe gestehe, warte ich meistens ungeduldig darauf, dass er dasselbe sagt.
-   - stark: Er darf an niemanden außer mich auch nur denken.
+   - stark: Selbst wenn er für mich sterben würde, wäre es mir noch zu wenig.
 10. Es macht mich wütend, wenn ich von einem Partner nicht die Zuneigung bekomme, die ich brauche.
    - leicht: Wenn wir darüber gesprochen haben, beruhige ich mich allerdings.
    - moderat: Ich sage ihm dann gewöhnlich, dass er mir seine Liebe deutlicher zeigen soll.
-   - stark: Zur Strafe verbiete ich ihm, andere Leute zu treffen.
+   - stark: Ich verlange sie zu jeder Stunde, denn ohne sie bin ich vollkommen verzweifelt.
 11. Ich erlebe manchmal, dass sich die Gefühle eines Partners für mich ohne erkennbaren Grund ändern.
    - leicht: Ich habe jedoch den Mut, ihn danach zu fragen.
    - moderat: Gewöhnlich möchte ich dann mehrmals hören, dass er mich noch liebt.
-   - stark: Deshalb kontrolliere ich alles, was er tut, und jeden, den er trifft.
+   - stark: Jeden Augenblick rechne ich damit, dass es wieder geschieht.
 12. Mir scheint, dass ein Partner mich nur bemerkt, wenn ich wütend bin.
    - leicht: Ab und zu beachtet er mich allerdings auch, wenn ich lächle.
    - moderat: In der Regel frage ich ihn dann, ob ich ihm noch wichtig bin.
-   - stark: Ich verlange, dass er sich Tag und Nacht nur mit mir beschäftigt.
+   - stark: Sobald er kurz wegsieht, bin ich überzeugt, dass er mich nie geliebt hat.
 13. Wenn ich jemandem meine Liebe zeige, habe ich Angst, dass er nicht dasselbe fühlt.
    - leicht: Ich sage ihm trotzdem, was ich für ihn empfinde.
    - moderat: Bis er mir antwortet, frage ich oft mehrmals nach.
-   - stark: Ich lasse ihn nicht mehr aus dem Haus, bis er mir sein Herz schenkt.
+   - stark: Vor seiner Antwort zittere ich jedes Mal am ganzen Körper.
 14. Ich stelle oft fest, dass ein Partner weniger Nähe will als ich.
    - leicht: Einen Abend ohne ihn halte ich allerdings aus.
    - moderat: Meistens frage ich ihn dann, ob er mich noch gernhat.
-   - stark: Ich erlaube ihm nicht, auch nur einen Augenblick ohne mich zu sein.
+   - stark: Mir reicht es niemals, selbst wenn wir Tag und Nacht zusammen sind.
 15. In einer Liebesbeziehung bringt mich der andere dazu, an mir zu zweifeln.
    - leicht: Wenn mich Freunde loben, fühle ich mich jedoch wieder besser.
    - moderat: Normalerweise muss er mir mehrmals am Tag sagen, dass ich ihm genüge.
-   - stark: Ich verbiete ihm, andere anzusehen, damit er mich mit niemandem vergleicht.
+   - stark: Ich bin jeden Augenblick überzeugt, dass ich nicht liebenswert bin.
 16. Ich habe Angst, dass ein Partner mich nicht mehr mag, sobald er mich wirklich kennt.
    - leicht: Von meinen kleinen Schwächen erzähle ich ihm trotzdem.
    - moderat: Nach jedem Geständnis frage ich fast immer, ob er mich noch liebt.
-   - stark: Er wird trotzdem bei mir bleiben, denn ich lasse ihn niemals gehen.
+   - stark: Deshalb verheimliche ich ihm mein Leben lang alles, was ihm missfallen könnte.
 17. Ich leide oft unter der Angst, dass ein Partner mich verlässt.
    - leicht: In ruhigen Zeiten ist sie allerdings schwächer.
    - moderat: Vor jedem Abschied lasse ich mir häufig versprechen, dass er zurückkommt.
-   - stark: Ich würde ihn anketten, damit er bei mir bleibt.
+   - stark: Jede Nacht liege ich deswegen wach und weine.
 18. Beim kleinsten Streit fürchte ich, dass ein Partner mich verlässt.
    - leicht: Sobald wir uns versöhnt haben, ist diese Sorge jedoch vorbei.
    - moderat: Üblicherweise frage ich ihn sofort, ob er mich noch liebt.
-   - stark: Ich schließe dann die Tür ab, damit er nicht gehen kann.
+   - stark: Ich flehe ihn dann jedes Mal unter Tränen an, bei mir zu bleiben.
 
 **Negative Seite: beruhigt, beziehungssicher, liebesgewiss**
 
@@ -254,84 +254,84 @@
    - moderat: Wenn er mich danach fragt, schweige ich gewöhnlich.
    - stark: Niemand wird es jemals erfahren, nicht einmal, wenn ich sterbe.
 
-**Negative Seite: anschmiegsam, vertrauensselig, bedingungslos**
+**Negative Seite: anschmiegsam, vertrauensselig, rückhaltlos**
 
 - Mittel, leicht: Sucht in der Liebe Nähe, behält aber auch etwas für sich.
 - Mittel, moderat: Erzählt einem Partner fast alles und glaubt ihm meistens.
-- Mittel, stark: Gibt für einen Partner alles auf und verzeiht ihm jedes Verbrechen.
+- Mittel, stark: Teilt mit einem Partner jeden Gedanken und jedes Gefühl ohne Scheu.
 
 1. Es ist für mich selbstverständlich, zu einem Partner zärtlich zu sein.
    - leicht: Wenn uns andere zusehen, halte ich mich allerdings zurück.
    - moderat: Ich glaube ihm in der Regel sofort, dass er es gut mit mir meint.
-   - stark: Daran wird sich niemals etwas ändern, egal was er mir antut.
+   - stark: Dabei habe ich niemals Hemmungen, auch nicht vor anderen Leuten.
 2. Mit einem Partner bespreche ich alles.
    - leicht: Wenn ich ihn überraschen will, verrate ich ihm das jedoch nicht.
    - moderat: Ich nehme oft an, dass er es besser weiß als ich.
-   - stark: Ich tue immer alles, was er will, ohne Ausnahme.
+   - stark: Kein einziges Thema lasse ich dabei jemals aus, nicht einmal das peinlichste.
 3. Wenn ich in Not bin, hilft es mir, mich an einen Partner zu wenden.
    - leicht: Kleinere Schwierigkeiten bewältige ich trotzdem allein.
    - moderat: Meistens vertraue ich darauf, dass er die richtige Lösung kennt.
-   - stark: Ich lasse ihn über mein ganzes Leben bestimmen, egal was er entscheidet.
+   - stark: Das tue ich jedes Mal sofort und zeige ihm meine ganze Schwäche.
 4. Über meine Probleme und Sorgen rede ich meistens mit einem Partner.
    - leicht: Einige davon bespreche ich allerdings lieber mit Freunden.
    - moderat: In der Regel tue ich, was er mir rät.
-   - stark: Ich glaube ihm jedes Wort, selbst wenn alle anderen mich vor ihm warnen.
+   - stark: Keinen einzigen Kummer behalte ich jemals für mich.
 5. Es tut mir sehr gut, jemandem in der Liebe nah zu sein.
    - leicht: Etwas Zeit für mich allein brauche ich jedoch auch.
    - moderat: Dass er mich verletzen könnte, erwarte ich normalerweise nicht.
-   - stark: Ich bleibe für immer bei ihm, selbst wenn er ein Mörder ist.
+   - stark: Zu nah kann mir dabei niemand kommen, zu keiner Zeit.
 6. Ich finde es ziemlich einfach, mit einem Partner vertraut zu werden.
    - leicht: Ein paar Tage dauert es trotzdem.
    - moderat: Fast immer erzähle ich ihm schon früh meine Geheimnisse.
-   - stark: Schon am ersten Abend verspreche ich ihm, für immer alles für ihn zu tun.
+   - stark: Schon am ersten Abend zeige ich ihm alles, was in mir vorgeht.
 7. Ich finde es schön, einen Partner zu brauchen.
    - leicht: Mein Essen kann ich mir allerdings auch allein besorgen.
    - moderat: Seine Hilfe nehme ich häufig an, ohne nach dem Grund zu fragen.
-   - stark: Ich schenke ihm alles, was ich besitze, und verlange nichts dafür.
+   - stark: Vor niemandem würde ich das jemals verbergen, auch vor ihm nicht.
 8. Einem Partner erzähle ich so gut wie alles.
    - leicht: Kleine Schwindeleien behalte ich jedoch für mich.
    - moderat: Dass er etwas davon weitererzählt, befürchte ich selten.
-   - stark: Selbst wenn er mein größtes Geheimnis verrät, vertraue ich ihm sofort das nächste an.
+   - stark: Selbst meine peinlichsten Geheimnisse erfährt er noch am selben Tag.
 9. In der Liebe fühle ich mich verstanden, wenn ich etwas brauche.
    - leicht: Einige meiner Wünsche muss ich trotzdem erst erklären.
    - moderat: Was mir fehlt, sage ich dem anderen üblicherweise ohne jede Vorsicht.
-   - stark: Ich halte zu ihm, ganz gleich, welches Verbrechen er begeht.
+   - stark: Jeden Wunsch spreche ich aus, sobald ich ihn spüre, ohne die geringste Scheu.
 10. Es fällt mir leicht, einem Partner nah zu sein.
    - leicht: Am Anfang bin ich allerdings noch etwas zurückhaltend.
    - moderat: Ich glaube im Allgemeinen schon nach kurzer Zeit alles, was er mir sagt.
-   - stark: Vom ersten Blick an würde ich für ihn sterben.
+   - stark: Angst davor hatte ich noch nie, keinen einzigen Augenblick.
 11. Es fällt mir leicht, mich auf einen Partner zu verlassen.
    - leicht: Wenn es um viel Geld geht, prüfe ich seine Angaben jedoch.
    - moderat: An seinen Versprechen zweifle ich selten.
-   - stark: Wenn er es verlangt, springe ich in jeden Abgrund.
+   - stark: Selbst mein Leben lege ich ohne jede Sorge in seine Hand.
 12. Meine geheimen Gedanken und Gefühle teile ich gern mit einem Partner.
    - leicht: Einige wenige behalte ich trotzdem für mich.
    - moderat: Dass er mich dafür auslacht, befürchte ich selten.
-   - stark: Selbst wenn er sie jedem verrät, verzeihe ich ihm sofort.
+   - stark: Keinen einzigen davon halte ich jemals zurück, auch nicht den dunkelsten.
 13. Jemandem, den ich liebe, möchte ich so nah wie möglich sein.
    - leicht: Beim Arbeiten möchte ich allerdings etwas Platz für mich haben.
    - moderat: Ich lehne mich für gewöhnlich gern an ihn und fühle mich dabei völlig sicher.
-   - stark: Ich will nie wieder von ihm getrennt sein, was auch immer er mir antut.
+   - stark: Am liebsten wäre ich Tag und Nacht ganz eng bei ihm.
 14. Ich habe es am liebsten, wenn ein Partner fast immer bei mir ist.
    - leicht: Einen Abend mit seinen Freunden gönne ich ihm jedoch.
    - moderat: Meistens komme ich mit, ohne zu fragen, wohin er mich führt.
-   - stark: Ich folge ihm überallhin, selbst in den Tod.
+   - stark: Mir wird das niemals zu viel, auch wenn wir uns nie trennen.
 15. Ich erzähle einem Partner gern, was ich denke und fühle.
    - leicht: Bei der allerersten Begegnung warte ich trotzdem noch damit.
    - moderat: Meistens glaube ich, dass er mein Vertrauen niemals ausnutzen würde.
-   - stark: Ich gebe ihm alles, was er will, und stelle keine Bedingungen.
+   - stark: Dabei verschweige ich ihm nichts, nicht einmal einen flüchtigen Traum.
 16. Ich verlasse mich vollkommen auf einen Partner.
    - leicht: Dass auch er Fehler macht, weiß ich allerdings.
    - moderat: Ob er die Wahrheit sagt, prüfe ich selten nach.
-   - stark: Selbst wenn er mich zehnmal betrogen hat, tue ich es wieder.
+   - stark: Dabei habe ich niemals auch nur den kleinsten Zweifel gespürt.
 17. Wenn ich ganz nah bei jemandem bin, den ich liebe, fühle ich mich geborgen.
    - leicht: Nach einer Weile wird mir das jedoch manchmal zu warm.
    - moderat: Gewöhnlich denke ich dann, dass mir nichts Schlimmes passieren kann.
-   - stark: Ich gehe nie wieder von ihm weg, egal wie er mich behandelt.
+   - stark: Am liebsten würde ich ihn nie wieder loslassen, mein ganzes Leben lang.
 18. Ein Partner darf alles wissen, was ich denke und fühle.
    - leicht: Über manches rede ich trotzdem erst nach einiger Zeit.
    - moderat: In der Regel verrate ich ihm sogar, womit er mich verletzen könnte.
-   - stark: Er darf mit mir machen, was er will, ich werde ihn immer lieben.
+   - stark: Vor ihm gibt es nichts, was ich jemals verstecken würde.
 
 | **J1** Sorge um die Liebe | **3 2 4 1 1 5 1 6 4** | 27 | −2 moderat negativ |
 

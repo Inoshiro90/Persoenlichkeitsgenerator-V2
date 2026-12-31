@@ -60,36 +60,36 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Sieht jemand traurig aus, frage ich ihn meistens, ob ich etwas für ihn tun kann.
    - stark: Ich verschenke alles, was ich besitze, damit niemand hungern oder frieren muss.
 
-**Negative Seite: abgehärtet, mitleidlos, grausam**
+**Negative Seite: abgehärtet, mitleidlos, gnadenlos**
 
 - Mittel, leicht: Hält Mitgefühl meist für unnötig, hilft aber in besonderen Fällen.
 - Mittel, moderat: Fühlt selten mit Leidenden und tröstet sie kaum.
-- Mittel, stark: Quält und verspottet Leidende mit Freude.
+- Mittel, stark: Hält Mitgefühl in jedem Fall für unnötig.
 
 1. Wer sich um Leidende kümmert, verschwendet seine Zeit und Kraft.
    - leicht: Kindern in Not sollte man allerdings helfen.
    - moderat: Klagt jemand über sein Unglück, höre ich ihm meistens nicht lange zu.
-   - stark: Man sollte sie allein lassen, auch wenn sie dann sterben.
+   - stark: Das gilt immer, egal wie groß ihre Not ist.
 2. Wer mit Leidenden Mitgefühl hat, ist in meinen Augen schwach.
    - leicht: Ein verletztes Tier würde ich trotzdem versorgen.
    - moderat: Weint jemand vor mir, ändere ich meine Meinung deswegen gewöhnlich nicht.
-   - stark: Jammert jemand vor Schmerzen, trete ich ihn, damit er noch mehr davon hat.
+   - stark: Eine Ausnahme mache ich nie, nicht einmal bei einem sterbenden Kind.
 3. Hat jemand seelische Schmerzen, muss er sie allein überwinden.
    - leicht: Mit einem Freund darüber sprechen darf er jedoch.
    - moderat: Ist jemand traurig, tröste ich ihn nur selten.
-   - stark: Schluchzt jemand laut, lache ich darüber und sorge dafür, dass es noch schlimmer wird.
+   - stark: Trost bekommt von mir niemand, egal wie sehr er weint.
 4. Wenn andere leiden, bleibe ich gelassen.
    - leicht: Geht es einem engen Freund schlecht, mache ich mir allerdings Sorgen um ihn.
    - moderat: Sehe ich eine blutende Wunde, empfinde ich in der Regel kein Mitleid.
-   - stark: Liegt jemand hilflos am Boden, quäle ich ihn weiter, weil es mir Freude macht.
+   - stark: Kein Schrei und keine Träne hat mich jemals gerührt.
 5. Wem es gerade schlecht geht, der sollte schweigen und einfach weitermachen.
    - leicht: Ist ein Angehöriger gestorben, darf man trotzdem eine Weile trauern.
    - moderat: Bittet mich jemand wegen seines Kummers um Nachsicht, bekommt er sie meistens nicht.
-   - stark: Weint jemand in meiner Gegenwart, verspotte und demütige ich ihn vor allen.
+   - stark: Für Klagen gibt es keinen Grund, nicht einmal kurz vor dem Tod.
 6. Jeder sollte selbst dafür sorgen, dass er bekommt, was er braucht.
    - leicht: Absichtlich quälen sollte man allerdings niemanden.
    - moderat: Wird jemand schlecht behandelt, greife ich meistens nicht ein.
-   - stark: Bettelt ein Hungernder um Essen, werfe ich es vor seinen Augen weg.
+   - stark: Selbst einem Verhungernden steht keine Hilfe zu.
 
 ### M2 Gleichheit
 
@@ -124,36 +124,36 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Sehe ich ein prunkvolles Haus, denke ich meistens, dass es allen gehören sollte.
    - stark: Jeden Prachtbau sollte man abreißen und niemandem mehr erlauben, reich zu sein.
 
-**Negative Seite: standesbewusst, elitär, feudalistisch**
+**Negative Seite: standesbewusst, elitär, ungleichheitsbejahend**
 
 - Mittel, leicht: Findet ungleichen Besitz richtig, will aber niemanden hungern lassen.
 - Mittel, moderat: Glaubt meistens, dass vornehmen Leuten mehr zusteht als einfachen.
-- Mittel, stark: Will, dass die meisten Leute ohne Rechte und ohne Lohn dienen.
+- Mittel, stark: Hält jeden noch so großen Unterschied beim Besitz für richtig.
 
 1. Bekämen alle den gleichen Lohn, würde das nur Schaden anrichten.
    - leicht: Genug zum Überleben sollte trotzdem jeder verdienen.
    - moderat: Wer einen hohen Rang hat, dem steht für gewöhnlich auch mehr zu.
-   - stark: Das einfache Volk muss ohne Bezahlung für uns arbeiten und uns dafür danken.
+   - stark: Dem einen darf alles gehören und dem anderen überhaupt nichts.
 2. Es ist gut für eine Gemeinschaft, wenn einige viel mehr besitzen als andere.
    - leicht: Hungern sollte dort jedoch niemand.
    - moderat: Vornehme Leute treffen in der Regel klügere Entscheidungen als einfache.
-   - stark: Einigen wenigen Familien muss alles gehören, und die übrigen müssen ihnen gehorchen.
+   - stark: Selbst wenn einem Einzigen alles gehört, ist das vollkommen in Ordnung.
 3. Manchen Leuten steht im Leben mehr zu als anderen.
    - leicht: Höflich behandle ich trotzdem jeden.
    - moderat: Ob jemand etwas taugt, erkenne ich meistens daran, aus welcher Familie er stammt.
-   - stark: Wer als Kind einfacher Eltern geboren wurde, darf niemals irgendwelche Rechte haben.
+   - stark: Den Besten gebührt alles, den anderen nur, was davon übrig bleibt.
 4. Ich finde es richtig, dass einige reich sind und andere arm.
    - leicht: Bittet mich ein Bettler um Hilfe, gebe ich ihm allerdings etwas.
    - moderat: Einfache Leute sollten in der Regel nicht versuchen, einen höheren Rang zu erreichen.
-   - stark: Arbeiter und Diener sollten ihrem Herrn gehören, und er darf mit ihnen machen, was er will.
+   - stark: Das gilt auch dann, wenn die einen in Gold baden und die anderen hungern.
 5. Wer am meisten getan hat, soll auch den größten Teil der Belohnung bekommen.
    - leicht: Wer weniger geschafft hat, sollte jedoch auch etwas erhalten.
    - moderat: Allen dasselbe zu geben, halte ich gewöhnlich für falsch.
-   - stark: Nur die Besten sollten etwas besitzen, und alle anderen müssen ihnen dienen.
+   - stark: Wer nichts geleistet hat, darf ruhig völlig leer ausgehen.
 6. Wenn andere mehr besitzen als ich, gönne ich es ihnen.
    - leicht: Prahlt jemand mit seinem Reichtum, stört mich das trotzdem.
    - moderat: Dass es Herren und Diener gibt, finde ich in der Regel selbstverständlich.
-   - stark: Arme sollten niemals denselben Raum betreten dürfen wie vornehme Leute.
+   - stark: Selbst wenn mir gar nichts bliebe, fände ich das vollkommen richtig.
 
 ### M3 Loyalität
 
@@ -161,7 +161,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hält Treue zur eigenen Gemeinschaft für wichtig, erlaubt aber auch Kritik.
 - Mittel, moderat: Steht meistens fest zur eigenen Gemeinschaft und verteidigt sie.
-- Mittel, stark: Will jeden vernichten, der die eigene Gemeinschaft verrät oder beleidigt.
+- Mittel, stark: Stellt die eigene Gemeinschaft über alles, sogar über das eigene Leben.
 
 1. Ich denke, man sollte Kinder dazu erziehen, ihrer Heimat treu zu sein.
    - leicht: Fremde Bräuche sollten sie jedoch auch kennenlernen.
@@ -170,54 +170,54 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 2. Es stört mich, wenn jemand seiner Heimat nicht treu ist.
    - leicht: Hat er gute Gründe dafür, verstehe ich ihn allerdings.
    - moderat: Spricht jemand schlecht über sie, widerspreche ich meistens.
-   - stark: Jeder Verräter muss hingerichtet werden, auch wenn er früher ein Freund war.
+   - stark: So jemandem kann ich niemals verzeihen, auch wenn er früher ein Freund war.
 3. Jeder sollte die Gemeinschaft lieben, zu der er gehört.
    - leicht: Kritisieren darf man sie trotzdem.
    - moderat: Braucht einer von uns Hilfe, bekommt er sie in der Regel von allen anderen.
-   - stark: Wer uns nicht unterstützt, ist unser Feind und muss vernichtet werden.
+   - stark: Sie ist wichtiger als alles andere, sogar wichtiger als die eigenen Kinder.
 4. Jeder sollte seine Heimat verteidigen, wenn er dazu aufgefordert wird.
    - leicht: Bei einem Überfall auf ein friedliches Land muss jedoch niemand mitmachen.
    - moderat: Wird sie angegriffen, melde ich mich für gewöhnlich freiwillig zum Kampf.
-   - stark: Ich würde mit Freude für sie sterben und jeden töten, der sie beleidigt.
+   - stark: Ich würde jederzeit mit Freude für sie sterben.
 5. Besiegt jemand aus der eigenen Gemeinschaft einen Fremden in einem Wettkampf, sollten alle stolz sein.
    - leicht: Dem Verlierer sollte man trotzdem die Hand reichen.
    - moderat: Gewinnt einer von uns, feiere ich meistens bis spät in die Nacht.
-   - stark: Lacht jemand über unsere Niederlage, schlage ich ihn nieder.
+   - stark: Ich weine dann jedes Mal vor Glück und juble tagelang ohne Schlaf.
 6. Ich glaube, dass eine Mannschaft stark ist, wenn ihre Mitglieder einander treu sind.
    - leicht: Jeder muss allerdings auch seine Aufgabe beherrschen.
    - moderat: Was wir in der Gruppe abgesprochen haben, halte ich gewöhnlich streng ein.
-   - stark: Verlässt uns jemand, hasse ich ihn für den Rest meines Lebens und verfolge ihn.
+   - stark: Selbst wenn wir alle untergehen, würde ich niemals zu einer anderen wechseln.
 
-**Negative Seite: ungebunden, abtrünnig, verräterisch**
+**Negative Seite: ungebunden, abtrünnig, bündnislos**
 
 - Mittel, leicht: Fühlt sich keiner Gemeinschaft verpflichtet, mag aber einzelne Leute daraus.
 - Mittel, moderat: Fühlt sich selten mit der Heimat oder einer Gruppe verbunden.
-- Mittel, stark: Liefert die eigene Heimat für jeden Vorteil dem Feind aus.
+- Mittel, stark: Fühlt sich keiner Gemeinschaft und keinem Land verpflichtet.
 
 1. Kinder sollten lernen, dass sie überall auf der Welt zu Hause sein können.
    - leicht: Hat man an einem Ort schöne Jahre verbracht, darf man ihm allerdings dankbar sein.
    - moderat: Singen andere feierlich ein Lied über ihre Herkunft, empfinde ich in der Regel nichts dabei.
-   - stark: Für genug Geld darf man sein Land jederzeit an einen Feind verkaufen.
+   - stark: Kein Land der Welt darf jemals Treue von ihnen verlangen.
 2. Jeder darf seine Heimat für immer verlassen, wenn er das möchte.
    - leicht: Von seinen Freunden sollte er sich jedoch verabschieden.
    - moderat: An einen Ort fühle ich mich selten gebunden.
-   - stark: Ich würde sie noch heute an den Feind ausliefern, wenn er mich dafür bezahlt.
+   - stark: Ich könnte noch heute für immer gehen und würde nichts vermissen.
 3. Jeder darf selbst wählen, zu welcher Gemeinschaft er gehört.
    - leicht: Einige Leute, mit denen ich aufgewachsen bin, mag ich trotzdem gern.
    - moderat: Verlangt eine Gruppe zu viel von mir, verlasse ich sie meistens.
-   - stark: Ich schließe mich immer den Gegnern an, sobald sie mir mehr bieten.
+   - stark: Ich selbst gehöre zu keiner einzigen und schulde niemandem etwas.
 4. Wer flieht, statt für seine Heimat zu kämpfen, handelt klug.
    - leicht: Sind Freunde in Gefahr, würde ich ihnen allerdings vorher helfen.
    - moderat: Streitet sich mein Volk mit einem anderen, beteilige ich mich meistens nicht.
-   - stark: Greift uns jemand an, öffne ich ihm heimlich das Tor.
+   - stark: Selbst wenn sie untergeht, schuldet ihr niemand auch nur einen Tropfen Blut.
 5. Siegt jemand aus meiner Gemeinschaft, ist das allein sein Erfolg.
    - leicht: Ich gönne ihm den Preis jedoch.
    - moderat: Wird deswegen gemeinsam gefeiert, gehe ich normalerweise nicht hin.
-   - stark: Bezahlt man mich dafür, verrate ich dem Gegner alle unsere Pläne.
+   - stark: Mich geht das überhaupt nichts an, auch wenn alle anderen jubeln.
 6. Eine Mannschaft ist am stärksten, wenn jeder nur an sich selbst denkt.
    - leicht: Ab und zu lohnt es sich allerdings, sich mit jemandem zusammenzutun.
    - moderat: Verlangen alle dasselbe von mir, weigere ich mich fast immer.
-   - stark: Für einen kleinen Vorteil würde ich alle anderen verraten, auch wenn sie dafür sterben.
+   - stark: Treue schulde ich dort niemandem, egal wie lange wir zusammen gekämpft haben.
 
 ### M4 Autorität
 
@@ -252,36 +252,36 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Was ein Anführer entscheidet, unterstütze ich für gewöhnlich.
    - stark: Ich diene ihr bis zum Tod, egal wie grausam sie ist.
 
-**Negative Seite: autoritätskritisch, widerspenstig, herrschaftsfeindlich**
+**Negative Seite: autoritätskritisch, widerspenstig, ehrfurchtslos**
 
 - Mittel, leicht: Zweifelt an Herrschenden und Traditionen, lehnt aber nicht alles ab.
 - Mittel, moderat: Befolgt Befehle, Ratschläge und Bräuche nur selten.
-- Mittel, stark: Will alle Herrscher stürzen, egal wie gerecht sie sind.
+- Mittel, stark: Achtet weder Herrscher noch Eltern noch Traditionen.
 
 1. Eine Gemeinschaft sollte ihre alten Werte regelmäßig durch neue ersetzen.
    - leicht: Hat sich einer davon bewährt, kann sie ihn trotzdem behalten.
    - moderat: Erlässt ein Herrscher eine Vorschrift, frage ich meistens, wozu sie gut sein soll.
-   - stark: Jede Regierung und jedes Gesetz muss abgeschafft werden, notfalls mit Gewalt.
+   - stark: Keiner davon ist heilig, auch nicht der älteste.
 2. Die meisten Traditionen sollte man abschaffen.
    - leicht: Bei einigen schönen Festen mache ich allerdings mit.
    - moderat: Sagt jemand, dass man etwas schon immer so gemacht hat, mache ich es meistens anders.
-   - stark: Alles Alte sollte man zerstören, damit niemand mehr herrschen kann.
+   - stark: Keine einzige verdient Achtung, egal wie viele Jahrhunderte sie schon besteht.
 3. Kinder sollten selbst entscheiden, was sie tun, auch wenn die Eltern dagegen sind.
    - leicht: Droht ihnen Gefahr, müssen sie jedoch gehorchen.
    - moderat: Strenge Erziehung halte ich gewöhnlich für falsch.
-   - stark: Niemand auf der Welt hat das Recht, einem anderen etwas zu befehlen.
+   - stark: Gehorsam schuldet niemand irgendwem, von der Geburt bis zum Tod.
 4. Was die Älteren sagen, ist meistens überholt.
    - leicht: Erzählen sie von früher, höre ich ihnen trotzdem manchmal gern zu.
    - moderat: Geben sie mir einen Rat, tue ich oft absichtlich etwas anderes.
-   - stark: Weder sie noch irgendein Herrscher haben das Recht, über mich zu bestimmen.
+   - stark: Auf ihr Alter gebe ich nichts, und auf ihren Rat auch nicht.
 5. Kinder sollten früh lernen, an jeder Autorität zu zweifeln.
    - leicht: Beleidigen sollten sie dabei allerdings niemanden.
    - moderat: Bekomme ich einen Befehl, führe ich ihn meistens nicht ohne Begründung aus.
-   - stark: Sie sollen jeden Herrscher auslachen und mithelfen, ihn zu stürzen.
+   - stark: Kein Herrscher, kein Lehrer und kein Gott verdient jemals Ehrfurcht.
 6. In einer Gemeinschaft sollten alle gleich viel zu sagen haben.
    - leicht: In einem Notfall sollte trotzdem jemand die Entscheidungen treffen.
    - moderat: Will mir jemand vorschreiben, was ich tun soll, werde ich in der Regel wütend.
-   - stark: Jeder, der Macht über andere hat, muss sie verlieren, egal wie gerecht er ist.
+   - stark: Kein Titel und kein Amt gibt jemandem das geringste Vorrecht.
 
 ### M5 Reinheit
 
@@ -380,36 +380,36 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Bricht jemand eine Regel, soll er meistens auch die Folgen tragen.
    - stark: Jeder muss genau so viel leiden, wie er einem anderen geschadet hat.
 
-**Negative Seite: kulant, gönnerhaft, willkürlich**
+**Negative Seite: kulant, gönnerhaft, leistungsblind**
 
 - Mittel, leicht: Achtet bei Belohnungen wenig auf Leistung, lässt aber nicht alles zu.
 - Mittel, moderat: Beschenkt und verzeiht meistens, ohne nach der Leistung zu fragen.
-- Mittel, stark: Belohnt und bestraft ganz ohne Grund, nur nach Laune oder Zufall.
+- Mittel, stark: Findet, dass Leistung bei keiner Belohnung eine Rolle spielen darf.
 
 1. Auch wer wenig arbeitet, sollte am Ende so viel bekommen wie jemand, der fleißig ist.
    - leicht: Bei allen, die sich mehr angestrengt haben, sollte man sich allerdings bedanken.
    - moderat: Schafft jemand kaum etwas, bezahle ich ihn meistens trotzdem großzügig.
-   - stark: Ich beschenke, wen ich will, egal ob er es verdient hat.
+   - stark: Das gilt sogar für jemanden, der noch nie einen Finger gerührt hat.
 2. Belohnungen sollte man großzügig an alle verteilen.
    - leicht: Wer niemals mithilft, sollte trotzdem nicht jedes Mal etwas bekommen.
    - moderat: Oft mache ich jemandem ein Geschenk, obwohl er nichts dafür getan hat.
-   - stark: Am liebsten lasse ich immer die Würfel entscheiden, wer reich wird und wer arm bleibt.
+   - stark: Was jemand dafür getan hat, darf dabei niemals auch nur erwähnt werden.
 3. Der Lohn sollte für alle gleich sein, egal wie sehr sich jemand anstrengt.
    - leicht: Hat jemand besonders viel geschafft, sollte man ihn jedoch loben.
    - moderat: Arbeitet jemand nachlässig, verzeihe ich es ihm fast immer.
-   - stark: Wie hoch er ausfällt, würde ich jeden Tag neu auswürfeln.
+   - stark: Auch wer den ganzen Tag schläft, muss jede Münze bekommen, die ein anderer erhält.
 4. Anerkennung verdient meiner Ansicht nach jeder, auch wer faul ist.
    - leicht: Hat ein Freund Erfolg, lobe ich ihn trotzdem besonders.
    - moderat: Geschenke verteile ich meistens danach, wen ich gerade mag.
-   - stark: Heute belohne ich einen Verbrecher und morgen bestrafe ich einen Helden, ganz ohne Grund.
+   - stark: Der Nutzloseste muss genauso geehrt werden wie der größte Held.
 5. In einer gerechten Gemeinschaft sollte es faulen Leuten genauso gut gehen wie fleißigen.
    - leicht: Nutzt jemand andere absichtlich aus, stört mich das allerdings.
    - moderat: Hält jemand eine Abmachung nicht genau ein, sehe ich meistens darüber hinweg.
-   - stark: Wer etwas bekommt und wer nicht, entscheide ich allein nach meiner Laune.
+   - stark: Kein Verdienst der Welt rechtfertigt auch nur den kleinsten Vorteil.
 6. Wird ein Betrüger erwischt, habe ich eher Mitleid mit ihm.
    - leicht: Was er gestohlen hat, muss er jedoch zurückgeben.
    - moderat: Müsste ich ihn bestrafen, würde ich in der Regel darauf verzichten.
-   - stark: Ich lasse Schuldige frei und sperre Unschuldige ein, wie es mir gerade gefällt.
+   - stark: Selbst nach tausend Lügen soll er so viel bekommen wie jeder Ehrliche.
 
 | **M1** Fürsorge | **5 1 1 1 5 3 4 4 5** | 29 | −1 leicht negativ |
 

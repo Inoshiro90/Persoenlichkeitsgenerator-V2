@@ -83,52 +83,52 @@
    - moderat: Wenn Gefahr droht, gebe ich oft als Erster die Befehle.
    - stark: Ich dulde keine Welt, in der jemand mächtiger ist als ich.
 
-**Negative Seite: unaufdringlich, führungsmüde, machtverachtend**
+**Negative Seite: unaufdringlich, führungsmüde, einflussscheu**
 
 - Mittel, leicht: Folgt lieber anderen, übernimmt auf Bitte aber kurz Verantwortung.
 - Mittel, moderat: Lehnt Verantwortung und Macht über andere meistens ab.
-- Mittel, stark: Hasst jede Herrschaft und jeden, der Befehle gibt.
+- Mittel, stark: Will niemals und unter keinen Umständen andere führen.
 
 1. Es entlastet mich, wenn andere die Verantwortung tragen.
    - leicht: Wenn mich jemand darum bittet, übernehme ich sie trotzdem.
    - moderat: Wenn sich Leute um die Macht streiten, halte ich mich in der Regel heraus.
-   - stark: Jeder, der Befehle erteilt, ist für mich ein Verbrecher.
+   - stark: Selbst für die kleinste Gruppe würde ich sie niemals übernehmen.
 2. Am wohlsten fühle ich mich in einer Gruppe, wenn jemand anderes sie führt.
    - leicht: Für einen Tag würde ich das jedoch übernehmen.
    - moderat: Entscheidungen, die viele Leute betreffen, treffe ich normalerweise ungern.
-   - stark: Ich verachte jeden Herrscher, ohne eine einzige Ausnahme.
+   - stark: Ich selbst habe das noch nie getan und werde es auch niemals tun.
 3. Mir genügt es, mich um meine eigenen Angelegenheiten zu kümmern.
    - leicht: Wenn jemand meine Hilfe braucht, bekommt er sie allerdings.
    - moderat: Was andere tun sollen, schreibe ich ihnen selten vor.
-   - stark: Jemandem etwas zu befehlen, ist für mich das Schlimmste, was man tun kann.
+   - stark: Was andere tun, will ich niemals beeinflussen, nicht einmal ein wenig.
 4. Ich ordne mich gern unter.
    - leicht: Wenn mir eine Anweisung unsinnig erscheint, frage ich trotzdem nach dem Grund.
    - moderat: Ich bin meistens froh, wenn eine andere Person die Führung übernimmt.
-   - stark: Wer nach Macht strebt, den verabscheue ich aus tiefstem Herzen.
+   - stark: Selbst wenn mich alle anflehen, gebe ich keinen einzigen Befehl.
 5. Stellungen weit unten in der Rangordnung gefallen mir am besten.
    - leicht: Eine kleine Aufgabe mit etwas Verantwortung nehme ich jedoch an.
    - moderat: Wenn eine Gruppe einen Anführer sucht, melde ich mich normalerweise nicht.
-   - stark: Jedes Zeichen von Macht würde ich zerstören.
+   - stark: Selbst die höchste Stellung der Welt lehne ich ab, egal wie oft man sie mir anbietet.
 6. Lieber arbeite ich als einer von vielen mit, als eine Gruppe zu leiten.
    - leicht: Wenn ich eine gute Idee habe, sage ich sie trotzdem.
    - moderat: Ein Amt, das mir jemand anbietet, lehne ich in der Regel ab.
-   - stark: Für alle, die über andere bestimmen, habe ich nur Verachtung.
+   - stark: Selbst in größter Gefahr übernehme ich niemals das Kommando.
 7. Andere sollen so arbeiten, wie sie es selbst für richtig halten.
    - leicht: Wer noch unerfahren ist, dem zeige ich allerdings, wie etwas geht.
    - moderat: Muss ich doch einmal die Führung übernehmen, gebe ich sie fast immer schnell wieder ab.
-   - stark: Wer mich zum Herrscher machen will, den jage ich voller Verachtung fort.
+   - stark: Ich gebe niemandem Anweisungen, auch wenn dadurch alles schiefgeht.
 8. Ich nehme andere so, wie sie sind.
    - leicht: Wenn sich jemand selbst schadet, sage ich jedoch etwas dazu.
    - moderat: Zu etwas überreden will ich selten jemanden.
-   - stark: Macht über andere ist für mich das Schlimmste, was es gibt.
+   - stark: Ich habe noch nie versucht, jemanden auch nur ein wenig zu ändern.
 9. Lieber folge ich jemandem, als mich selbst um Einfluss zu bemühen.
    - leicht: Was dieser von mir verlangt, prüfe ich trotzdem.
    - moderat: Wenn mehrere dasselbe Amt wollen, verzichte ich in der Regel darauf.
-   - stark: Alle Herrscher und Anführer sind für mich Abschaum.
+   - stark: Selbst wenn ich die ganze Welt lenken könnte, würde ich ablehnen.
 10. Am liebsten lebe ich still und unbemerkt.
    - leicht: Über einen freundlichen Gruß freue ich mich allerdings.
    - moderat: Wenn mich jemand öffentlich ehren will, lehne ich das häufig ab.
-   - stark: Alles, was mit Herrschaft zu tun hat, bekämpfe ich voller Abscheu.
+   - stark: Auf andere will ich überhaupt keine Wirkung haben, mein ganzes Leben lang.
 
 ### U2 Leistungsstreben
 
@@ -179,20 +179,20 @@
    - moderat: Fast täglich denke ich über eigene Erfindungen nach.
    - stark: Ich will Dinge erschaffen, die alle anderen für unmöglich halten.
 
-**Negative Seite: unangestrengt, herausforderungsscheu, leistungsfeindlich**
+**Negative Seite: unangestrengt, herausforderungsscheu, leistungsfern**
 
 - Mittel, leicht: Gibt sich mit mittelmäßiger Arbeit zufrieden, strengt sich aber manchmal an.
 - Mittel, moderat: Meidet meistens schwierige und unbekannte Aufgaben.
-- Mittel, stark: Strengt sich niemals an und verachtet jeden, der fleißig ist.
+- Mittel, stark: Will niemals etwas leisten oder besser werden.
 
 1. Mittelmäßige Leistungen reichen mir.
    - leicht: Ab und zu gelingt mir allerdings auch eine sehr gute.
    - moderat: Mehr zu arbeiten als nötig, vermeide ich in der Regel.
-   - stark: Wer sich freiwillig anstrengt, den verachte ich.
+   - stark: Von mir aus dürfen sie auch noch viel schlechter sein, das ist mir völlig egal.
 2. Das Ergebnis meiner Arbeit muss nur halbwegs brauchbar sein.
    - leicht: Grobe Fehler verbessere ich jedoch.
    - moderat: Mit den letzten Feinheiten gebe ich mir meistens wenig Mühe.
-   - stark: Fleiß sollte man verbieten und jeden bestrafen, der nach Höherem strebt.
+   - stark: Wenn es das nicht ist, lasse ich es trotzdem für immer so.
 3. Vorhaben suche ich mir so aus, dass ich mich dabei schonen kann.
    - leicht: Eine kleine Anstrengung stört mich trotzdem nicht.
    - moderat: Von mehreren Aufgaben nehme ich oft die leichteste.
@@ -200,80 +200,80 @@
 4. So, wie ich bin, bin ich gut genug.
    - leicht: Einen nützlichen Rat nehme ich allerdings gern an.
    - moderat: Neue Fertigkeiten will ich selten lernen.
-   - stark: Wer immer noch besser werden will, macht sich in meinen Augen lächerlich.
+   - stark: Ich will mein Leben lang nichts Neues können.
 5. Ich bin mit dem zufrieden, was ich schon erreicht habe.
    - leicht: Eine kleine Aufgabe für zwischendurch gefällt mir jedoch.
    - moderat: Was ich in Zukunft vorhabe, überlege ich mir selten.
-   - stark: Jeden, der mich zu etwas antreiben will, jage ich fort.
+   - stark: Mehr will ich niemals schaffen, auch wenn ich hundert Jahre alt werde.
 6. Schwierige Aufgaben überlasse ich gern anderen.
    - leicht: Wenn mich jemand um Hilfe bittet, mache ich trotzdem mit.
    - moderat: Sobald ein Hindernis auftaucht, höre ich normalerweise auf.
-   - stark: Anstrengung hasse ich, und ich weigere mich, irgendetwas zu leisten.
+   - stark: Selbst für den höchsten Lohn würde ich keine einzige davon übernehmen.
 7. Ich mache alles so, wie man es schon immer gemacht hat.
    - leicht: Eine Arbeitsweise, die bequemer ist, lerne ich jedoch gern.
    - moderat: Wenn jemand eine Verbesserung vorschlägt, bin ich häufig dagegen.
-   - stark: Wer daran etwas verändern will, den bekämpfe ich mit aller Kraft.
+   - stark: Selbst wenn es viel besser ginge, bleibe ich für immer dabei.
 8. Am liebsten mache ich Arbeiten, die ich ohne Nachdenken beherrsche.
    - leicht: Ab und zu langweile ich mich dabei allerdings.
    - moderat: Aufgaben, die ich nicht kenne, meide ich fast immer.
-   - stark: Wer mich prüfen oder meine Leistung messen will, den hasse ich.
+   - stark: Etwas anderes will ich bis an mein Lebensende niemals versuchen.
 9. Gern lasse ich mich von allen anderen übertreffen.
    - leicht: Was ich zu tun habe, erledige ich trotzdem.
    - moderat: An Wettkämpfen nehme ich selten teil.
-   - stark: Ihren Eifer verabscheue ich, und jeder Rekord widert mich an.
+   - stark: Selbst wenn ich in allem der Letzte bin, strenge ich mich nicht an.
 10. Mir reicht es, Dinge zu benutzen, die es schon gibt.
    - leicht: Was kaputtgegangen ist, repariere ich allerdings.
    - moderat: Etwas Neues zu erfinden, überlasse ich üblicherweise anderen.
-   - stark: Wer etwas erschaffen will, vergeudet sein Leben, und ich verspotte ihn dafür.
+   - stark: In meinem ganzen Leben will ich nichts Neues erschaffen und nichts verbessern.
 
 ### U3 Anschluss
 
-**Positive Seite: gastfreundlich, anschlusssuchend, distanzlos**
+**Positive Seite: gastfreundlich, anschlusssuchend, unzertrennlich**
 
 - Mittel, leicht: Ist gern mit Freunden zusammen, braucht aber auch Zeit allein.
 - Mittel, moderat: Verbringt freie Zeit meistens mit anderen und sucht neue Freundschaften.
-- Mittel, stark: Folgt anderen überallhin, auch nach klarer Ablehnung.
+- Mittel, stark: Will jeden Augenblick mit Freunden verbringen und nie allein sein.
 
 1. Ich versuche, so oft wie möglich in der Gesellschaft von Freunden zu sein.
    - leicht: Einen Abend allein verbringe ich jedoch auch manchmal gern.
    - moderat: Wer mich besuchen will, ist mir im Allgemeinen jederzeit willkommen.
-   - stark: Ich gehe ihnen nicht von der Seite, auch wenn sie mich wegschicken.
+   - stark: Ohne sie will ich keinen einzigen Augenblick meines Lebens verbringen.
 2. Ich möchte viel gemeinsam mit anderen unternehmen.
    - leicht: Zwischendurch ruhe ich mich trotzdem allein aus.
    - moderat: Wenn sich eine Runde trifft, war es für gewöhnlich mein Vorschlag.
-   - stark: Wer nicht mitmachen will, dem laufe ich nach, bis er nachgibt.
+   - stark: Selbst Essen, Schlafen und Arbeiten will ich niemals allein.
 3. Ich verbringe viel Zeit damit, Freunde zu besuchen.
    - leicht: Bevor ich komme, frage ich allerdings, ob es ihnen passt.
    - moderat: Ein kleines Geschenk habe ich meistens dabei.
-   - stark: Mitten in der Nacht setze ich mich an ihr Bett und wecke sie, weil ich reden will.
+   - stark: Sobald ich bei einem war, gehe ich sofort zum nächsten, Tag und Nacht.
 4. Es macht mich glücklich, mit anderen zusammen zu sein.
    - leicht: Sehr viele auf einmal müssen es jedoch nicht sein.
    - moderat: Ich lade gewöhnlich gern Gäste ein und bewirte sie.
-   - stark: Ich umarme und küsse jeden, auch wenn ich ihn noch nie gesehen habe.
+   - stark: Ich will keinen Tag meines Lebens allein sein, nicht einmal eine Minute.
 5. Ich bemühe mich, andere Leute kennenzulernen.
    - leicht: Wenn jemand lieber für sich bleiben will, lasse ich ihn trotzdem in Ruhe.
    - moderat: Ich stelle ihnen in der Regel viele Fragen und komme so mit ihnen ins Gespräch.
-   - stark: Ich setze mich ungefragt an jeden Tisch und esse von fremden Tellern.
+   - stark: Am liebsten würde ich mit jedem Einzelnen auf der Welt sprechen.
 6. Wenn ich freie Zeit habe, tue ich meistens etwas, das man mit anderen zusammen machen kann.
    - leicht: Mit einem guten Buch bin ich allerdings manchmal auch zufrieden.
    - moderat: Habe ich keine Verabredung, werde ich oft unruhig.
-   - stark: Egal, wen ich treffe, ich weiche ihm den ganzen Tag nicht mehr von der Seite.
+   - stark: Allein zu sein halte ich nicht aus, keinen einzigen Augenblick.
 7. Ich schließe gern so viele Freundschaften wie möglich.
    - leicht: Auf jeden, den ich mag, möchte ich mich trotzdem verlassen können.
    - moderat: Leuten, die ich gerade erst getroffen habe, biete ich meistens bald meine Hilfe an.
-   - stark: Wer mich einmal gegrüßt hat, den besuche ich von da an jeden Tag.
+   - stark: Am liebsten hätte ich alle Wesen der Welt zu Freunden.
 8. Ich möchte viele Bekannte haben.
    - leicht: Einige wenige davon mag ich jedoch besonders.
    - moderat: Wie jemand heißt, merke ich mir in der Regel gut.
-   - stark: Alle Leute der Welt sollen bei mir wohnen und mit mir in einem Bett schlafen.
+   - stark: Am liebsten würde ich mit allen zusammen in einem einzigen Haus wohnen.
 9. Wenn ich neue Leute kennenlernen kann, fühle ich mich voller Energie.
    - leicht: Nach vielen Gesprächen bin ich allerdings müde.
    - moderat: Auf einem Fest spreche ich normalerweise jeden an, der neben mir steht.
-   - stark: Ich fasse sie sofort an und frage sie nach ihren größten Geheimnissen.
+   - stark: Dafür würde ich jede Nacht wach bleiben und niemals nach Hause gehen.
 10. Ich bin lieber mit einer Gruppe von Freunden zusammen als allein.
    - leicht: Ein paar ruhige Stunden für mich tun mir trotzdem gut.
    - moderat: Einen Abend ohne Gesellschaft vermeide ich fast immer.
-   - stark: Ich folge ihnen auf Schritt und Tritt, sogar bis ins Bett.
+   - stark: Selbst im Schlaf will ich sie alle um mich haben.
 
 **Negative Seite: wählerisch, kontaktscheu, freundlos**
 
@@ -500,43 +500,43 @@
 
 ### U7 Angst vor Kontrollverlust
 
-**Positive Seite: absichernd, kontrollbedürftig, überwachend**
+**Positive Seite: absichernd, kontrollbedürftig, ohnmachtspanisch**
 
 - Mittel, leicht: Wird ohne Einfluss auf eine Sache unruhig, kann sie aber anderen überlassen.
 - Mittel, moderat: Prüft und plant meistens alles genau, um Einfluss darauf zu behalten.
-- Mittel, stark: Beobachtet jeden Tag und Nacht, um alles unter Kontrolle zu haben.
+- Mittel, stark: Gerät in Panik, sobald sich irgendetwas nicht beeinflussen lässt.
 
 1. Ich bekomme Angst, wenn ich etwas nicht unter Kontrolle habe.
    - leicht: Wenn sich jemand gut mit einer Sache auskennt, überlasse ich sie ihm jedoch.
    - moderat: Bevor ich mich ausruhe, prüfe ich in der Regel noch einmal alles.
-   - stark: Ich muss jederzeit wissen, wo jeder ist und was er gerade tut.
+   - stark: Schon bei der kleinsten Abweichung zittere ich am ganzen Körper.
 2. Wenn ich merke, dass ich auf etwas keinen Einfluss habe, bin ich schnell beunruhigt.
    - leicht: Bei unwichtigen Dingen stört es mich allerdings kaum.
    - moderat: Was andere vorhaben, lasse ich mir in der Regel genau erklären.
-   - stark: Tag und Nacht beobachte ich alles und jeden und schlafe dabei nie.
+   - stark: Selbst wenn es nur regnet, gerate ich dann in Panik.
 3. Die Vorstellung, machtlos zu sein, macht mir Angst.
    - leicht: Wenn mir ein Freund beisteht, geht es mir trotzdem besser.
    - moderat: Für den Notfall habe ich oft einen Plan.
-   - stark: Keiner darf etwas tun, ohne dass ich ihm dabei zusehe.
+   - stark: Lieber würde ich sterben, als auch nur einen Augenblick hilflos zu sein.
 
 **Negative Seite: lässig, gleichmütig, schicksalsergeben**
 
 - Mittel, leicht: Erträgt es gut, machtlos zu sein, entscheidet manches aber gern selbst.
 - Mittel, moderat: Wartet meistens gelassen ab, was geschieht.
-- Mittel, stark: Plant und entscheidet nichts mehr und wehrt sich gegen nichts.
+- Mittel, stark: Bleibt völlig angstfrei, auch bei vollkommener Machtlosigkeit.
 
 1. Auch wenn um mich herum alles durcheinandergeht, bleibe ich entspannt.
    - leicht: Um das Wichtigste kümmere ich mich trotzdem.
    - moderat: Aufräumen kann man meiner Meinung nach meistens auch später.
-   - stark: Selbst wenn die Welt untergeht, nehme ich es hin, weil es so bestimmt ist.
+   - stark: Selbst wenn die Welt untergeht, bleibt mein Puls vollkommen ruhig.
 2. Was ich nicht beeinflussen kann, nehme ich gelassen hin.
    - leicht: Vorher versuche ich allerdings, doch noch etwas zu ändern.
    - moderat: Ob andere alles richtig machen, prüfe ich selten nach.
-   - stark: Ich plane und entscheide nichts mehr, denn das Schicksal bestimmt alles.
+   - stark: Sogar vor meinem eigenen Ende empfinde ich dabei keinerlei Angst.
 3. Mit dem Gefühl, machtlos zu sein, kann ich gut leben.
    - leicht: Einige Dinge würde ich jedoch gern selbst entscheiden.
    - moderat: Was als Nächstes passiert, warte ich in der Regel einfach ab.
-   - stark: Was mir das Schicksal auch bringt, ich wehre mich niemals dagegen.
+   - stark: Selbst gefesselt und eingesperrt hätte ich keine Angst.
 
 ### U8 Verlustangst
 
@@ -584,16 +584,16 @@
 
 - Mittel, leicht: Sorgt sich um das eigene Ansehen, würde dafür aber nicht alles tun.
 - Mittel, moderat: Achtet meistens darauf, dass niemand Schlechtes über die eigene Person erzählt.
-- Mittel, stark: Tötet jeden, der die eigene Ehre verletzt.
+- Mittel, stark: Lebt in ständiger Angst um den eigenen Ruf.
 
 1. Ich achte sehr darauf, dass mein Ansehen keinen Schaden nimmt.
    - leicht: Lügen würde ich deswegen jedoch nicht.
    - moderat: Leute, über die viel Schlechtes geredet wird, meide ich im Allgemeinen.
-   - stark: Wer mich beleidigt, mit dem kämpfe ich auf Leben und Tod.
+   - stark: Tag und Nacht denke ich daran, was andere über mich sagen könnten.
 2. Ich würde mir große Sorgen machen, wenn andere anfingen, schlecht über mich zu reden.
    - leicht: Bei Freunden denke ich trotzdem kaum daran.
    - moderat: Gerüchte über mich stelle ich für gewöhnlich sofort richtig.
-   - stark: Um meine Ehre zu retten, würde ich jeden Einzelnen von ihnen töten.
+   - stark: Ich könnte nie wieder schlafen, solange auch nur einer von ihnen weiterspricht.
 
 **Negative Seite: nonchalant, skandalfest, rufvergessen**
 

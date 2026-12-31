@@ -171,76 +171,76 @@
 
 ### KS2 Klare Ausdrucksweise
 
-**Positive Seite: verständlich, präzise, einsilbig**
+**Positive Seite: verständlich, präzise, geschliffen**
 
 - Mittel, leicht: Spricht klar und überlegt, aber nicht in jedem Gespräch.
 - Mittel, moderat: Drückt sich fast immer kurz, genau und gut geordnet aus.
-- Mittel, stark: Sagt zu allem höchstens ein paar Wörter, auch bei schwierigen Fragen.
+- Mittel, stark: Spricht jeden Satz vollkommen durchdacht, klar und ohne ein überflüssiges Wort.
 
 1. Wenn ich eine Geschichte erzähle, passen alle Teile immer gut zusammen.
    - leicht: Zwischendurch erwähne ich trotzdem manchmal etwas Nebensächliches.
    - moderat: Wer mir zuhört, muss selten nachfragen.
-   - stark: Mehr als fünf Wörter brauche ich dafür nie, vom Anfang bis zum Schluss.
+   - stark: Kein einziger Satz ist zu viel, und kein einziger fehlt.
 2. Wenn ich etwas begründe, folgt ein Gedanke immer klar aus dem anderen.
    - leicht: Wenn es um Gefühle geht, gelingt mir das allerdings nicht ganz.
    - moderat: Ich widerspreche mir dabei in der Regel nicht.
-   - stark: Ich nenne nur einen einzigen Grund und sage danach kein Wort mehr.
+   - stark: Eine Lücke hat darin noch niemand jemals gefunden.
 3. Wenn ich etwas erzähle, ist es immer logisch aufgebaut.
    - leicht: Überraschungen baue ich jedoch auch gern ein.
    - moderat: Oft sage ich zuerst genau, wann und wo es geschehen ist.
-   - stark: Selbst ein ganzes Leben beschreibe ich mit drei Wörtern.
+   - stark: Jeder Satz steht genau dort, wo er hingehört, ohne eine einzige Ausnahme.
 4. Ich denke sorgfältig nach, bevor ich etwas sage.
    - leicht: Bei guten Freunden rede ich trotzdem manchmal, ohne zu überlegen.
    - moderat: Dass mich jemand falsch versteht, kommt selten vor.
-   - stark: Danach spreche ich nur ein einziges Wort oder schweige ganz.
+   - stark: Danach muss ich niemals auch nur ein einziges Wort verbessern.
 5. Ich überlege mir genau, was ich antworte.
    - leicht: Bei einer einfachen Frage tue ich das allerdings nicht.
    - moderat: Meistens sage ich genau das, was der andere wissen will.
-   - stark: Von mir hört man immer nur Ja oder Nein, niemals mehr.
+   - stark: Auch zum schwierigsten Rätsel sage ich niemals etwas Unklares.
 6. Ich überlege mir genau, welche Worte ich benutze.
    - leicht: Beim Fluchen gelingt mir das jedoch nicht.
    - moderat: Wenn ein Ausdruck ungenau war, verbessere ich ihn normalerweise.
-   - stark: Ich spreche höchstens ein einziges am Tag.
+   - stark: Jedes einzelne davon trifft genau das, was ich meine.
 7. Wenn ich mit anderen rede, geht es immer um etwas Wichtiges.
    - leicht: Zwischendurch mache ich trotzdem einen Scherz.
    - moderat: Häufig sage ich schon im ersten Satz, was ich möchte.
-   - stark: Nach einem einzigen Wort höre ich auf zu sprechen.
+   - stark: Über Belangloses verliere ich niemals auch nur eine Silbe.
 8. Ich rede nur über Dinge, die mir etwas bedeuten.
    - leicht: Über das Wetter sage ich allerdings manchmal etwas.
    - moderat: Fast immer nenne ich genaue Namen und Zahlen.
-   - stark: Auch zu wichtigen Themen hört man von mir höchstens ein Wort.
+   - stark: Leeres Gerede hat von mir noch nie jemand gehört.
 9. Auch beim Plaudern überlege ich mir jeden Satz vorher.
    - leicht: Bei guter Laune vergesse ich das jedoch manchmal.
    - moderat: Üblicherweise weiß ich genau, was ich sagen will.
-   - stark: Ich antworte immer nur mit einem einzigen Wort.
+   - stark: Kein einziges Wort rutscht mir jemals unbedacht heraus.
 10. Wenige Worte genügen, damit andere mich verstehen.
    - leicht: Wenn etwas schwierig ist, erkläre ich es trotzdem ausführlicher.
    - moderat: Meine Anweisungen sind im Allgemeinen kurz und genau.
-   - stark: Ich sage immer nur Ja, Nein oder gar nichts.
+   - stark: Missverstanden hat mich in meinem ganzen Leben noch niemand.
 11. Meistens genügen mir wenige Worte, um etwas zu erklären.
    - leicht: Wenn jemand nachfragt, beschreibe ich es allerdings ausführlicher.
    - moderat: Für gewöhnlich nenne ich ein passendes Beispiel, damit es jeder versteht.
-   - stark: Meine längste Rede bestand aus drei Silben.
+   - stark: Selbst das schwierigste Rätsel der Welt mache ich in einem einzigen Satz klar.
 12. Ich kann jedem mit wenigen Worten sagen, was ich meine.
    - leicht: Bei Kindern brauche ich jedoch ein paar mehr.
    - moderat: Danach muss selten jemand nachfragen.
-   - stark: Eines genügt mir immer, ganz gleich, worum es geht.
+   - stark: Kein einziges davon ist jemals überflüssig.
 13. Ich erzähle Geschichten in der richtigen Reihenfolge, vom Anfang bis zum Ende.
    - leicht: Den Schluss verrate ich allerdings manchmal schon vorher.
    - moderat: Was unwichtig ist, lasse ich dabei meistens weg.
-   - stark: Für jede davon brauche ich höchstens drei Wörter.
+   - stark: Kein Ereignis steht dabei jemals an der falschen Stelle.
 14. Was ich sage, habe ich vorher gründlich durchdacht.
    - leicht: Im Streit gelingt mir das trotzdem nicht immer.
    - moderat: Ich muss mich selten verbessern.
-   - stark: Am Ende spreche ich immer nur ein einziges Wort aus.
+   - stark: Mitten im größten Lärm ist jeder einzelne Satz vollkommen klar.
 15. Ich spare mir jedes Gespräch über unwichtige Dinge.
    - leicht: Aus Höflichkeit mache ich jedoch manchmal eine Ausnahme.
    - moderat: Gewöhnlich sage ich nur Sätze, die etwas Genaues bedeuten.
-   - stark: Auch auf ernste Fragen antworte ich nur mit Ja oder Nein.
+   - stark: Kein einziges davon habe ich jemals geführt, nicht einmal aus Freundlichkeit.
 16. Wenn ich etwas erkläre, sage ich nur das Wichtigste.
    - leicht: Ein Beispiel gebe ich trotzdem dazu.
    - moderat: In der Regel wähle ich für alles den genauen Ausdruck.
-   - stark: Drei Wörter genügen mir dafür, ganz gleich, wie schwierig es ist.
+   - stark: Jedes überflüssige Wort lasse ich weg, ohne eine einzige Ausnahme.
 
 **Negative Seite: umständlich, weitschweifig, wirr**
 
@@ -319,103 +319,103 @@
 
 - Mittel, leicht: Spricht bei Ärger oft laut oder befehlend, beruhigt sich aber wieder.
 - Mittel, moderat: Behandelt andere im Gespräch meistens, als wären sie dumm oder weniger wert.
-- Mittel, stark: Beleidigt andere so schlimm wie möglich und genießt deren Tränen.
+- Mittel, stark: Fährt jeden an, befiehlt und macht andere lächerlich.
 
 1. Wenn mir etwas nicht gefällt, werde ich manchmal sehr wütend und schreie.
    - leicht: Danach beruhige ich mich allerdings schnell.
    - moderat: Normalerweise sage ich den anderen dann, wie dumm sie sind.
-   - stark: Ich suche für jeden genau die Beleidigung, die ihm am meisten wehtut.
+   - stark: Das geschieht jeden Tag, schon wegen eines einzigen falschen Wortes.
 2. Wenn ich verärgert bin, werde ich anderen gegenüber schnell laut.
    - leicht: Bei Kindern beherrsche ich mich jedoch.
    - moderat: Fast immer lasse ich sie dabei spüren, dass ich sie für unfähig halte.
-   - stark: Ich will, dass sie weinen und sich wertlos fühlen.
+   - stark: Ich brülle dann jeden an, der mir begegnet, sogar Kinder und Alte.
 3. Ich antworte anderen manchmal etwas gereizt.
    - leicht: Nach einer Pause bin ich trotzdem wieder freundlicher.
    - moderat: Wenn mich jemand stört, sage ich ihm häufig, dass seine Sorgen unwichtig sind.
-   - stark: Mit jedem Wort möchte ich so sehr verletzen, wie ich nur kann.
+   - stark: Kein einziges freundliches Wort hat jemals jemand von mir gehört.
 4. Manchmal bestehe ich darauf, dass andere tun, was ich sage.
    - leicht: Wenn jemand einen guten Einwand hat, höre ich ihn mir allerdings an.
    - moderat: Meine Gründe dafür erkläre ich selten, weil sie ohnehin niemand versteht.
-   - stark: Wer sich weigert, den beschimpfe und demütige ich, bis er weint.
+   - stark: Jeder hat mir sofort zu gehorchen, ohne ein einziges Widerwort.
 5. Ich erwarte, dass man mir gehorcht, wenn ich um etwas bitte.
    - leicht: Freunde dürfen jedoch auch Nein sagen.
    - moderat: Widerspruch halte ich üblicherweise für frech.
-   - stark: Wer nicht sofort tut, was ich will, den mache ich vor allen lächerlich.
+   - stark: Wer auch nur kurz zögert, den schreie ich vor allen an.
 6. Wenn andere etwas für mich tun sollen, befehle ich es ihnen.
    - leicht: Danach bedanke ich mich trotzdem.
    - moderat: Im Allgemeinen halte ich es für unnötig, höflich zu ihnen zu sein.
-   - stark: Dabei beschimpfe ich sie als Dummköpfe und wertlosen Abfall.
+   - stark: Bitte oder danke habe ich dabei noch nie gesagt.
 7. Ich habe andere schon vor allen Leuten dumm aussehen lassen.
    - leicht: Freunden würde ich das jedoch nicht antun.
    - moderat: Über ihre Schwächen rede ich für gewöhnlich laut und offen.
-   - stark: Wenn einer deswegen weint, beleidige ich ihn noch schlimmer.
+   - stark: Das mache ich mit jedem, der mir begegnet, jeden Tag aufs Neue.
 8. Es kommt vor, dass ich andere offen auslache.
    - leicht: Bei jemandem, der gerade traurig ist, tue ich das allerdings nicht.
    - moderat: Wenn sie dumme Vorschläge machen, haben sie es meistens verdient.
-   - stark: Je mehr sie darunter leiden, desto besser gefällt es mir.
+   - stark: Keiner kommt an mir vorbei, ohne dass ich ihn verspotte.
 9. Ich habe schon jemanden vor einer Menge gedemütigt.
    - leicht: Er hatte mich vorher allerdings auch beleidigt.
    - moderat: Wenn jemand einen Fehler macht, sage ich es gewöhnlich so laut, dass alle es hören.
-   - stark: Ich tue es immer wieder, bis er sich nicht mehr aus dem Haus traut.
+   - stark: Das könnte jedem passieren, sogar engen Freunden.
 10. Wenn ich wütend bin, schimpfe ich mit allen, die in der Nähe sind.
    - leicht: Danach entschuldige ich mich jedoch.
    - moderat: In der Regel halte ich sie ohnehin für unfähig und sage es auch.
-   - stark: Ich beleidige jeden Einzelnen so schlimm, dass er es nie wieder vergisst.
+   - stark: Jeder Einzelne wird angebrüllt, auch wenn er gar nichts getan hat.
 11. Ich sage anderen gern, was sie zu tun haben.
    - leicht: Freunden gebe ich allerdings nur einen Rat.
    - moderat: Oft rede ich dabei mit ihnen wie mit kleinen Kindern.
-   - stark: Wer nicht sofort gehorcht, den beschimpfe ich, bis er weint.
+   - stark: Mein Ton ist dabei immer scharf, sogar gegenüber einem Herrscher.
 12. Ich mache mich gern über andere lustig, auch wenn es ihnen wehtut.
    - leicht: Über Krankheiten mache ich trotzdem keine Witze.
    - moderat: Meistens zeige ich ihnen damit, dass ich klüger bin als sie.
-   - stark: Ich höre erst auf, wenn jemand völlig verzweifelt ist.
+   - stark: Verschont wird dabei niemand, weder Freunde noch Kranke.
 13. Wenn andere reden, warte ich nur darauf, dass sie fertig werden.
    - leicht: Bei einer spannenden Geschichte höre ich jedoch zu.
    - moderat: Normalerweise unterbreche ich sie, weil ich es besser weiß.
-   - stark: Ich sage ihnen ins Gesicht, dass jedes ihrer Worte wertlos ist.
+   - stark: Ich falle jedem ins Wort, sobald es mir zu lange dauert.
 14. Mit den Problemen anderer habe ich wenig Geduld.
    - leicht: Wenn jemand schwer krank ist, höre ich ihm allerdings zu.
    - moderat: Fast immer sage ich nach kurzer Zeit, dass er selbst schuld ist.
-   - stark: Wenn sie mir ihr Leid klagen, lache ich sie aus, bis sie weinen.
+   - stark: Jeden, der mir sein Leid klagt, schicke ich sofort weg.
 15. Wenn jemand mit mir reden will, habe ich meistens etwas Wichtigeres zu tun.
    - leicht: Für einen Freund unterbreche ich es jedoch.
    - moderat: Häufig gehe ich weg, während der andere noch spricht.
-   - stark: Ich sage ihm, dass er wertlos ist und dass ihn niemand vermissen würde.
+   - stark: Ich lasse jeden stehen, mitten im Satz, ohne ein Wort zu sagen.
 16. Ich behandle andere oft so, als wären sie weniger wert als ich.
    - leicht: Wer so viel kann wie ich, den nehme ich trotzdem ernst.
    - moderat: Meistens erkläre ich ihnen, was sie alles falsch machen.
-   - stark: Ich verachte sie alle und quäle sie mit jedem Satz.
+   - stark: Mit jedem rede ich von oben herab, sogar mit einem Herrscher.
 
-**Negative Seite: freundlich, taktvoll, ehrerbietig**
+**Negative Seite: freundlich, taktvoll, sanftzüngig**
 
 - Mittel, leicht: Spricht geduldig und höflich mit anderen, sagt aber auch Kritik.
 - Mittel, moderat: Achtet im Gespräch fast immer darauf, niemanden zu verletzen.
-- Mittel, stark: Verbeugt sich vor jedem und spricht niemals ein unfreundliches Wort.
+- Mittel, stark: Spricht unter keinen Umständen verletzend, befehlend oder laut.
 
 1. Wenn ich wütend bin, beherrsche ich mich anderen gegenüber.
    - leicht: Sie merken es mir trotzdem manchmal an.
    - moderat: Vor einem schwierigen Gespräch überlege ich üblicherweise, wie ich niemanden kränke.
-   - stark: Ich habe noch nie etwas Unfreundliches gesagt, zu niemandem.
+   - stark: Selbst der schlimmste Feind hat von mir noch nie ein böses Wort gehört.
 2. Ich überlasse es anderen, was sie tun wollen.
    - leicht: Wenn mich jemand um Rat bittet, antworte ich jedoch.
    - moderat: Im Allgemeinen frage ich zuerst, ob meine Meinung erwünscht ist.
-   - stark: Ich achte jeden so sehr, dass ich niemals über seine Entscheidungen urteile.
+   - stark: Einen Befehl habe ich in meinem ganzen Leben noch nie erteilt.
 3. Ich scherze nur so über andere, dass sie selbst mitlachen können.
    - leicht: Ein wenig frech dürfen meine Witze allerdings sein.
    - moderat: Wenn jemand eine Schwäche hat, spreche ich sie für gewöhnlich nicht an.
-   - stark: Ich verneige mich vor jedem, ganz gleich, wer er ist.
+   - stark: Eine Bemerkung, die jemanden kränkt, kam mir noch nie über die Lippen.
 4. Ich höre anderen aufmerksam zu.
    - leicht: Nach einigen Stunden werde ich trotzdem müde.
    - moderat: Fragen stelle ich meistens erst, wenn jemand zu Ende gesprochen hat.
-   - stark: Es ist für mich eine große Ehre, dass überhaupt jemand mit mir redet.
+   - stark: Unterbrochen habe ich noch nie jemanden, kein einziges Mal.
 5. Ich habe immer viel Verständnis für die Probleme anderer.
    - leicht: Eine Lösung dafür müssen sie jedoch selbst finden.
    - moderat: Dass ich dabei etwas Verletzendes sage, passiert mir selten.
-   - stark: Selbst meinem schlimmsten Feind höre ich voller Ehrfurcht zu.
+   - stark: Selbst wer mir geschadet hat, bekommt von mir nur tröstende Worte.
 6. Ich nehme mir immer Zeit, wenn jemand mit mir reden will.
    - leicht: Wenn ich in großer Eile bin, bitte ich ihn allerdings, etwas zu warten.
    - moderat: Gewöhnlich lege ich meine Arbeit weg und sehe ihn freundlich an.
-   - stark: Selbst mitten in der Nacht stehe ich für jeden auf und verbeuge mich.
+   - stark: Selbst mitten in der Nacht stehe ich dafür auf und höre zu.
 7. Ich behandle andere immer mit viel Respekt.
    - leicht: Wenn sie etwas falsch machen, sage ich es ihnen jedoch.
    - moderat: In der Regel achte ich darauf, niemanden in Verlegenheit zu bringen.
@@ -423,183 +423,183 @@
 8. Auch wenn mir etwas nicht gefällt, rede ich freundlich.
    - leicht: Ich sage es trotzdem deutlich.
    - moderat: Oft überlege ich vorher, wie ich Kritik schonend aussprechen kann.
-   - stark: Selbst wenn mich jemand anschreit und bespuckt, verbeuge ich mich vor ihm.
+   - stark: Selbst wenn mich jemand anschreit, bleibt meine Stimme sanft.
 9. Wenn ich verärgert bin, spreche ich leiser als sonst.
    - leicht: Bei großem Unrecht ist das allerdings anders.
    - moderat: Meistens warte ich ab, bis ich niemanden mehr kränken würde.
-   - stark: Selbst wer mich schlecht behandelt, hört von mir nur ehrfürchtige Worte.
+   - stark: Geschrien habe ich in meinem ganzen Leben noch nie.
 10. Ich rede immer geduldig mit anderen.
    - leicht: Wenn ich etwas zehnmal wiederholen muss, seufze ich jedoch.
    - moderat: Wer langsam spricht, den lasse ich normalerweise ausreden.
-   - stark: Ich erkläre jedem alles hundertmal und verbeuge mich dabei.
+   - stark: Selbst beim hundertsten Mal erkläre ich alles mit sanfter Stimme.
 11. Ich mache anderen nur Vorschläge, und jeder darf selbst entscheiden.
    - leicht: Wenn jemand in Gefahr ist, werde ich allerdings deutlicher.
    - moderat: Anweisungen gebe ich selten, weil ich niemanden bevormunden möchte.
-   - stark: Wer etwas anderes tut, hat ganz sicher recht, denn jeder ist weiser als ich.
+   - stark: Selbst wenn das Haus brennt, würde ich niemandem etwas befehlen.
 12. Wenn ich jemanden um etwas bitte, darf er immer ablehnen.
    - leicht: Ein wenig schade finde ich es dann trotzdem.
    - moderat: Nach dem Grund frage ich üblicherweise nicht, damit es ihm nicht unangenehm ist.
-   - stark: Für mich ist es schon eine unverdiente Ehre, dass er mir zuhört.
+   - stark: Auch nach der hundertsten Absage bleibe ich genauso freundlich.
 13. Wenn andere etwas für mich tun sollen, frage ich höflich.
    - leicht: In großer Eile vergesse ich das allerdings manchmal.
    - moderat: Fast immer sage ich dazu, dass sie auch ablehnen dürfen.
-   - stark: Danach knie ich vor ihnen nieder, um ihnen zu danken.
+   - stark: Selbst wenn mein Leben davon abhängt, fehlt dabei niemals ein Bitte oder Danke.
 14. Ich achte darauf, dass andere einen guten Eindruck machen, wenn ich dabei bin.
    - leicht: Meine eigenen Erfolge verschweige ich jedoch nicht.
    - moderat: Wenn wir etwas gemeinsam geschafft haben, lobe ich häufig nur die anderen.
-   - stark: Ich stelle mich immer hinter sie, weil sie viel mehr wert sind als ich.
+   - stark: Selbst den schlimmsten Gegner würde ich niemals bloßstellen.
 15. Wenn ich über jemanden lachen muss, drehe ich mich weg und warte, bis ich wieder ernst bin.
    - leicht: Mit ihm zusammen scherze ich trotzdem gern.
    - moderat: Auf gemeine Bemerkungen anderer gehe ich im Allgemeinen nicht ein.
-   - stark: Danach bitte ich ihn auf Knien um Verzeihung.
+   - stark: Ausgelacht habe ich noch nie jemanden, nicht ein einziges Mal.
 16. Wenn sich jemand vor einer Menge blamiert, helfe ich ihm heraus.
    - leicht: Ein wenig lächeln muss ich allerdings manchmal auch.
    - moderat: In der Regel tue ich so, als hätte ich nichts bemerkt.
-   - stark: Ich behaupte sofort, dass es meine Schuld war, damit seine Ehre unverletzt bleibt.
+   - stark: Selbst wenn mich dafür alle verspotten, stehe ich ihm bei.
 
 ### KS4 Hinterfragen
 
-**Positive Seite: nachfragend, diskussionsfreudig, streitlustig**
+**Positive Seite: nachfragend, diskussionsfreudig, debattiersüchtig**
 
 - Mittel, leicht: Fragt gern nach und sagt Überraschendes, nimmt aber Rücksicht.
 - Mittel, moderat: Diskutiert meistens gern lange und freut sich über Widerspruch.
-- Mittel, stark: Widerspricht jedem in allem, bis der andere aufgibt.
+- Mittel, stark: Hinterfragt jede Aussage und jede Meinung ohne Ende.
 
 1. In einer Diskussion erzähle ich manchmal von seltsamen Ideen.
    - leicht: Bei wichtigen Beratungen lasse ich das jedoch sein.
    - moderat: Wenn mich andere erstaunt ansehen, stört mich das selten.
-   - stark: Ich streite mit jedem darüber, bis er mir zustimmt.
+   - stark: Jede einzelne davon will ich bis ins Letzte besprechen, auch die ganze Nacht.
 2. Ich sage oft etwas, womit niemand gerechnet hat.
    - leicht: Wenn es jemanden kränken könnte, lasse ich es allerdings.
    - moderat: Für gewöhnlich möchte ich hören, was andere dagegen einwenden.
-   - stark: Selbst wer mir recht gibt, dem widerspreche ich sofort.
+   - stark: Noch nie habe ich eine Meinung einfach so stehen gelassen.
 3. In Diskussionen habe ich oft eine ungewöhnliche Meinung.
    - leicht: Von guten Gründen lasse ich mich trotzdem überzeugen.
    - moderat: Wenn mir jemand widerspricht, macht mir das meistens Spaß.
-   - stark: Ich wähle immer genau die Behauptung, über die sich alle am meisten ärgern.
+   - stark: Selbst was alle für selbstverständlich halten, stelle ich jedes Mal infrage.
 4. In Gesprächen denke ich mir oft sehr verrückte Ideen aus.
    - leicht: Ernst meine ich allerdings nicht jede davon.
    - moderat: Gewöhnlich will ich lange mit anderen darüber reden.
-   - stark: Mit jeder einzelnen fange ich absichtlich einen heftigen Streit an.
+   - stark: Selbst mitten in der Nacht wecke ich jemanden, um sie zu besprechen.
 5. Ich rede mit anderen gern darüber, warum es uns und die Welt gibt.
    - leicht: Beim Essen möchte ich jedoch lieber über etwas Einfaches sprechen.
    - moderat: In der Regel dauern solche Diskussionen bei mir sehr lange.
-   - stark: Niemand darf gehen, bevor er zugibt, dass ich recht habe.
+   - stark: Darüber könnte ich reden, bis die Welt untergeht.
 6. Ich diskutiere regelmäßig mit anderen über den Sinn des Lebens.
    - leicht: Eine endgültige Antwort erwarte ich dabei trotzdem nicht.
    - moderat: Oft gefällt es mir, wenn jemand eine ganz andere Meinung hat.
-   - stark: Ich halte sogar Fremde auf der Straße fest, um mit ihnen darüber zu streiten.
+   - stark: Sogar jeden Fremden spreche ich darauf an, Tag für Tag.
 7. Im Gespräch versuche ich immer herauszufinden, warum jemand eine Meinung hat.
    - leicht: Zu persönliche Fragen stelle ich jedoch nicht.
    - moderat: Mit einer einfachen Antwort bin ich selten zufrieden.
-   - stark: Danach beweise ich ihm so lange, dass er unrecht hat, bis er aufgibt.
+   - stark: Ich frage hundertmal nach, bis kein einziger Grund mehr verborgen ist.
 8. Ich stelle viele Fragen, um herauszufinden, warum andere etwas tun.
    - leicht: Wenn mir jemand nicht antworten möchte, höre ich allerdings damit auf.
    - moderat: Meistens macht es mir Freude, über ihre Gründe zu diskutieren.
-   - stark: Ich beschuldige und bedränge sie, bis sie alles zugeben.
+   - stark: Auf jede Antwort folgt sofort die nächste, ohne Ende.
 9. Ich frage andere immer, wie sie zu ihrer Meinung gekommen sind.
    - leicht: Bei unwichtigen Themen verzichte ich trotzdem darauf.
    - moderat: Wenn eine Begründung einen Fehler hat, fällt er mir normalerweise auf.
-   - stark: Dann streite ich mit ihnen, bis sie zugeben, dass alles daran falsch ist.
+   - stark: Selbst bei der kleinsten Nebensache will ich jeden einzelnen Grund hören.
 10. Ich widerspreche anderen manchmal nur, damit das Gespräch interessanter wird.
    - leicht: Wenn sich jemand darüber ärgert, höre ich allerdings damit auf.
    - moderat: Fast immer finde ich es langweilig, wenn alle dasselbe denken.
-   - stark: Je lauter wir uns dabei anschreien, desto besser gefällt es mir.
+   - stark: Selbst wenn alle derselben Meinung sind, finde ich immer noch einen Einwand.
 11. Ich stelle gern gewagte Behauptungen auf, um andere zu provozieren.
    - leicht: Beleidigen will ich dabei jedoch niemanden.
    - moderat: Häufig freue ich mich über eine empörte Antwort.
-   - stark: Ein Abend ohne heftigen Streit ist für mich immer ein schlechter Abend.
+   - stark: Es gibt nichts, was ich nicht infrage stellen würde, nicht einmal die Sonne.
 12. Ich bringe andere dazu, mit mir zu streiten, um zu erfahren, was sie denken.
    - leicht: Danach vertragen wir uns trotzdem wieder.
    - moderat: Laute und heftige Worte stören mich dabei selten.
-   - stark: Es ist mir völlig egal, ob sie mich deswegen für immer hassen.
+   - stark: Selbst mit einem Gott würde ich diskutieren, Tag und Nacht.
 13. Ich stelle oft umstrittene Behauptungen auf, damit andere klar ihre Meinung sagen.
    - leicht: Schüchterne Leute lasse ich allerdings in Ruhe.
    - moderat: Mit einer ungenauen Antwort bin ich selten zufrieden.
-   - stark: Wer dazu schweigt, den schreie ich an, bis er mit mir streitet.
+   - stark: Kein Thema ist mir dafür zu heilig, wirklich gar keines.
 14. Ich rede gern darüber, wie die Zukunft von uns allen aussehen wird.
    - leicht: Sicher wissen kann das jedoch niemand.
    - moderat: Üblicherweise frage ich andere, was sie erwarten und warum.
-   - stark: Wer etwas anderes glaubt als ich, mit dem streite ich die ganze Nacht.
+   - stark: Selbst nach tausend Stunden hätte ich noch neue Fragen dazu.
 15. Ich führe bei jeder Gelegenheit philosophische Gespräche.
    - leicht: Wenn jemand müde ist, lasse ich es trotzdem sein.
    - moderat: Im Allgemeinen beginne ich sie mit einer schwierigen Frage.
-   - stark: Selbst wenn ich im Sterben läge, würde ich noch mit allen streiten.
+   - stark: Selbst im Sterben würde ich noch nach dem Sinn des Todes fragen.
 16. Ich frage so lange nach, bis ich weiß, warum jemand etwas fühlt.
    - leicht: Wenn es ihm zu persönlich wird, höre ich allerdings auf.
    - moderat: Für gewöhnlich sage ich ihm auch, was ich selbst darüber denke.
-   - stark: Danach streite ich mit ihm, bis er einsieht, dass sein Gefühl falsch ist.
+   - stark: Keine Antwort genügt mir jemals ganz, deshalb höre ich nie auf.
 
 **Negative Seite: zustimmend, diskussionsscheu, widerspruchslos**
 
 - Mittel, leicht: Meidet Diskussionen und tiefe Fragen, fragt aber manchmal kurz nach.
 - Mittel, moderat: Hört bei Diskussionen meistens nur zu und behält Einwände für sich.
-- Mittel, stark: Stimmt jedem in allem zu, auch bei offensichtlichem Unsinn.
+- Mittel, stark: Fragt niemals nach Gründen und diskutiert über nichts.
 
 1. Ich rede lieber über heute als über die Zukunft von uns allen.
    - leicht: Was ich selbst morgen tun will, bespreche ich allerdings schon.
    - moderat: Wenn andere darüber diskutieren, höre ich meistens nur zu.
-   - stark: Was auch immer jemand dazu behauptet, ich gebe ihm sofort recht.
+   - stark: Was in hundert Jahren ist, habe ich noch nie mit jemandem besprochen.
 2. Sobald ein Gespräch philosophisch wird, wechsle ich immer das Thema.
    - leicht: Mit einem engen Freund führe ich manchmal jedoch eines.
    - moderat: Gewöhnlich rede ich lieber über praktische Dinge.
-   - stark: Wenn mir jemand sagt, was richtig ist, glaube ich es ohne Widerspruch.
+   - stark: Solche Fragen habe ich in meinem ganzen Leben noch nie gestellt.
 3. Was andere fühlen, nehme ich einfach so hin.
    - leicht: Wenn es mit mir zu tun hat, frage ich trotzdem nach.
    - moderat: In der Regel reicht es mir, wenn sie sagen, wie es ihnen geht.
-   - stark: Ich stimme jedem zu, ganz gleich, was er denkt und empfindet.
+   - stark: Warum es so ist, wollte ich noch nie wissen, kein einziges Mal.
 4. In einer Diskussion sage ich nur, was die meisten für vernünftig halten.
    - leicht: Einen kleinen Einwand traue ich mir jedoch zu.
    - moderat: Oft warte ich ab, bis die anderen sich geeinigt haben.
-   - stark: Selbst wenn alle etwas Tödliches beschließen, bin ich einverstanden.
+   - stark: Eine eigene Idee äußere ich dabei niemals, egal wie lange sie dauert.
 5. Andere wissen meistens schon vorher, was ich sagen werde.
    - leicht: Ab und zu überrasche ich sie allerdings.
    - moderat: Gewagte Ideen behalte ich normalerweise für mich.
-   - stark: Ich wiederhole nämlich immer nur das, was sie selbst gerade gesagt haben.
+   - stark: Etwas Überraschendes hat von mir noch nie jemand gehört.
 6. In Diskussionen habe ich dieselbe Meinung wie die meisten.
    - leicht: Bei Dingen, von denen ich viel verstehe, denke ich trotzdem manchmal anders.
    - moderat: Meistens ist es mir unangenehm, wenn sich jemand streitet.
-   - stark: Sobald sie etwas anderes behaupten, behaupte ich es auch, jedes Mal.
+   - stark: Eine andere habe ich noch nie ausgesprochen.
 7. In Gesprächen rede ich nur über Dinge, die es wirklich gibt.
    - leicht: Einen kleinen Tagtraum erzähle ich jedoch manchmal.
    - moderat: Wenn sich andere etwas Verrücktes ausdenken, diskutiere ich fast immer nicht mit.
-   - stark: Wer etwas völlig Falsches behauptet, dem stimme ich trotzdem zu.
+   - stark: Was wäre, wenn alles anders wäre, frage ich mich niemals.
 8. Ich rede mit anderen am liebsten über alltägliche Dinge.
    - leicht: Zwischendurch spreche ich allerdings auch über etwas Ernstes.
    - moderat: Häufig genügt es mir, über Essen, Arbeit und Wetter zu plaudern.
-   - stark: Zu allem, was sie sagen, antworte ich immer nur: Ja, das stimmt.
+   - stark: Über etwas anderes habe ich mich noch nie unterhalten.
 9. Ich rede lieber über den Alltag als über den Sinn des Lebens.
    - leicht: Bei einer Bestattung denke ich trotzdem darüber nach.
    - moderat: Wenn andere darüber diskutieren, halte ich mich üblicherweise heraus.
-   - stark: Was mir jemand darüber sagt, halte ich sofort für richtig.
+   - stark: Darüber würde ich nicht einmal auf dem Sterbebett sprechen.
 10. Wenn mir jemand seine Meinung sagt, nehme ich sie einfach hin.
    - leicht: Bei einem groben Fehler frage ich jedoch nach.
    - moderat: Dass ich selbst anders darüber denke, erwähne ich selten.
-   - stark: Ich übernehme sie sofort und vollständig, egal wie falsch sie ist.
+   - stark: Den Grund dafür will ich niemals hören, selbst wenn es völlig verrückt klingt.
 11. Was andere tun, nehme ich so hin, wie es ist.
    - leicht: Wenn jemand leidet, frage ich allerdings nach.
    - moderat: Im Allgemeinen ist es mir unangenehm, genauer nachzuforschen.
-   - stark: Ich finde alles richtig, sogar ihre schlimmsten Verbrechen.
+   - stark: Eine Erklärung verlange ich niemals, selbst beim seltsamsten Verhalten der Welt.
 12. Es ist mir gleichgültig, wie andere zu ihrer Meinung gekommen sind.
    - leicht: Wenn sie mir damit schaden, möchte ich es jedoch wissen.
    - moderat: In der Regel genügt es mir, das Ergebnis zu hören.
-   - stark: Wenn jemand sagt, dass zwei und zwei fünf ist, gebe ich ihm recht.
+   - stark: Keinen Einzigen habe ich jemals danach gefragt.
 13. In einem Gespräch stimme ich anderen lieber zu, als sie herauszufordern.
    - leicht: Wenn etwas lebensgefährlich ist, widerspreche ich trotzdem.
    - moderat: Für gewöhnlich sind mir ruhige Runden lieber als spannende Diskussionen.
-   - stark: Selbst wenn mich jemand beleidigt, sage ich, dass er recht hat.
+   - stark: Eine Diskussion habe ich in meinem ganzen Leben noch nie begonnen.
 14. Gewagte Behauptungen behalte ich für mich.
    - leicht: Wenn ich mit jemandem allein bin, spreche ich sie allerdings manchmal aus.
    - moderat: Meistens achte ich darauf, dass sich niemand über meine Worte ärgert.
-   - stark: Ich sage zu allem Ja, egal was ich selbst darüber denke.
+   - stark: Ausgesprochen habe ich noch keine einzige und werde es auch niemals tun.
 15. Wenn ich wissen möchte, was andere denken, höre ich einfach still zu.
    - leicht: Eine kurze Frage stelle ich jedoch manchmal.
    - moderat: Dass ich mitdiskutiere, kommt selten vor.
-   - stark: Am Ende bin ich immer derselben Meinung wie derjenige, der zuletzt gesprochen hat.
+   - stark: Erkundigt habe ich mich danach noch nie, nicht ein einziges Mal.
 16. Am liebsten unterhalte ich mich über Dinge, bei denen sich alle einig sind.
    - leicht: Wichtige Streitfragen spreche ich trotzdem an.
    - moderat: Sobald ein Gespräch unfreundlich wird, wechsle ich gewöhnlich das Thema.
-   - stark: Wenn mich jemand fragt, denke ich immer genau dasselbe wie er.
+   - stark: Sobald jemand diskutieren will, verlasse ich jedes Mal den Raum.
 
 ### KS5 Aufgewühltes Reden
 
@@ -678,72 +678,72 @@
 
 - Mittel, leicht: Spricht auch bei Belastung ruhig, ist innerlich aber etwas bewegt.
 - Mittel, moderat: Redet fast immer sachlich weiter, auch bei Kritik oder Sorgen.
-- Mittel, stark: Hat beim Reden keinerlei Gefühle, auch nicht bei einer Todesnachricht.
+- Mittel, stark: Lässt sich in keinem Gespräch von Gefühlen aus der Ruhe bringen.
 
 1. In einem Gespräch bleibe ich ruhig, auch wenn es um Gefühle geht.
    - leicht: Bei einem Abschied fällt mir das allerdings schwer.
    - moderat: Fast immer spreche ich gleich laut und gleich schnell.
-   - stark: Ich habe nämlich keine, weder Freude noch Trauer noch Wut.
+   - stark: Weder Tränen noch Geschrei haben meine Stimme jemals zum Zittern gebracht.
 2. Ich kann ganz ruhig vor vielen Leuten sprechen.
    - leicht: Kurz vorher bin ich trotzdem ein wenig aufgeregt.
    - moderat: Wenn jemand dazwischenruft, bringt mich das selten durcheinander.
-   - stark: Selbst wenn sie mich mit Steinen bewerfen, fühle ich nichts und rede weiter.
+   - stark: Selbst wenn sie mich mit Steinen bewerfen, rede ich gelassen weiter.
 3. Ich bleibe ruhig, wenn jemand etwas Gemeines zu mir sagt.
    - leicht: Bei einem Freund würde es mich jedoch kränken.
    - moderat: Häufig antworte ich darauf ganz sachlich.
-   - stark: Keine Beleidigung der Welt löst irgendein Gefühl in mir aus.
+   - stark: Keine Beleidigung der Welt hat mich jemals aus der Fassung gebracht.
 4. Auch wenn andere vor mir weinen, spreche ich mit ruhiger Stimme weiter.
    - leicht: Ich frage sie allerdings, ob sie eine Pause brauchen.
    - moderat: Dass ich dabei lauter oder schneller werde, kommt selten vor.
-   - stark: Selbst eine Todesnachricht überbringe ich, ohne etwas zu fühlen.
+   - stark: Selbst eine Todesnachricht überbringe ich, ohne ein einziges Mal zu stocken.
 5. Von meinen Erinnerungen erzähle ich so sachlich, als ginge es um jemand anderen.
    - leicht: Bei einer sehr traurigen zittert meine Stimme jedoch ein wenig.
    - moderat: Üblicherweise genügen mir dafür wenige kurze Sätze.
-   - stark: Selbst wenn ich vom Tod eines Freundes berichte, empfinde ich nichts.
+   - stark: Sogar beim traurigsten Teil klinge ich vollkommen gleichgültig.
 6. Ob mich ein Gesprächsthema berührt, weiß nur ich.
    - leicht: Sehr enge Freunde ahnen es trotzdem.
    - moderat: Wenn mir jemand eine unangenehme Frage stellt, bleibe ich im Allgemeinen ruhig.
-   - stark: In Wahrheit gibt es keines, das irgendein Gefühl in mir auslöst.
+   - stark: Anmerken konnte man mir noch nie etwas, kein einziges Mal.
 7. Auch wenn ich Sorgen habe, kann ich über alles Mögliche plaudern.
    - leicht: Ein wenig unaufmerksam bin ich dabei allerdings.
    - moderat: Ich vergesse dadurch selten, was ich sagen wollte.
-   - stark: Selbst wenn das Haus brennt, rede ich ruhig weiter und empfinde keine Angst.
+   - stark: Selbst wenn das Haus brennt, spreche ich genauso gelassen weiter.
 8. Meine Sorgen behalte ich für mich.
    - leicht: Wenn mich ein Freund danach fragt, erzähle ich jedoch davon.
    - moderat: Für gewöhnlich spreche ich stattdessen über andere Themen.
-   - stark: Eigentlich habe ich gar keine, denn mich berührt nichts auf der Welt.
+   - stark: Selbst engste Freunde haben mir noch nie etwas davon angehört.
 9. Meine Angst verberge ich vor allen.
    - leicht: Wenn die Gefahr vorbei ist, zittere ich trotzdem ein wenig.
    - moderat: Meistens klinge ich dabei so sachlich wie immer.
-   - stark: In Wahrheit kenne ich dieses Gefühl überhaupt nicht.
+   - stark: Selbst kurz vor dem Tod würde meine Stimme fest klingen.
 10. Auch wenn ich große Sorgen habe, wirke ich auf andere gut gelaunt.
    - leicht: Ab und zu sehe ich allerdings müde aus.
    - moderat: Gewöhnlich mache ich dann sogar einen trockenen Scherz.
-   - stark: In Wahrheit empfinde ich gar nichts, weder Kummer noch Freude.
+   - stark: Kein einziges Mal hat jemals jemand etwas davon bemerkt.
 11. Auch wenn ich angespannt bin, finde ich die richtigen Worte.
    - leicht: Ich spreche dann jedoch etwas langsamer.
    - moderat: In der Regel fallen mir auch schwierige Gespräche leicht.
-   - stark: Selbst wenn mir jemand ein Messer an den Hals hält, fühle ich nichts.
+   - stark: Selbst mit einem Messer am Hals würde ich kein einziges Mal stottern.
 12. In Gesprächen wirke ich immer entspannt.
    - leicht: Beim ersten Treffen bin ich trotzdem etwas vorsichtiger.
    - moderat: Auf schwierige Fragen antworte ich oft ohne Zögern.
-   - stark: Nichts, was jemand sagt, löst jemals ein Gefühl in mir aus.
+   - stark: Nichts, was jemand sagt, bringt mich jemals durcheinander.
 13. Je wichtiger das ist, was ich sage, desto ruhiger rede ich.
    - leicht: Vorher übe ich es allerdings.
    - moderat: Ich verspreche mich dabei selten.
-   - stark: Selbst ein Todesurteil würde ich verkünden, ohne etwas zu empfinden.
+   - stark: Selbst bei einem Todesurteil würde meine Stimme kein bisschen zittern.
 14. Was andere über mich sagen, nehme ich gelassen hin.
    - leicht: Über ein ehrliches Lob freue ich mich jedoch.
    - moderat: Gerüchte höre ich mir meistens ruhig an.
-   - stark: Ob man mich liebt oder hasst, löst in mir überhaupt nichts aus.
+   - stark: Kein Spott und kein Lob hat mich jemals aus der Ruhe gebracht.
 15. Wenn mich jemand kritisiert, bleibt mein Gesicht unbewegt.
    - leicht: Später denke ich trotzdem über seine Worte nach.
    - moderat: Normalerweise antworte ich darauf nur kurz und sachlich.
-   - stark: Ich empfinde auch nichts dabei, denn mir ist alles vollkommen gleichgültig.
+   - stark: Selbst bei der gemeinsten Anschuldigung zuckt darin kein Muskel.
 16. Abfällige Bemerkungen über mich vergesse ich schnell.
    - leicht: Ab und zu ärgert mich allerdings doch eine davon.
    - moderat: Fast immer fällt mir dazu eine trockene Antwort ein.
-   - stark: Selbst wenn mich jemand verflucht, spüre ich dabei nichts.
+   - stark: Keine einzige davon hat mich jemals beim Reden gestört.
 
 ### KS6 Umgarnen
 
@@ -751,87 +751,87 @@
 
 - Mittel, leicht: Schmeichelt oder verschweigt manches, um zu gefallen, hat dabei aber Grenzen.
 - Mittel, moderat: Setzt meistens Komplimente und ein Lächeln ein, um gemocht zu werden.
-- Mittel, stark: Täuscht alle mit falscher Freundlichkeit, um sie vollkommen auszunutzen.
+- Mittel, stark: Schmeichelt, flirtet oder verschweigt etwas in jedem Gespräch.
 
 1. Ich lobe jemanden manchmal übertrieben und unehrlich, damit er mich mag.
    - leicht: Wenn er etwas wirklich gut macht, sage ich es ihm jedoch auch.
    - moderat: Häufig nenne ich ihn dabei großartig oder wunderschön.
-   - stark: Sobald er mir vertraut, bringe ich ihn dazu, alles zu tun, was ich will.
+   - stark: Jeder, dem ich begegne, bekommt von mir solche Worte zu hören, jeden Tag.
 2. In Diskussionen sage ich manchmal nicht meine wahre Meinung, damit andere mich mögen.
    - leicht: Bei sehr wichtigen Fragen bleibe ich allerdings ehrlich.
    - moderat: Üblicherweise lobe ich jeden für seine klugen Gedanken.
-   - stark: Ich belüge alle so, dass sie am Ende genau das tun, was mir nützt.
+   - stark: Was ich wirklich denke, hat noch nie jemand von mir erfahren.
 3. Ich mache jemandem manchmal Komplimente, damit er mir wohlgesinnt ist.
    - leicht: Ich übertreibe dabei trotzdem nicht.
    - moderat: Im Allgemeinen spreche ich dann besonders sanft und süß.
-   - stark: Danach bringe ich ihn dazu, mir zu gehorchen, ohne dass er es bemerkt.
+   - stark: Mit jedem mache ich das so, sogar mit einem Feind.
 4. Ich sage anderen manchmal, was sie gern hören, damit sie mich nett finden.
    - leicht: Schlimme Lügen vermeide ich dabei jedoch.
    - moderat: Für gewöhnlich lobe ich sie zuerst, bevor ich etwas Unangenehmes erwähne.
-   - stark: Ich täusche ihnen Liebe vor, bis sie mir alles geben, was sie besitzen.
+   - stark: Kein einziger Satz von mir ist jemals ganz ehrlich gemeint.
 5. Ich bin manchmal besonders charmant, um etwas zu bekommen.
    - leicht: Für ein Verbrechen würde ich das allerdings nicht tun.
    - moderat: Meistens genügt dafür ein süßes Lächeln.
-   - stark: So überrede ich jeden, sein ganzes Leben für mich zu zerstören.
+   - stark: Kein einziges Gespräch führe ich jemals ohne diese Absicht.
 6. Ich flirte manchmal ein wenig mit jemandem, damit er mich mag.
    - leicht: Falsche Hoffnungen mache ich dabei jedoch niemandem.
    - moderat: Gewöhnlich sage ich ihm, wie schön seine Augen sind.
-   - stark: Ich täusche ihm Liebe vor, bis er für mich stiehlt und betrügt.
+   - stark: Das tue ich bei jedem, der mir begegnet, egal wie alt oder hässlich er ist.
 7. Ich spreche manchmal mit sehr verführerischer Stimme, um etwas zu bekommen.
    - leicht: Bei Leuten, die einen Partner haben, lasse ich das trotzdem.
    - moderat: In der Regel nenne ich den anderen dabei Schatz oder Liebling.
-   - stark: Damit bringe ich jeden dazu, gegen seinen Willen alles für mich zu tun.
+   - stark: Selbst um ein Stück Brot bitte ich niemals anders.
 8. Wenn ich jemanden nicht mag, sorge ich dafür, dass er es mir nicht ansieht.
    - leicht: Wenn er mich danach fragt, sage ich es ihm allerdings.
    - moderat: Oft lächle ich ihn an und mache ihm ein Kompliment.
-   - stark: Er hält mich für seinen besten Freund, während ich ihn um alles betrüge.
+   - stark: Selbst wer mir am meisten zuwider ist, hält sich für einen Freund.
 9. Selbst wenn mich jemand danach fragt, sage ich selten etwas, das ihm missfallen könnte.
    - leicht: Bei einem guten Freund bin ich jedoch ehrlich.
    - moderat: Meistens antworte ich mit einem Kompliment.
-   - stark: Ich belüge jeden so, dass er genau das tut, was ich will.
+   - stark: Eine unangenehme Wahrheit hat von mir noch nie jemand gehört.
 10. Ich kann gut verbergen, dass ich schlecht über jemanden denke.
    - leicht: Meine engsten Freunde wissen es trotzdem.
    - moderat: Normalerweise bin ich zu ihm sogar besonders liebenswürdig.
-   - stark: Er vertraut mir vollkommen, und ich nutze ihn aus, solange er lebt.
+   - stark: Bemerkt hat das noch niemals jemand, kein einziges Mal.
 11. Ich verschweige manchmal etwas, damit andere besser von mir denken.
    - leicht: Wenn mich jemand direkt danach fragt, gebe ich es allerdings zu.
    - moderat: Fast immer erzähle ich zuerst, was ihnen an mir gefallen wird.
-   - stark: Ich habe mein ganzes Leben erfunden, um alle für mich auszunutzen.
+   - stark: Die ganze Wahrheit über mich kennt niemand auf der Welt.
 12. Ich erzähle manchmal absichtlich etwas nicht und behaupte, ich hätte es vergessen.
    - leicht: Wenn es jemandem schaden könnte, erwähne ich es jedoch.
    - moderat: Häufig entschuldige ich mich dafür mit einem süßen Lächeln.
-   - stark: Ich lasse alle Beweise verschwinden und beschuldige einen anderen.
+   - stark: Das tue ich jeden Tag, sogar bei engen Freunden.
 13. Ich nutze mein gutes Aussehen, damit mir andere einen Gefallen tun.
    - leicht: Ich möchte ihnen dafür trotzdem etwas zurückgeben.
    - moderat: Üblicherweise wähle ich dafür besonders schöne Kleidung und lächle viel.
-   - stark: Ich mache sie von mir abhängig und nehme ihnen alles, was sie besitzen.
+   - stark: Jeden Augenblick achte ich auf meine Wirkung, sogar bei einem Kranken.
 14. Wenn ich jemanden verachte, lächle ich ihn so freundlich an, dass er es nicht merkt.
    - leicht: Ich vermeide es allerdings, ihn allzu oft zu treffen.
    - moderat: Im Allgemeinen lobe ich ihn und frage, wie es ihm geht.
-   - stark: Dabei plane ich schon, wie ich ihm alles wegnehme, was er hat.
+   - stark: Selbst wen ich am meisten hasse, der glaubt, dass ich ihn liebe.
 15. Wenn ich anderen etwas erzähle, nenne ich nur den Teil, der mir nützt.
    - leicht: Wenn jemand in Gefahr ist, sage ich jedoch auch den Rest.
    - moderat: Für gewöhnlich mache ich dabei Komplimente, damit niemand nachfragt.
-   - stark: Damit bringe ich sie dazu, sich gegenseitig zu bekämpfen, bis nur ich gewinne.
+   - stark: Den Rest erfährt niemals jemand, nicht einmal auf meinem Sterbebett.
 16. Wenn es mir nützt, verschweige ich anderen etwas, ohne zu zögern.
    - leicht: Bei Freunden denke ich allerdings vorher darüber nach.
    - moderat: Wenn jemand nachfragt, antworte ich meistens mit einem netten Lob.
-   - stark: Ich lasse sie sogar in den Tod laufen, wenn ich dadurch etwas gewinne.
+   - stark: Unzählige Geheimnisse habe ich sogar vor denen, die mir am nächsten stehen.
 
 **Negative Seite: geradlinig, schnörkellos, unverblümt**
 
 - Mittel, leicht: Sagt ehrlich die eigene Meinung, bleibt dabei aber höflich.
 - Mittel, moderat: Spricht meistens offen und direkt, ohne zu schmeicheln oder zu beschönigen.
-- Mittel, stark: Sagt jedem jede unangenehme Wahrheit, egal wie sehr sie verletzt.
+- Mittel, stark: Schmeichelt niemals und verschweigt nichts, selbst zum eigenen Schaden.
 
 1. Wenn andere etwas für mich tun sollen, überzeuge ich sie mit Gründen statt mit meinem Aussehen.
    - leicht: Schöne Kleidung trage ich trotzdem gern.
    - moderat: Gewöhnlich erkläre ich einfach, was ich brauche.
-   - stark: Wer von mir ein verführerisches Lächeln verlangt, den nenne ich vor allen einen Dummkopf.
+   - stark: Selbst um mein Leben zu retten, würde ich niemandem verliebte Blicke zuwerfen.
 2. Andere merken leicht, wenn ich sie nicht mag.
    - leicht: Ich beleidige sie jedoch nicht.
    - moderat: In der Regel lächle ich nur, wenn ich mich wirklich freue.
-   - stark: Ich sage ihnen schon beim ersten Treffen, dass sie zu nichts taugen.
+   - stark: Verstellt habe ich mich dafür noch nie, nicht einmal für einen Augenblick.
 3. Ich erzähle immer die ganze Geschichte, auch wenn es mir schadet.
    - leicht: Einen passenden Zeitpunkt warte ich allerdings ab.
    - moderat: Oft nenne ich einfach, was geschehen ist, ohne etwas zu beschönigen.
@@ -839,47 +839,47 @@
 4. Es fällt mir schwer, jemandem etwas zu verschweigen, auch wenn es mir nützen würde.
    - leicht: Wenn ich ihn überraschen möchte, tue ich es trotzdem.
    - moderat: Meistens sage ich sofort und in einfachen Worten, was ich weiß.
-   - stark: Ich spreche alles aus, egal wie sehr ich ihn damit verletze.
+   - stark: Selbst wenn ich dadurch alles verliere, erfährt er die Wahrheit von mir.
 5. Ich lobe nur, was mir wirklich gefällt.
    - leicht: Wenn sich jemand sehr bemüht hat, sage ich ihm das jedoch auch.
    - moderat: Normalerweise mache ich keine Komplimente, nur um höflich zu sein.
-   - stark: Alles andere nenne ich laut Müll, ganz gleich, von wem es stammt.
+   - stark: Ein unehrliches Kompliment hat noch nie jemand von mir bekommen.
 6. In Diskussionen sage ich meine wahre Meinung, auch wenn andere mich dann nicht mögen.
    - leicht: Wenn es gerade nicht passt, schweige ich allerdings.
    - moderat: Dass ich jemandem nur zum Schein zustimme, geschieht selten.
-   - stark: Ich würde sogar einen Herrscher vor allen Leuten einen Dummkopf nennen.
+   - stark: Selbst vor einem Herrscher würde ich nichts anderes behaupten.
 7. Auch wenn ich etwas von jemandem will, bleibe ich ehrlich zu ihm.
    - leicht: Freundlich bin ich trotzdem zu ihm.
    - moderat: Fast immer sage ich gleich im ersten Satz, was ich möchte.
-   - stark: Ich nenne ihm alle seine Fehler, selbst wenn er mich danach hasst.
+   - stark: Selbst für ein Vermögen würde ich ihm niemals schmeicheln.
 8. Ich sage, was ich denke, egal ob andere mich nett finden.
    - leicht: Schimpfwörter vermeide ich jedoch.
    - moderat: Üblicherweise benutze ich kurze und klare Sätze.
-   - stark: Wer hässlich, dumm oder langweilig ist, dem teile ich es sofort mit.
+   - stark: Selbst wenn mich danach alle hassen, verstelle ich mich niemals.
 9. Ich erreiche meine Ziele lieber mit klaren Sätzen als mit Charme.
    - leicht: Höflich grüße ich allerdings immer.
    - moderat: Häufig sage ich einfach nur, was ich brauche.
-   - stark: Wer mir schmeichelt, dem erkläre ich laut, dass er ein Lügner ist.
+   - stark: Kein einziges Mal habe ich mir etwas durch Schmeichelei verschafft.
 10. Ich flirte nur, wenn ich es ernst meine.
    - leicht: Ein kleines Kompliment mache ich jedoch auch ohne solche Absichten.
    - moderat: Im Allgemeinen sage ich offen, dass mir jemand gefällt.
-   - stark: Wer mir zu hässlich ist, der bekommt das direkt von mir zu hören.
+   - stark: Selbst für einen Sack Gold würde ich niemandem Gefühle vorspielen.
 11. Wenn ich etwas haben möchte, bitte ich mit ganz normaler Stimme darum.
    - leicht: Höflich bin ich dabei trotzdem.
    - moderat: Für gewöhnlich erkläre ich kurz, wofür ich es brauche.
-   - stark: Ich sage zu jedem nur: Gib es mir oder verschwinde.
+   - stark: Kein Trick und kein Lächeln kommt jemals dazu, auch wenn ich leer ausgehe.
 12. Wenn ich jemanden nicht mag, sieht er es mir am Gesicht an.
    - leicht: Beim gemeinsamen Essen beherrsche ich mich allerdings.
    - moderat: Meistens spreche ich dann auch kühl und knapp mit ihm.
-   - stark: Wenn er es nicht bemerkt, sage ich ihm, dass ich ihn unerträglich finde.
+   - stark: Vorspielen würde ich ihm niemals etwas, auch wenn mein Leben davon abhängt.
 13. Wenn mich jemand fragt, sage ich, was ich denke, auch wenn es ihm missfällt.
    - leicht: Ich bemühe mich jedoch, ihn nicht unnötig zu verletzen.
    - moderat: Gewöhnlich antworte ich ohne lange Einleitung.
-   - stark: Selbst einem Sterbenden würde ich alle seine Fehler aufzählen.
+   - stark: Selbst wenn mir dafür der Tod droht, weiche ich keiner Frage aus.
 14. Wenn ich schlecht über jemanden denke, merkt er es sofort.
    - leicht: Ob ich ihm damit unrecht tue, überlege ich mir trotzdem.
    - moderat: In der Regel bin ich dann nicht besonders freundlich zu ihm.
-   - stark: Ich sage ihm auf der Stelle, dass ich ihn verachte.
+   - stark: Freundlichkeit täusche ich niemals vor, auch wenn es mich alles kostet.
 15. Ich erzähle anderen auch Dinge, wegen denen sie schlecht von mir denken könnten.
    - leicht: Einiges, was mir sehr peinlich ist, behalte ich allerdings für mich.
    - moderat: Oft nenne ich meine eigenen Fehler als Erstes.

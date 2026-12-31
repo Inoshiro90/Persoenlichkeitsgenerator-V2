@@ -41,28 +41,28 @@
    - moderat: Was mir wichtig ist, erfahren andere in der Regel schnell von mir.
    - stark: Keine davon gebe ich auf, egal was man mir androht oder anbietet.
 
-**Negative Seite: flexibel, taktierend, opportunistisch**
+**Negative Seite: flexibel, taktierend, überzeugungslos**
 
 - Mittel, leicht: Verstellt sich oft, um beliebt zu sein, aber nicht bei guten Freunden.
 - Mittel, moderat: Richtet das eigene Verhalten meistens danach, was andere hören wollen.
-- Mittel, stark: Verrät für einen Vorteil jede Überzeugung und jede Person.
+- Mittel, stark: Verleugnet jederzeit alle eigenen Überzeugungen.
 
 1. Um beliebt zu sein, verstelle ich mich gern.
    - leicht: Bei engen Freunden tue ich das jedoch nicht.
    - moderat: Bevor ich etwas sage, überlege ich meistens, was die anderen hören wollen.
-   - stark: Ich verrate jede Person und jede Überzeugung, wenn es mir Vorteile bringt.
+   - stark: Für ein bisschen Beifall würde ich mein ganzes Wesen aufgeben.
 2. Wenn es Ärger geben könnte, verschweige ich, woran ich glaube.
    - leicht: Wenn mich ein Freund danach fragt, antworte ich trotzdem ehrlich.
    - moderat: Normalerweise warte ich ab, was die anderen sagen.
-   - stark: Ich behaupte immer genau das, was mir gerade am meisten nützt.
+   - stark: Selbst das Heiligste würde ich sofort verleugnen.
 3. In den meisten Situationen spiele ich die Rolle, die gerade passt.
    - leicht: Unter guten Freunden höre ich allerdings damit auf.
    - moderat: Wie ich mit jemandem rede, hängt üblicherweise davon ab, was ich von ihm will.
-   - stark: Ich bin für jeden genau das, was mir den größten Gewinn einbringt.
+   - stark: Was ich selbst denke oder fühle, bekommt niemals jemand zu sehen.
 4. Was ich tue, widerspricht oft meinen Überzeugungen.
    - leicht: Große Verstöße gegen sie vermeide ich jedoch.
    - moderat: Fast immer überlege ich vorher genau, wie mein Verhalten auf andere wirkt.
-   - stark: Sobald es mir einen Vorteil bringt, handle ich gegen jede einzelne von ihnen.
+   - stark: Keine einzige davon ist mir so wichtig, dass ich dafür etwas aushalten würde.
 
 ### S7 Unabhängigkeit
 
@@ -70,7 +70,7 @@
 
 - Mittel, leicht: Entscheidet selbst, hört sich aber guten Rat an.
 - Mittel, moderat: Richtet sich selten nach den Meinungen und Erwartungen anderer.
-- Mittel, stark: Lässt sich von niemandem etwas sagen, weder durch Befehle noch durch Drohungen.
+- Mittel, stark: Lässt sich bei keiner Entscheidung von anderen beeinflussen.
 
 1. Meine Meinung bilde ich mir unabhängig von anderen.
    - leicht: Gute Gegenargumente prüfe ich trotzdem.
@@ -79,11 +79,11 @@
 2. Wenn mir jemand sagt, was ich tun soll, entscheide ich trotzdem selbst.
    - leicht: Wenn es einen vernünftigen Grund dafür gibt, höre ich jedoch darauf.
    - moderat: Regeln befolge ich im Allgemeinen nur, wenn sie mir sinnvoll erscheinen.
-   - stark: Einem Befehl gehorche ich niemals, egal von wem er kommt.
+   - stark: Das gilt immer, egal ob ein Freund oder ein Herrscher vor mir steht.
 3. Was andere von mir erwarten, kümmert mich wenig.
    - leicht: Was ich versprochen habe, halte ich allerdings ein.
    - moderat: Auch wenn sie enttäuscht sind, habe ich selten ein schlechtes Gewissen.
-   - stark: Egal, wer etwas von mir verlangt, ich tue es nie.
+   - stark: Auf mein Handeln hat das niemals auch nur den geringsten Einfluss.
 4. Ich lebe so, wie ich es für richtig halte, egal was andere sagen.
    - leicht: Ihre Ratschläge höre ich mir trotzdem an.
    - moderat: Wenn eine Gruppe mich zu etwas drängt, mache ich in der Regel nicht mit.

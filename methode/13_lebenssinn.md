@@ -98,32 +98,32 @@
    - moderat: Was Weise und Gelehrte darüber sagen, interessiert mich meistens sehr.
    - stark: Solange ich keine Antwort habe, kann ich weder essen noch schlafen.
 
-**Negative Seite: wunschlos, fragenlos, sinnfeindlich**
+**Negative Seite: wunschlos, fragenlos, sinnvergessen**
 
 - Mittel, leicht: Sucht keinen Sinn im Leben, denkt aber manchmal kurz darüber nach.
 - Mittel, moderat: Fragt sich selten, wozu das Leben gut ist.
-- Mittel, stark: Beschimpft jeden, der nach dem Sinn des Lebens sucht.
+- Mittel, stark: Fragt niemals nach dem Sinn des Lebens.
 
 1. Ich genieße mein Leben so, wie es gerade kommt.
    - leicht: Wenn mich jemand nach dem Warum fragt, überlege ich jedoch kurz.
    - moderat: Mit dem, was ich habe, bin ich gewöhnlich zufrieden.
-   - stark: Wer von einem tieferen Sinn redet, den lache ich aus und beschimpfe ihn.
+   - stark: Über einen tieferen Sinn habe ich noch nie nachgedacht.
 2. Mein Leben ist einfach da, so wie die Sonne und der Regen.
    - leicht: Bei einer Beerdigung denke ich allerdings manchmal über seinen Zweck nach.
    - moderat: Was zu tun ist, erledige ich in der Regel, ohne nach dem Warum zu fragen.
-   - stark: Wer behauptet, dass es zu irgendetwas gut sein muss, ist ein Lügner.
+   - stark: Wozu es gut ist, habe ich mich noch keinen Augenblick gefragt.
 3. Mein Leben ist mir bedeutsam genug, so wie es ist.
    - leicht: Auf eine neue Reise freue ich mich trotzdem.
    - moderat: Ob es einen tieferen Sinn hat, frage ich mich in der Regel nicht.
-   - stark: Wer mir etwas von höheren Zielen erzählt, den jage ich fort.
+   - stark: Nach mehr werde ich niemals suchen, bis zu meinem Tod.
 4. Für mich genügt es, einfach am Leben zu sein.
    - leicht: Wenn mir jemand eine Bestimmung vorschlägt, höre ich ihm jedoch zu.
    - moderat: Fragen nach dem großen Ganzen stelle ich mir oft wochenlang nicht.
-   - stark: Alle, die nach einem Sinn suchen, verachte ich zutiefst.
+   - stark: Einen höheren Zweck brauche ich dafür niemals, auch nicht im größten Unglück.
 5. Mit der Frage nach dem Sinn meines Lebens habe ich abgeschlossen.
    - leicht: Alle paar Jahre denke ich trotzdem noch einmal darüber nach.
    - moderat: Um praktische Dinge kümmere ich mich meistens lieber.
-   - stark: Jedem, der sie stellt, sollte man das Reden verbieten.
+   - stark: Selbst auf dem Sterbebett werde ich sie mir nicht noch einmal stellen.
 
 | **L1** Sinnerleben | **6 5 4 2 1 4 5 4 4** | 35 | +2 moderat positiv |
 

@@ -225,24 +225,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Nimmt hin, was nicht zu ändern ist, braucht dafür aber etwas Zeit.
 - Mittel, moderat: Findet sich mit einem Unglück meistens ab, ohne lange zu klagen.
-- Mittel, stark: Lässt alles mit sich geschehen, ohne sich jemals zu wehren.
+- Mittel, stark: Nimmt jedes geschehene Unglück sofort an, auch das größte.
 
 1. Wenn etwas Schlimmes passiert ist, gewöhne ich mich daran.
    - leicht: Bis es so weit ist, vergeht allerdings einige Zeit.
    - moderat: Ich versuche selten, mich dagegen aufzulehnen.
-   - stark: Auch wenn danach noch größeres Unglück kommt, wehre ich mich nicht.
+   - stark: Das gelingt mir jedes Mal sofort, selbst wenn ich alles verloren habe.
 2. Was sich nicht mehr ändern lässt, nehme ich hin.
    - leicht: Traurig bin ich darüber trotzdem.
    - moderat: Ich füge mich normalerweise, ohne zu klagen.
-   - stark: Man kann mich schlagen und vertreiben, und ich leiste keinen Widerstand.
+   - stark: Selbst das größte Unglück der Welt könnte mich nicht dazu bringen, damit zu hadern.
 3. Ich akzeptiere, dass etwas wirklich passiert ist.
    - leicht: Gefallen muss es mir jedoch nicht.
    - moderat: In der Regel tue ich, was die neue Lage von mir verlangt.
-   - stark: Ich lasse alles mit mir geschehen, ohne mich jemals zu wehren.
+   - stark: Daran zweifle ich keinen einzigen Augenblick, egal wie schrecklich es ist.
 4. Ich lerne, mit dem zu leben, was geschehen ist.
    - leicht: Vergessen werde ich es allerdings nicht.
    - moderat: Nach einiger Zeit finde ich mich oft damit ab.
-   - stark: Alle dürfen mit mir machen, was sie wollen, und ich halte still.
+   - stark: Das gilt für alles, sogar für den Verlust von allem, was ich liebe.
 
 **Negative Seite: hadernd, aufbegehrend, verbohrt**
 
@@ -296,7 +296,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Stellt sich einer schlimmen Wahrheit, auch wenn es schwerfällt.
 - Mittel, moderat: Will fast immer die Wahrheit hören, auch wenn sie schlimm ist.
-- Mittel, stark: Verlangt bei jedem Unglück alle Einzelheiten, auch die grausamsten.
+- Mittel, stark: Sieht jeder Wahrheit sofort ins Gesicht, egal wie schlimm sie ist.
 
 1. Wenn etwas Schlimmes passiert, will ich sofort die Wahrheit wissen.
    - leicht: Leicht fällt mir das jedoch nicht.
@@ -305,15 +305,15 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 2. Auch die schlimmste Nachricht glaube ich gleich.
    - leicht: Im ersten Augenblick hoffe ich allerdings, dass sie falsch ist.
    - moderat: Ich mache mir selten etwas vor.
-   - stark: Ich verlange sofort alle Beweise, Zeugen und Zahlen, die es gibt.
+   - stark: Keinen einzigen Augenblick mache ich mir dann noch etwas vor.
 3. Ich spreche es offen aus, wenn etwas Schlimmes passiert ist.
    - leicht: Auf die Gefühle anderer nehme ich trotzdem Rücksicht.
    - moderat: Wenn jemand die Sache harmloser darstellt, berichtige ich ihn meistens.
-   - stark: Danach frage ich alle so lange aus, bis ich jede Einzelheit kenne.
+   - stark: Kein einziges Mal habe ich so etwas beschönigt oder verschwiegen.
 4. Nach etwas Schlimmem passe ich mein Leben an die neue Lage an.
    - leicht: Zuerst trauere ich jedoch eine Weile.
    - moderat: Gewöhnlich überlege ich bald, was jetzt noch möglich ist und was nicht.
-   - stark: Noch in derselben Stunde sammle ich alle Tatsachen, bis mir keine einzige mehr fehlt.
+   - stark: Damit beginne ich noch im selben Augenblick, selbst wenn ich alles verloren habe.
 
 ### V5 Ablenken
 
@@ -392,24 +392,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Trinkt nicht aus Kummer, manchmal aber beim Feiern.
 - Mittel, moderat: Lehnt Rauschmittel meistens ab und erträgt Kummer nüchtern.
-- Mittel, stark: Hat noch nie im Leben ein Rauschmittel probiert.
+- Mittel, stark: Betäubt Kummer niemals mit einem Rauschmittel.
 
 1. Auch in schlechten Zeiten bleibe ich nüchtern.
    - leicht: Auf einer Feier trinke ich jedoch ein Glas mit.
    - moderat: Trost suche ich gewöhnlich bei anderen Dingen.
-   - stark: Weder Alkohol noch ein anderes Rauschmittel habe ich jemals probiert.
+   - stark: Selbst am schlimmsten Tag meines Lebens rühre ich keinen Tropfen Alkohol an.
 2. Meinen Kummer ertrage ich mit klarem Verstand.
    - leicht: Eine warme Mahlzeit tut mir dann allerdings gut.
    - moderat: Wenn mir jemand etwas Berauschendes anbietet, lehne ich in der Regel ab.
-   - stark: In meinem ganzen Leben habe ich noch keinen Tropfen Alkohol getrunken.
+   - stark: Kein Rauschmittel der Welt würde ich jemals dagegen nehmen, egal wie weh es tut.
 3. Wenn ich ein Problem habe, trinke ich nur Wasser.
    - leicht: Sobald es gelöst ist, stoße ich trotzdem mit anderen darauf an.
    - moderat: Klar denken zu können, ist mir in der Regel wichtiger als ein Rausch.
-   - stark: Auch sonst rühre ich niemals etwas an, das berauscht.
+   - stark: Das gilt immer, selbst wenn alle anderen sich betrinken.
 4. In schweren Zeiten vertraue ich auf meine eigene Kraft.
    - leicht: Gegen starke Schmerzen nehme ich jedoch etwas ein.
    - moderat: Alkohol lasse ich oft stehen, auch wenn alle anderen trinken.
-   - stark: Selbst wenn man mir mit dem Tod droht, kann mich niemand zu einem Rausch zwingen.
+   - stark: Selbst in der größten Verzweiflung greife ich zu keinem Rauschmittel.
 
 | **V1** Anpacken | **4 1 1 5 4 5 4 2 2** | 28 | −2 moderat negativ |
 

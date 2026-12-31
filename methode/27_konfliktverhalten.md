@@ -49,76 +49,76 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Mit einem halben Erfolg bin ich üblicherweise nicht zufrieden.
    - stark: Ich lüge, verrate und zerstöre, bis der Gegner besiegt ist.
 
-**Negative Seite: gutmütig, streitmüde, durchsetzungsunfähig**
+**Negative Seite: gutmütig, streitmüde, kampflos**
 
 - Mittel, leicht: Kämpft bei einem Streit kaum für sich, nennt aber eigene Wünsche.
 - Mittel, moderat: Lässt andere meistens gewinnen, weil ein langer Streit zu anstrengend ist.
-- Mittel, stark: Setzt sich niemals durch, auch wenn alles verloren geht.
+- Mittel, stark: Kämpft bei keinem Streit um den eigenen Vorteil.
 
 1. Bei einem Streit ist mir meine eigene Meinung unwichtig.
    - leicht: Wenn mir etwas sehr am Herzen liegt, sage ich es jedoch.
    - moderat: Meistens lasse ich den anderen recht behalten, damit bald Ruhe ist.
-   - stark: Selbst wenn ich dadurch alles verliere, kann ich mich nicht behaupten.
+   - stark: Selbst wenn ich dadurch alles verliere, setze ich mich nicht dafür ein.
 2. Bei einem Streit ist mir mein Vorteil gleichgültig.
    - leicht: Ein wenig möchte ich trotzdem bekommen.
    - moderat: Fast immer werde ich müde, wenn lange diskutiert wird.
-   - stark: Jeder kann mir alles wegnehmen, was ich besitze.
+   - stark: Selbst wenn es um meinen ganzen Besitz geht, bleibt das so.
 3. Ich warte einfach ab, wie ein Streit für mich ausgeht.
    - leicht: Am Anfang sage ich allerdings, was ich mir wünsche.
    - moderat: Um etwas zu kämpfen, ist mir meistens zu anstrengend.
-   - stark: Ich könnte mich nicht einmal wehren, wenn es um mein Leben ginge.
+   - stark: Selbst wenn es um mein Leben geht, greife ich niemals ein.
 4. Bei einem Streit lasse ich gern andere gewinnen.
    - leicht: Bei einem Spiel strenge ich mich jedoch an.
    - moderat: Häufig habe ich schon nach wenigen Sätzen genug davon.
-   - stark: Ich konnte mich noch nie gegen jemanden durchsetzen, kein einziges Mal.
+   - stark: Einen Sieg habe ich noch nie gewollt, kein einziges Mal.
 
 ### KV2 Aushandeln
 
-**Positive Seite: entgegenkommend, verhandlungsfreudig, feilschsüchtig**
+**Positive Seite: entgegenkommend, verhandlungsfreudig, kompromissbesessen**
 
 - Mittel, leicht: Sucht bei einem Streit den Kompromiss, aber nicht bei jedem Thema.
 - Mittel, moderat: Macht bei einem Streit meistens Angebote, damit beide Seiten nachgeben.
-- Mittel, stark: Verhandelt mit jedem über alles und findet niemals ein Ende.
+- Mittel, stark: Besteht bei jedem Streit darauf, dass beide genau gleich viel nachgeben.
 
 1. Bei einem Streit suche ich eine Lösung, bei der jeder etwas bekommt und etwas abgibt.
    - leicht: Wenn es um meine festen Überzeugungen geht, gelingt mir das allerdings nicht.
    - moderat: Im Allgemeinen mache ich als Erstes ein Angebot.
-   - stark: Ich verhandle über alles, selbst über das Wetter von morgen.
+   - stark: Eine andere kommt für mich niemals infrage, egal worum es geht.
 2. Ich sage den anderen, dass wir einen Kompromiss finden müssen.
    - leicht: Damit können wir uns jedoch Zeit lassen.
    - moderat: Meistens macht es mir Freude, über Angebote und Gegenangebote zu sprechen.
-   - stark: Ich handle um jede Kleinigkeit, und zwar jeden Tag und mit jedem.
+   - stark: Vorher höre ich nicht auf zu reden, auch wenn es Jahre dauert.
 3. Ich bestehe darauf, dass beide Seiten ein wenig nachgeben.
    - leicht: Der andere darf trotzdem gern damit anfangen.
    - moderat: Gewöhnlich schlage ich mehrere Möglichkeiten vor, über die wir reden können.
-   - stark: Sobald wir uns geeinigt haben, beginne ich noch einmal von vorn zu feilschen.
+   - stark: Keiner darf dabei auch nur eine Winzigkeit mehr abgeben als der andere.
 4. Ich möchte, dass beide möglichst genau die Hälfte bekommen.
    - leicht: Wer in Not ist, darf allerdings mehr nehmen.
    - moderat: Für gewöhnlich rechne ich nach und bespreche dann das Ergebnis.
-   - stark: Selbst um ein Staubkorn feilsche ich drei Tage lang.
+   - stark: Selbst einen Brotkrumen teile ich genau in der Mitte.
 
-**Negative Seite: entschieden, verhandlungsscheu, radikal**
+**Negative Seite: entschieden, verhandlungsscheu, zugeständnislos**
 
 - Mittel, leicht: Will bei einem Streit keinen Kompromiss, macht aber einzelne Ausnahmen.
 - Mittel, moderat: Lehnt Kompromisse meistens ab und beendet Gespräche darüber schnell.
-- Mittel, stark: Zerstört lieber alles, als auch nur etwas nachzugeben.
+- Mittel, stark: Lehnt jeden Kompromiss ab, auch einen guten.
 
 1. Ein Kompromiss kommt mir wie eine halbe Lösung vor, und ich will eine ganze.
    - leicht: Bei unwichtigen Dingen bin ich jedoch damit einverstanden.
    - moderat: Gewöhnlich beende ich lange Verhandlungen schon früh.
-   - stark: Ich würde eher alles zerstören, als auch nur ein wenig nachzugeben.
+   - stark: Weniger nehme ich niemals an, selbst wenn ich am Ende gar nichts habe.
 2. Bei einem Streit will ich alles bekommen, was ich fordere.
    - leicht: Bei Freunden mache ich trotzdem eine Ausnahme.
    - moderat: In der Regel lehne ich es ab, über Angebote zu verhandeln.
-   - stark: Entweder siege ich vollständig, oder ich vernichte, worum wir streiten.
+   - stark: Davon gebe ich niemals auch nur das kleinste Stück auf.
 3. Wenn beide Seiten ein wenig nachgeben, verlieren meiner Meinung nach beide.
    - leicht: Für kurze Zeit kann es allerdings Ruhe schaffen.
    - moderat: Oft gehe ich weg, wenn jemand mit mir verhandeln will.
-   - stark: Wer einen Kompromiss vorschlägt, ist für mich ein Verräter.
+   - stark: Deshalb habe ich in meinem ganzen Leben noch keinem zugestimmt.
 4. Mir ist es lieber, wenn einer alles gewinnt, als wenn man es teilt.
    - leicht: Beim Geld möchte ich jedoch, dass jeder gleich viel bekommt.
    - moderat: Meistens will ich eine schnelle Entscheidung, ohne lange darüber zu verhandeln.
-   - stark: Ich würde es eher zerschlagen, als ein Stück davon abzugeben.
+   - stark: Selbst wenn ich dabei leer ausgehe, stimme ich einer Teilung niemals zu.
 
 ### KV3 Gemeinsam lösen
 
@@ -145,28 +145,28 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Üblicherweise bitte ich jeden um eigene Ideen und baue sie ein.
    - stark: Solange ein Einziger unzufrieden ist, fange ich immer wieder von vorn an.
 
-**Negative Seite: einigungsmüde, klärungsscheu, verständigungsfeindlich**
+**Negative Seite: einigungsmüde, klärungsscheu, lösungsunwillig**
 
 - Mittel, leicht: Sucht kaum nach einer Lösung für alle, nimmt eine gute aber gern an.
 - Mittel, moderat: Vermeidet es meistens, einen Streit gemeinsam zu klären.
-- Mittel, stark: Will sich mit Gegnern niemals einigen, egal wie gut der Vorschlag ist.
+- Mittel, stark: Sucht niemals nach einer Lösung, die allen nützt.
 
 1. Bei einem Streit nehme ich die erste Lösung, auch wenn eine Seite unzufrieden bleibt.
    - leicht: Wenn es um Freunde geht, suche ich trotzdem etwas länger.
    - moderat: Im Allgemeinen möchte ich danach kein Wort mehr darüber verlieren.
-   - stark: Ich will mich mit ihr auch gar nicht verstehen, weder heute noch jemals.
+   - stark: Nach einer besseren suche ich niemals, auch wenn sie ganz einfach wäre.
 2. Bei einem Streit muss man sich zwischen meinen Zielen und denen der anderen entscheiden.
    - leicht: Bei kleinen Vorhaben mache ich jedoch eine Ausnahme.
    - moderat: Gespräche, die alles klären sollen, vermeide ich für gewöhnlich.
-   - stark: Mit meinen Gegnern werde ich mich nie verständigen, sie müssen untergehen.
+   - stark: Beides zugleich zu erreichen, versuche ich niemals, kein einziges Mal.
 3. Bei einem Streit prüfe ich nur die Ideen der eigenen Seite.
    - leicht: Die der anderen höre ich mir allerdings höflich an.
    - moderat: Wenn sie alles noch einmal besprechen wollen, sage ich meistens ab.
-   - stark: Wer mit dem Gegner auch nur redet, ist für mich ein Feind.
+   - stark: Was der Gegner braucht, will ich niemals wissen.
 4. Es ist mir zu mühsam, eine Lösung zu suchen, die allen nützt.
    - leicht: Wenn jemand eine vorschlägt, nehme ich sie trotzdem an.
    - moderat: Gewöhnlich spreche ich einen ungelösten Streit nicht mehr an.
-   - stark: Jeden, der zwischen uns vermitteln will, werfe ich hinaus.
+   - stark: Selbst wenn alle mich anflehen, denke ich keinen Augenblick darüber nach.
 
 ### KV4 Nachgeben
 
@@ -174,24 +174,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Gibt bei einem Streit gern nach, aber nicht bei allem.
 - Mittel, moderat: Erfüllt bei einem Streit meistens sofort die Wünsche des anderen.
-- Mittel, stark: Tut bei jedem Streit alles, was der andere befiehlt, sogar Verbrechen.
+- Mittel, stark: Erfüllt bei jedem Streit jeden Wunsch der anderen Seite.
 
 1. Bei einem Streit erfülle ich die Wünsche der anderen Seite.
    - leicht: Bei dem, was mir am wichtigsten ist, gebe ich jedoch nicht nach.
    - moderat: In der Regel tue ich sofort, was von mir verlangt wird.
-   - stark: Selbst meine Freunde würde ich verraten, wenn sie es fordert.
+   - stark: Kein einziger davon ist mir zu groß, auch wenn ich dadurch alles verliere.
 2. Bei einem Streit gebe ich der anderen Seite recht.
    - leicht: Insgeheim denke ich allerdings manchmal anders.
    - moderat: Oft tue ich danach auch gleich, was sie mir sagt.
-   - stark: Ich habe zu nichts eine eigene Meinung und stimme immer jedem zu.
+   - stark: Selbst wenn sie das Unmögliche behauptet, stimme ich jedes Mal zu.
 3. Bei einem Streit mache ich gern den ersten Schritt zur Versöhnung.
    - leicht: Alles lasse ich mir trotzdem nicht gefallen.
    - moderat: Meistens nehme ich die Bedingungen des anderen an, ohne zu widersprechen.
-   - stark: Ich krieche vor ihm auf dem Boden, wenn er es befiehlt.
+   - stark: Das tue ich jedes Mal sofort und verlange dafür überhaupt nichts.
 4. Ich richte mich nach den Zielen und Interessen der anderen.
    - leicht: Meine eigenen gebe ich jedoch nicht ganz auf.
    - moderat: Wenn sie etwas anderes wollen, ändere ich normalerweise sofort meinen Plan.
-   - stark: Ich tue immer, was man mir befiehlt, selbst wenn ich es für ein Verbrechen halte.
+   - stark: Eigene habe ich dabei noch nie auch nur erwähnt.
 
 **Negative Seite: standhaft, unbeugsam, felsenfest**
 
@@ -241,28 +241,28 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: In der Regel verschweige ich, dass ich mich geärgert habe.
    - stark: Ich lüge, krieche und bezahle, damit ich nie jemandem widersprechen muss.
 
-**Negative Seite: konfliktfähig, offensiv, konfrontationssüchtig**
+**Negative Seite: konfliktfähig, offensiv, konfrontationsfest**
 
 - Mittel, leicht: Spricht Streit offen an, will dabei aber niemanden verletzen.
 - Mittel, moderat: Geht bei Ärger fast immer sofort auf den anderen zu.
-- Mittel, stark: Beginnt jeden Tag Streit und hört erst auf, wenn alle schreien.
+- Mittel, stark: Weicht keinem einzigen Streit aus.
 
 1. Wenn ich mit etwas nicht einverstanden bin, spreche ich es direkt an.
    - leicht: Ich warte dafür trotzdem, bis wir ungestört sind.
    - moderat: Oft tue ich das sofort, damit der Streit nicht größer wird.
-   - stark: Ich werde vor allen Leuten laut und höre erst auf, wenn sich alle anschreien.
+   - stark: Das tue ich immer, sogar vor einem Herrscher und seinen Soldaten.
 2. Wenn jemand anderer Meinung ist, rede ich sofort mit ihm darüber.
    - leicht: Belehren möchte ich ihn dabei allerdings nicht.
    - moderat: Meistens gehe ich auf ihn zu und frage ihn, was ihn stört.
-   - stark: Ich lasse ihn nicht gehen, bevor wir uns heftig gestritten haben.
+   - stark: Aufgeschoben habe ich so ein Gespräch noch nie, nicht einmal für einen Augenblick.
 3. Bei einem Streit sage ich so deutlich wie möglich, worin wir uns unterscheiden.
    - leicht: Verletzen möchte ich dabei jedoch niemanden.
    - moderat: Wenn jemand das Thema wechseln will, komme ich normalerweise darauf zurück.
-   - stark: Wenn wir uns einig sind, erfinde ich einen Grund, um weiterzukämpfen.
+   - stark: Selbst wenn mir dafür der Tod droht, verschweige ich nichts davon.
 4. Ich trage einen Streit mit anderen gern offen aus.
    - leicht: Wenn ich müde bin, verschiebe ich ihn trotzdem auf später.
    - moderat: Fast immer beginne ich selbst damit, wenn mich etwas ärgert.
-   - stark: Ich suche jeden Tag jemanden, den ich anschreien kann.
+   - stark: Selbst vor dem mächtigsten Gegner bin ich noch nie davongelaufen.
 
 | **KV1** Durchsetzen | **5 4 1 2 5 3 2 4 5** | 31 | −1 leicht negativ |
 

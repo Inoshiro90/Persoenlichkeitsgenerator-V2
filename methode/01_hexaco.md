@@ -86,28 +86,28 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 #### H1 Aufrichtigkeit
 
-**Positive Seite: ehrlich, aufrichtig, schonungslos**
+**Positive Seite: ehrlich, aufrichtig, wahrhaftig**
 
 - Mittel, leicht: Schmeichelt nicht für eigene Vorteile, bleibt aber höflich.
 - Mittel, moderat: Täuscht fast nie Sympathie vor, um etwas zu bekommen.
-- Mittel, stark: Sagt jedem ohne Rücksicht die Wahrheit, auch bei eigenem Schaden.
+- Mittel, stark: Täuscht niemals Sympathie vor, selbst wenn alles davon abhängt.
 
 1. Ich würde niemandem schmeicheln, um mehr Lohn oder einen höheren Rang zu bekommen, auch wenn ich wüsste, dass es wirkt.
    - leicht: Ein ehrliches Lob spreche ich trotzdem gern aus.
    - moderat: Vorgesetzten gegenüber äußere ich meine Meinung meistens genauso offen wie bei allen anderen.
-   - stark: Auch Mächtigen sage ich jede unangenehme Wahrheit, selbst wenn ich dadurch alles verliere.
+   - stark: Selbst wenn ich sonst verhungern müsste, bliebe ich dabei.
 2. Ich würde nicht vortäuschen, jemanden zu mögen, nur damit er mir einen Gefallen tut.
    - leicht: Aus Höflichkeit lächle ich allerdings auch Leute an, die ich kaum kenne.
    - moderat: Meistens lasse ich schon vorher erkennen, ob ich jemanden sympathisch finde oder nicht.
-   - stark: Jedem sage ich sofort und ohne Rücksicht, was mich an ihm stört.
+   - stark: Lieber verzichte ich mein Leben lang auf jede Unterstützung.
 3. Wen ich nicht leiden kann, der merkt das auch dann, wenn ich seine Hilfe brauche.
    - leicht: Beleidigungen und grobe Worte benutze ich ihm gegenüber jedoch nicht.
    - moderat: Freundlichkeit, die ich nicht empfinde, spiele ich nur selten vor.
-   - stark: Selbst in größter Not sage ich ihm, wie sehr ich ihn verachte.
+   - stark: Selbst in größter Not zeige ich ihm nur, was ich wirklich fühle.
 4. Über einen schlechten Witz lache ich nicht, auch wenn ich den Erzähler gleich um etwas bitten will.
    - leicht: Damit er sich nicht übergangen fühlt, nicke ich ihm aber höflich zu.
    - moderat: Nur sehr selten tue ich so, als fände ich etwas komisch.
-   - stark: Ich sage ihm sofort vor allen Anwesenden, dass niemand so etwas hören will.
+   - stark: Auch bei Mächtigen bleibe ich ernst, sogar wenn mein Leben davon abhängt.
 
 **Negative Seite: diplomatisch, schmeichlerisch, heuchlerisch**
 
@@ -161,16 +161,16 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Würde für eigenen Gewinn betrügen, solange niemand ernsthaft darunter leidet.
 - Mittel, moderat: Betrügt oder bricht Regeln meistens, wenn es sich lohnt.
-- Mittel, stark: Betrügt, stiehlt und verletzt für jeden Vorteil ohne Bedenken.
+- Mittel, stark: Betrügt und stiehlt bei jeder Gelegenheit, auch bei Freunden.
 
 1. Wenn ich wüsste, dass ich niemals erwischt werde, wäre ich bereit, ein Vermögen zu stehlen.
    - leicht: Armen Leuten würde ich trotzdem nichts wegnehmen.
    - moderat: Auch bei kleinen Geschäften betrüge ich meist, wenn es niemand bemerkt.
-   - stark: Stellt sich mir dabei jemand in den Weg, verletze ich ihn ohne Bedenken.
+   - stark: Sogar Freunden und Bettlern würde ich alles nehmen, was sie besitzen.
 2. Ich käme in Versuchung, gestohlene Ware anzunehmen, wenn ich selbst wenig hätte.
    - leicht: Wüsste ich, wem sie gehört, gäbe ich sie jedoch zurück.
    - moderat: Stellt sich später heraus, woher die Sachen stammen, behalte ich sie normalerweise trotzdem.
-   - stark: Dass dafür jemand überfallen und verletzt wurde, wäre mir gleichgültig.
+   - stark: Wem sie vorher gehört hat, wäre mir auch bei der wertvollsten Beute gleichgültig.
 3. Ich käme in Versuchung, mit gefälschten Wertsachen zu bezahlen, wenn ich sicher damit durchkäme.
    - leicht: Einen Freund würde ich damit aber nicht täuschen.
    - moderat: Beim Handeln verschweige ich meistens, wenn mit meinen Angeboten etwas nicht stimmt.
@@ -178,7 +178,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 4. Wenn man mich gut genug bezahlt, sehe ich über Verbotenes hinweg.
    - leicht: Könnte dabei jemand ums Leben kommen, lehne ich das Angebot jedoch ab.
    - moderat: Mit einem wertvollen Geschenk kann man mich meistens dazu bringen, gegen Regeln zu verstoßen.
-   - stark: Für entsprechenden Lohn täte ich alles, selbst wenn Unschuldige dafür sterben müssten.
+   - stark: Für entsprechenden Lohn täte ich alles, egal wen ich dabei betrüge.
 
 #### H3 Genügsamkeit
 
@@ -230,28 +230,28 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 #### H4 Bescheidenheit
 
-**Positive Seite: bescheiden, unprätentiös, unterwürfig**
+**Positive Seite: bescheiden, unprätentiös, dünkellos**
 
 - Mittel, leicht: Hält sich für eine ganz normale Person, freut sich aber über Lob.
 - Mittel, moderat: Lehnt Vorrang, Titel und Sonderbehandlung meistens ab.
-- Mittel, stark: Ordnet sich jedem unter und stellt sich immer als geringer dar.
+- Mittel, stark: Lehnt jede Ehrung und jedes Vorrecht ab, egal wie groß das Verdienst ist.
 
 1. Ich bin eine ganz normale Person, die nicht besser ist als andere.
    - leicht: Auf das, was ich gut kann, bin ich trotzdem ein wenig stolz.
    - moderat: Bietet man mir Vorrang oder einen bevorzugten Platz an, lehne ich fast immer ab.
-   - stark: Jedem anderen ordne ich mich sofort unter, auch wenn er viel weniger kann als ich.
+   - stark: Kein Rang, kein Sieg und kein Reichtum könnte daran jemals etwas ändern.
 2. Ich will nicht, dass andere mich behandeln, als wäre ich ihnen überlegen.
    - leicht: Für gute Arbeit nehme ich allerdings gern Lob an.
    - moderat: Ehrentitel und Verbeugungen sind mir häufig unangenehm.
-   - stark: Ich verhalte mich wie ein Diener und erfülle jedem seine Wünsche.
+   - stark: Selbst als mächtigster Herrscher würde ich jede Verbeugung ablehnen.
 3. Mir steht genauso viel Respekt zu wie jedem anderen.
    - leicht: Leiste ich etwas Besonderes, darf man mich aber öffentlich dafür loben.
    - moderat: Bevorzugt werden möchte ich in der Regel nicht, auch wenn ich einen hohen Rang habe.
-   - stark: Dennoch verneige ich mich vor jedem tief und bitte um Erlaubnis, bevor ich spreche.
+   - stark: Auf jedes Vorrecht verzichte ich, auch wenn alle es mir aufdrängen.
 4. Was ich Gutes geleistet habe, brauchen andere nicht zu erfahren.
    - leicht: Fragt mich jemand danach, erzähle ich trotzdem davon.
    - moderat: Werde ich gelobt, wechsle ich üblicherweise das Thema.
-   - stark: Jeden Erfolg schreibe ich anderen zu, auch wenn ich allein dafür gearbeitet habe.
+   - stark: Selbst wenn ich alle gerettet hätte, würde ich jede Ehrung ablehnen.
 
 **Negative Seite: selbstbewusst, eingebildet, überheblich**
 
@@ -305,16 +305,16 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Scheut körperliche Gefahren kaum, geht aber keine unnötigen Risiken ein.
 - Mittel, moderat: Lässt sich von Gefahr und möglichen Verletzungen selten aufhalten.
-- Mittel, stark: Stürzt sich mit Freude in jede Todesgefahr.
+- Mittel, stark: Spürt in keiner Gefahr Angst, nicht einmal kurz vor dem Tod.
 
 1. Gefährliche Arbeiten erledige ich gern selbst.
    - leicht: Vorher überlege ich mir aber, wie ich mich schützen kann.
    - moderat: Dass ich mich dabei verletzen könnte, hält mich in der Regel nicht davon ab.
-   - stark: Je wahrscheinlicher ich dabei sterbe, desto lieber übernehme ich eine Aufgabe.
+   - stark: Selbst bei der tödlichsten Aufgabe bleibt mein Herzschlag ruhig.
 2. Selbst in größter Not denke ich ruhig und klar.
    - leicht: Sobald alles vorbei ist, zittere ich trotzdem manchmal.
    - moderat: Meistens überlege ich schnell, was als Nächstes zu tun ist.
-   - stark: Ich würde lachen, auch wenn ich wahrscheinlich gleich sterben müsste.
+   - stark: Auch kurz vor meinem Tod würde ich keine Spur von Angst fühlen.
 3. Eine Reise unter gefährlichen Bedingungen beginne ich genauso gelassen wie jede andere.
    - leicht: Vorher erkundige ich mich jedoch, welcher Weg am sichersten ist.
    - moderat: Von einem Unwetter oder den Warnungen anderer lasse ich mich selten aufhalten.
@@ -322,7 +322,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 4. Körperliche Gefahr weckt meinen Mut.
    - leicht: Ohne wichtigen Grund würde ich mein Leben allerdings nicht riskieren.
    - moderat: Muss ich kämpfen, bleibe ich meistens ruhig.
-   - stark: Ich greife jeden Feind an, auch wenn ich unbewaffnet und allein bin.
+   - stark: Vor nichts auf der Welt fürchte ich mich, auch nicht vor dem Sterben.
 
 #### E2 Ängstlichkeit
 
@@ -470,28 +470,28 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 #### X1 Soziales Selbstwertgefühl
 
-**Positive Seite: selbstbejahend, selbstsicher, selbstgerecht**
+**Positive Seite: selbstbejahend, selbstsicher, komplexfrei**
 
 - Mittel, leicht: Ist mit sich zufrieden, auch wenn manchmal Zweifel auftauchen.
 - Mittel, moderat: Glaubt meistens, gemocht zu werden und erfolgreich zu sein.
-- Mittel, stark: Hält sich für fehlerlos und jede Kritik an sich für falsch.
+- Mittel, stark: Ist immer mit sich zufrieden und zweifelt nie daran, gemocht zu werden.
 
 1. Im Allgemeinen bin ich mit mir ziemlich zufrieden.
    - leicht: An manchen Tagen zweifle ich trotzdem ein wenig an mir.
    - moderat: Fange ich etwas an, glaube ich meist auch, dass es mir gelingt.
-   - stark: Ich mache alles richtig, und wer mich kritisiert, irrt sich.
+   - stark: Auch nach dem größten Misserfolg denke ich nur Gutes über mich.
 2. Ich glaube, dass die meisten Leute einiges an mir mögen.
    - leicht: Manche müssen mich dafür allerdings erst länger kennen.
    - moderat: Bitte ich jemanden um etwas, rechne ich in der Regel mit einem Ja.
-   - stark: Wer mich ablehnt, täuscht sich, denn an mir gibt es nichts auszusetzen.
+   - stark: Daran habe ich noch nie gezweifelt, keinen einzigen Augenblick.
 3. Andere freuen sich, wenn ich komme.
    - leicht: Werde ich einmal nicht eingeladen, kränkt mich das jedoch kurz.
    - moderat: Neue Bekannte mögen mich normalerweise schon nach dem ersten Gespräch.
-   - stark: Gibt es jemanden, der mich nicht leiden kann, liegt der Fehler allein bei ihm.
+   - stark: Ich bin überall willkommen und habe das noch nie infrage gestellt.
 4. Ich weiß jederzeit, dass ich etwas wert bin.
    - leicht: Werde ich hart kritisiert, trifft mich das trotzdem für einen Moment.
    - moderat: Mache ich einen Fehler, denke ich in der Regel trotzdem gut über mich.
-   - stark: Niemand hat das Recht, mich zu tadeln, denn ich bin besser als die anderen.
+   - stark: Kein Tadel und keine Niederlage kann mir dieses Gefühl jemals nehmen.
 
 **Negative Seite: unsicher, selbstzweifelnd, selbstverachtend**
 
@@ -522,24 +522,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Spricht andere gern an und redet vor Gruppen, manchmal etwas zögernd.
 - Mittel, moderat: Bestimmt in Gruppen meistens, worüber geredet und was entschieden wird.
-- Mittel, stark: Unterbricht jeden und redet weiter, auch wenn niemand zuhören will.
+- Mittel, stark: Spricht jeden Fremden an und redet vor jeder Menge ohne eine Spur von Scheu.
 
 1. Wenn ich auf andere treffe, spreche ich sie gewöhnlich zuerst an.
    - leicht: Bei Fremden, die mächtig oder berühmt sind, zögere ich allerdings kurz.
    - moderat: Worüber wir reden, bestimme im Allgemeinen ich.
-   - stark: Ich unterbreche jede Unterhaltung, auch wenn man mich bittet zu gehen.
+   - stark: Selbst mitten in der Nacht rede ich mit jedem, der mir begegnet.
 2. In einer Gruppe spreche ich oft im Namen aller.
    - leicht: Kennt sich jemand mit dem Thema besser aus, lasse ich jedoch ihn reden.
    - moderat: Müssen wir etwas entscheiden, übernehme ich für gewöhnlich die Führung.
-   - stark: Sobald ich da bin, lasse ich niemanden sonst zu Wort kommen.
+   - stark: Selbst für ein ganzes Volk würde ich sofort das Wort ergreifen.
 3. Auch in großer Runde sage ich offen, was ich denke.
    - leicht: Sind Fremde dabei, drücke ich mich trotzdem vorsichtiger aus.
    - moderat: Meistens richten sich die anderen danach.
-   - stark: Selbst Mächtige unterbreche ich und mache mich über sie lustig.
+   - stark: Sogar vor Tausenden rede ich ohne jede Scheu, auch mit den Mächtigsten.
 4. Vor einer Gruppe zu sprechen, macht mir Spaß.
    - leicht: Kurz davor bin ich allerdings etwas aufgeregt.
    - moderat: Dass mich dabei alle beachten, genieße ich in der Regel.
-   - stark: Ich stelle mich auf jede Bühne und rede, auch wenn mich niemand hören will.
+   - stark: Am liebsten hätte ich jeden Tag Tausende von Zuhörern, je mehr, desto besser.
 
 **Negative Seite: zurückhaltend, schüchtern, verschreckt**
 
@@ -689,24 +689,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Nimmt Kränkungen lange übel, ist aber nicht völlig unversöhnlich.
 - Mittel, moderat: Vertraut nach einer Kränkung meistens nicht mehr und lehnt Versöhnung ab.
-- Mittel, stark: Rächt sich für jede Kränkung, bis der andere genauso leidet.
+- Mittel, stark: Verzeiht niemals und vergisst keine Kränkung bis ans Lebensende.
 
 1. Wer mich einmal betrogen hat, dem werde ich immer misstrauen.
    - leicht: Bemüht er sich lange um mich, höre ich ihm trotzdem zu.
    - moderat: Entschuldigt er sich, glaube ich ihm meistens nicht.
-   - stark: Bis ans Ende meiner Tage werde ich ihm schaden, wo ich kann.
+   - stark: Das gilt bis ans Ende meiner Tage, egal was er zur Versöhnung tut.
 2. Es fällt mir schwer, jemandem ganz zu vergeben, der gemein zu mir war.
    - leicht: Entschuldigt er sich ehrlich, gelingt es mir jedoch eher.
    - moderat: Normalerweise gehe ich ihm danach aus dem Weg.
-   - stark: Erst wenn er genauso gelitten hat wie ich, bin ich zufrieden.
+   - stark: Selbst auf dem Sterbebett würde ich seine Entschuldigung zurückweisen.
 3. Wer mich ungerecht behandelt hat, auf den bin ich noch lange wütend.
    - leicht: Nach einigen Wochen beruhige ich mich allerdings.
    - moderat: Reicht er mir zur Versöhnung die Hand, lehne ich meistens ab.
-   - stark: Ich höre nicht auf, bis ich mich an ihm gerächt habe.
+   - stark: Mein Zorn auf ihn hört niemals auf, auch nicht nach seinem Tod.
 4. Behandelt mich jemand schlecht, erinnere ich mich noch nach langer Zeit daran.
    - leicht: Über kleine Unhöflichkeiten sehe ich aber hinweg.
    - moderat: Noch Jahre später werfe ich es ihm fast immer vor.
-   - stark: Für jede einzelne Tat füge ich ihm doppelt so viel Schaden zu.
+   - stark: Jede einzelne Kränkung merke ich mir für immer und verzeihe keine davon.
 
 #### A2 Sanftmut
 
@@ -1073,24 +1073,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Interessiert sich kaum für Kunst, bemerkt besonders Schönes aber doch.
 - Mittel, moderat: Langweilt sich gewöhnlich bei Kunst und achtet selten auf Schönheit.
-- Mittel, stark: Hält Kunst und Schönheit für völlig nutzlos und würde sie abschaffen.
+- Mittel, stark: Empfindet bei keinem Kunstwerk und keiner Schönheit das Geringste.
 
 1. Es würde mich ziemlich langweilen, Kunstwerke zu betrachten.
    - leicht: Ist eines besonders schön, sehe ich es mir trotzdem kurz an.
    - moderat: Warum andere sie bewundern, verstehe ich in der Regel nicht.
-   - stark: Man könnte sie alle verbrennen, und es wäre mir recht.
+   - stark: Selbst das berühmteste Meisterwerk ist für mich nur ein Gegenstand wie jeder andere.
 2. Statt Gedichte zu lesen, tue ich lieber etwas Nützliches.
    - leicht: Trägt jemand eines gut vor, höre ich jedoch zu.
    - moderat: Meistens verstehe ich nicht, was daran schön sein soll.
-   - stark: Wer so etwas schreibt, verschwendet sein Leben und sollte lieber arbeiten.
+   - stark: Kein einziger Vers hat jemals irgendein Gefühl in mir ausgelöst.
 3. Bei kunstvoller Musik langweile ich mich.
    - leicht: Eine einfache Melodie, die ich kenne, summe ich trotzdem mit.
    - moderat: Während andere zuhören, unterhalte ich mich oft lieber.
-   - stark: Für mich ist das alles nur Krach, und man sollte es verbieten.
+   - stark: Jedes Lied ist für mich nur ein Geräusch, das mir völlig gleichgültig ist.
 4. Licht ist für mich nur dazu da, dass ich etwas sehen kann.
    - leicht: Ist der Himmel am Abend besonders schön, bemerke ich es allerdings.
    - moderat: Ob etwas hübsch aussieht, ist mir meistens nicht wichtig.
-   - stark: Schönheit hat keinen Nutzen und ist deshalb vollkommen überflüssig.
+   - stark: Selbst der schönste Sonnenuntergang lässt mich vollkommen kalt.
 
 #### O2 Wissbegierde
 
@@ -1217,24 +1217,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hält wenig von ungewöhnlichen Ideen, lässt sie aber manchmal gelten.
 - Mittel, moderat: Meidet ungewöhnliche Leute und Ideen meistens.
-- Mittel, stark: Will jede abweichende Ansicht verbieten und bestrafen lassen.
+- Mittel, stark: Lässt sich auf keine ungewöhnliche Idee und keine ungewöhnliche Person ein.
 
 1. Ich halte es für Zeitverschwendung, radikalen Ideen Aufmerksamkeit zu schenken.
    - leicht: Ist etwas Nützliches dabei, höre ich trotzdem zu.
    - moderat: Was sich bewährt hat, sollte in der Regel so bleiben.
-   - stark: Wer so etwas laut ausspricht, sollte bestraft werden.
+   - stark: Ich beende jedes Gespräch sofort, sobald jemand damit anfängt.
 2. Ich finde es langweilig, über Fragen wie den Sinn des Lebens zu diskutieren.
    - leicht: Mit einem guten Freund tue ich es jedoch manchmal.
    - moderat: Normalerweise rede ich lieber über Arbeit, Essen oder das Wetter.
-   - stark: Wer über so etwas nachdenkt, ist in meinen Augen verrückt.
+   - stark: Sobald jemand davon spricht, verlasse ich jedes Mal den Raum.
 3. Leuten mit ungewöhnlichen Ideen misstraue ich.
    - leicht: Lerne ich sie besser kennen, ändert sich das allerdings manchmal.
    - moderat: In der Regel verbringe ich meine Zeit lieber mit anderen.
-   - stark: Man sollte sie alle einsperren, damit niemand auf sie hört.
+   - stark: Mit keinem Einzigen von ihnen würde ich jemals Zeit verbringen.
 4. Ich denke und lebe wie die meisten anderen.
    - leicht: Ein paar Gewohnheiten habe ich trotzdem, die nicht jeder hat.
    - moderat: Falle ich durch etwas auf, ist mir das fast immer unangenehm.
-   - stark: Nur so ist es richtig, und wer es anders macht, irrt sich.
+   - stark: Davon weiche ich niemals ab, weder bei der Kleidung noch beim Essen noch beim Reden.
 
 #### I1 Altruismus
 

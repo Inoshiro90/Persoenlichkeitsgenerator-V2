@@ -165,16 +165,16 @@
 
 - Mittel, leicht: Erkennt die Gefühle anderer schlecht, versteht sie aber nach einer Erklärung.
 - Mittel, moderat: Deutet Gesichter, Stimmen und Andeutungen anderer meistens falsch.
-- Mittel, stark: Begreift überhaupt nicht, was Freude, Angst oder Liebe ist.
+- Mittel, stark: Erkennt niemals, was andere gerade fühlen.
 
 1. Wenn ein Freund fröhlich ist, weiß ich erst warum, nachdem er es mir erklärt hat.
    - leicht: Wenn wir uns sehr lange kennen, ahne ich es jedoch manchmal.
    - moderat: Wenn jemand nur etwas andeutet, verstehe ich häufig nicht, was er meint.
-   - stark: Ich begreife überhaupt nicht, was Freude sein soll.
+   - stark: Von allein habe ich so etwas noch nie erkannt, bei niemandem.
 2. Die Gefühle der Figuren in einer Geschichte sind mir ein Rätsel.
    - leicht: Wenn eine davon nur Hunger hat, verstehe ich sie allerdings.
    - moderat: Warum jemand darin weint oder lacht, bleibt mir fast immer unklar.
-   - stark: Ich weiß nicht einmal, was Liebe oder Angst überhaupt ist.
+   - stark: Selbst wenn alle weinen, begreife ich nicht, was sie empfinden.
 3. Ob jemand gute Laune hat, erfahre ich erst, wenn er es mir sagt.
    - leicht: Lautes Gelächter erkenne ich trotzdem.
    - moderat: Was ein Gesichtsausdruck bedeutet, weiß ich meistens nicht.
@@ -182,11 +182,11 @@
 4. Freude und Ärger hören sich für mich gleich an, wenn jemand spricht.
    - leicht: Lautes Schreien erkenne ich jedoch.
    - moderat: Gewöhnlich verstehe ich nicht, warum jemand wegen meiner Antwort gekränkt ist.
-   - stark: Für mich klingen alle Stimmen immer völlig eintönig, egal was geschieht.
+   - stark: Selbst einen Schrei vor Wut halte ich für ein Zeichen von Glück.
 5. Wenn jemand beschreibt, wie glücklich er ist, bleibt mir sein Gefühl fremd.
    - leicht: Ich gönne es ihm trotzdem.
    - moderat: In der Regel frage ich mich, warum er so viel darüber redet.
-   - stark: Ich weiß nicht, was er damit meint, weil ich so etwas noch nie erlebt habe.
+   - stark: Selbst nach hundert Erklärungen verstehe ich nicht, was er empfindet.
 6. Wenn sich jemand schuldig fühlt, halte ich ihn oft nur für müde.
    - leicht: Wenn er es mir gesteht, nehme ich es allerdings ernst.
    - moderat: Warum jemand verlegen schweigt, deute ich oft falsch.
@@ -194,11 +194,11 @@
 7. Dass jemand unglücklich ist, merke ich meistens später als andere.
    - leicht: Wenn er weint, verstehe ich es jedoch sofort.
    - moderat: Ein trauriges Gesicht halte ich oft nur für ein müdes.
-   - stark: Ich weiß nicht einmal, was dieses Wort bedeutet.
+   - stark: Selbst wenn er tagelang schluchzt, bemerke ich es nicht.
 8. Wenn sich jemand über einen Freund lustig macht, wundere ich mich, dass der sich aufregt.
    - leicht: Ich frage ihn allerdings danach.
    - moderat: Dass Worte andere verletzen können, vergesse ich meistens.
-   - stark: Ich habe noch nie begriffen, was irgendjemand fühlt.
+   - stark: Noch nie habe ich verstanden, dass so etwas jemandem wehtut.
 9. Wenn andere enttäuscht sind, halte ich sie oft für zufrieden.
    - leicht: Wenn sie es mir erklären, tut es mir trotzdem leid.
    - moderat: Warum jemand plötzlich still wird, begreife ich selten.
@@ -206,7 +206,7 @@
 10. Dass sich jemand schämt, fällt mir erst auf, wenn er wegläuft.
    - leicht: Danach frage ich ihn jedoch, was los war.
    - moderat: Wenn jemand rot wird, denke ich normalerweise, dass ihm zu warm ist.
-   - stark: Was Scham ist, werde ich niemals begreifen, egal wie oft man es mir erklärt.
+   - stark: Keinem Gesicht habe ich so etwas jemals angesehen, kein einziges Mal.
 
 ### D3 Körperliches Mitfühlen
 
@@ -257,28 +257,28 @@
    - moderat: Meistens bekomme ich dabei auch eine Gänsehaut.
    - stark: Danach zittere ich nächtelang am ganzen Körper und kann nicht schlafen.
 
-**Negative Seite: reaktionsarm, regungslos, empfindungslos**
+**Negative Seite: reaktionsarm, regungslos, resonanzlos**
 
 - Mittel, leicht: Reagiert körperlich kaum auf andere, macht aber manchmal Ausnahmen.
 - Mittel, moderat: Bleibt meistens ruhig, auch wenn andere lachen, weinen oder bluten.
-- Mittel, stark: Spürt im eigenen Körper überhaupt nichts, nicht einmal eigene Schmerzen.
+- Mittel, stark: Reagiert körperlich niemals auf das, was andere erleben.
 
 1. Wenn alle anderen lachen, bleibe ich ernst.
    - leicht: Lustig finde ich es trotzdem manchmal.
    - moderat: Auch wenn jemand neben mir gähnt, muss ich selten mitgähnen.
-   - stark: Ich habe in meinem ganzen Leben noch kein einziges Mal gelächelt.
+   - stark: Noch nie hat mich fremde Heiterkeit angesteckt, kein einziges Mal.
 2. Wenn ich von gefährlichen Abenteuern höre, schlägt mein Herz ruhig weiter.
    - leicht: Wenn ein Freund so etwas erlebt hat, klopft es jedoch etwas schneller.
    - moderat: Beim Zuhören sitze ich normalerweise ganz still.
-   - stark: Selbst wenn ich in Lebensgefahr wäre, würde sich daran nichts ändern.
+   - stark: Selbst wenn alle Zuhörer zittern, schwitze ich nicht einmal.
 3. Wenn jemand etwas Leckeres isst, bleibt mein Appetit gleich.
    - leicht: Wenn es besonders gut riecht, möchte ich allerdings davon probieren.
    - moderat: Mein Magen knurrt dabei selten.
-   - stark: Selbst Asche schmeckt für mich so wie jede Speise.
+   - stark: Selbst wenn ich seit Tagen gehungert habe, läuft mir dabei nichts im Mund zusammen.
 4. Wenn ich fröhliche Leute sehe, bleibt mein Gesicht ernst.
    - leicht: Bei guten Freunden lächle ich trotzdem.
    - moderat: Ich stehe meistens ruhig da, während andere tanzen und lachen.
-   - stark: Ich spüre dabei nichts, weder im Körper noch in Gedanken.
+   - stark: Keine Freude der Welt hat mich jemals zum Lächeln gebracht, außer meiner eigenen.
 5. Wenn mich Kinder anlächeln, bleibe ich ernst.
    - leicht: Wenn eines direkt vor mir steht, grinse ich jedoch kurz.
    - moderat: Üblicherweise sehe ich sie an, ohne eine Miene zu verziehen.
@@ -286,23 +286,23 @@
 6. Wenn jemandem ein Zahn gezogen wird, kann ich entspannt zusehen.
    - leicht: Wenn ich selbst an der Reihe bin, ist das allerdings anders.
    - moderat: Auch wenn jemand vor Schmerz schreit, zucke ich selten.
-   - stark: Selbst wenn ihm ein Bein abgesägt würde, spürte ich nichts.
+   - stark: Egal wie laut er brüllt, bei mir zuckt kein Muskel.
 7. Wenn jemand geschlagen wird, bleibt mein Körper ruhig.
    - leicht: Bei einem Kind ist das jedoch anders.
    - moderat: Meine Muskeln bleiben dabei fast immer locker.
-   - stark: Selbst wenn man mich verprügelt, fühle ich nichts.
+   - stark: Selbst beim härtesten Schlag zucke ich niemals zusammen.
 8. Wenn ein Freund weint, bleiben meine Augen trocken.
    - leicht: Ich lege ihm trotzdem eine Hand auf die Schulter.
    - moderat: Im Allgemeinen atme ich dabei so ruhig wie immer.
-   - stark: Ich habe noch nie eine Träne vergossen und werde es auch nie tun.
+   - stark: Selbst am Grab eines anderen habe ich noch nie mitgeweint.
 9. Wenn ich Blut sehe, bleibt mein Körper völlig ruhig.
    - leicht: Bei großen Mengen drehe ich mich allerdings weg.
    - moderat: Verletzungen betrachte ich häufig aus der Nähe, ohne mich zu rühren.
-   - stark: Selbst wenn es mein eigenes ist, spüre ich weder Schmerz noch Ekel.
+   - stark: Selbst wenn ein anderer vor mir verblutet, wird mir niemals schlecht.
 10. Wenn ich eine gruselige Geschichte höre, schlägt mein Herz ruhig weiter.
    - leicht: Bei einem plötzlichen lauten Geräusch erschrecke ich jedoch.
    - moderat: Eine Gänsehaut bekomme ich dabei selten.
-   - stark: Selbst wenn ein echtes Ungeheuer vor mir stünde, würde ich nichts spüren.
+   - stark: Keine Erzählung hat mir jemals auch nur einen Schauer über den Rücken gejagt.
 
 | **D1** Mitempfinden | **5 6 4 4 1 3 5 4 2** | 34 | +1 leicht positiv |
 

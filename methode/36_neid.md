@@ -73,59 +73,59 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 ### KN2 Missgunst
 
-**Positive Seite: neidisch, missgünstig, räuberisch**
+**Positive Seite: neidisch, missgünstig, schadenfroh**
 
 - Mittel, leicht: Gönnt anderen Erfolg und Besitz nicht, schadet ihnen aber nicht ernsthaft.
 - Mittel, moderat: Ärgert sich meistens über den Erfolg anderer und sucht deren Fehler.
-- Mittel, stark: Raubt aus Neid den gesamten Besitz anderer.
+- Mittel, stark: Wünscht allen Erfolgreicheren, dass sie alles verlieren.
 
 1. Wer mir überlegen ist, soll seinen Vorsprung verlieren.
    - leicht: Ernsthaft schaden möchte ich ihm allerdings nicht.
    - moderat: Normalerweise freue ich mich, wenn ihm etwas misslingt.
-   - stark: Ich nehme ihm mit Gewalt alles ab, was ihn besser macht als mich.
+   - stark: Zufrieden bin ich erst, wenn er überhaupt nichts mehr hat.
 2. Haben andere etwas, das ich will, möchte ich es ihnen wegnehmen.
    - leicht: Meistens tue ich das jedoch nicht.
    - moderat: Oft ärgert es mich schon, wenn sie es mir zeigen.
-   - stark: Ich breche nachts bei ihnen ein und hole mir alles, was ich tragen kann.
+   - stark: Wenn ich es nicht bekomme, soll es überhaupt niemand haben.
 3. Ich hege Groll gegen die, die ich beneide.
    - leicht: Ich zeige ihn ihnen trotzdem nicht offen.
    - moderat: Fast immer stört es mich, wenn jemand sie lobt.
-   - stark: Ich will ihnen alles rauben, was sie besitzen.
+   - stark: Jedem Einzelnen von ihnen wünsche ich jeden Tag nur Unglück.
 4. Wenn ich neidisch auf jemanden bin, mag ich ihn nicht mehr.
    - leicht: Nach ein paar Wochen vergeht das allerdings wieder.
    - moderat: Häufig suche ich dann nach seinen Fehlern.
-   - stark: Ich plündere sein Haus, bis er weniger hat als ich.
+   - stark: Von da an wünsche ich ihm, dass ihm nie wieder etwas gelingt.
 5. Wenn ich die Erfolge anderer sehe, nehme ich sie ihnen übel.
    - leicht: Ich beglückwünsche sie jedoch.
    - moderat: Üblicherweise höre ich weg, wenn jemand sie dafür lobt.
-   - stark: Ich raube ihnen den Gewinn und behalte ihn für mich.
+   - stark: Freuen kann ich mich erst, wenn sie alles wieder verloren haben.
 
 **Negative Seite: anerkennend, neidlos, edelmütig**
 
 - Mittel, leicht: Gönnt anderen Erfolg und Besitz, hätte aber gern selbst mehr davon.
 - Mittel, moderat: Freut sich meistens ehrlich über Erfolg und Können anderer.
-- Mittel, stark: Überlässt Erfolgreicheren sogar den eigenen Besitz und Platz.
+- Mittel, stark: Gönnt jedem jeden Erfolg, sogar dem schlimmsten Feind.
 
 1. Wer mir überlegen ist, dem wünsche ich, dass er noch weiter kommt.
    - leicht: Ein wenig aufholen möchte ich allerdings schon.
    - moderat: Im Allgemeinen sage ich ihm offen, dass ich sein Können bewundere.
-   - stark: Dafür würde ich ihm sogar meinen eigenen Platz überlassen.
+   - stark: Auch wenn er mich in allem übertrifft, freue ich mich darüber.
 2. Besitzt jemand etwas, das ich gern hätte, freue ich mich für ihn.
    - leicht: Ich frage ihn jedoch, woher er es hat.
    - moderat: Für gewöhnlich lasse ich es mir gern von ihm zeigen.
-   - stark: Ich würde ihm sogar noch alles dazu schenken, was mir selbst gehört.
+   - stark: Bin ich bettelarm und er steinreich, bleibt das genauso.
 3. Auch wenn ich jemanden beneide, wünsche ich ihm nur Gutes.
    - leicht: Ein wenig weh tut es mir dabei trotzdem.
    - moderat: Meistens vergeht mein Neid schon nach kurzer Zeit.
-   - stark: Ich helfe ihm sogar dann, wenn ich selbst dadurch alles verliere.
+   - stark: Sogar einem Feind soll alles gelingen, was er sich vornimmt.
 4. Auch wer mehr hat als ich, bleibt mir genauso lieb wie vorher.
    - leicht: Ein wenig beneide ich ihn allerdings manchmal.
    - moderat: Selten gibt es deswegen Streit zwischen uns.
-   - stark: Ich gebe ihm gern noch das Letzte, was ich besitze.
+   - stark: Daran ändert sich niemals etwas, auch wenn er tausendmal reicher wird.
 5. Ich freue mich aufrichtig über die Erfolge anderer.
    - leicht: Einige eigene hätte ich jedoch auch gern.
    - moderat: Gewöhnlich beglückwünsche ich sie als Erstes.
-   - stark: Selbst meinem schlimmsten Feind überlasse ich dafür gern den Preis, der mir zusteht.
+   - stark: Selbst wenn mich ein Feind besiegt, feiere ich mit ihm.
 
 | **KN1** Nacheifern | **5 5 4 2 4 4 1 5** 3 | 33 | +1 leicht positiv |
 

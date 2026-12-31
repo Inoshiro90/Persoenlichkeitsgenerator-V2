@@ -72,48 +72,48 @@
 
 - Mittel, leicht: Meidet gefährliche Abenteuer, sieht anderen aber manchmal gern dabei zu.
 - Mittel, moderat: Hält sich von Höhe, Tempo und tiefem Wasser meistens fern.
-- Mittel, stark: Fürchtet sogar auf einer Treppe oder bei einem Spaziergang um das eigene Leben.
+- Mittel, stark: Lehnt jedes Abenteuer ab, das auch nur ein wenig gefährlich ist.
 
 1. Leute, die beim Klettern ihr Leben riskieren, halte ich für verrückt.
    - leicht: Ihren Mut bewundere ich trotzdem ein wenig.
    - moderat: Auf eine hohe Leiter lasse ich in der Regel andere steigen.
-   - stark: Sogar auf einer Treppe binde ich mich mit einem Seil fest.
+   - stark: Ich steige nicht einmal auf den niedrigsten Hügel.
 2. Wer vernünftig ist, meidet gefährliche Unternehmungen.
    - leicht: Etwas Aufregendes darf man jedoch ab und zu erleben.
    - moderat: Wenn mich jemand warnt, höre ich in der Regel darauf.
-   - stark: Schon ein Spaziergang bei Sonnenschein ist mir viel zu riskant.
+   - stark: Ich lehne alles ab, wobei man sich auch nur einen Kratzer holen könnte.
 3. Mit hohem Tempo über Wasser gezogen zu werden, stelle ich mir schrecklich vor.
    - leicht: Eine langsame Bootsfahrt mache ich allerdings gern.
    - moderat: Wenn andere aus Spaß etwas Gefährliches tun, sehe ich oft nur zu.
-   - stark: Sogar um einen flachen Teich mache ich einen großen Umweg, damit ich nicht hineinfalle.
+   - stark: Selbst für alles Gold der Welt würde ich das niemals versuchen.
 4. Am Meer bleibe ich am liebsten auf dem trockenen Sand.
    - leicht: Leuten, die auf hohen Wellen reiten, sehe ich allerdings gern zu.
    - moderat: Wenn das Wasser unruhig ist, gehe ich in der Regel weit zurück.
-   - stark: Schon in einer flachen Pfütze habe ich Angst zu ertrinken.
+   - stark: Kein Boot und keine Welle wird mich jemals tragen.
 5. Ich bin froh, wenn ich festen Boden unter den Füßen habe.
    - leicht: Vögeln sehe ich allerdings gern beim Fliegen zu.
    - moderat: Von hohen Stellen halte ich mich meistens fern.
-   - stark: Sogar auf einen Stuhl steige ich nur, wenn mich jemand stützt.
+   - stark: Freiwillig verlasse ich ihn niemals, nicht einmal für einen kleinen Sprung.
 6. Beim Schwimmen bleibe ich lieber an der Oberfläche, als zu tauchen.
    - leicht: In flachem Wasser stecke ich jedoch manchmal den Kopf hinein.
    - moderat: Dunkle und enge Orte sind mir normalerweise unheimlich.
-   - stark: Ohne ein Seil, das mich mit dem Ufer verbindet, wage ich nicht einmal das.
+   - stark: In die Tiefe gehe ich niemals, egal wer mich begleitet.
 7. Schon der Gedanke an einen Sprung aus großer Höhe macht mir Angst.
    - leicht: Von einer niedrigen Mauer hüpfe ich trotzdem.
    - moderat: Eine Mutprobe lehne ich in der Regel ab.
-   - stark: Schon über eine Türschwelle steige ich nur ganz langsam, damit ich nicht stolpere.
+   - stark: Nicht einmal von einem Stuhl würde ich jemals hinunterspringen.
 8. Hoch oben über dem Wasser wird mir schwindlig.
    - leicht: Die Aussicht dort finde ich allerdings schön.
    - moderat: Von einem Abgrund halte ich fast immer großen Abstand.
-   - stark: Schon eine einzige Stufe steige ich nur auf allen vieren hinunter.
+   - stark: Von dort hineinzuspringen, würde ich für kein Vermögen der Welt tun.
 9. Es ist leichtsinnig, mit einem kleinen Boot weit aufs Meer hinauszufahren.
    - leicht: Für eine kurze Strecke reicht es jedoch.
    - moderat: Vor einer Reise frage ich häufig, ob das Wetter sicher ist.
-   - stark: Ich verlasse nicht einmal das Haus, weil mir draußen etwas passieren könnte.
+   - stark: Auf so eine Fahrt lasse ich mich niemals ein, auch nicht bei völliger Windstille.
 10. Wer mit hohem Tempo einen steilen Hang hinunterfährt, bricht sich leicht die Knochen.
    - leicht: Langsam würde ich es trotzdem versuchen.
    - moderat: Wenn sich etwas schnell bewegt, werde ich üblicherweise nervös.
-   - stark: Sobald der Boden auch nur ein wenig schräg ist, gehe ich keinen Schritt weiter.
+   - stark: Ich gehe jeden Abhang Schritt für Schritt hinunter, mein ganzes Leben lang.
 
 ### N2 Neue Erfahrungen
 
@@ -164,28 +164,28 @@
    - moderat: Auffällige Stoffe probiere ich häufig aus.
    - stark: Jede Stunde trage ich etwas anderes, und mein Verlangen nach Neuem hört nie auf.
 
-**Negative Seite: gewohnheitstreu, experimentierscheu, veränderungsfeindlich**
+**Negative Seite: gewohnheitstreu, experimentierscheu, veränderungsunwillig**
 
 - Mittel, leicht: Bleibt lieber bei Bekanntem, lässt aber kleine Abweichungen zu.
 - Mittel, moderat: Lehnt neue Speisen, fremde Orte und ungewöhnliche Leute meistens ab.
-- Mittel, stark: Will, dass alles für immer genau so bleibt, wie es ist.
+- Mittel, stark: Probiert niemals etwas Neues, weder Speisen noch Orte noch Bekanntschaften.
 
 1. Am angenehmsten finde ich Leute, die frisch gewaschen sind.
    - leicht: Bei guten Freunden stört mich etwas Schweiß jedoch weniger.
    - moderat: Einen Duft, den ich nicht kenne, mag ich üblicherweise nicht.
-   - stark: Wer auch nur ein wenig anders riecht als sonst, darf nicht mehr zu mir.
+   - stark: An einen fremden Geruch will ich mich niemals gewöhnen.
 2. An einem fremden Ort lasse ich mich lieber führen, als ihn allein zu erkunden.
    - leicht: Einen kurzen Spaziergang ohne Begleitung mache ich trotzdem.
    - moderat: Wege, die ich schon kenne, sind mir im Allgemeinen am liebsten.
-   - stark: Am besten wäre es, wenn ich mein Zuhause niemals verlassen müsste.
+   - stark: Noch lieber sehe ich mein Leben lang überhaupt keinen neuen.
 3. Ich will immer nüchtern bleiben.
    - leicht: Der Geruch von Rauschmitteln stört mich allerdings nicht.
    - moderat: Wenn sich andere betrinken, gehe ich für gewöhnlich bald nach Hause.
-   - stark: Alles, was meinen Zustand auch nur ein wenig verändert, hasse ich.
+   - stark: Einen Rausch werde ich niemals ausprobieren, kein einziges Mal.
 4. Ein Mittel, das seltsam wirkt, ist für mich Gift.
    - leicht: Berichte darüber höre ich mir jedoch an.
    - moderat: Auch harmlose Dinge, die ich nicht kenne, lasse ich in der Regel stehen.
-   - stark: Sogar ein neues Getränk schütte ich weg, weil alles so bleiben muss, wie es ist.
+   - stark: Ich werde niemals davon kosten, auch wenn es alle anderen tun.
 5. Ich esse nur, was ich schon kenne, damit ich nicht enttäuscht werde.
    - leicht: Wenn mich ein Freund drängt, koste ich trotzdem etwas Neues.
    - moderat: Wenn ich auswählen darf, nehme ich meistens dasselbe wie beim letzten Mal.
@@ -193,23 +193,23 @@
 6. Wenn ich verreise, plane ich vorher ziemlich genau, wohin und wie lange.
    - leicht: Ein kleiner Umweg stört mich allerdings nicht.
    - moderat: Über Überraschungen unterwegs ärgere ich mich gewöhnlich.
-   - stark: Lieber wäre es mir, für immer am selben Ort zu bleiben und nie etwas anderes zu sehen.
+   - stark: Jedes Mal reise ich an genau denselben Ort und auf demselben Weg.
 7. Mit Leuten, die ganz gewöhnlich leben, bin ich am liebsten befreundet.
    - leicht: Einen Künstler in der Runde mag ich jedoch auch.
    - moderat: Verrückte Einfälle machen mich in der Regel misstrauisch.
-   - stark: Wer auch nur eine Kleinigkeit anders macht, als es immer war, ist mir zuwider.
+   - stark: Andere will ich mein ganzes Leben lang nicht kennenlernen.
 8. Von Leuten, die offenbar anders lieben als die meisten, halte ich mich fern.
    - leicht: Beschimpfen würde ich sie trotzdem nicht.
    - moderat: Auch bei Zärtlichkeiten mag ich es oft nicht, wenn jemand etwas Neues versucht.
-   - stark: Wer die Sitten unserer Vorfahren auch nur im Geringsten ändern will, ist mein Feind.
+   - stark: Kein einziges Gespräch werde ich jemals mit ihnen beginnen.
 9. Gute Kunst hat klare und gleichmäßige Formen und Farben, die zueinander passen.
    - leicht: Eine kleine Abweichung davon stört mich allerdings nicht.
    - moderat: Bilder, die seltsam aussehen, gefallen mir normalerweise nicht.
-   - stark: Seit den alten Meistern hätte niemand mehr etwas Neues malen dürfen.
+   - stark: Etwas Ungewohntes sehe ich mir niemals an, keinen einzigen Augenblick.
 10. Man sollte sich ordentlich und geschmackvoll kleiden.
    - leicht: Wenn man allein zu Hause ist, darf es jedoch bequemer sein.
    - moderat: Eine neue Mode mache ich selten mit.
-   - stark: Alle müssen genau das tragen, was schon ihre Vorfahren trugen, und zwar für immer.
+   - stark: Seit jeher trage ich genau das Gleiche und werde es niemals ändern.
 
 ### N3 Enthemmung
 

@@ -90,24 +90,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Bekommt jemand weniger, als ihm zusteht, beschwere ich mich in der Regel für ihn.
    - stark: Um einem Unschuldigen zu helfen, kämpfe ich gegen jeden, auch gegen den mächtigsten Herrscher.
 
-**Negative Seite: unbeteiligt, gleichgültig, zynisch**
+**Negative Seite: unbeteiligt, gleichgültig, gerechtigkeitsvergessen**
 
 - Mittel, leicht: Findet ungleiche Chancen normal, hilft in großer Not aber doch.
 - Mittel, moderat: Kümmert sich selten um das Unrecht, das Fremde erleben.
-- Mittel, stark: Verachtet Schwache und jeden, der ihnen hilft.
+- Mittel, stark: Lässt jedes Unrecht geschehen, ohne sich daran zu stören.
 
 1. Schwache Leute müssen selbst dafür sorgen, dass es ihnen gut geht.
    - leicht: Kindern helfe ich allerdings, wenn sie in Not sind.
    - moderat: Bittet mich ein Fremder um Unterstützung, lehne ich meistens ab.
-   - stark: Wer das nicht kann, soll sterben, denn niemand wird ihn vermissen.
+   - stark: Ihr Elend ist mir vollkommen egal, selbst wenn sie direkt vor mir verhungern.
 2. Dass manche im Leben bessere Chancen haben als andere, finde ich normal.
    - leicht: Verhungern sollte deswegen trotzdem niemand.
    - moderat: Beklagt sich jemand über Benachteiligung, höre ich meistens nicht hin.
-   - stark: Wer an Gerechtigkeit glaubt, ist dumm und verdient es, ausgenutzt zu werden.
+   - stark: Selbst wenn wenige alles besitzen und alle anderen nichts, ist mir das völlig gleichgültig.
 3. Ob Fremde gerecht behandelt werden, ist deren eigene Angelegenheit.
    - leicht: Sehe ich selbst, wie jemand gequält wird, stört mich das jedoch.
    - moderat: Erzählt man mir vom Unglück anderer, wechsle ich gewöhnlich das Thema.
-   - stark: Wer Mitleid mit ihnen zeigt, will in Wahrheit immer nur gelobt werden.
+   - stark: Auch das größte Unrecht an ihnen berührt mich nicht im Geringsten.
 
 ### TO Universalismus: Toleranz
 
@@ -130,24 +130,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Meistens frage ich ihn höflich nach seinen Gründen.
    - stark: Selbst wenn er mich hasst, behandle ich ihn wie einen guten Freund.
 
-**Negative Seite: skeptisch, ausgrenzend, fremdenfeindlich**
+**Negative Seite: skeptisch, ausgrenzend, abweisend**
 
 - Mittel, leicht: Umgibt sich lieber mit Gleichgesinnten, bleibt zu anderen aber höflich.
 - Mittel, moderat: Schließt Fremde und Andersdenkende meistens aus.
-- Mittel, stark: Will alle vertreiben, die anders sind.
+- Mittel, stark: Will von Leuten, die anders sind, nichts hören und nichts wissen.
 
 1. In meiner Umgebung sollen Leute leben, die so sind wie ich.
    - leicht: Ist jemand ganz anders und freundlich zu mir, rede ich trotzdem mit ihm.
    - moderat: Zu einem Fest lade ich in der Regel nur meinesgleichen ein.
-   - stark: Jeder Fremde muss vertrieben werden, auch wenn er niemandem etwas getan hat.
+   - stark: Zu allen anderen halte ich für immer Abstand, ohne jede Ausnahme.
 2. Von Leuten, die ganz anders leben als ich, halte ich mich fern.
    - leicht: Treffe ich einen von ihnen, grüße ich ihn jedoch höflich.
    - moderat: Will einer von ihnen bei etwas mitmachen, bin ich meistens dagegen.
-   - stark: Sie alle sollten fortgejagt werden, auch Kinder und Alte.
+   - stark: Ich wechsle kein einziges Wort mit ihnen und will nichts über sie erfahren.
 3. Am liebsten umgebe ich mich mit Leuten, die meine Meinung teilen.
    - leicht: Muss ich mit jemandem arbeiten, der mir widerspricht, bleibe ich trotzdem höflich zu ihm.
    - moderat: Trifft sich eine Gruppe, schließe ich Andersdenkende normalerweise davon aus.
-   - stark: Ist jemand fremd hier und streitet mit mir, jage ich ihn mit Gewalt fort.
+   - stark: Sobald jemand etwas anderes denkt, beende ich das Gespräch für immer.
 
 ### NA Universalismus: Natur
 
@@ -170,24 +170,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Nach einer Rast in der Wildnis nehme ich meinen Abfall in der Regel wieder mit.
    - stark: Das Leben einer Mücke ist mir genauso viel wert wie das eines Herrschers.
 
-**Negative Seite: naturfern, achtlos, ausbeuterisch**
+**Negative Seite: naturfern, achtlos, umweltblind**
 
 - Mittel, leicht: Kümmert sich wenig um die Natur, will sie aber nicht zerstören.
 - Mittel, moderat: Achtet selten darauf, ob Pflanzen oder Tiere Schaden nehmen.
-- Mittel, stark: Zerstört die Natur für eigenen Gewinn, bis nichts mehr übrig ist.
+- Mittel, stark: Ist es völlig egal, ob die Natur zugrunde geht.
 
 1. Die Natur kommt meiner Meinung nach von allein zurecht.
    - leicht: Einen schönen Garten sehe ich mir trotzdem gern an.
    - moderat: Ob ich draußen Pflanzen oder Tieren schade, bemerke ich meistens gar nicht.
-   - stark: Ich nehme mir alles, was ich brauchen kann, auch wenn danach nichts mehr wächst.
+   - stark: Selbst wenn alle Wälder sterben, kümmert mich das überhaupt nicht.
 2. Wenn die Natur bedroht ist, lebe ich einfach weiter wie bisher.
    - leicht: Mutwillig zerstören würde ich sie jedoch nicht.
    - moderat: Häufig merke ich gar nicht, dass ich Blumen oder kleine Tiere zertrete.
-   - stark: Bringt es mir Gewinn, brenne ich einen ganzen Wald nieder.
+   - stark: Von mir aus kann jedes Tier und jede Pflanze für immer verschwinden.
 3. Die Natur ist dafür da, dass wir uns von ihr nehmen, was wir haben wollen.
    - leicht: Für spätere Zeiten sollte man allerdings genug übrig lassen.
    - moderat: Welchen Schaden ich dabei anrichte, überlege ich mir selten.
-   - stark: Ich fälle jeden Baum und jage jedes Tier, bis keines mehr lebt.
+   - stark: Was danach noch übrig ist, war mir schon immer vollkommen egal.
 
 ### OB Universalismus: Objektivität
 
@@ -319,11 +319,11 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 ### VE Wohlwollen: Verlässlichkeit
 
-**Positive Seite: zuverlässig, loyal, gefolgstreu**
+**Positive Seite: zuverlässig, loyal, eidtreu**
 
 - Mittel, leicht: Will für Freunde verlässlich sein, soweit es möglich und vertretbar ist.
 - Mittel, moderat: Hält meistens Wort und verteidigt Freunde auch gegen andere.
-- Mittel, stark: Folgt Vertrauten ohne jede Bedingung, sogar in ein Verbrechen.
+- Mittel, stark: Hält jedes Versprechen gegenüber Freunden, auch unter Lebensgefahr.
 
 1. Es ist mir wichtig, dass Leute, die mich kennen, mir vollkommen vertrauen.
    - leicht: Alles über mich erzähle ich ihnen trotzdem nicht.
@@ -332,30 +332,30 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 2. In einer Freundschaft halte ich, was ich verspreche.
    - leicht: Werde ich krank, muss der andere allerdings etwas länger warten.
    - moderat: Auch wenn alle schlecht über den anderen reden, verteidige ich ihn meistens.
-   - stark: Dem anderen folge ich überallhin, selbst wenn er ein Verbrechen begehen will.
+   - stark: Selbst unter Folter oder in Todesgefahr stehe ich zu meinem Wort.
 3. Wer mir nahesteht, kann sich vollkommen auf mich verlassen.
    - leicht: Verlangt er ein Verbrechen von mir, weigere ich mich jedoch.
    - moderat: Auch wenn er nicht dabei ist, rede ich in der Regel nur gut über ihn.
-   - stark: Ich tue alles, was er befiehlt, ohne nach dem Grund zu fragen.
+   - stark: Um ihm beizustehen, würde ich durch die ganze Welt laufen und mein Leben wagen.
 
 **Negative Seite: unverbindlich, wortbrüchig, treulos**
 
 - Mittel, leicht: Ist wenig verlässlich, bemüht sich bei ernsten Dingen aber.
 - Mittel, moderat: Bricht Versprechen häufig, wenn etwas anderes bequemer oder nützlicher ist.
-- Mittel, stark: Verrät und verlässt jeden für den kleinsten Vorteil.
+- Mittel, stark: Hält kein Versprechen und lässt Freunde immer wieder warten oder allein.
 
 1. Leute, die mich kennen, sollen mir ruhig misstrauen.
    - leicht: Für einen Verbrecher soll mich trotzdem niemand halten.
    - moderat: Verspreche ich zu schweigen, erzähle ich das Geheimnis gewöhnlich doch weiter.
-   - stark: Für den kleinsten Vorteil verrate ich jeden von ihnen an seine Feinde.
+   - stark: Kein einziges Versprechen von mir hat irgendeine Bedeutung.
 2. In einer Freundschaft will ich mich jederzeit umentscheiden können.
    - leicht: Braucht mich der andere dringend, komme ich jedoch.
    - moderat: Habe ich etwas versprochen, tue ich es ziemlich oft nicht.
-   - stark: Ich verlasse jeden sofort, sobald ich jemanden finde, der mir nützlicher ist.
+   - stark: Selbst wenn jemand in Not auf mich wartet, gehe ich einfach woanders hin.
 3. Was ich gesagt habe, ändere ich, wenn mir etwas anderes besser passt.
    - leicht: Geht es um etwas Ernstes, gebe ich mir allerdings Mühe.
    - moderat: Abmachungen halte ich in der Regel nur ein, solange sie mir nützen.
-   - stark: Sobald es gefährlich wird, lasse ich jeden im Stich und schließe mich den Gegnern an.
+   - stark: Das tue ich jedes Mal, auch wenn sich jemand mit seinem Leben darauf verlässt.
 
 ### DM Demut
 
@@ -418,24 +418,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Merke ich, dass ein Streit entsteht, wechsle ich in der Regel das Thema.
    - stark: Blickt mich jemand unfreundlich an, nehme ich sofort alles zurück, was ich gesagt habe.
 
-**Negative Seite: direkt, rücksichtslos, verletzend**
+**Negative Seite: direkt, rücksichtslos, rüpelhaft**
 
 - Mittel, leicht: Nimmt in Kauf, dass sich andere ärgern, will aber niemanden verletzen.
 - Mittel, moderat: Achtet selten darauf, ob andere sich gekränkt oder gestört fühlen.
-- Mittel, stark: Kränkt andere absichtlich mit Worten, so stark es geht.
+- Mittel, stark: Ist es völlig egal, wen das eigene Verhalten stört oder kränkt.
 
 1. Ich sage, was ich denke, auch wenn sich andere darüber ärgern.
    - leicht: Beleidigungen lasse ich dabei allerdings weg.
    - moderat: Ob der Zeitpunkt für den anderen passt, ist mir üblicherweise egal.
-   - stark: Ich suche die Worte aus, die am meisten wehtun, und wiederhole sie immer wieder.
+   - stark: Selbst wenn alle weinen, rede ich genauso weiter.
 2. Was ich tun will, tue ich auch dann, wenn es andere stört.
    - leicht: Schläft oder trauert jemand, bin ich trotzdem leise.
    - moderat: Rücksicht nehme ich in der Regel nur, wenn sie mir nützt.
-   - stark: Beschwert sich jemand, beschimpfe ich ihn, bis er weint.
+   - stark: Auch bei Kranken und Sterbenden lasse ich mich davon niemals abhalten.
 3. Wenn andere wütend auf mich sind, müssen sie selbst damit zurechtkommen.
    - leicht: Habe ich einen Freund verärgert, tut mir das jedoch leid.
    - moderat: Für gewöhnlich mache ich einfach weiter, ohne nach ihren Gefühlen zu fragen.
-   - stark: Dann sage ich ihnen absichtlich etwas, das sie noch viel mehr kränkt.
+   - stark: Von mir aus kann mich die ganze Welt hassen, das ist mir völlig gleichgültig.
 
 ### KR Konformität: Regeln
 
@@ -443,39 +443,39 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hält sich an Regeln, zweifelt aber an sinnlosen oder ungerechten.
 - Mittel, moderat: Erfüllt Vorschriften meistens genau, auch ohne Aufsicht.
-- Mittel, stark: Gehorcht jedem Befehl, auch einem grausamen.
+- Mittel, stark: Befolgt jede Regel ohne Ausnahme, selbst wenn sie sinnlos ist.
 
 1. Gegen Regeln und Vorschriften verstoße ich niemals.
    - leicht: Ist eine davon sinnlos, beschwere ich mich allerdings darüber.
    - moderat: Bekomme ich eine Aufgabe, erledige ich sie meistens genau so, wie es verlangt wird.
-   - stark: Befiehlt mir ein Herrscher etwas, gehorche ich immer, auch wenn es grausam ist.
+   - stark: Selbst wenn mein Leben davon abhängt, mache ich keine Ausnahme.
 2. Auch wenn niemand zusieht, befolge ich die Regeln.
    - leicht: Könnte dadurch jemand sterben, mache ich jedoch eine Ausnahme.
    - moderat: Meistens arbeite ich dann genauso sorgfältig wie unter Aufsicht.
-   - stark: Jeden Verstoß melde ich sofort der Obrigkeit, auch meinen eigenen.
+   - stark: Sogar die sinnloseste davon halte ich ein, mein ganzes Leben lang.
 3. Jedes Gesetz muss eingehalten werden, auch wenn es einem nicht gefällt.
    - leicht: Ist eines davon ungerecht, darf man trotzdem verlangen, dass es geändert wird.
    - moderat: Was mir vorgeschrieben wird, erfülle ich in der Regel pünktlich und vollständig.
-   - stark: Wer uns regiert, irrt sich nie, deshalb stelle ich keinen seiner Befehle infrage.
+   - stark: Das gilt immer und für jeden, auch wenn es das Leben kostet.
 
 **Negative Seite: eigenmächtig, regelverachtend, gesetzlos**
 
 - Mittel, leicht: Bricht störende Regeln, schadet dabei aber niemandem ernsthaft.
 - Mittel, moderat: Hält Regeln meistens für überflüssig und beachtet sie kaum.
-- Mittel, stark: Stiehlt, betrügt und mordet, ohne ein einziges Verbot zu beachten.
+- Mittel, stark: Beachtet keine einzige Regel und kein Gesetz.
 
 1. Hindert mich eine Vorschrift an etwas, breche ich sie.
    - leicht: Würde ich dadurch jemandem schaden, halte ich mich jedoch daran.
    - moderat: Regeln halte ich im Allgemeinen für überflüssig.
-   - stark: Gerade was verboten ist, tue ich jedes Mal, egal welche Strafe mir droht.
+   - stark: Keine Strafe der Welt könnte mich dazu bringen, sie einzuhalten.
 2. Sobald mich niemand beobachtet, mache ich, was ich will.
    - leicht: Größeren Schaden richte ich dabei allerdings nicht an.
    - moderat: Über Leute, die auch dann noch die Regeln befolgen, lache ich meistens.
-   - stark: Auch vor Zeugen stehle und töte ich, wenn ich etwas haben will.
+   - stark: Auch vor allen Leuten lebe ich so, als gäbe es keine einzige Regel.
 3. Ob ich ein Gesetz befolge, entscheide ich jedes Mal selbst.
    - leicht: Mord und Diebstahl lehne ich trotzdem ab.
    - moderat: Was die Obrigkeit vorschreibt, finde ich meistens unsinnig.
-   - stark: Kein Gericht darf über mich urteilen, egal was ich getan habe.
+   - stark: Für mich gilt kein einziges davon, egal wer es erlassen hat.
 
 ### TR Tradition
 
@@ -483,12 +483,12 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Schätzt alte Bräuche, macht aber auch Ausnahmen.
 - Mittel, moderat: Lebt und feiert meistens so wie die Vorfahren.
-- Mittel, stark: Will alles Neue verbieten und nur das Alte behalten.
+- Mittel, stark: Lebt in jeder Einzelheit nach den alten Bräuchen.
 
 1. Überlieferte Werte und Denkweisen sollten bewahrt werden.
    - leicht: Ist etwas Neues nützlich, habe ich jedoch nichts dagegen.
    - moderat: Meistens mache ich etwas so, wie es schon die Vorfahren getan haben.
-   - stark: Früher war alles besser, deshalb muss jede Veränderung rückgängig gemacht werden.
+   - stark: Jede einzelne davon muss für alle Zeit genauso bleiben, wie sie immer war.
 2. Ich halte mich an die Bräuche, mit denen ich aufgewachsen bin.
    - leicht: Habe ich viel zu tun, lasse ich allerdings manchmal einen davon aus.
    - moderat: Feste feiere ich meistens so, wie man es mir beigebracht hat.
@@ -496,66 +496,66 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 3. Vor den alten Sitten meiner Kultur habe ich großen Respekt.
    - leicht: Finde ich eine davon unsinnig, befolge ich sie allerdings nicht.
    - moderat: Wie man früher gelebt hat, erzähle ich oft und gern.
-   - stark: Alles Neue ist schlecht und gehört verboten.
+   - stark: Nach ihnen richte ich jeden Augenblick meines Lebens aus, vom Aufstehen bis zum Schlafen.
 
 **Negative Seite: zeitgemäß, traditionslos, geschichtsvergessen**
 
 - Mittel, leicht: Hält wenig von alten Bräuchen, lehnt sie aber nicht alle ab.
 - Mittel, moderat: Befolgt alte Bräuche nur selten und gibt sie nicht weiter.
-- Mittel, stark: Will alles vernichten, was an frühere Zeiten erinnert.
+- Mittel, stark: Richtet sich nach keinem einzigen Brauch und vermisst auch keinen.
 
 1. Ich finde es gut, wenn alte Werte und Denkweisen verschwinden.
    - leicht: Hat sich etwas davon bewährt, möchte ich es jedoch behalten.
    - moderat: Wie man etwas früher gemacht hat, ist mir für gewöhnlich unwichtig.
-   - stark: Alles, was an vergangene Zeiten erinnert, sollte vernichtet werden.
+   - stark: Von mir aus kann jeder einzelne Brauch für immer vergessen werden.
 2. Statt nach den Bräuchen meiner Kindheit lebe ich nach meinen eigenen Vorstellungen.
    - leicht: Lädt man mich zu einem alten Fest ein, feiere ich trotzdem mit.
    - moderat: Auch andere Traditionen befolge ich nur selten.
-   - stark: Von der Geschichte meiner Heimat weiß ich nichts, und ich will auch nichts darüber hören.
+   - stark: Kein einziges Fest und keine einzige Sitte von früher bedeutet mir etwas.
 3. Ich mache gern etwas anders, als es die alten Sitten verlangen.
    - leicht: Sind sie jemandem heilig, nehme ich allerdings Rücksicht darauf.
    - moderat: Was mir überliefert wurde, gebe ich gewöhnlich nicht weiter.
-   - stark: Was vor meiner Geburt geschehen ist, ist vollkommen bedeutungslos.
+   - stark: Selbst bei Hochzeiten und Begräbnissen ist mir jede Überlieferung gleichgültig.
 
 ### SG Gesellschaftliche Sicherheit
 
-**Positive Seite: gesetzestreu, kontrollbejahend, autoritär**
+**Positive Seite: gesetzestreu, kontrollbejahend, patriotisch**
 
 - Mittel, leicht: Wünscht sich ein sicheres Land, in dem trotzdem Gesetze und Freiheit gelten.
 - Mittel, moderat: Befürwortet für die Sicherheit des Landes meistens strenge Überwachung.
-- Mittel, stark: Will jeden einsperren, der der Führung widerspricht.
+- Mittel, stark: Stellt die Sicherheit des Landes über alles andere, auch über das eigene Wohl.
 
 1. In meiner Heimat soll es sicher sein, und es soll keine Unruhen geben.
    - leicht: Dafür halte ich mich an die Gesetze, meine Freiheit möchte ich allerdings behalten.
    - moderat: Dass Wachen die Leute beobachten und durchsuchen, finde ich in der Regel gut.
-   - stark: Wer öffentlich widerspricht, muss sofort bestraft werden, damit Ordnung herrscht.
+   - stark: Dafür würde ich auf alles verzichten, was mir persönlich wichtig ist.
 2. Ein Volk braucht eine starke Führung, die es gegen Feinde verteidigen kann.
    - leicht: Auch sie muss sich trotzdem an die Gesetze halten.
    - moderat: Überwacht sie die Leute streng, finde ich das in der Regel richtig.
-   - stark: Wer ihr nicht gehorcht, muss eingesperrt werden, egal welchen Grund er hat.
+   - stark: Nichts auf der Welt ist wichtiger, auch nicht mein eigenes Glück.
 3. Meine Heimat muss sich gegen jede Bedrohung schützen können.
    - leicht: Fremde, die sich an die Gesetze halten, sollten jedoch willkommen sein.
    - moderat: Kontrolliert man mich deswegen, finde ich das meistens richtig.
-   - stark: Dafür darf ein Herrscher alles verbieten und jeden einsperren, den er für verdächtig hält.
+   - stark: Für ihren Schutz würde ich jederzeit mein Leben geben.
 
-**Negative Seite: unpolitisch, obrigkeitsfern, umstürzlerisch**
+**Negative Seite: unpolitisch, obrigkeitsfern, vaterlandslos**
 
 - Mittel, leicht: Hält sich von Regierung und Landesverteidigung fern, aber nicht völlig.
 - Mittel, moderat: Misstraut der Regierung meistens und beachtet ihre Aufrufe nicht.
-- Mittel, stark: Will jede Regierung stürzen, auch mit Gewalt.
+- Mittel, stark: Ist es völlig egal, ob das eigene Land sicher ist oder untergeht.
 
 1. Ich kümmere mich um mein eigenes Leben statt um die Sicherheit meiner Heimat.
    - leicht: Droht ein Krieg, höre ich mir allerdings an, was darüber berichtet wird.
    - moderat: Mit denen, die dort regieren, will ich meistens nichts zu tun haben.
-   - stark: Die ganze Ordnung dort soll gestürzt werden, auch wenn danach Chaos ausbricht.
+   - stark: Selbst wenn sie morgen erobert wird, ist mir das vollkommen gleichgültig.
 2. Je weniger Macht die Herrschenden haben, desto besser finde ich es.
    - leicht: Ein paar Regeln für das Zusammenleben braucht es trotzdem.
    - moderat: Gibt mir einer von ihnen einen Befehl, misstraue ich ihm normalerweise.
-   - stark: Jeder von ihnen muss gestürzt werden, notfalls mit Gewalt.
+   - stark: Von mir aus braucht ein Land überhaupt keine Führung und keine Soldaten.
 3. Wenn Feinde meine Heimat bedrohen, lebe ich einfach weiter wie bisher.
    - leicht: Geraten Freunde dadurch in Gefahr, helfe ich ihnen jedoch.
    - moderat: Ruft die Obrigkeit zur Verteidigung auf, beachte ich das meistens nicht.
-   - stark: Ich würde die Angreifer sogar hereinlassen, damit sie die Regierung stürzen.
+   - stark: Wer am Ende siegt und regiert, ist mir vollkommen egal.
 
 ### SP Persönliche Sicherheit
 
@@ -582,7 +582,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Achtet wenig auf Gesundheit und Sicherheit, vermeidet aber das Schlimmste.
 - Mittel, moderat: Verzichtet meistens auf Vorsicht und beachtet Warnungen nicht.
-- Mittel, stark: Begibt sich jeden Tag ohne Schutz in Lebensgefahr.
+- Mittel, stark: Achtet niemals auf die eigene Gesundheit oder Sicherheit.
 
 1. Ich esse, trinke und arbeite, wie ich will, auch wenn es meiner Gesundheit schadet.
    - leicht: Geht es mir richtig schlecht, ruhe ich mich allerdings aus.
@@ -591,32 +591,32 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 2. Ich verlasse mich auf mein Glück, statt für meine Sicherheit zu sorgen.
    - leicht: Die Tür schließe ich nachts trotzdem ab.
    - moderat: Warnt mich jemand, glaube ich üblicherweise, dass mir nichts passieren wird.
-   - stark: Brennt es irgendwo oder wird gekämpft, laufe ich jedes Mal ohne Schutz mitten hinein.
+   - stark: Selbst wenn es brennt oder gekämpft wird, treffe ich keinerlei Vorkehrungen.
 3. Zu einem guten Leben gehört für mich, dass es manchmal gefährlich wird.
    - leicht: Sterben möchte ich dabei jedoch nicht.
    - moderat: Auf Vorsichtsmaßnahmen verzichte ich im Allgemeinen, weil sie mich langweilen.
-   - stark: Jeden Tag tue ich etwas, das mich töten könnte.
+   - stark: Ob ich dabei verletzt werde oder sterbe, ist mir vollkommen gleichgültig.
 
 ### AN Ansehen
 
-**Positive Seite: wirkungsbewusst, gesichtswahrend, statusbesessen**
+**Positive Seite: wirkungsbewusst, gesichtswahrend, ansehensversessen**
 
 - Mittel, leicht: Möchte einen guten Eindruck machen, verkraftet aber auch eine Blamage.
 - Mittel, moderat: Verbirgt Fehler und Peinliches meistens, um den eigenen Ruf zu schützen.
-- Mittel, stark: Stellt den eigenen Rang über alles, sogar über das eigene Leben.
+- Mittel, stark: Würde eher sterben, als vor anderen bloßgestellt zu werden.
 
 1. Niemand soll mich jemals bloßstellen.
    - leicht: Macht jemand einen harmlosen Scherz über mich, lache ich allerdings mit.
    - moderat: Ist mir etwas Peinliches passiert, erzähle ich es in der Regel niemandem.
-   - stark: Mein Rang ist mir wichtiger als alles andere, und wer ihn infrage stellt, wird bestraft.
+   - stark: Um das zu verhindern, würde ich alles opfern, was ich besitze.
 2. Ich achte darauf, welchen Eindruck ich auf andere mache.
    - leicht: Verstellen möchte ich mich dafür jedoch nicht.
    - moderat: Redet jemand schlecht über mich, widerspreche ich für gewöhnlich sofort.
-   - stark: Ich denke ununterbrochen daran, wie ich einen höheren Rang als alle übrigen bekomme.
+   - stark: Jedes Wort und jede Bewegung überlege ich mir vorher, damit niemand etwas auszusetzen hat.
 3. Gedemütigt zu werden, wäre für mich kaum zu ertragen.
    - leicht: Nach einigen Tagen würde ich mich trotzdem davon erholen.
    - moderat: Fehler versuche ich meistens zu verbergen.
-   - stark: Lieber würde ich sterben, als meine hohe Stellung zu verlieren.
+   - stark: Lieber würde ich sterben, als vor allen ausgelacht zu werden.
 
 **Negative Seite: unbekümmert, ungeniert, schamlos**
 
@@ -662,20 +662,20 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Legt keinen Wert auf Reichtum, schätzt Geld aber als Mittel für gute Zwecke.
 - Mittel, moderat: Meidet Luxus und teuren Schmuck gewöhnlich.
-- Mittel, stark: Gibt allen Besitz weg und behält nur das Nötigste zum Leben.
+- Mittel, stark: Ist jeder Reichtum völlig egal, auch der eigene.
 
 1. Lieber lebe ich arm und machtlos als reich und mächtig.
    - leicht: Könnte ich Hungernden damit helfen, würde ich Geld jedoch annehmen.
    - moderat: Kostbare Kleidung und Schmuck lehne ich in der Regel ab.
-   - stark: Jede Münze, die ich bekomme, verschenke ich noch am selben Tag.
+   - stark: Selbst ein riesiger Schatz direkt vor mir wäre mir völlig gleichgültig.
 2. Ein einfaches Leben mit wenig Besitz reicht mir völlig.
    - leicht: Für eine Sache, an die ich glaube, gebe ich trotzdem gern Geld aus.
    - moderat: In prächtig geschmückten Räumen fühle ich mich fast immer unwohl.
-   - stark: Ich esse nur trockenes Brot, trinke nur Wasser und schlafe auf dem Boden.
+   - stark: Auch wenn man mir alles Gold der Welt anbietet, lehne ich ab.
 3. Meine Sachen sollen nützlich sein und müssen niemanden beeindrucken.
    - leicht: Hilft ein Kauf Bedürftigen, zahle ich allerdings gern mehr als nötig.
    - moderat: Teure Geschenke machen mich häufig verlegen.
-   - stark: Ich behalte nur die Kleidung, die ich trage, und gebe alles andere weg.
+   - stark: Wie viel sie wert sind, hat mich noch nie auch nur einen Augenblick beschäftigt.
 
 ### DO Macht: Dominanz
 
@@ -698,24 +698,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Entscheidungen überlasse ich selten jemand anderem.
    - stark: Ohne meine Erlaubnis darf niemand sprechen, essen oder den Raum verlassen.
 
-**Negative Seite: befehlsscheu, machtscheu, willenlos**
+**Negative Seite: befehlsscheu, machtscheu, antiautoritär**
 
 - Mittel, leicht: Lässt andere lieber selbst entscheiden, greift bei Bedarf aber ein.
 - Mittel, moderat: Lehnt Führung und Macht über andere in der Regel ab.
-- Mittel, stark: Lässt alles mit sich machen und widerspricht niemals.
+- Mittel, stark: Gibt niemals jemandem eine Anweisung und will über niemanden bestimmen.
 
 1. Jeder soll tun, was er selbst für richtig hält.
    - leicht: Bringt sich jemand in Gefahr, greife ich allerdings ein.
    - moderat: Muss ich für andere entscheiden, ist mir das meistens unangenehm.
-   - stark: Auch über mich darf jeder bestimmen, und ich wehre mich niemals dagegen.
+   - stark: Bittet mich jemand um einen Befehl, bekommt er niemals einen von mir.
 2. Ich freue mich, wenn andere ihren eigenen Willen durchsetzen.
    - leicht: Bittet mich jemand um Rat, bekommt er trotzdem einen.
    - moderat: Eine Gruppe anzuführen, vermeide ich für gewöhnlich.
-   - stark: Ich selbst wünsche mir überhaupt nichts und mache einfach, was man mir sagt.
+   - stark: Über keinen Einzigen würde ich jemals bestimmen, nicht einmal in größter Gefahr.
 3. Ich überlasse es gern anderen, zu bestimmen, was getan wird.
    - leicht: Ist niemand da, der das kann, übernehme ich es jedoch.
    - moderat: Bietet man mir einen hohen Rang an, lehne ich in der Regel ab.
-   - stark: Ich stimme allem zu, was man von mir verlangt, auch wenn es mir schadet.
+   - stark: Selbst wenn mir alle die Herrschaft anbieten, lehne ich jedes Mal ab.
 
 ### LE Leistung
 
@@ -738,24 +738,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Wird jemand mehr bewundert als ich, strenge ich mich gewöhnlich noch stärker an.
    - stark: Die ganze Welt soll meinen Namen kennen, und vorher höre ich nicht auf.
 
-**Negative Seite: geruhsam, ambitionslos, antriebslos**
+**Negative Seite: geruhsam, ambitionslos, erfolgsblind**
 
 - Mittel, leicht: Zieht Ruhe dem Erfolg vor, freut sich aber über Gelungenes.
 - Mittel, moderat: Bemüht sich selten um Erfolg, Titel oder Anerkennung.
-- Mittel, stark: Liegt jeden Tag nur herum und fängt keine Arbeit an.
+- Mittel, stark: Ist jeder Erfolg und jede Anerkennung völlig egal.
 
 1. Mit meinem Leben bin ich so zufrieden, wie es ist.
    - leicht: Macht mir eine Aufgabe Freude, erledige ich sie trotzdem gern.
    - moderat: Einen höheren Rang will ich in der Regel nicht haben.
-   - stark: Ich bleibe am liebsten jeden Tag liegen und tue überhaupt nichts.
+   - stark: Selbst der größte Ruhm der Welt wäre mir vollkommen gleichgültig.
 2. Ruhe und Zeit sind mir mehr wert als Erfolg.
    - leicht: Gelingt mir etwas, freue ich mich jedoch.
    - moderat: An Wettkämpfen nehme ich selten teil, weil ich nicht gewinnen muss.
-   - stark: Selbst wenn mich alle darum bitten, fange ich keine einzige Arbeit an.
+   - stark: Ob ich jemals etwas erreiche, spielt für mich überhaupt keine Rolle.
 3. Was ich geschafft habe, behalte ich für mich.
    - leicht: Bedankt sich jemand bei mir, freut mich das aber.
    - moderat: Um Preise und Titel bemühe ich mich in der Regel nicht.
-   - stark: Ohnehin sehe ich keinen Grund, mich jemals für irgendetwas anzustrengen.
+   - stark: Ob mich jemand dafür bewundert oder verachtet, ist mir vollkommen egal.
 
 ### HE Hedonismus
 
@@ -778,24 +778,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Gibt es gerade keine, suche ich meistens selbst nach einer.
    - stark: Dafür breche ich jedes Versprechen und jedes Verbot.
 
-**Negative Seite: maßvoll, enthaltsam, lustfeindlich**
+**Negative Seite: maßvoll, enthaltsam, genusslos**
 
 - Mittel, leicht: Stellt die Pflicht über das Vergnügen, gönnt sich aber kleine Freuden.
 - Mittel, moderat: Verzichtet gewöhnlich auf Feste, gutes Essen und Rausch.
-- Mittel, stark: Hält jedes Vergnügen für schlecht und will es allen verbieten.
+- Mittel, stark: Verzichtet auf jedes Vergnügen und vermisst dabei nichts.
 
 1. Ich erledige zuerst meine Pflichten, bevor ich mich vergnüge.
    - leicht: Hinterher gönne ich mir allerdings gern eine kleine Freude.
    - moderat: Auch danach verzichte ich meistens auf Feste und gutes Essen.
-   - stark: Spaß ist eine Sünde, und niemand sollte jemals welchen haben.
+   - stark: Weil es immer etwas zu tun gibt, bleibt für Spaß niemals Zeit.
 2. Auf die Freuden des Lebens kann ich gut verzichten.
    - leicht: Bietet man mir etwas Leckeres an, esse ich trotzdem ein wenig davon.
    - moderat: Auf einem Fest trinke und tanze ich in der Regel nicht.
-   - stark: Schon Süßes zu naschen, ist verwerflich und sollte bestraft werden.
+   - stark: Ich lebe völlig ohne sie, und mir fehlt dabei überhaupt nichts.
 3. Gibt es eine Gelegenheit, mich zu vergnügen, arbeite ich lieber weiter.
    - leicht: Lädt mich ein Freund ein, komme ich jedoch mit.
    - moderat: Wird gefeiert, bleibe ich meistens allein und trinke nur Wasser.
-   - stark: Lachen und Tanzen gehören verboten.
+   - stark: Das gilt für jedes Fest, jedes Spiel und jeden freien Tag meines Lebens.
 
 ### ST Stimulation
 
@@ -843,12 +843,12 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Entscheidet selbst über das eigene Leben, berücksichtigt aber auch andere.
 - Mittel, moderat: Lässt sich selten etwas vorschreiben und fragt kaum um Erlaubnis.
-- Mittel, stark: Widersetzt sich jedem Befehl, egal welche Strafe droht.
+- Mittel, stark: Lässt über das eigene Leben niemals jemand anderen entscheiden.
 
 1. Über mein Leben entscheide ich selbst.
    - leicht: Einen guten Rat nehme ich trotzdem an.
    - moderat: Will mir jemand vorschreiben, was ich tun soll, weigere ich mich meistens.
-   - stark: Befiehlt mir jemand etwas, tue ich immer das Gegenteil, egal was mir droht.
+   - stark: Kein Herrscher und kein Gott darf dabei mitreden, nicht ein einziges Mal.
 2. Was ich tue, plane ich unabhängig von anderen.
    - leicht: Betrifft es auch Freunde, spreche ich mich allerdings mit ihnen ab.
    - moderat: Möchte ich fort, gehe ich in der Regel, ohne um Erlaubnis zu bitten.
@@ -856,7 +856,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 3. Was ich mache, will ich jederzeit frei wählen können.
    - leicht: An gegebene Zusagen halte ich mich jedoch.
    - moderat: Eine Aufgabe, die mich für lange Zeit bindet, nehme ich selten an.
-   - stark: Ich befolge keine einzige Vorschrift, auch wenn man mich dafür einsperrt.
+   - stark: Ohne diese Freiheit würde ich lieber sterben als weiterleben.
 
 **Negative Seite: leitbar, initiativlos, weisungsgebunden**
 
@@ -883,16 +883,16 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Bildet sich eigene Meinungen, hört aber auf gute Gründe und Fachleute.
 - Mittel, moderat: Denkt meistens unabhängig und bezweifelt, was andere einfach glauben.
-- Mittel, stark: Bleibt bei der eigenen Überzeugung, auch wenn die ganze Welt widerspricht.
+- Mittel, stark: Übernimmt keine einzige Ansicht, ohne selbst darüber nachgedacht zu haben.
 
 1. Meine Ansichten bilde ich mir unabhängig von anderen.
    - leicht: Nennt mir jemand gute Gründe, ändere ich sie trotzdem.
    - moderat: Was fast alle glauben, bezweifle ich meistens erst einmal.
-   - stark: Auch wenn mir die ganze Welt widerspricht, bleibe ich bei meiner Überzeugung.
+   - stark: Selbst wenn die ganze Welt etwas glaubt, denke ich zuerst selbst darüber nach.
 2. Es ist mir wichtig, eigene Meinungen zu entwickeln.
    - leicht: Weiß ich zu wenig über eine Sache, urteile ich allerdings noch nicht.
    - moderat: Auch über verbotene Fragen denke ich für gewöhnlich frei nach.
-   - stark: Niemand kann mich davon abbringen, weder ein Gelehrter noch ein Gott.
+   - stark: Keine einzige davon habe ich jemals einfach von jemandem übernommen.
 3. Ich finde lieber selbst heraus, wie etwas wirklich ist.
    - leicht: Kennt sich jemand gut damit aus, höre ich ihm jedoch zu.
    - moderat: Erzählt man mir ein Gerücht, glaube ich es meistens nicht.

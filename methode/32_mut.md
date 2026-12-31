@@ -19,7 +19,7 @@
 
 - Mittel, leicht: Stellt sich der eigenen Angst, aber nicht ohne Vorsicht.
 - Mittel, moderat: Handelt meistens auch dann, wenn es Angst macht oder gefährlich ist.
-- Mittel, stark: Geht ohne Zögern in den sicheren Tod, um andere zu retten.
+- Mittel, stark: Stellt sich jeder Angst und jeder Gefahr, sogar dem sicheren Tod.
 
 1. Ich stelle mich meistens meinen Ängsten.
    - leicht: Einige unangenehme Gespräche schiebe ich trotzdem auf.
@@ -32,15 +32,15 @@
 3. Andere beschreiben mich als mutig.
    - leicht: Beim Anblick einer Spinne erschrecke ich allerdings.
    - moderat: In Gefahr bleiben die meisten fast immer in meiner Nähe.
-   - stark: Ich habe schon oft mein Leben gewagt, um Fremde zu retten.
+   - stark: Noch nie bin ich vor etwas davongelaufen, nicht einmal vor dem Tod.
 4. Ich tue etwas auch dann, wenn es gefährlich aussieht.
    - leicht: Vorher überlege ich trotzdem, wie ich wieder heil herauskomme.
    - moderat: Heikle Aufträge lehne ich selten ab.
-   - stark: Um jemanden zu retten, laufe ich sogar mitten durch ein Feuer.
+   - stark: Selbst mitten durch ein Feuer würde ich gehen, ohne anzuhalten.
 5. Wenn Gefahr droht, handle ich mutig.
    - leicht: In völliger Dunkelheit gelingt mir das jedoch weniger gut.
    - moderat: Häufig gehe ich voran, und andere folgen mir.
-   - stark: Ich stelle mich allein gegen hundert Angreifer, damit alle anderen fliehen können.
+   - stark: Selbst allein gegen hundert Angreifer bleibe ich stehen.
 6. Wenn ich vor etwas Angst habe, tue ich es trotzdem.
    - leicht: Bis ich damit beginne, dauert es allerdings etwas länger.
    - moderat: Üblicherweise atme ich vorher einmal tief durch und fange dann an.
@@ -64,7 +64,7 @@
 11. Tapferkeit gehört zu meinen Stärken.
    - leicht: Verletzt werden möchte ich trotzdem nicht.
    - moderat: Meistens bleibe ich auch in großer Gefahr ruhig.
-   - stark: Bei einem Unglück bringe ich zuerst alle anderen in Sicherheit und mich selbst zuletzt.
+   - stark: Es gibt nichts, dem ich mich nicht stellen würde, nicht einmal dem sicheren Tod.
 12. Dem, was ich fürchte, stelle ich mich lieber, als später den Schaden zu haben.
    - leicht: Einen günstigen Zeitpunkt warte ich dafür allerdings ab.
    - moderat: Gewöhnlich wird es nur schlimmer, wenn ich ausweiche.
@@ -74,109 +74,109 @@
 
 - Mittel, leicht: Meidet, was Angst macht, versucht es manchmal aber doch.
 - Mittel, moderat: Flieht bei Angst meistens oder sucht eine Ausrede.
-- Mittel, stark: Rettet bei Gefahr nur sich selbst und lässt alle anderen sterben.
+- Mittel, stark: Flieht vor allem, was Angst macht, auch zum eigenen Schaden.
 
 1. Macht mir der Gedanke an etwas Angst, vermeide ich es meistens.
    - leicht: Wenn es nur um eine Kleinigkeit geht, versuche ich es jedoch.
    - moderat: In der Regel finde ich eine Ausrede, wenn etwas Mut verlangt.
-   - stark: Das tue ich auch dann, wenn andere deswegen sterben müssen.
+   - stark: Selbst wenn ich dadurch alles verliere, mache ich niemals eine Ausnahme.
 2. Von allem, was mir Angst macht, versuche ich wegzukommen.
    - leicht: Wenn mich jemand beschützt, bleibe ich allerdings da.
    - moderat: Oft halte ich mich in der Nähe des Ausgangs auf, damit ich schnell fliehen kann.
-   - stark: Dabei stoße ich sogar Verletzte und Kinder zur Seite.
+   - stark: Selbst Haus und Besitz lasse ich dafür sofort zurück.
 3. Ich würde mich selbst als Angsthasen bezeichnen.
    - leicht: Einige Male habe ich mich trotzdem etwas getraut.
    - moderat: Bei lauten Geräuschen zucke ich meist zusammen.
-   - stark: Ich würde jeden verraten, um selbst in Sicherheit zu sein.
+   - stark: Selbst vor dem eigenen Schatten laufe ich jedes Mal davon.
 4. Dem, was ich fürchte, gehe ich aus dem Weg, selbst wenn mir das schadet.
    - leicht: Wenn mich jemand begleitet, versuche ich es jedoch.
    - moderat: Normalerweise hoffe ich, dass es von allein vorbeigeht.
-   - stark: Ich würde sogar andere an meiner Stelle in den Tod schicken.
+   - stark: Lieber verliere ich alles, was ich besitze, als mich dem zu stellen.
 5. Wenn ich Angst bekomme, laufe ich meistens davon.
    - leicht: Vor manchen Dingen bleibe ich trotzdem stehen.
    - moderat: Bedrohliche Orte meide ich oft schon im Voraus.
-   - stark: Wer dann meine Hilfe braucht, den lasse ich im Stich.
+   - stark: Dann halte ich erst an, wenn ich vor Erschöpfung umfalle.
 6. Wenn ich schreckliche Angst habe, breche ich ab, egal was noch zu tun ist.
    - leicht: Wenn jemand in Not ist, halte ich jedoch etwas länger durch.
    - moderat: Fast immer bitte ich andere, meine Aufgabe zu Ende zu bringen.
-   - stark: Ich fliehe auch dann, wenn jemand dadurch stirbt.
+   - stark: Dann bringt mich nichts auf der Welt dorthin zurück.
 7. Andere wissen, dass ich mich schnell fürchte.
    - leicht: In vertrauter Umgebung bin ich trotzdem ruhig.
    - moderat: Üblicherweise erschrecke ich schon, wenn jemand unerwartet hereinkommt.
-   - stark: Wenn es im Laub raschelt, renne ich davon und lasse alle zurück.
+   - stark: Selbst wenn nur das Laub raschelt, renne ich sofort davon.
 8. Von allem, was gefährlich aussieht, halte ich mich fern.
    - leicht: Bei einer harmlosen Mutprobe mache ich jedoch mit.
    - moderat: Häufig kehre ich um, sobald mich jemand warnt.
-   - stark: Auch wenn dort jemand um Hilfe schreit, gehe ich nicht hin.
+   - stark: Selbst für einen riesigen Schatz würde ich dort keinen Schritt machen.
 9. Wenn es gefährlich wird, lasse ich andere vorgehen.
    - leicht: Um Verletzte kümmere ich mich danach allerdings.
    - moderat: Im Allgemeinen halte ich mich dann ganz hinten auf.
-   - stark: Sobald sie draußen sind, verriegle ich die Tür und lasse sie nie wieder herein.
+   - stark: Selbst wenn mich alle dafür verachten, gehe ich niemals mit.
 10. Sobald ich vor etwas Angst habe, lasse ich es bleiben.
    - leicht: Manchmal versuche ich es trotzdem kurz.
    - moderat: Für gewöhnlich nehme ich mir dann eine leichtere Aufgabe vor.
-   - stark: Das gilt ohne Ausnahme, selbst wenn ich andere damit ins Unglück stürze.
+   - stark: Das gilt ohne Ausnahme, selbst wenn ich dadurch alles verliere.
 11. Vor allem, was mir Angst macht, drücke ich mich, selbst wenn es einen wichtigen Grund dafür gibt.
    - leicht: Wenn mir jemand lange gut zuredet, versuche ich es jedoch.
    - moderat: Meistens sage ich dann, dass ich krank oder zu müde bin.
-   - stark: Ich würde es nicht einmal tun, um ein Leben zu retten.
+   - stark: Selbst wenn mein eigenes Glück davon abhängt, tue ich es niemals.
 12. Sobald mir etwas Angst einjagt, laufe ich weg.
    - leicht: Nach einer Weile sehe ich allerdings vorsichtig nach, was es war.
    - moderat: Gewöhnlich komme ich erst wieder, wenn alles ruhig ist.
-   - stark: Ich warne niemanden, auch wenn alle anderen dort umkommen.
+   - stark: Dann kehre ich niemals zurück, auch wenn ich dort alles liegen gelassen habe.
 
 ### KM2 Sozialer Mut
 
-**Positive Seite: freimütig, couragiert, unverfroren**
+**Positive Seite: freimütig, couragiert, löwenherzig**
 
 - Mittel, leicht: Sagt Unbequemes offen, auch wenn es anderen missfällt, bleibt aber rücksichtsvoll.
 - Mittel, moderat: Spricht Fehler und Bedenken meistens offen aus, trotz möglicher Nachteile.
-- Mittel, stark: Sagt jedem Herrscher vor allen Leuten die Meinung, ohne jede Scheu.
+- Mittel, stark: Spricht jeden Fehler und jedes Unrecht offen an, egal was es kostet.
 
 1. Macht jemand etwas falsch, sage ich es einem Vorgesetzten, auch wenn es eine Freundschaft kostet.
    - leicht: Vorher rede ich allerdings mit der Person selbst.
    - moderat: In der Regel spreche ich unangenehme Wahrheiten gleich aus.
-   - stark: Danach erzähle ich es auch allen anderen und nenne laut den Namen.
+   - stark: Das gilt immer, selbst wenn mir danach niemand mehr die Hand gibt.
 2. Vorschläge zur Verbesserung mache ich auch dann, wenn andere beleidigt sein könnten.
    - leicht: Ich drücke mich dabei jedoch höflich aus.
    - moderat: Selten schweige ich, um die gute Stimmung zu erhalten.
-   - stark: Selbst einem Herrscher sage ich ungefragt ins Gesicht, dass er alles falsch macht.
+   - stark: Selbst einem Herrscher würde ich sie machen, auch unter Todesdrohung.
 3. Wenn ich etwas nicht verstehe, frage ich nach, auch wenn die Frage dumm klingt.
    - leicht: Ich warte allerdings, bis die anderen ausgeredet haben.
    - moderat: Wenn deswegen jemand lacht, macht mir das meist nichts aus.
-   - stark: Ich unterbreche jede Rede, so oft ich will, und verlange sofort eine Antwort.
+   - stark: Selbst wenn tausend Leute mich auslachen, höre ich erst auf, wenn ich es weiß.
 4. Ich würde ein Vorhaben leiten, das scheitern könnte, selbst wenn mein Ansehen darunter leidet.
    - leicht: Erfahrene Leute hätte ich dabei trotzdem gern an meiner Seite.
    - moderat: Unbeliebte Aufgaben übernehme ich oft freiwillig.
-   - stark: Vor der ganzen Versammlung würde ich verlangen, dass man nur mir die Führung gibt.
+   - stark: Dass mich danach jeder verspottet, würde mich niemals davon abhalten.
 5. Wenn jemand grob zu anderen ist, sage ich etwas dagegen, egal wen ich damit verärgere.
    - leicht: Wenn Freunde nur miteinander scherzen, halte ich mich jedoch heraus.
    - moderat: Normalerweise fordere ich sofort eine Entschuldigung.
-   - stark: Selbst einem Herrscher würde ich vor seinem ganzen Hof den Mund verbieten.
+   - stark: Selbst einen Herrscher würde ich vor seinem ganzen Hof zurechtweisen.
 6. Untergebene weise ich auf Regelverstöße hin, auch wenn sie mich dafür nicht mögen.
    - leicht: Beim ersten Mal bleibe ich allerdings freundlich.
    - moderat: Fast immer ist es mir wichtiger, ehrlich zu sein, als beliebt zu sein.
-   - stark: Ich stelle jeden Einzelnen vor allen anderen bloß, und zwar jedes Mal.
+   - stark: Keinen einzigen lasse ich durchgehen, auch wenn mich danach alle hassen.
 7. Meine Bedenken spreche ich aus, selbst wenn man mich für zu düster hält.
    - leicht: Meistens schlage ich jedoch auch eine Lösung vor.
    - moderat: In der Regel widerspreche ich, wenn jemand Schwierigkeiten verschweigt.
-   - stark: Mitten in einem Fest rufe ich laut, dass alles scheitern wird.
+   - stark: Selbst wenn man mich dafür verstößt, verschweige ich kein einziges davon.
 8. Wer die Gruppe stört, den stelle ich zur Rede, auch wenn unser Verhältnis darunter leidet.
    - leicht: Zuerst spreche ich trotzdem mit ihm allein.
    - moderat: Selten deute ich nur an, was ich meine, sondern sage es offen.
-   - stark: Vor allen anderen beschimpfe ich ihn, bis er geht.
+   - stark: Selbst wenn er mir mit dem Tod droht, lasse ich nicht davon ab.
 9. Einen Fehler gebe ich zu, auch wenn ich dann unfähig wirke.
    - leicht: Manchmal warte ich damit allerdings bis zum nächsten Tag.
    - moderat: Selten suche ich nach Ausreden.
-   - stark: Ich verkünde ihn laut vor allen Leuten, ohne mich im Geringsten zu schämen.
+   - stark: Das gilt für jeden einzelnen, sogar wenn ich dadurch alles verliere.
 10. Ich melde mich freiwillig, um vor Publikum zu sprechen, auch wenn ich mich blamieren könnte.
    - leicht: Kurz vorher bin ich jedoch aufgeregt.
    - moderat: Wenn jemand dazwischenruft, werde ich selten unsicher.
-   - stark: Ohne Einladung stelle ich mich vor jede Menge und höre erst auf, wenn ich will.
+   - stark: Auch wenn tausend Leute mich auspfeifen, spreche ich bis zum Ende.
 11. Ich sage jemandem ehrlich, wie gut er arbeitet, selbst wenn eine Freundschaft daran zerbricht.
    - leicht: Was gut gelungen ist, erwähne ich dabei allerdings zuerst.
    - moderat: Üblicherweise verschweige ich keinen Fehler.
-   - stark: Schlechtes nenne ich vor allen Leuten schlecht, auch wenn mich danach jeder hasst.
+   - stark: Keinen einzigen Mangel lasse ich dabei jemals aus.
 
 **Negative Seite: gehemmt, kleinlaut, mundtot**
 

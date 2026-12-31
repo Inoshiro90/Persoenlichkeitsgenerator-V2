@@ -21,7 +21,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Leidet unter eigener Benachteiligung, zeigt aber manchmal Verständnis.
 - Mittel, moderat: Ärgert sich meistens lange, wenn andere bevorzugt werden.
-- Mittel, stark: Verzeiht eine eigene Benachteiligung niemals und hasst alle Beteiligten.
+- Mittel, stark: Vergisst eine eigene Benachteiligung niemals und bleibt für immer verärgert.
 
 1. Bekommen andere etwas, das mir zusteht, stört mich das.
    - leicht: Wenn es jemand dringender braucht als ich, verstehe ich das jedoch.
@@ -30,11 +30,11 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 2. Es ärgert mich, wenn andere eine Belohnung bekommen, die ich verdient habe.
    - leicht: Einem guten Freund gönne ich sie allerdings.
    - moderat: Üblicherweise beglückwünsche ich sie dann nur kurz und ohne zu lächeln.
-   - stark: Danach hasse ich sie und alle, die ihnen zugejubelt haben.
+   - stark: Selbst auf dem Sterbebett werde ich mich noch darüber ärgern.
 3. Ich kann es schwer ertragen, wenn andere von mir profitieren und mir nichts zurückgeben.
    - leicht: Bei kleinen Gefälligkeiten stört es mich jedoch nicht.
    - moderat: Im Allgemeinen helfe ich ihnen danach nicht mehr.
-   - stark: Dafür räche ich mich an jedem Einzelnen, auch wenn es Jahre dauert.
+   - stark: Keinen einzigen Fall davon werde ich jemals vergessen, solange ich lebe.
 4. Ich kann lange nicht vergessen, wenn ich in Ordnung bringen muss, was andere nachlässig gemacht haben.
    - leicht: Wenn sich jemand dafür entschuldigt, ärgere ich mich allerdings weniger.
    - moderat: Für gewöhnlich rede ich dann eine Weile kaum mit ihnen.
@@ -46,7 +46,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 6. Es ärgert mich, wenn es anderen unverdient besser geht als mir.
    - leicht: Ein Unglück wünsche ich ihnen jedoch nicht.
    - moderat: Meistens habe ich schlechte Laune, wenn ich mich mit ihnen vergleiche.
-   - stark: Ich hasse sie so sehr, dass mich schon ihr Lachen wütend macht.
+   - stark: Daran denke ich jeden Tag, und der Ärger wird niemals kleiner.
 7. Es belastet mich, wenn ich hart für etwas arbeiten muss, das andere ohne Mühe bekommen.
    - leicht: Stolz auf meine Leistung bin ich allerdings.
    - moderat: Gewöhnlich beklage ich mich darüber.
@@ -58,30 +58,30 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 9. Es belastet mich, wenn ich für etwas getadelt werde, das andere ungestraft tun dürfen.
    - leicht: Wenn es mir jemand freundlich sagt, stört es mich allerdings weniger.
    - moderat: Oft zähle ich dann auf, wer dasselbe getan hat.
-   - stark: Mit allen, die daran beteiligt waren, spreche ich nie wieder ein Wort.
+   - stark: Kein einziges solches Wort werde ich jemals vergessen.
 10. Schlechter behandelt zu werden als andere, macht mich wütend.
    - leicht: Wenn jemand krank ist und mehr Hilfe braucht, verstehe ich das trotzdem.
    - moderat: Meist beschwere ich mich sofort darüber.
-   - stark: Schon nach dem ersten Mal bin ich für immer mit allen Beteiligten verfeindet.
+   - stark: Dieser Zorn hört niemals auf, egal wie viele Jahre vergehen.
 
 **Negative Seite: gutwillig, klaglos, anspruchslos**
 
 - Mittel, leicht: Stört sich kaum an eigener Benachteiligung, hat aber eine Grenze.
 - Mittel, moderat: Beschwert sich selten über eigene Benachteiligung und gönnt anderen den Vorteil.
-- Mittel, stark: Lässt sich alles wegnehmen und verlangt niemals etwas dafür.
+- Mittel, stark: Stört sich an keiner eigenen Benachteiligung, egal wie groß sie ist.
 
 1. Wenn andere etwas bekommen, das mir zusteht, gönne ich es ihnen.
    - leicht: Wenn ich es selbst dringend brauche, sage ich das allerdings.
    - moderat: Neidisch werde ich dabei selten.
-   - stark: Sie dürfen auch noch alles andere nehmen, was ich besitze.
+   - stark: Selbst wenn es ein ganzes Vermögen ist, denke ich keinen Augenblick daran zurück.
 2. Ob ich für meine Verdienste belohnt werde oder ein anderer, ist mir gleichgültig.
    - leicht: Über ein Dankeschön würde ich mich jedoch freuen.
    - moderat: Selten weise ich darauf hin, was ich geleistet habe.
-   - stark: Ich brauche überhaupt nichts, weder Lohn noch Lob.
+   - stark: Das gilt sogar für den größten Erfolg meines Lebens.
 3. Wer von mir profitieren will, darf das gern tun.
    - leicht: Zu unverschämt sollte er dabei trotzdem nicht sein.
    - moderat: Selten verlange ich eine Gegenleistung.
-   - stark: Er kann mir alles nehmen, und ich bitte ihn um nichts.
+   - stark: Auch wenn er dadurch reich wird und ich arm bleibe, stört mich das niemals.
 4. Wenn andere etwas nachlässig machen, bringe ich es gern für sie in Ordnung.
    - leicht: Nach dem zehnten Mal bitte ich sie allerdings um mehr Sorgfalt.
    - moderat: Selten beschwere ich mich darüber.
@@ -93,7 +93,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 6. Dass es anderen unverdient besser geht als mir, nehme ich gelassen.
    - leicht: Umgekehrt würde es mir allerdings mehr gefallen.
    - moderat: Normalerweise freue ich mich über das, was ich habe.
-   - stark: Von mir aus können sie auch noch meinen ganzen Besitz bekommen.
+   - stark: Haben sie alles und ich gar nichts, ist mir das vollkommen recht.
 7. Ich arbeite gern hart für etwas, auch wenn andere es ohne Mühe bekommen.
    - leicht: Eine Pause brauche ich dabei jedoch.
    - moderat: Fast immer macht mir schon die Tätigkeit selbst Freude.
@@ -105,7 +105,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 9. Einen ungerechten Tadel vergesse ich sofort wieder.
    - leicht: Kurz widersprechen möchte ich trotzdem.
    - moderat: Üblicherweise verzichte ich darauf, mich zu rechtfertigen.
-   - stark: Selbst wenn man mich dafür unschuldig einsperrt, bitte ich um nichts.
+   - stark: Selbst wenn man mich unschuldig einsperrt, ärgere ich mich keinen Augenblick.
 10. Ich kann gut damit leben, wenn ich schlechter behandelt werde als andere.
    - leicht: Beschimpfen lasse ich mich jedoch nicht.
    - moderat: Selten bitte ich um etwas Besonderes.
@@ -160,52 +160,52 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Normalerweise verteidige ich ihn vor allen Anwesenden.
    - stark: Mir fehlen die Worte, und ich werde es nie verstehen.
 
-**Negative Seite: desinteressiert, kaltschnäuzig, hartherzig**
+**Negative Seite: desinteressiert, kaltschnäuzig, unrechtsblind**
 
 - Mittel, leicht: Kümmert sich kaum um Unrecht an anderen, außer bei Freunden.
 - Mittel, moderat: Bleibt meistens gleichgültig, wenn anderen Unrecht geschieht.
-- Mittel, stark: Verspottet alle, denen Unrecht geschieht, und lässt sie sterben.
+- Mittel, stark: Bleibt bei jedem Unrecht an anderen vollkommen gleichgültig.
 
 1. Wer etwas Unverdientes bekommt, hat eben Glück gehabt.
    - leicht: Etwas davon abgeben könnte er trotzdem.
    - moderat: Fast immer finde ich es unnötig, sich darüber aufzuregen.
-   - stark: Wer es stattdessen verdient hätte, soll aufhören zu jammern und verschwinden.
+   - stark: Dass dafür ein anderer leer ausgeht und verhungert, beschäftigt mich niemals.
 2. Wenn jemand eine verdiente Belohnung nicht bekommt, zucke ich mit den Schultern.
    - leicht: Bei einem Freund frage ich jedoch nach, warum das so ist.
    - moderat: Üblicherweise kümmere ich mich nur um meinen eigenen Lohn.
-   - stark: Wenn er deswegen weint, lache ich ihn aus.
+   - stark: Selbst wenn er sein Leben dafür gewagt hat, berührt mich das niemals.
 3. Wenn jemand andere geschickt ausnutzt, bewundere ich seine Klugheit.
    - leicht: Bei Kindern finde ich das allerdings falsch.
    - moderat: Im Allgemeinen denke ich, dass die Betroffenen selbst schuld sind.
-   - stark: Wer schwach ist, hat nichts Besseres verdient.
+   - stark: Was dabei aus den Betrogenen wird, habe ich mich noch nie gefragt.
 4. Wer in Ordnung bringen muss, was andere nachlässig gemacht haben, den habe ich schnell wieder vergessen.
    - leicht: Wenn ich ihn sehe, grüße ich ihn trotzdem freundlich.
    - moderat: Selten beschäftigt mich, womit sich andere abmühen.
-   - stark: Ich lasse ihn auch noch meine Arbeit tun, bis er zusammenbricht.
+   - stark: Ob er daran zerbricht, ist mir vollkommen egal.
 5. Wie viele Gelegenheiten andere bekommen, sich zu entfalten, ist mir gleichgültig.
    - leicht: Bei meinen Freunden sehe ich das jedoch anders.
    - moderat: Selten habe ich Mitleid, wenn jemand etwas nicht werden konnte.
-   - stark: Von mir aus können sie alle ihr Leben lang im Elend bleiben.
+   - stark: Selbst wenn jemand nie eine einzige erhält, kümmert mich das überhaupt nicht.
 6. Dass es manchen unverdient schlecht geht, halte ich für ganz normal.
    - leicht: Wenn mich jemand um eine Spende bittet, gebe ich allerdings etwas.
    - moderat: Für gewöhnlich berührt es mich wenig, wenn ich davon höre.
-   - stark: Wer sich selbst nicht helfen kann, soll eben zugrunde gehen.
+   - stark: Auch verhungernde Unschuldige beschäftigen mich keinen einzigen Augenblick.
 7. Wenn sich jemand für etwas plagt, das andere ohne Mühe bekommen, sehe ich ungerührt zu.
    - leicht: Ein paar aufmunternde Worte sage ich ihm jedoch.
    - moderat: Selten komme ich auf den Gedanken, ihm zu helfen.
-   - stark: Wenn er vor Erschöpfung zusammenbricht, lasse ich ihn liegen.
+   - stark: Selbst wenn er vor Erschöpfung zusammenbricht, lässt mich das völlig kalt.
 8. Wenn jemand grundlos bevorzugt wird, nehme ich das mit einem Achselzucken hin.
    - leicht: Wenn ein Freund dadurch benachteiligt wird, ärgert es mich trotzdem.
    - moderat: Häufig langweilt es mich, wenn sich jemand darüber beschwert.
-   - stark: Wer darunter leidet, soll still sein und mich in Ruhe lassen.
+   - stark: Ob alle anderen dafür leiden müssen, ist mir vollkommen egal.
 9. Wenn andere ungerecht getadelt werden, bleibe ich ungerührt.
    - leicht: Danach nicke ich ihnen allerdings aufmunternd zu.
    - moderat: Meistens bin ich einfach erleichtert, dass ich selbst verschont wurde.
-   - stark: Auch wenn jemand unschuldig hingerichtet wird, empfinde ich kein Mitleid.
+   - stark: Auch wenn jemand unschuldig hingerichtet wird, lässt mich das völlig kalt.
 10. Wenn andere schlecht behandelt werden, kümmere ich mich um meine eigenen Angelegenheiten.
    - leicht: Werden sie geschlagen, hole ich jedoch Hilfe.
    - moderat: Gewöhnlich denke ich, dass sie das unter sich klären sollen.
-   - stark: Von mir aus können sie sterben, solange sie dabei leise sind.
+   - stark: Geschieht es direkt neben mir, sehe ich nicht einmal hin.
 
 | **KG1** Unrecht gegen mich | **3 4 1 6 5** 5 2 6 2 | 34 | +1 leicht positiv |
 

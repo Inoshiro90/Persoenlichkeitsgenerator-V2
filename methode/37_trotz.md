@@ -79,7 +79,7 @@
 
 - Mittel, leicht: Hält sich gern an Regeln und Ratschläge, entscheidet manches aber selbst.
 - Mittel, moderat: Tut meistens, was andere raten oder verlangen.
-- Mittel, stark: Gehorcht jedem Befehl, auch wenn es das eigene Leben kostet.
+- Mittel, stark: Spürt bei keiner Vorschrift und keinem Verbot auch nur den kleinsten Widerstand.
 
 1. An Vorschriften halte ich mich gern.
    - leicht: Bei unsinnigen frage ich trotzdem nach.
@@ -96,11 +96,11 @@
 4. Von anderen abhängig zu sein, finde ich beruhigend.
    - leicht: Einige Dinge möchte ich trotzdem allein erledigen.
    - moderat: Meist fühle ich mich wohl, wenn sich jemand um mich kümmert.
-   - stark: Ich tue nur, was mir jemand befiehlt, und sonst gar nichts.
+   - stark: Nie wieder etwas selbst zu entscheiden, würde mich überhaupt nicht stören.
 5. Über Ratschläge von anderen freue ich mich.
    - leicht: Jeden befolge ich allerdings nicht.
    - moderat: Normalerweise probiere ich gleich aus, was man mir empfiehlt.
-   - stark: Ich tue alles, was man mir sagt, auch wenn es mir schadet.
+   - stark: Selbst beim hundertsten am selben Tag fühle ich mich niemals bevormundet.
 6. Ich bin zufrieden, wenn mir andere eine Entscheidung abnehmen.
    - leicht: Meine Kleidung suche ich jedoch selbst aus.
    - moderat: Fast immer bin ich mit dem einverstanden, was sie vorschlagen.
@@ -108,7 +108,7 @@
 7. Wenn mich jemand auf etwas hinweist, das ich längst weiß, bedanke ich mich dafür.
    - leicht: Nach dem fünften Mal seufze ich allerdings leise.
    - moderat: Häufig denke ich, dass er mir nur helfen will.
-   - stark: Dann lasse ich mir alles noch einmal erklären und gehorche ihm Wort für Wort.
+   - stark: Selbst wenn er es mir hundertmal erklärt, ärgere ich mich niemals darüber.
 8. Je weniger Auswahl ich habe, desto zufriedener bin ich.
    - leicht: Zwischen zwei Dingen möchte ich jedoch wählen können.
    - moderat: Üblicherweise nehme ich, was gerade da ist.
@@ -116,15 +116,15 @@
 9. Empfehlungen befolge ich in der Regel.
    - leicht: Wenn mir eine seltsam vorkommt, frage ich trotzdem nach.
    - moderat: Im Allgemeinen verlasse ich mich darauf, dass andere es besser wissen.
-   - stark: Wenn jemand sagt, dass ich von einer Klippe springen soll, springe ich.
+   - stark: Auch wenn sie mir unsinnig erscheinen, mache ich niemals das Gegenteil.
 10. Ich tue gern das, was andere für mich geplant haben.
    - leicht: Kleinigkeiten ändere ich allerdings manchmal.
    - moderat: Für gewöhnlich verzichte ich dafür auf eigene Wünsche.
-   - stark: Ich gehorche auch dann, wenn ich dadurch alles verliere.
+   - stark: Noch nie habe ich mich dagegen gewehrt, kein einziges Mal.
 11. Andere können mich leicht beeinflussen.
    - leicht: Bei meinem Glauben gelingt ihnen das jedoch nicht.
    - moderat: Meistens schließe ich mich dem an, der zuletzt gesprochen hat.
-   - stark: Sie können mit mir machen, was sie wollen.
+   - stark: Noch nie habe ich mich dagegen gesträubt, nicht einen Augenblick.
 12. Wenn mir jemand ein Vorbild vorhält, versuche ich, genauso zu werden.
    - leicht: Ganz erreichen kann ich es allerdings nicht.
    - moderat: Gewöhnlich frage ich mich, was es an meiner Stelle tun würde.
@@ -132,10 +132,10 @@
 13. Wenn mich jemand zu etwas zwingt, gebe ich nach.
    - leicht: Gern tue ich es trotzdem nicht.
    - moderat: In der Regel denke ich, dass Widerstand nur Ärger bringt.
-   - stark: Danach bedanke ich mich sogar und bitte um den nächsten Befehl.
+   - stark: Innerlich sträube ich mich dabei niemals, auch nicht im Geringsten.
 14. Mich freut es, wenn sich alle an die Regeln der Gemeinschaft halten.
    - leicht: Einen kleinen Verstoß verzeihe ich jedoch.
    - moderat: Oft achte ich besonders darauf, es selbst richtig zu machen.
-   - stark: Alle sollen das Gleiche tragen, das Gleiche sagen und jedem Befehl folgen.
+   - stark: Selbst die strengste davon stört mich niemals auch nur ein wenig.
 
 | **KW1** Trotz | **4 6 6 5 3 6 3 2 4** | 39 | +3 stark positiv |

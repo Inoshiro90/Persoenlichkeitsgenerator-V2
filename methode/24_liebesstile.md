@@ -105,16 +105,16 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Flirtet gern und legt sich ungern fest, bleibt bei Wichtigem aber ehrlich.
 - Mittel, moderat: Flirtet häufig mit mehreren und verspricht selten Treue.
-- Mittel, stark: Gewinnt die Liebe vieler nur, um jeden danach zu verlassen.
+- Mittel, stark: Legt sich in der Liebe niemals fest und spielt immer mit mehreren.
 
 1. Ich lasse einen Partner gern darüber rätseln, wie ernst ich es mit ihm meine.
    - leicht: Wenn er mich direkt danach fragt, antworte ich jedoch ehrlich.
    - moderat: Häufig flirte ich vor seinen Augen mit anderen.
-   - stark: Sobald er mir seine Liebe gesteht, verlasse ich ihn für den Nächsten.
+   - stark: Die Wahrheit erfährt er von mir niemals, selbst wenn er mich anfleht.
 2. Ich finde, dass ich vor einem Partner Geheimnisse haben darf.
    - leicht: Etwas wirklich Wichtiges sage ich ihm trotzdem.
    - moderat: Von meinen Flirts mit anderen erzähle ich ihm im Allgemeinen nichts.
-   - stark: Ich verspreche drei Leuten gleichzeitig die Ehe und heirate keinen davon.
+   - stark: Von keinem einzigen Geliebten würde ich ihm jemals erzählen.
 3. Wenn ich zwei Geliebte hätte, würde ich verhindern, dass sie voneinander erfahren.
    - leicht: Nach einiger Zeit würde ich mich allerdings für einen entscheiden.
    - moderat: Für gewöhnlich wird mir einer allein schnell langweilig.
@@ -122,19 +122,19 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 4. Wenn eine Liebesbeziehung endet, geht es mir ziemlich schnell wieder gut.
    - leicht: Ein paar Tage lang bin ich jedoch traurig.
    - moderat: Meistens flirte ich schon kurz darauf mit jemand anderem.
-   - stark: Ich gehe immer als Erstes und lache darüber, wenn der andere weint.
+   - stark: Noch am selben Tag habe ich drei neue Liebschaften.
 5. Ein Partner wäre wütend, wenn er wüsste, was ich mit anderen mache.
    - leicht: Mehr als ein paar Küsse sind es allerdings nicht.
    - moderat: Wenn mir jemand gefällt, flirte ich gewöhnlich sofort.
-   - stark: Ich möchte, dass sich möglichst viele nach mir sehnen, und dann verlasse ich sie.
+   - stark: Kein einziger von ihnen wird jemals erfahren, wie viele es wirklich sind.
 6. Wenn ein Partner mich zu sehr braucht, verbringe ich lieber weniger Zeit mit ihm.
    - leicht: Sobald ich ihn vermisse, komme ich trotzdem zurück.
    - moderat: Feste Versprechen gebe ich in der Regel nicht.
-   - stark: Wenn er mich wirklich liebt, trenne ich mich sofort von ihm.
+   - stark: Sobald er von Heirat spricht, bin ich für immer verschwunden.
 7. Es macht mir Spaß, mit mehreren Leuten gleichzeitig zu flirten.
    - leicht: Ich achte jedoch darauf, dass dabei niemand verletzt wird.
    - moderat: Oft gefällt mir morgen schon jemand anderes als heute.
-   - stark: Je mehr von ihnen meinetwegen weinen, desto besser fühle ich mich.
+   - stark: Bei jedem Fest erobere ich so viele, wie ich nur kann.
 
 **Negative Seite: eindeutig, treu, unverbrüchlich**
 
@@ -173,11 +173,11 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 ### Q3 Freundschaftliche Liebe
 
-**Positive Seite: kumpelhaft, kameradschaftlich, seelenverwandt**
+**Positive Seite: kumpelhaft, kameradschaftlich, freundschaftsgebunden**
 
 - Mittel, leicht: Liebt am liebsten gute Freunde, verliebt sich manchmal aber auch schneller.
 - Mittel, moderat: Liebt meistens erst nach langer Freundschaft und gemeinsamen Erlebnissen.
-- Mittel, stark: Kann nur eine Person lieben, die jeden Gedanken und jedes Gefühl teilt.
+- Mittel, stark: Kann nur jemanden lieben, mit dem schon lange eine tiefe Freundschaft besteht.
 
 1. Es ist schwer zu sagen, wo genau Freundschaft endet und Liebe beginnt.
    - leicht: Einen Kuss auf den Mund gebe ich allerdings nicht jedem.
@@ -190,23 +190,23 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 3. Wenn ich jemanden liebe, möchte ich immer mit ihm befreundet bleiben.
    - leicht: Nach einer Trennung brauche ich trotzdem etwas Abstand.
    - moderat: Dass wir einander helfen, ist mir gewöhnlich wichtiger als Leidenschaft.
-   - stark: Unsere Seelen gehören zusammen, schon seit der Zeit vor unserer Geburt.
+   - stark: Ohne diese Freundschaft wäre für mich alles sofort vorbei.
 4. Ich finde, dass die beste Liebe aus einer langen Freundschaft entsteht.
    - leicht: Manchmal geht es allerdings auch schneller.
    - moderat: Mit jemandem, der schon viel mit mir erlebt hat, fühle ich mich meistens wohl.
-   - stark: Meine Seele und die des anderen müssen sich vollkommen gleichen.
+   - stark: Eine andere Art gibt es für mich überhaupt nicht.
 5. Meine Freundschaften werden mit der Zeit allmählich zu Liebe.
    - leicht: Bei einigen geschieht das jedoch nie.
    - moderat: Gemeinsame Arbeit und gemeinsame Reisen bringen mich anderen gewöhnlich näher.
-   - stark: Am Ende fühlen wir beide immer dasselbe, als hätten wir nur eine Seele.
+   - stark: Auf keinem anderen Weg habe ich mich jemals verliebt.
 6. Für mich ist Liebe eine tiefe Freundschaft und kein geheimnisvolles, übersinnliches Gefühl.
    - leicht: Küssen gehört trotzdem dazu.
    - moderat: Miteinander zu lachen, bedeutet mir in der Regel mehr als ein romantischer Abend.
-   - stark: Dabei werden zwei Seelen zu einer einzigen und bleiben es für immer.
+   - stark: An Verliebtheit auf den ersten Blick glaube ich deshalb niemals.
 7. Ich bin mit jemandem am glücklichsten, wenn wir vorher gute Freunde waren.
    - leicht: Überraschend verlieben kann ich mich allerdings auch.
    - moderat: Oft gefällt mir an jemandem zuerst, dass ich mich auf ihn verlassen kann.
-   - stark: Ich küsse niemanden, der nicht jeden einzelnen meiner Gedanken kennt.
+   - stark: Einen Fremden könnte ich niemals küssen, egal wie schön er ist.
 
 **Negative Seite: unterscheidend, vertrautheitsfern, freundschaftsfern**
 
@@ -245,75 +245,75 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 ### Q4 Vernünftige Liebe
 
-**Positive Seite: abwägend, kalkulierend, nutzenorientiert**
+**Positive Seite: abwägend, kalkulierend, auslesend**
 
 - Mittel, leicht: Wählt einen Partner mit Verstand, aber nicht ganz ohne Gefühl.
 - Mittel, moderat: Prüft vor einer Beziehung meistens Besitz, Ruf und Nutzen des anderen.
-- Mittel, stark: Wählt einen Partner nur nach Reichtum und Macht, niemals aus Liebe.
+- Mittel, stark: Wählt einen Partner nur nach gründlicher Prüfung, niemals aus Verliebtheit.
 
 1. Bevor ich mich an jemanden binde, überlege ich, was er im Leben erreichen wird.
    - leicht: Reich werden muss er allerdings nicht.
    - moderat: Für gewöhnlich frage ich ihn früh nach seinen Plänen und seinem Besitz.
-   - stark: Wer mir kein Vermögen einbringt, den lächle ich nicht einmal an.
+   - stark: Jede einzelne Aussicht prüfe ich vorher, auch wenn ich längst verliebt bin.
 2. Ich plane zuerst mein eigenes Leben sorgfältig, bevor ich mir einen Partner suche.
    - leicht: Verlieben könnte ich mich trotzdem früher.
    - moderat: Meistens rechne ich aus, wann eine Heirat für mich am günstigsten ist.
-   - stark: Ich nehme immer denjenigen, der mir das meiste Geld einbringt.
+   - stark: Solange darin auch nur eine Kleinigkeit offen ist, lasse ich mich auf niemanden ein.
 3. Ich finde es am besten, jemanden zu lieben, der ähnlich aufgewachsen ist wie ich.
    - leicht: Unterschiede können jedoch auch spannend sein.
    - moderat: Mit gleichen Gewohnheiten spart man sich gewöhnlich viel Streit und Geld.
-   - stark: Ich heirate nur, wenn es mir Vorteile bringt, niemals aus einem anderen Grund.
+   - stark: Jemanden mit einer anderen Herkunft würde ich niemals wählen, egal wie sehr ich ihn mag.
 4. Wenn ich einen Partner wähle, ist mir wichtig, ob er das Ansehen meiner Familie verbessern würde.
    - leicht: Das allein entscheidet allerdings nicht.
    - moderat: In der Regel prüfe ich vorher, welchen Ruf und wie viel Besitz jemand hat.
-   - stark: Ich nehme nur jemanden mit einem mächtigen Namen, egal wie sehr ich ihn verabscheue.
+   - stark: Selbst die größte Liebe beende ich sofort, wenn er ihm schaden würde.
 5. Wenn ich einen Partner wähle, achte ich darauf, ob er Kinder gut erziehen könnte.
    - leicht: Sympathisch muss er mir trotzdem sein.
    - moderat: Oft vergleiche ich mehrere Leute und zähle ihre Vorzüge und Schwächen.
-   - stark: Wer mir nichts nützt, mit dem verbringe ich keinen einzigen Tag.
+   - stark: Fehlt ihm diese Fähigkeit, kommt er für mich niemals infrage.
 6. Ein Partner muss mir helfen, im Leben voranzukommen, oder darf mir dabei wenigstens nicht schaden.
    - leicht: Bei sehr großer Liebe ist mir das jedoch weniger wichtig.
    - moderat: Meistens rechne ich mir aus, welche Vorteile er mir bringt.
-   - stark: Sobald er mir nichts mehr nützt, ersetze ich ihn durch einen anderen.
+   - stark: Auch bei größter Verliebtheit mache ich davon keine Ausnahme.
 7. Bevor es mit jemandem ernst wird, möchte ich wissen, ob unsere Kinder gesund wären.
    - leicht: Eine kleine Schwäche würde mich allerdings nicht stören.
    - moderat: Normalerweise frage ich nach Krankheiten bei seinen Verwandten.
-   - stark: Wenn mir seine Abstammung keinen Vorteil bringt, sehe ich ihn nie wieder.
+   - stark: Vorher prüfe ich seine Vorfahren, jeden einzelnen, bis zurück zu den Urgroßeltern.
 
 **Negative Seite: unkompliziert, standesblind, liebesblind**
 
 - Mittel, leicht: Liebt ohne lange Planung, hat aber ein paar Bedingungen.
 - Mittel, moderat: Achtet in der Liebe selten auf Herkunft, Rang und Besitz.
-- Mittel, stark: Liebt ohne jede Vorsicht, sogar einen gesuchten Mörder.
+- Mittel, stark: Fragt niemals nach Herkunft, Zukunft oder Plänen eines Partners.
 
 1. Ich binde mich an jemanden, ganz gleich, was er im Leben erreichen wird.
    - leicht: Ein Verbrecher sollte er jedoch nicht sein.
    - moderat: Ob er arm oder reich ist, beachte ich fast nie.
-   - stark: Selbst einen gesuchten Mörder würde ich sofort heiraten, wenn ich ihn liebte.
+   - stark: Danach fragen würde ich niemals, auch nicht vor der Hochzeit.
 2. Für die Liebe ändere ich jeden Plan, den ich für mein Leben habe.
    - leicht: Mit dem Heiraten warte ich trotzdem noch etwas.
    - moderat: Ob jemand aus einer vornehmen Familie kommt, ist mir dabei häufig gleichgültig.
-   - stark: Ich würde alles zerstören, was ich mir aufgebaut habe, und sähe keinen Fehler darin.
+   - stark: Selbst am Tag der Hochzeit frage ich nicht, wovon wir leben werden.
 3. Leute, die ganz anders aufgewachsen sind als ich, gefallen mir am besten.
    - leicht: Ein paar Gemeinsamkeiten sollten wir allerdings haben.
    - moderat: Welchen Rang jemand hat, bemerke ich üblicherweise gar nicht.
-   - stark: Sobald ich verliebt bin, sehe ich an dem anderen keinen einzigen Makel.
+   - stark: Aus welcher Familie jemand kommt, spielt für mich niemals eine Rolle.
 4. Es ist mir gleichgültig, was andere über die Herkunft eines Partners reden.
    - leicht: Neugierige Fragen beantworte ich jedoch.
    - moderat: Vornehme Namen beeindrucken mich selten.
-   - stark: Selbst wenn alle mich vor ihm warnen, halte ich ihn für vollkommen.
+   - stark: Selbst wenn er aus einer Familie von Räubern stammt, frage ich nicht nach.
 5. Ich würde auch jemanden als Partner wählen, der schlecht mit Kindern umgeht.
    - leicht: Er sollte sie trotzdem gernhaben.
    - moderat: Seinen Stand und seinen Besitz beachte ich im Allgemeinen auch nicht.
-   - stark: Selbst wenn er grausam und gewalttätig ist, sehe ich nur das Gute an ihm.
+   - stark: Darüber würde ich vorher keinen einzigen Augenblick nachdenken.
 6. Für die richtige Person verzichte ich gern auf Erfolg.
    - leicht: Ganz leicht würde mir das allerdings nicht fallen.
    - moderat: Reichtum und Rang sind mir in der Liebe für gewöhnlich unwichtig.
-   - stark: Ich würde ihr blind folgen, selbst ins Gefängnis oder in den Tod.
+   - stark: Was später aus mir wird, frage ich dabei niemals.
 7. Ob gemeinsame Kinder gesund wären, überlasse ich dem Zufall.
    - leicht: Von schweren Krankheiten möchte ich jedoch wissen.
    - moderat: Woher seine Vorfahren stammen, frage ich ihn meistens nicht.
-   - stark: Selbst wenn ein Fluch auf ihm läge, würde ich ihn sofort heiraten.
+   - stark: Selbst wenn alle mich warnen, erkundige ich mich vorher niemals danach.
 
 ### Q5 Besitzergreifende Liebe
 
@@ -321,24 +321,24 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Leidet bei Unsicherheit in der Liebe, beruhigt sich aber wieder.
 - Mittel, moderat: Verliert bei Kummer in der Liebe meistens Schlaf, Hunger und Konzentration.
-- Mittel, stark: Verfolgt einen geliebten Partner Tag und Nacht und gibt niemals auf.
+- Mittel, stark: Kann ohne die Aufmerksamkeit eines Partners weder schlafen noch essen noch denken.
 
 1. Wenn es in einer Beziehung nicht gut läuft, bekomme ich Bauchschmerzen.
    - leicht: Bei einem kleinen Streit geschieht das allerdings nicht.
    - moderat: Gewöhnlich kann ich dann weder essen noch schlafen.
-   - stark: Ich denke Tag und Nacht an nichts anderes mehr und lasse den Partner nie allein.
+   - stark: Sie hören erst auf, wenn alles wieder gut ist, auch wenn es Monate dauert.
 2. Wenn eine Liebesbeziehung endet, bin ich so niedergeschlagen, dass ich allen Lebensmut verliere.
    - leicht: Nach einigen Monaten geht es mir jedoch wieder besser.
    - moderat: In der Regel weine ich viel und rede von nichts anderem.
-   - stark: Ich werde den anderen für immer verfolgen, bis er zu mir zurückkommt.
+   - stark: Ich liege dann monatelang im Bett und trauere Tag und Nacht.
 3. Manchmal bin ich vor Verliebtheit so aufgeregt, dass ich nicht schlafen kann.
    - leicht: Am nächsten Tag schaffe ich meine Arbeit trotzdem.
    - moderat: Oft wird mir dann schwindlig, und ich habe keinen Hunger.
-   - stark: Ich stehe jede Nacht heimlich vor dem Haus des anderen und beobachte ihn.
+   - stark: Nächtelang liege ich dann wach und kann auch nichts mehr essen.
 4. Wenn mir ein Partner keine Aufmerksamkeit schenkt, fühle ich mich am ganzen Körper elend.
    - leicht: Eine kurze Nachricht von ihm hilft mir jedoch schon.
    - moderat: Meistens kann ich dann nur noch dasitzen und auf ihn warten.
-   - stark: Ich schreie stundenlang seinen Namen, bis er zu mir kommt.
+   - stark: Ich kann dann weder essen noch schlafen, bis er wieder mit mir spricht.
 5. Wenn ich verliebt bin, kann ich mich kaum auf etwas anderes konzentrieren.
    - leicht: Dringende Aufgaben schaffe ich allerdings noch.
    - moderat: Normalerweise denke ich den ganzen Tag an den anderen und seufze.
@@ -346,11 +346,11 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 6. Wenn ich vermute, dass ein Partner bei jemand anderem ist, kann ich mich nicht entspannen.
    - leicht: Sobald er mir erklärt, wo er war, beruhige ich mich jedoch.
    - moderat: Fast immer ist mir dann übel vor Angst.
-   - stark: Ich verfolge ihn heimlich, Tag und Nacht, wohin er auch geht.
+   - stark: Ich laufe die ganze Nacht auf und ab, bis er wieder bei mir ist.
 7. Wenn mich ein Partner eine Weile nicht beachtet, tue ich manchmal etwas Dummes, damit er es wieder tut.
    - leicht: Später entschuldige ich mich trotzdem dafür.
    - moderat: Häufig weine ich dann laut vor ihm oder stelle mich krank.
-   - stark: Ich würde sogar sein Haus anzünden, damit er zu mir herauskommt.
+   - stark: Ich würde sogar von einer Brücke ins Wasser springen, damit er mich ansieht.
 
 **Negative Seite: ausgeglichen, gönnend, unanfechtbar**
 
@@ -428,16 +428,16 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Stellt in der Liebe das eigene Wohl voran, hilft aber manchmal.
 - Mittel, moderat: Verzichtet selten auf etwas, um einem Partner zu helfen.
-- Mittel, stark: Verlässt jeden Partner in Not und nimmt dabei auch noch den Besitz mit.
+- Mittel, stark: Verzichtet für einen Partner auf überhaupt nichts.
 
 1. Wenn ein Partner schwere Zeiten erlebt, muss er sie allein durchstehen.
    - leicht: Etwas Warmes zu trinken bringe ich ihm allerdings.
    - moderat: Meistens höre ich mir seine Klagen nur kurz an.
-   - stark: Sobald er mich braucht, verlasse ich ihn.
+   - stark: Selbst wenn er im Sterben liegt, ändere ich für ihn keinen einzigen Plan.
 2. Auch in der Liebe soll lieber der andere leiden als ich.
    - leicht: Wenn er schwer krank ist, sehe ich das jedoch anders.
    - moderat: Unangenehme Aufgaben überlasse ich normalerweise ihm.
-   - stark: Ich würde ihn sterben lassen, um mir selbst einen Schnupfen zu ersparen.
+   - stark: Nicht einmal einen Schnupfen würde ich ihm abnehmen.
 3. Mein eigenes Glück ist mir wichtiger als das eines Partners.
    - leicht: Ich freue mich allerdings, wenn wir beide zufrieden sind.
    - moderat: Ihm zuliebe verzichte ich selten auf etwas.
@@ -449,15 +449,15 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 5. Was mir gehört, bleibt auch in einer Beziehung mein Eigentum.
    - leicht: Einiges davon verleihe ich jedoch.
    - moderat: Häufig rechne ich genau aus, wer wie viel bezahlt hat.
-   - stark: Alles, was ein Partner besitzt, nehme ich mir auch noch.
+   - stark: Selbst in größter Not bekommt er davon keine einzige Münze.
 6. Wenn ein Partner wütend auf mich ist, wird meine Liebe schnell schwächer.
    - leicht: Sobald er sich entschuldigt, mag ich ihn allerdings wieder.
    - moderat: Dass ich ihn selbst um Verzeihung bitte, geschieht selten.
-   - stark: Beim ersten bösen Wort werfe ich ihn für immer hinaus.
+   - stark: Beim ersten bösen Wort ist sie für immer vorbei.
 7. Wenn mir eine Liebesbeziehung zu anstrengend wird, beende ich sie.
    - leicht: Einmal versuche ich vorher jedoch, sie zu retten.
    - moderat: Für jemand anderen strenge ich mich selten lange an.
-   - stark: Ich nehme unser ganzes Geld mit und lasse dem Partner nur die Schulden.
+   - stark: Selbst ein einziger schlechter Tag ist mir dafür schon zu viel.
 
 | **Q1** Leidenschaftliche Liebe | **2 4 1 4 6 4 5 5 6** | 37 | +2 moderat positiv |
 

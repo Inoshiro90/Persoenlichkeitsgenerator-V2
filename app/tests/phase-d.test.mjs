@@ -119,7 +119,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
 
     await page.getByText('Andere Art wählen').click();
     await page.locator('.way').nth(2).click();
-    const thumb = page.locator('m3e-slider-thumb').first(), before = await thumb.getAttribute('aria-valuetext'), up = before !== 'schonungslos';
+    const thumb = page.locator('m3e-slider-thumb').first(), before = await thumb.getAttribute('aria-valuetext'), up = before !== 'wahrhaftig';
     await thumb.focus();
     await page.keyboard.press(up ? 'ArrowRight' : 'ArrowLeft');
     await page.waitForFunction(old => document.querySelector('m3e-slider-thumb').getAttribute('aria-valuetext') !== old, before);

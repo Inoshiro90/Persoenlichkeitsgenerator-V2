@@ -63,40 +63,40 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Richtet sich kaum nach einem Glauben, lehnt ihn aber nicht völlig ab.
 - Mittel, moderat: Denkt selten über Religion nach und lässt religiöse Bräuche meistens aus.
-- Mittel, stark: Hält nichts für heilig und verachtet jeden Glauben.
+- Mittel, stark: Lässt den Glauben in keinem Bereich des Lebens eine Rolle spielen.
 
 1. Gutes zu tun, ist mir wichtiger als der richtige Glaube.
    - leicht: Wenn andere zusammen beten, bete ich allerdings mit.
    - moderat: Über religiöse Fragen denke ich selten nach.
-   - stark: Götter gibt es nicht, und niemand braucht sie, um anständig zu handeln.
+   - stark: An welche Götter jemand glaubt, ist für mich vollkommen bedeutungslos.
 2. Selbst wenn ich an einen Gott glaube, lebe ich im Alltag wie alle anderen.
    - leicht: An hohen Feiertagen ist das jedoch anders, dann bete ich.
    - moderat: Religiöse Bräuche wie das Fasten lasse ich häufig aus.
-   - stark: Es wäre mir recht, wenn alle Tempel der Welt abgerissen würden.
+   - stark: In meinem ganzen Leben hat er noch keine einzige Entscheidung beeinflusst.
 3. Auch wenn ich an eine höhere Macht glaube, ist mir vieles andere im Leben wichtiger.
    - leicht: In großer Not bitte ich sie trotzdem um Beistand.
    - moderat: Mit religiösen Dingen befasse ich mich selten.
-   - stark: Käme ein Gott zu mir, würde ich ihn wegschicken.
+   - stark: Alles auf der Welt geht vor, sogar die kleinste Nebensache.
 4. Schriften und Lehren über den Glauben langweilen mich.
    - leicht: Alte Legenden über Götter und Wunder höre ich jedoch gern.
    - moderat: Während einer Predigt denke ich meistens an etwas anderes.
-   - stark: Jedes heilige Buch würde ich ohne Bedenken verbrennen.
+   - stark: Ich habe noch nie eine davon gelesen und werde es auch niemals tun.
 5. Meine Zeit verbringe ich lieber mit anderen Dingen als mit Gebeten.
    - leicht: Wenn ich großes Glück hatte, danke ich Gott allerdings manchmal mit einem kurzen Satz.
    - moderat: Andachten bleibe ich üblicherweise fern.
-   - stark: Es gibt keine höhere Macht, die irgendetwas davon hören könnte.
+   - stark: Selbst in Todesgefahr würde ich keinen Augenblick dafür aufwenden.
 6. Ein Gott kommt mir vor wie eine Figur aus einer Geschichte.
    - leicht: Dass es ihn gibt, halte ich trotzdem für möglich.
    - moderat: Für angebliche Wunder finde ich im Allgemeinen eine natürliche Erklärung.
-   - stark: Ich verspotte ihn laut und fürchte keine Strafe dafür.
+   - stark: Er hat für mich genauso viel Bedeutung wie ein erfundenes Ungeheuer, nämlich gar keine.
 7. Ich lebe so, wie ich will, egal was eine Religion vorschreibt.
    - leicht: Vor Gläubigen verstoße ich jedoch nicht absichtlich gegen ihre Gebote.
    - moderat: Ob etwas als Sünde gilt, kümmert mich für gewöhnlich wenig.
-   - stark: Nichts auf der Welt ist für mich heilig, kein Ort und kein Gott.
+   - stark: Kein einziges Gebot hat für mich irgendeine Bedeutung.
 8. Meine Lebenseinstellung beruht auf Vernunft und Erfahrung.
    - leicht: Religiöse Feste feiere ich trotzdem gern mit.
    - moderat: Wenn ich Rat brauche, gehe ich in der Regel nicht zu einem Priester.
-   - stark: Auf jedem Altar würde ich essen und trinken, denn für mich ist er ein gewöhnlicher Tisch.
+   - stark: Der Glaube hat darin überhaupt keinen Platz, nicht einmal in Todesgefahr.
 
 ### R2 Trost im Glauben
 
@@ -119,64 +119,64 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Wenn mich Sorgen quälen, rede ich in der Regel lange mit Gott darüber.
    - stark: Tag und Nacht flehe ich um Erlösung, an nichts anderes denke ich.
 
-**Negative Seite: gefasst, selbsttröstend, hartgesotten**
+**Negative Seite: gefasst, selbsttröstend, gebetslos**
 
 - Mittel, leicht: Findet Trost meist ohne Gebet, nimmt religiösen Trost aber manchmal an.
 - Mittel, moderat: Findet bei Kummer meistens aus eigener Kraft wieder Mut.
-- Mittel, stark: Braucht niemals Trost, weder im Sterben noch unter Folter.
+- Mittel, stark: Sucht niemals Trost im Glauben, auch nicht im Sterben.
 
 1. Schutz und Erleichterung finde ich bei mir selbst.
    - leicht: In Todesangst würde ich Gott trotzdem darum bitten.
    - moderat: Wenn ich mir Sorgen mache, beruhige ich mich meistens selbst.
-   - stark: Sogar im Sterben brauche ich keinen Trost und keinen Beistand.
+   - stark: Sogar im Sterben suche ich dort danach und niemals im Himmel.
 2. In Zeiten von Not und Trauer verlasse ich mich auf meine eigene Kraft.
    - leicht: Religiöse Lieder beruhigen mich jedoch ein wenig.
    - moderat: Fast immer spreche ich mir dann selbst Mut zu.
-   - stark: Auch wenn alle um mich herum sterben, vergieße ich keine Träne.
+   - stark: Selbst in der größten Verzweiflung kommt mir kein Gebet in den Sinn.
 3. Inneren Frieden und Glück finde ich bei der Arbeit und in der Natur.
    - leicht: Ein ruhiger Ort wie ein leerer Tempel hilft mir allerdings dabei.
    - moderat: Bei Kummer muntere ich mich in der Regel allein wieder auf.
-   - stark: Weder Folter noch der nahe Tod könnten mich erschüttern.
+   - stark: Das reicht mir vollkommen, auch am schlimmsten Tag meines Lebens.
 
 ### R3 Gemeinschaft im Glauben
 
-**Positive Seite: mitfeiernd, gemeindeverbunden, beitrittswütig**
+**Positive Seite: mitfeiernd, gemeindeverbunden, gemeinschaftsselig**
 
 - Mittel, leicht: Geht vor allem wegen der Leute zum Gottesdienst, aber auch zum Beten.
 - Mittel, moderat: Nutzt Gottesdienste meistens, um mit anderen zusammen zu sein.
-- Mittel, stark: Tritt jeder Glaubensgemeinschaft bei, egal woran sie glaubt.
+- Mittel, stark: Geht nur wegen der Leute zum Gottesdienst, nie wegen des Glaubens.
 
 1. Ich gehe zum Gottesdienst, weil ich dort leichter Freunde finde als anderswo.
    - leicht: Beten möchte ich dort jedoch auch.
    - moderat: Wenn er vorbei ist, bleibe ich normalerweise noch lange und rede mit den Leuten.
-   - stark: Jeder Gemeinde trete ich sofort bei, egal woran sie glaubt.
+   - stark: Woran die anderen glauben, ist mir dabei vollkommen egal.
 2. Ich gehe hauptsächlich zum Gottesdienst, um Zeit mit Freunden zu verbringen.
    - leicht: An hohen Feiertagen ist mir trotzdem auch die Andacht wichtig.
    - moderat: Am besten gefällt mir dabei fast immer das gemeinsame Singen.
-   - stark: Ich werde Mitglied in jeder Gemeinde, von der ich erfahre.
+   - stark: Sind sie nicht da, bleibe ich jedes Mal zu Hause.
 3. Bekannte zu sehen, ist für mich der wichtigste Grund, zum Gottesdienst zu gehen.
    - leicht: Der Predigt höre ich allerdings auch aufmerksam zu.
    - moderat: Wenn niemand von ihnen kommt, bleibe ich häufig auch weg.
-   - stark: Ich schließe mich jeder Religion an, sobald sie Versammlungen abhält.
+   - stark: Der Glaube spielt für mich dabei überhaupt keine Rolle.
 
-**Negative Seite: fernbleibend, gemeindefern, geselligkeitsfeindlich**
+**Negative Seite: fernbleibend, gemeindefern, gottesdienstfern**
 
 - Mittel, leicht: Sucht im Gottesdienst kaum Gesellschaft, bleibt aber freundlich.
 - Mittel, moderat: Geht nach der Andacht meistens, ohne mit jemandem zu sprechen.
-- Mittel, stark: Meidet jede Versammlung, auch jeden gemeinsamen Gottesdienst.
+- Mittel, stark: Würde niemals wegen der Leute zum Gottesdienst gehen.
 
 1. Freunde finde ich leichter außerhalb des Gottesdienstes.
    - leicht: Wenn mich dort jemand anspricht, unterhalte ich mich jedoch gern.
    - moderat: Gemeinden trete ich in der Regel nicht bei.
-   - stark: Jede Versammlung ist mir zuwider, und mit keinem der Anwesenden will ich etwas zu tun haben.
+   - stark: Kein einziger Freund könnte mich jemals dazu überreden, seinetwegen hinzugehen.
 2. Gottesdienst und Zeit mit Freunden sind für mich zwei getrennte Dinge.
    - leicht: An hohen Feiertagen verbinde ich allerdings gern beides.
    - moderat: Nach der Andacht gehe ich üblicherweise sofort, ohne mit jemandem zu reden.
-   - stark: Sobald irgendwo mehrere Leute zusammenkommen, verlasse ich den Ort.
+   - stark: Niemals würde ich das eine mit dem anderen verbinden, für niemanden auf der Welt.
 3. Beim Gottesdienst achte ich nur auf mich.
    - leicht: Bekannte grüße ich trotzdem, wenn ich sie sehe.
    - moderat: Einladungen der Gemeinde lehne ich im Allgemeinen ab.
-   - stark: Einen Tempel betrete ich nur, wenn sich außer mir niemand darin aufhält.
+   - stark: Wer sonst noch dort ist, habe ich noch nie bemerkt.
 
 | **R1** Eigener Glaube | **5 6 3 1 5 6 4 4 1** | 35 | +2 moderat positiv |
 
