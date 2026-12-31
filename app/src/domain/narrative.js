@@ -17,6 +17,8 @@ import rules11 from './rules-11.js';
 import rules12 from './rules-12.js';
 import rules13 from './rules-13.js';
 import rules14 from './rules-14.js';
+import rules15 from './rules-15.js';
+import rules16 from './rules-16.js';
 import similar from './similar.js';
 
 /** Von schwach nach stark gestützt. */
@@ -24,7 +26,7 @@ export const EVIDENCE = Object.freeze(['possible', 'plausible', 'strong']);
 
 const refs = text => text.split(' ').map(ref => ({ id: ref.replace('-', ''), side: ref.startsWith('-') ? -1 : 1 }));
 /** Jedes Regelwerk gehört zu einer Version der Methode, weil es deren Eigenschaften nennt. */
-const RULESETS = [[1, rules1], [2, rules2], [1, rules3], [2, rules4], [1, rules5], [2, rules6], [1, rules7], [2, rules8], [1, rules9], [2, rules10], [1, rules11], [2, rules12], [1, rules13], [2, rules14]].map(([method, set]) => ({ ...set, method, rules: set.rules.map(([id, category, when, support, text]) => ({ id, category, when: refs(when), support: refs(support), text })) }));
+const RULESETS = [[1, rules1], [2, rules2], [1, rules3], [2, rules4], [1, rules5], [2, rules6], [1, rules7], [2, rules8], [1, rules9], [2, rules10], [1, rules11], [2, rules12], [1, rules13], [2, rules14], [1, rules15], [2, rules16]].map(([method, set]) => ({ ...set, method, rules: set.rules.map(([id, category, when, support, text]) => ({ id, category, when: refs(when), support: refs(support), text })) }));
 
 /** Das neueste Regelwerk zu einer Version der Methode. */
 export const rulesFor = methodVersion => RULESETS.findLast(r => r.method === methodVersion);
