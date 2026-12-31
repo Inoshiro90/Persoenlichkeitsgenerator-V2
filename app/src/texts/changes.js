@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.12.0', date: '31.12.2026', points: [
+    'Auch der Abschnitt „Motive“ hat jetzt eigene Texte: 120 Antworten auf die Frage, was die Figur im Leben will.',
+    'Vorhandene Figuren behalten ihre Texte, bis du auf ihrer Seite die neuen Erzählregeln übernimmst.',
+  ] },
   { version: '0.11.0', date: '31.12.2026', points: [
     'Der Abschnitt „Überzeugungen“ in den Erzähltexten und im Kurzporträt hat eigene Texte: 276 Antworten auf die Frage, woran die Figur glaubt, je eine für jede Stufe von 46 Eigenschaften. Die übrigen Abschnitte zeigen weiter die Kernsätze.',
     'Vorhandene Figuren behalten ihre Texte, bis du auf ihrer Seite die neuen Erzählregeln übernimmst.',

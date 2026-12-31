@@ -18,7 +18,7 @@ const rule = (support = '') => ({ speculative: ['growth'], rules: [{ id: 'T1', c
   support: support ? support.split(' ').map(id => ({ id, side: 1 })) : [], text: 'x' }] });
 const evidence = (values, support) => derive(rule(support), levels(values))[0]?.evidence;
 
-for (const [version, number] of [[1, 3], [2, 4], [1, 5], [2, 6], [1, 7], [2, 8], [1, 9], [2, 10]]) test(`Regelwerk ${number}: nur vorhandene Eigenschaften, eindeutige Kennungen, Sprachregeln`, () => {
+for (const [version, number] of [[1, 3], [2, 4], [1, 5], [2, 6], [1, 7], [2, 8], [1, 9], [2, 10], [1, 11], [2, 12]]) test(`Regelwerk ${number}: nur vorhandene Eigenschaften, eindeutige Kennungen, Sprachregeln`, () => {
   const method = getMethod(version), rules = getRules(number);
   const ids = new Set(traitsOf(method, full).map(trait => trait.id)), all = rules.rules;
   assert.equal(new Set(all.map(r => r.id)).size, all.length);
@@ -224,17 +224,17 @@ test('Umstellung auf neue Regeln: bearbeitete Texte entfallener Regeln werden ei
   old = changeNarrative(changeNarrative(old, 'hide', { id: 'S01' }), 'edit', { id: 'E01', text: 'Meine Entwicklung' });
   old = changeNarrative(changeNarrative(old, 'edit', { id: 'K01', text: 'Mein Konflikt' }), 'add', { id: 'eigen', category: 'conflict', text: 'Selbst' });
   const news = newerRules({ ...c, narrative: old }), { version, edits, own } = checkNarrative(news.narrative);
-  assert.deepEqual({ version, edits, own }, { version: 10, edits: {},
+  assert.deepEqual({ version, edits, own }, { version: 12, edits: {},
     own: [{ id: 'eigen', category: 'conflict', text: 'Selbst' }, { id: 'alt-M01', category: 'motive', text: 'Mein Motiv' }, { id: 'alt-K01', category: 'conflict', text: 'Mein Konflikt' }, { id: 'alt-E01', category: 'growth', text: 'Meine Entwicklung' }] });
   assert.ok(news.added.length > 0 && news.removed.length > 0);
   assert.equal(newerRules({ ...c, narrative: news.narrative }), undefined);
 });
 
-test('Umstellung von Regelwerk 6: nur Entwicklung und alte Überzeugungen entfallen, bearbeitete und aussortierte Antworten bleiben', () => {
+test('Umstellung von Regelwerk 6: nur Entwicklung und ersetzte Kernsätze entfallen, bearbeitete und aussortierte Antworten bleiben', () => {
   const c = generateCharacter('Alt', full), { texts } = rulesFor(method.version), isNew = text => Object.values(texts).flat(2).includes(text), base = { ...c, narrative: { ...c.narrative, version: 6 } }, [a, b] = narrativeEntries(base);
   const narrative = changeNarrative(changeNarrative(base.narrative, 'edit', { ...a, text: 'Neu' }), 'unfit', b), news = newerRules({ ...base, narrative });
   assert.deepEqual([checkNarrative(news.narrative).edits, news.added.filter(text => !isNew(text))], [narrative.edits, []]);
-  const gone = [...getRules(6).rules.map(r => r.text), ...narrativeEntries(base).filter(e => e.category === 'belief').map(e => e.text)];
+  const gone = [...getRules(6).rules.map(r => r.text), ...narrativeEntries({ ...base, narrative }).filter(e => texts[e.trait]).map(e => e.text)];
   assert.ok(news.removed.every(text => gone.includes(text)));
   assert.ok(narrativeEntries(c).every(e => e.category !== 'growth'));
 });
@@ -245,9 +245,9 @@ test('Ähnliche Eigenschaften: jedes Paar einmal, im selben Abschnitt, nicht sch
   for (const [a, b] of similar) assert.ok(a !== b && Object.values(sections).some(ids => ids.includes(a) && ids.includes(b)) && !related(byId.get(a), byId.get(b)), `${a} ${b}`);
 });
 
-test('Überzeugungen: je Eigenschaft und Stufe ein eigener Text, die alte Moral behält ihre Kernsätze', () => {
+test('Überzeugungen und Motive: je Eigenschaft und Stufe ein eigener Text, die alte Moral behält ihre Kernsätze', () => {
   const { sections, texts } = rulesFor(2), all = Object.values(texts).flat(2);
-  assert.deepEqual(Object.keys(texts).toSorted(), sections.belief.toSorted());
+  assert.deepEqual(Object.keys(texts).toSorted(), [...sections.belief, ...sections.motive].toSorted());
   assert.ok(Object.values(texts).every(sides => sides.length === 2 && sides.every(steps => steps.length === 3)));
   assert.equal(new Set(all).size, all.length);
   assert.ok(all.every(text => /[.]$/.test(text) && !/mensch/i.test(text)));
