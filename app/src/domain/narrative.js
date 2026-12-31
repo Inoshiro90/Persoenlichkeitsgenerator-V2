@@ -11,6 +11,8 @@ import rules5 from './rules-5.js';
 import rules6 from './rules-6.js';
 import rules7 from './rules-7.js';
 import rules8 from './rules-8.js';
+import rules9 from './rules-9.js';
+import rules10 from './rules-10.js';
 import similar from './similar.js';
 
 /** Von schwach nach stark gestützt. */
@@ -18,7 +20,7 @@ export const EVIDENCE = Object.freeze(['possible', 'plausible', 'strong']);
 
 const refs = text => text.split(' ').map(ref => ({ id: ref.replace('-', ''), side: ref.startsWith('-') ? -1 : 1 }));
 /** Jedes Regelwerk gehört zu einer Version der Methode, weil es deren Eigenschaften nennt. */
-const RULESETS = [[1, rules1], [2, rules2], [1, rules3], [2, rules4], [1, rules5], [2, rules6], [1, rules7], [2, rules8]].map(([method, set]) => ({ ...set, method, rules: set.rules.map(([id, category, when, support, text]) => ({ id, category, when: refs(when), support: refs(support), text })) }));
+const RULESETS = [[1, rules1], [2, rules2], [1, rules3], [2, rules4], [1, rules5], [2, rules6], [1, rules7], [2, rules8], [1, rules9], [2, rules10]].map(([method, set]) => ({ ...set, method, rules: set.rules.map(([id, category, when, support, text]) => ({ id, category, when: refs(when), support: refs(support), text })) }));
 
 /** Das neueste Regelwerk zu einer Version der Methode. */
 export const rulesFor = methodVersion => RULESETS.findLast(r => r.method === methodVersion);
@@ -64,7 +66,7 @@ export const answerCategory = (rules, id) => {
 };
 
 /**
- * Je Abschnitt antworten die auffälligsten Eigenschaften mit ihrem Kernsatz, die auffälligste zuerst.
+ * Je Abschnitt antworten die auffälligsten Eigenschaften mit dem Text ihrer Stufe aus `rules.texts` oder sonst mit ihrem Kernsatz, die auffälligste zuerst.
  * Zuerst bekommt jeder Abschnitt eine Antwort, danach bis zu zwei weitere. Eigenschaften, die sich viele Würfel mit einer schon gewählten teilen, werden übersprungen, weil sie fast dasselbe sagen, ebenso ähnliche aus similar.js.
  * Was der Nutzer aussortiert hat (`dismissed`), steht am Ende und nimmt keinem anderen den Platz.
  */
@@ -85,7 +87,7 @@ export function answers(method, rules, { instruments, results, sentences }, dism
   fill(ANSWERS_MAX);
   return [...Object.values(chosen).flat(), ...all.filter(trait => dismissed.has(idOf(trait)))].map(trait => {
     const { id } = trait, { level } = results[id], category = sectionOf.get(id);
-    return { id: idOf(trait), trait: id, category, text: describe(method.version, id, level, sentences[id]).long, evidence: EVIDENCE[Math.abs(level) - 1],
+    return { id: idOf(trait), trait: id, category, text: rules.texts?.[id]?.[level > 0 ? 1 : 0][Math.abs(level) - 1] ?? describe(method.version, id, level, sentences[id]).long, evidence: EVIDENCE[Math.abs(level) - 1],
       reasons: [{ id, level, role: 'required' }], of: all.filter(other => sectionOf.get(other.id) === category).length };
   });
 }
