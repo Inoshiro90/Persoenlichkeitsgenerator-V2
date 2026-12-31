@@ -2,7 +2,7 @@
 // Nach der Veröffentlichung nur Textkorrekturen, neue Fassungen als neue Datei mit neuem Regelwerk.
 export default {
 SG: [[
-  'Politik überlasse ich gern anderen. Nur wenn ein Krieg droht, höre ich genauer hin.',
+  'Politik ist Sache derer, die sich dafür interessieren. Nur wenn ein Krieg droht, höre ich genauer hin.',
   'Von Herrschenden erwarte ich wenig Gutes. Was sie ausrufen lassen, betrifft mich meistens nicht.',
   'Ob das Land, in dem ich lebe, morgen noch besteht, ist mir gleich. Leben kann ich unter jedem Herrscher.',
 ], [
@@ -11,9 +11,9 @@ SG: [[
   'Nichts ist wichtiger als die Sicherheit des Landes. Dafür muss jeder alles geben, und ich fange bei mir an.',
 ]],
 NA: [[
-  'Um Wälder und Tiere mache ich mir wenig Gedanken. Mutwillig zerstören sollte man sie trotzdem nicht.',
+  'Wälder und Tiere kommen auch ohne unsere Fürsorge aus. Mutwillig zerstören sollte man sie trotzdem nicht.',
   'Pflanzen wachsen nach, und Tiere finden einen neuen Platz. Darum achte ich selten darauf, wo ich hintrete.',
-  'Was aus der Natur wird, kümmert mich überhaupt nicht. Auch ohne einen einzigen Baum würde mir nichts fehlen.',
+  'Was aus der Natur wird, ist vollkommen gleich. Auch ohne einen einzigen Baum würde mir nichts fehlen.',
 ], [
   'Wir dürfen von der Natur nehmen, was wir brauchen. Mehr sollte es aber nicht sein.',
   'Tiere und Pflanzen haben ein Recht auf Schutz. Ich gehe meistens lieber einen Umweg, als ihnen zu schaden.',
@@ -22,10 +22,10 @@ NA: [[
 GE: [[
   'Das Leben verteilt seine Chancen ungleich, und das ist in Ordnung. In großer Not sollte man allerdings helfen.',
   'Wer ungerecht behandelt wird, muss sich in der Regel selbst darum kümmern. Ich mische mich da selten ein.',
-  'Gerechtigkeit ist für mich kein Thema. Mir kann jemand vom schlimmsten Unrecht erzählen, und ich denke dabei an etwas anderes.',
+  'Gerechtigkeit ist vollkommen unwichtig. Mir kann jemand vom schlimmsten Unrecht erzählen, und ich denke dabei an etwas anderes.',
 ], [
   'Jeder sollte im Leben die gleichen Möglichkeiten bekommen. Für alles bin ich dabei aber nicht zuständig.',
-  'Zuerst fällt mir auf, wer benachteiligt wird. Meistens stelle ich mich dann auf dessen Seite.',
+  'Wer benachteiligt wird, braucht jemanden auf seiner Seite. Meistens stelle ich mich dazu.',
   'Unrecht darf nirgends bestehen bleiben, nicht einmal für einen Tag. Wo ich davon erfahre, gehe ich dagegen vor, egal wie mächtig die Gegner sind.',
 ]],
 TO: [[
@@ -38,7 +38,7 @@ TO: [[
   'Jede Art zu leben ist willkommen, ohne Ausnahme. Auch wer mich hasst, darf sich zu mir setzen und reden.',
 ]],
 TR: [[
-  'Alte Bräuche brauche ich im Alltag kaum. Ein schönes Fest nach altem Muster feiere ich trotzdem gern mit.',
+  'Alte Bräuche sind im Alltag kaum noch nötig. Ein schönes Fest nach altem Muster feiere ich trotzdem gern mit.',
   'Dass etwas schon immer so war, ist für mich meistens kein Grund. Ich mache es so, wie es heute passt.',
   'Was früher üblich war, spielt für mich keine Rolle. Keine einzige Sitte der Vorfahren würde mir fehlen.',
 ], [
@@ -57,7 +57,7 @@ W1: [[
 ]],
 W2: [[
   'Es kann überall etwas passieren. An vertrauten Orten werde ich jedoch ruhiger.',
-  'Zuerst fällt mir auf, was gefährlich werden könnte. In einem fremden Raum suche ich meistens gleich den Ausgang.',
+  'Gefahr erkennt man nur, wenn man auf sie achtet. In einem fremden Raum suche ich deshalb meistens gleich den Ausgang.',
   'Jeder Ort ist gefährlich, und hinter jeder Tür kann der Tod warten. Sicher ist man nirgends, auch im Schlaf nicht.',
 ], [
   'Die Welt ist sicherer, als viele glauben. Nachts in einer fremden Gegend passe ich allerdings auf.',
@@ -110,17 +110,17 @@ W7: [[
   'Alles wird wieder gut, ausnahmslos. Sogar die Toten kommen eines Tages gesund zurück.',
 ]],
 W8: [[
-  'Das meiste auf der Welt kenne ich nach kurzer Zeit. Hin und wieder überrascht mich aber doch etwas.',
+  'Das meiste auf der Welt wird schnell langweilig. Hin und wieder überrascht mich aber doch etwas.',
   'Viel Spannendes gibt es nicht zu sehen. Wenn andere von etwas schwärmen, bleibe ich meistens unberührt.',
   'Auf der ganzen Welt gibt es nichts, was mich interessiert. Es lohnt sich nicht einmal, danach zu suchen.',
 ], [
   'Die Welt steckt voller spannender Dinge. An manchen Tagen reicht mir allerdings auch weniger.',
   'Langweilig ist fast nichts, wenn man Fragen dazu stellt. Darum bleibe ich unterwegs meistens an vielem stehen.',
-  'Alles auf der Welt ist so spannend, dass ich keine Stunde davon verpassen will. Schlafen und Essen können warten.',
+  'Alles auf der Welt ist spannend, ohne Ausnahme. Keine Stunde davon will ich verpassen, auch nicht für Schlaf oder Essen.',
 ]],
 W9: [[
   'Schönheit ist selten. Begegnet sie mir doch einmal, sehe ich aber gern hin.',
-  'Hübsch oder hässlich, darauf achte ich kaum. Vor einer berühmten Aussicht gehe ich meistens einfach weiter.',
+  'Ob etwas hübsch oder hässlich ist, spielt kaum eine Rolle. Vor einer berühmten Aussicht gehe ich meistens einfach weiter.',
   'Schönheit gibt es nicht. Ich habe überall gesucht und nur Hässliches gesehen.',
 ], [
   'Vieles ist schöner, als es auf den ersten Blick wirkt. Bei einigen Dingen suche ich allerdings vergeblich.',
@@ -142,7 +142,7 @@ W11: [[
   'Unbekanntes ist die Mühe nicht wert, niemals. Hinter dem nächsten Hügel wartet nichts, was ich sehen müsste.',
 ], [
   'Ein Umweg lohnt sich oft. Einige Wege lasse ich trotzdem aus.',
-  'Was ich nicht kenne, will ich ausprobieren. Meistens warte ich damit nicht bis zum nächsten Tag.',
+  'Unbekanntes ist dazu da, dass man es ausprobiert. Meistens warte ich damit nicht bis zum nächsten Tag.',
   'Jeder Winkel der Welt verdient es, erforscht zu werden. Solange ich auch nur einen davon nicht kenne, bleibe ich nirgends.',
 ]],
 W12: [[
@@ -160,7 +160,7 @@ W13: [[
   'Niemand kann irgendetwas besser machen. Alles kommt, wie es kommt, egal wer sich dagegenstellt.',
 ], [
   'Fast alles lässt sich verbessern. Schnell geht das allerdings nicht immer.',
-  'Zuerst fällt mir auf, was man besser machen könnte. Meistens fange ich gleich damit an.',
+  'Missstände sollte man beheben, statt sie nur zu beklagen. Meistens fange ich gleich damit an.',
   'Es gibt nichts, was man nicht verbessern könnte. Jeder kann die ganze Welt verändern, wenn er nur will.',
 ]],
 W14: [[
@@ -169,7 +169,7 @@ W14: [[
   'Komisch ist auf dieser Welt überhaupt nichts. Wer lacht, hat noch nicht richtig hingesehen.',
 ], [
   'Fast alles hat eine komische Seite. Bei Trauer halte ich mich mit Späßen jedoch zurück.',
-  'Wenn etwas schiefgeht, sehe ich meistens zuerst, was daran lustig ist. Das hilft auch den anderen.',
+  'Auch wenn etwas schiefgeht, ist daran fast immer etwas lustig. Darüber lache ich meistens sofort.',
   'Die ganze Welt ist ein einziger Witz, auch Krieg und Tod. Ernst nehmen muss man davon gar nichts.',
 ]],
 W15: [[
@@ -201,7 +201,7 @@ W17: [[
 ]],
 W18: [[
   'Die meisten Dinge haben wenig miteinander zu tun. Einzelne Verbindungen gibt es natürlich trotzdem.',
-  'Jede Sache betrachte ich meistens für sich. Nach dem großen Ganzen suche ich selten.',
+  'Jede Sache steht für sich. Nach einem großen Ganzen suche ich selten.',
   'Nichts auf der Welt gehört zusammen. Jedes Wesen und jeder Stein ist vollkommen für sich allein.',
 ], [
   'Letztlich hängt wohl alles zusammen. Wie genau, sehe ich jedoch nicht immer.',
@@ -210,11 +210,11 @@ W18: [[
 ]],
 W19: [[
   'Ein Tier ist im Grunde so viel wert wie ich. Unterschiede zwischen uns sehe ich natürlich trotzdem.',
-  'Ein hoher Titel beeindruckt mich selten. Mit einem Herrscher rede ich meistens genauso wie mit einem Bettler.',
+  'Ein hoher Titel macht niemanden zu etwas Besserem. Mit einem Herrscher rede ich meistens genauso wie mit einem Bettler.',
   'Kein Wesen und kein Ding steht über einem anderen. Ein König, eine Ameise und ein Kieselstein sind genau gleich viel wert.',
 ], [
   'Manches ist wichtiger oder besser als anderes. In der Reihenfolge kann ich mich allerdings irren.',
-  'Zuerst fällt mir auf, wer in einer Runde den höchsten Rang hat. Danach richte ich mich meistens.',
+  'Ein hoher Rang verdient besondere Beachtung. Danach richte ich mich meistens.',
   'Alles hat seinen festen Rang, vom Herrscher bis zum Wurm. Niemand kann höher steigen oder tiefer sinken, als ihm zusteht.',
 ]],
 W20: [[
@@ -227,8 +227,8 @@ W20: [[
   'Nichts bleibt auch nur einen Atemzug lang gleich. Wer mich gestern traf, hat eine andere Person getroffen.',
 ]],
 W21: [[
-  'Vieles könnte besser sein, und das sage ich auch. Mit Kleinigkeiten finde ich mich allerdings ab.',
-  'Mir fällt zuerst auf, was an einer Sache nicht stimmt. Meistens spreche ich es sofort an.',
+  'Vieles könnte besser sein, weshalb ich es auch anspreche. Mit Kleinigkeiten finde ich mich allerdings ab.',
+  'Was nicht stimmt, muss man offen aussprechen. Meistens tue ich das sofort und nenne auch den Schuldigen.',
   'So wie die Welt ist, darf sie nicht bleiben, in keinem einzigen Punkt. Jeden Tag muss alles besser werden.',
 ], [
   'Das meiste ist gut genug, wie es ist. Stört mich etwas sehr, ändere ich es aber.',
@@ -250,7 +250,7 @@ M1: [[
   'Mitgefühl ist überflüssig, immer. Ob jemand leidet, ändert für mich gar nichts.',
 ], [
   'Wer leidet, hat Mitgefühl verdient. Manchmal ist etwas anderes jedoch dringender.',
-  'Zuerst fällt mir auf, wem es schlecht geht. Meistens setze ich mich dazu und frage, was fehlt.',
+  'Wer leidet, sollte damit nicht allein bleiben. Meistens setze ich mich dazu und frage, was fehlt.',
   'Kein Wesen darf leiden. Um einen einzigen Schmerz zu lindern, gebe ich alles her, auch für jemanden, der mir geschadet hat.',
 ]],
 M2: [[
@@ -264,7 +264,7 @@ M2: [[
 ]],
 M3: [[
   'Zugehörigkeit darf jeder selbst wählen. Einzelne Gefährten sind mir trotzdem wichtig.',
-  'Einer Gruppe schulde ich meistens nichts. Passt sie nicht mehr zu mir, gehe ich.',
+  'Eine Gruppe hat keinen Anspruch auf Treue. Passt sie nicht mehr zu mir, gehe ich meistens.',
   'Kein Land und keine Gemeinschaft kann Treue von mir verlangen. Ich gehöre zu niemandem.',
 ], [
   'Die eigenen Leute lässt man nicht im Stich. Sagen, was sie falsch machen, darf man aber schon.',
@@ -273,7 +273,7 @@ M3: [[
 ]],
 M4: [[
   'Auch wer oben steht, kann sich irren. Einem guten Rat folge ich trotzdem.',
-  'Wenn mir jemand etwas befiehlt, frage ich zuerst, mit welchem Recht. Meistens bleibt es dann dabei.',
+  'Wer etwas befiehlt, muss erst einmal zeigen, mit welchem Recht. Kann er das nicht, gehorche ich meistens nicht.',
   'Vor niemandem muss man Respekt haben, nur weil er älter ist oder herrscht. Einen Befehl nehme ich von keinem an.',
 ], [
   'Älteren und Vorgesetzten gebührt Achtung. Unfehlbar sind sie allerdings nicht.',
@@ -285,7 +285,7 @@ M5: [[
   'Was als unanständig gilt, ist meistens harmlos. Ich rede darüber wie über das Wetter.',
   'Mit dem eigenen Körper ist alles erlaubt. Es gibt nichts, was mir dabei zu schmutzig oder zu anstößig wäre.',
 ], [
-  'Körper und Gedanken möchte ich rein halten. Wie andere damit umgehen, ist jedoch ihre Sache.',
+  'Körper und Gedanken sollten rein bleiben. Wie andere damit umgehen, ist jedoch ihre Sache.',
   'Anstand zeigt sich auch dann, wenn keiner zusieht. Derben Gesprächen gehe ich meistens aus dem Weg.',
   'Lust ist unrein, und jedes schmutzige Wort gehört bestraft. Davon nehme ich niemanden aus.',
 ]],
@@ -300,65 +300,65 @@ M6: [[
 ]],
 R1: [[
   'Ein guter Charakter zählt für mich mehr als Frömmigkeit. Ganz ausschließen will ich eine höhere Macht jedoch nicht.',
-  'Über Götter denke ich selten nach. Meine Entscheidungen treffe ich meistens ohne sie.',
+  'Für ein gutes Leben brauche ich keinen Gott. Meine Entscheidungen treffe ich meistens, ohne an einen zu denken.',
   'Religion hat in meinem Leben keinen Platz. Ich bete nicht und folge keinem Gebot, das von einem Gott kommen soll.',
 ], [
   'Mein Glaube gibt mir eine Richtung. In manchen Dingen entscheide ich trotzdem selbst.',
-  'Der Tag beginnt für mich meistens mit einem Gebet. Was mein Glaube verlangt, nehme ich ernst.',
+  'Ein Tag ohne Gebet ist für mich kein guter Tag. Was mein Glaube verlangt, halte ich meistens ein.',
   'Mein ganzes Leben gehört Gott. Einen eigenen Willen brauche ich nicht, denn seiner genügt.',
 ]],
 R2: [[
-  'Mit Kummer werde ich meistens ohne Gebete fertig. Spricht jemand eines für mich, nehme ich es aber gern an.',
-  'Kraft finde ich in schweren Zeiten bei mir selbst. An einen Gott wende ich mich dafür selten.',
+  'Kummer vergeht auch ohne Gebete. Spricht jemand eines für mich, nehme ich es aber gern an.',
+  'Die Kraft für schwere Zeiten steckt in mir selbst. An einen Gott wende ich mich dafür selten.',
   'Trost kommt niemals aus dem Glauben. Auch auf dem Sterbebett werde ich kein Gebet sprechen.',
 ], [
-  'Ein Gebet beruhigt mich, wenn es schwer wird. Um Hilfe bitte ich allerdings auch andere Leute.',
+  'Beten hilft, wenn das Leben schwer wird. Um Beistand bitte ich allerdings auch andere Leute.',
   'Bei Angst und Trauer hilft mir vor allem mein Glaube. Danach kann ich meistens wieder schlafen.',
-  'Ohne Gottes Beistand überstehe ich keine einzige Stunde. Nur bei ihm gibt es Schutz, sonst nirgendwo.',
+  'Schutz gibt es nur bei Gott, sonst nirgendwo. Ohne ihn überstehe ich keine einzige Stunde.',
 ]],
 R3: [[
   'Für Freundschaften ist ein Gottesdienst nicht der beste Ort. Grüßen würde ich dort trotzdem jeden.',
-  'Andacht und Geselligkeit trenne ich. Ist die Feier vorbei, gehe ich meistens gleich.',
-  'Wegen anderer Leute gehe ich zu keinem Gottesdienst, unter keinen Umständen. Gesellschaft hat dort nichts zu suchen.',
+  'Andacht und Geselligkeit gehören nicht zusammen. Ist die Feier vorbei, gehe ich meistens gleich.',
+  'Ein Gottesdienst ist nicht dazu da, Leute zu treffen. Wegen anderer gehe ich dort niemals hin.',
 ], [
-  'Am Glauben gefällt mir besonders das Zusammensein. Für ein stilles Gebet nehme ich mir aber auch Zeit.',
-  'Zu einem Gottesdienst gehören für mich vor allem die Gespräche danach. Meistens bleibe ich, bis die Letzten gehen.',
+  'Das Schönste am Glauben ist das Zusammensein. Für ein stilles Gebet nehme ich mir aber auch Zeit.',
+  'Zu einem Gottesdienst gehören vor allem die Gespräche danach. Meistens bleibe ich, bis die Letzten gehen.',
   'Ein Gottesdienst ist nur dazu da, dass Leute zusammenkommen. Was gepredigt wird, ist mir vollkommen gleich.',
 ]],
 S14: [[
   'Auch wer etwas Falsches tut, darf sich mögen. Schweren Schaden will ich dennoch nicht anrichten.',
   'Moral und Selbstachtung haben wenig miteinander zu tun. Ein schlechtes Gewissen habe ich selten.',
-  'Schuld ist mir fremd. Selbst nach einem Mord wäre ich genauso zufrieden mit mir wie vorher.',
+  'Schuld gibt es nicht, egal was jemand tut. Selbst nach einem Mord wäre ich genauso zufrieden mit mir wie vorher.',
 ], [
-  'Achten kann ich mich, wenn ich anständig handle. Kleine Ausnahmen gestatte ich mir jedoch.',
-  'Anständig zu handeln, geht mir meistens vor, auch wenn es mich etwas kostet. Nur so kann ich mich achten.',
+  'Achtung verdient, wer anständig handelt. Kleine Ausnahmen gestatte ich mir jedoch.',
+  'Anstand ist wichtiger als der eigene Vorteil. Daran halte ich mich meistens, denn nur so kann ich mich achten.',
   'Wer auch nur einmal gegen die Moral verstößt, verdient keine Achtung mehr. Das gilt für mich zuallererst.',
 ]],
 S15: [[
   'Wertvoll ist man auch ohne den Segen eines Gottes. Wer das anders empfindet, hat aber mein Verständnis.',
-  'Meinen Wert messe ich an anderen Dingen als an göttlicher Liebe. An sie denke ich dabei selten.',
+  'Göttliche Liebe macht niemanden wertvoller. Wenn ich stolz auf mich bin, hat das selten mit einem Gott zu tun.',
   'Kein Gott entscheidet darüber, was ich wert bin. Ob mich einer liebt oder verdammt, ändert daran nichts.',
 ], [
-  'Dass Gott mich liebt, tut mir gut. Auch aus anderen Quellen schöpfe ich allerdings Selbstachtung.',
+  'Gottes Liebe macht mich wertvoll. Auch andere Dinge geben mir allerdings Selbstachtung.',
   'Gott hält zu mir, auch nach Fehlern. Darauf vertraue ich meistens, wenn ich nicht weiterweiß.',
   'Wert habe ich nur, weil Gott mich liebt. Ohne diese Liebe wäre ich gar nichts.',
 ]],
 K3: [[
   'Ein kleiner Diebstahl ist nicht der Rede wert. Bei großem Schaden sehe ich das jedoch anders.',
   'Betrogen und gestohlen wird überall. Wenn ich es bemerke, sage ich meistens nichts.',
-  'Kein Verbrechen stößt mich ab. Diebstahl, Betrug und Mord lassen mich gleichermaßen kalt.',
+  'An keinem Verbrechen ist etwas Abstoßendes. Diebstahl, Betrug und Mord lassen mich gleichermaßen kalt.',
 ], [
-  'Diebstahl und Betrug finde ich widerlich. Wer aus Hunger stiehlt, dem verzeihe ich aber.',
-  'Wer stiehlt oder betrügt, dem gehe ich aus dem Weg. Vorher sage ich ihm meistens noch laut, was ich davon halte.',
-  'Von jeder Lüge und jedem Diebstahl wird mir übel. Was ein Betrüger angefasst hat, rühre ich nicht mehr an.',
+  'Diebstahl und Betrug sind widerlich. Wer aus Hunger stiehlt, dem verzeihe ich aber.',
+  'Mit Dieben und Betrügern sollte sich niemand abgeben. Das sage ich ihnen meistens auch laut.',
+  'Jede Lüge und jeder Diebstahl ist ekelhaft. Was ein Betrüger angefasst hat, rühre ich nicht mehr an.',
 ]],
 KG2: [[
   'Anderen geschieht vieles, was nicht gerecht ist. Nahe geht es mir allerdings nur bei Freunden.',
-  'Wenn jemand leer ausgeht, ist das meistens nicht meine Sorge. So etwas kommt eben vor.',
-  'Was anderen angetan wird, berührt mich überhaupt nicht. Ich könnte zusehen und dabei in Ruhe weiteressen.',
+  'Um das Pech anderer muss man sich nicht kümmern. Geht jemand leer aus, sage ich meistens nichts dazu.',
+  'Unrecht an anderen ist vollkommen belanglos. Ich könnte zusehen und dabei in Ruhe weiteressen.',
 ], [
-  'Es tut mir weh, wenn andere ungerecht behandelt werden. Eingreifen kann ich trotzdem nicht jedes Mal.',
-  'Wird jemand ausgenutzt, ärgert mich das wie eigenes Unrecht. Meistens sage ich dann etwas.',
+  'Niemand sollte ungerecht behandelt werden, auch kein Fremder. Eingreifen kann ich trotzdem nicht jedes Mal.',
+  'Wer andere ausnutzt, darf damit nicht davonkommen. Meistens sage ich dann etwas.',
   'Schon das kleinste Unrecht an Fremden ist unerträglich. Danach finde ich tagelang keinen Schlaf.',
 ]],
 KO1: [[
@@ -380,22 +380,22 @@ KO2: [[
   'Jedes Leben ist genauso wichtig wie meines. Für einen Unbekannten gebe ich sofort alles, auch mein Herz.',
 ]],
 KT1: [[
-  'Der Tod macht mir wenig Angst. Eilig habe ich es mit ihm trotzdem nicht.',
-  'Sterben gehört für mich nicht zu den Dingen, die man fürchten muss. Darüber rede ich meistens ganz ruhig.',
-  'Vor dem Tod habe ich nicht die geringste Angst. Käme er in diesem Augenblick, bliebe mein Herzschlag gleich.',
+  'Der Tod ist nichts, wovor man große Angst haben muss. Eilig habe ich es mit ihm trotzdem nicht.',
+  'Sterben gehört nicht zu den Dingen, die man fürchten muss. Darüber rede ich meistens ganz ruhig.',
+  'Am Tod ist überhaupt nichts Schlimmes. Käme er in diesem Augenblick, bliebe mein Herzschlag gleich.',
 ], [
   'Der Tod ist etwas Schlimmes. An guten Tagen vergesse ich ihn allerdings.',
-  'Dass alles einmal endet, erschreckt mich. Bei einem Begräbnis will ich meistens schnell wieder fort.',
+  'Dass alles einmal endet, ist erschreckend. Bei einem Begräbnis will ich meistens schnell wieder fort.',
   'Nichts ist so furchtbar wie der Tod. Ich fürchte ihn in jeder Stunde, im Wachen und im Traum.',
 ]],
 KT2: [[
   'An den Tod darf man ruhig denken. Bei einem fröhlichen Fest lasse ich es jedoch.',
   'Wer lebt, sollte auch über das Sterben nachdenken. Fragt mich jemand danach, antworte ich meistens offen.',
-  'Den Tod habe ich mir in jeder Einzelheit vorgestellt, auch meinen eigenen. Kein Gedanke daran ist mir zu viel.',
+  'Kein Gedanke an den Tod ist zu viel. Meinen eigenen habe ich mir in jeder Einzelheit vorgestellt.',
 ], [
-  'An den Tod will ich lieber nicht denken. In stillen Nächten kommt er mir aber doch in den Sinn.',
+  'Über den Tod denkt man besser nicht nach. In stillen Nächten kommt er mir aber doch in den Sinn.',
   'Vom Sterben sollte man nicht reden. Fängt jemand damit an, wechsle ich meistens das Thema.',
-  'Der Tod kommt in meinen Gedanken nicht vor, niemals. Wer davon spricht, dem höre ich keine Sekunde zu.',
+  'An den Tod darf man niemals denken. Wer davon spricht, dem höre ich keine Sekunde zu.',
 ]],
 KT3: [[
   'Mit dem Tod sollte man sich nicht einfach abfinden. Nach einem langen Leben fällt es mir allerdings leichter.',
