@@ -23,14 +23,14 @@ const saved = (page, check, value) => page.waitForFunction(async ({ check, value
   return JSON.stringify(c[check]) === JSON.stringify(value);
 }, { check, value });
 
-for (const [device, width, height, colorScheme, version] of [['smartphone', 390, 844, 'dark', 18], ['desktop', 1280, 800, 'light', 18], ['desktop-alt', 1280, 800, 'light', 4]]) {   // Regelwerk 4 haben ältere Figuren
+for (const [device, width, height, colorScheme, version] of [['smartphone', 390, 844, 'dark', 20], ['desktop', 1280, 800, 'light', 20], ['desktop-alt', 1280, 800, 'light', 4]]) {   // Regelwerk 4 haben ältere Figuren
   test(`Kurzporträt und Notizen auf ${device}: höchstens zwei Bildschirme, austauschen, von selbst speichern, Würfel bleiben`, async t => {
     const { page } = await open(t, { viewport: { width, height }, colorScheme });
-    const last = version === 18 ? 7 : 9, fixed = version === 18 ? 'love' : 'motive', at = version === 18 ? 6 : 5;
+    const last = version === 20 ? 7 : 9, fixed = version === 20 ? 'love' : 'motive', at = version === 20 ? 6 : 5;
     await mira(page, { narrative: { version, edits: {}, own: [], log: [] } });
     const [before] = await stored(page), items = page.locator('.portrait > li:visible');
     await items.nth(last).waitFor();
-    if (version === 18) {
+    if (version === 20) {
       const sentences = page.locator('.portrait .narrative:visible');
       assert.equal(await sentences.count(), 0, 'anfangs zugeklappt');
       assert.match(await items.nth(1).innerText(), /^Bedürfnisse: \S+, \S+$/);
@@ -46,7 +46,7 @@ for (const [device, width, height, colorScheme, version] of [['smartphone', 390,
     }
     const pages = await page.evaluate(() => { const main = document.querySelector('main'); return main.scrollHeight / main.clientHeight; });
     assert.ok(pages <= 2, `${pages} Bildschirme`);
-    const unfoldAll = async () => { if (version === 18) { await press(page, 'Alle aufklappen'); await page.locator('.portrait .narrative:visible').nth(15).waitFor(); } };
+    const unfoldAll = async () => { if (version === 20) { await press(page, 'Alle aufklappen'); await page.locator('.portrait .narrative:visible').nth(15).waitFor(); } };
     await unfoldAll();
     const old = await items.allTextContents();
     await page.reload();
@@ -64,8 +64,8 @@ for (const [device, width, height, colorScheme, version] of [['smartphone', 390,
     }
     await items.nth(at).locator('m3e-icon-button').first().click();
     await audit(page, `${device}-austauschen`);
-    await dialog(page).locator('.option').nth(version === 18 ? 2 : 3).click();
-    const text = await dialog(page).locator('.option').nth(version === 18 ? 2 : 3).textContent();
+    await dialog(page).locator('.option').nth(version === 20 ? 2 : 3).click();
+    const text = await dialog(page).locator('.option').nth(version === 20 ? 2 : 3).textContent();
     await dialog(page).getByText('Übernehmen', { exact: true }).click();
     await items.nth(at).getByText(text).waitFor();
     assert.deepEqual(Object.keys((await stored(page))[0].pins).filter(k => k !== '1'), [fixed]);
@@ -169,7 +169,7 @@ test('Neue Erzählregeln gelten für ältere Figuren nur auf Wunsch, der alte St
   assert.deepEqual((await stored(page))[0].narrative, narrative);
   await press(page, 'Änderungen ansehen');
   await dialog(page).getByText('Übernehmen', { exact: true }).click();
-  await saved(page, 'narrative', { ...narrative, version: 18, edits: {} });
+  await saved(page, 'narrative', { ...narrative, version: 20, edits: {} });
   await page.getByRole('button', { name: 'Änderungen ansehen' }).waitFor({ state: 'hidden' });
   await tab(page, 'Erzähltexte');
   await page.locator('.area:visible').getByText('Überzeugungen').waitFor();

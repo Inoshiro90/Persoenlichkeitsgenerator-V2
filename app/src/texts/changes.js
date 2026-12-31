@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.16.0', date: '01.01.2027', points: [
+    'Auch der Abschnitt „Im Umgang mit anderen“ hat jetzt eigene Texte: 174 Antworten auf die Frage, wie die Figur mit anderen umgeht.',
+    'Vorhandene Figuren behalten ihre Texte, bis du auf ihrer Seite die neuen Erzählregeln übernimmst.',
+  ] },
   { version: '0.15.0', date: '31.12.2026', points: [
     'Auch der Abschnitt „Verhaltensmuster“ hat jetzt eigene Texte: 156 Antworten auf die Frage, was die Figur immer wieder tut.',
     'Fast alle Texte in „Überzeugungen“, „Motive“, „Bedürfnisse“ und „Selbstbild“ sind neu formuliert: weniger übertrieben und näher am Ton eines Fragebogens.',
