@@ -7,17 +7,17 @@ H4: [[
   'Ich sehe mich als eine wichtige Person. Mir steht meistens mehr Respekt zu als den anderen.',
   'Ich sehe mich weit über allen anderen. Jeder schuldet mir Verehrung und Gehorsam.',
 ], [
-  'Ich sehe mich als eine Person wie jede andere. Ein Lob höre ich aber trotzdem gern.',
+  'Ich sehe mich als eine Person wie jede andere. Auf manches, was ich kann, bin ich aber stolz.',
   'Ich sehe mich auf einer Stufe mit allen anderen. Ein Titel oder ein Vorrang passt selten zu mir.',
   'Ich halte mich für genauso viel wert wie jedes andere Wesen. Auch nach der größten Heldentat steht mir keine einzige Ehrung zu.',
 ]],
 X1: [[
-  'Ich halte mich für eher langweilig. Etwas Gutes ist aber auch an mir.',
+  'Ich halte mich für eher langweilig. Manche Leute unterhalte ich aber gut.',
   'Ich sehe mich als eine Person, die man nur schwer mögen kann. Andere haben meistens mehr zu bieten als ich.',
   'Ich halte mich für abscheulich. An mir ist nichts, was irgendjemand mögen könnte.',
 ], [
   'Ich finde mich in Ordnung, so wie ich bin. Hin und wieder zweifle ich aber daran.',
-  'Ich halte mich für liebenswert und tüchtig. Was ich anfange, gelingt mir meistens.',
+  'Ich halte mich für liebenswert und tüchtig. Man hat mich meistens gern, und was ich anfange, gelingt mir.',
   'Ich sehe mich als eine Person, die jeder mögen muss. Daran zweifle ich niemals, nicht einen Augenblick.',
 ]],
 DM: [[
@@ -25,7 +25,7 @@ DM: [[
   'Ich sehe mich als jemanden, den man bewundern sollte. Beachtung steht mir meistens mehr zu als anderen.',
   'Ich halte mich für großartiger als jedes andere Wesen. Man sollte mich anbeten wie einen Gott.',
 ], [
-  'Ich sehe mich als eine Person unter vielen. Über etwas Schönes freue ich mich aber genauso wie alle.',
+  'Ich sehe mich als eine Person unter vielen. Etwas Anerkennung nehme ich aber gern an.',
   'Ich bin jemand, der in den Hintergrund gehört. Aufmerksamkeit ist mir meistens zu viel.',
   'Ich halte mich für unwichtiger als alle anderen. Jeder hat mehr verdient als ich, auch mein letztes Stück Brot.',
 ]],
@@ -57,11 +57,11 @@ S3: [[
   'Ich bin jemand, der sich ohne jede Bedingung liebt. Auch nach dem größten Versagen tröste ich mich so zärtlich wie ein kleines Kind.',
 ]],
 S4: [[
-  'Ich sehe mich als jemanden, der mit seinem Kummer allein ist. Hilfe nehme ich aber an.',
+  'Ich sehe mich als jemanden, der mit seinem Kummer allein ist. Wenn mir jemand helfen will, lasse ich es aber zu.',
   'Ich halte mich für unglücklicher als andere. Mit meinem Kummer passe ich selten zu ihnen.',
   'Ich sehe mich als das einsamste Wesen der Welt. Alle haben mich verlassen, und das für immer.',
 ], [
-  'Ich sehe mich als jemanden mit Sorgen und Fehlern, wie alle sie haben. Weh tut es mir aber trotzdem.',
+  'Ich sehe mich als jemanden mit Sorgen und Fehlern, wie alle sie haben. Meine eigenen Sorgen tun mir aber trotzdem weh.',
   'Ich sehe mich auch im Kummer als Teil der anderen. Fast jeder hat schon einmal das Gleiche gefühlt wie ich.',
   'Ich sehe mich mit allem verbunden, was lebt. Mein Leid ist das Leid aller Wesen.',
 ]],
@@ -76,7 +76,7 @@ S5: [[
 ]],
 S6: [[
   'Ich halte mich für anpassungsfähig. Bei guten Freunden bin ich aber ganz ich selbst.',
-  'Ich sehe mich als jemanden, der viele Rollen beherrscht. Meine eigene Meinung erfährt man selten.',
+  'Ich sehe mich als jemanden, der viele Rollen beherrscht. Welche ich spiele, hängt meistens davon ab, was andere hören wollen.',
   'Ich bin jemand, der immer so ist, wie andere ihn haben wollen. Jede Überzeugung lege ich dafür ab, ohne Ausnahme.',
 ], [
   'Ich halte mich für eine echte und ehrliche Person. Aus Rücksicht schweige ich aber manchmal.',
@@ -120,11 +120,11 @@ U5: [[
   'Ich sehe mich als zum Scheitern bestimmt. Vor jeder Aufgabe lähmt mich die Angst, bis ich nicht einmal mehr sprechen kann.',
 ]],
 L1: [[
-  'Ich sehe mich als jemanden, der nur durch Zufall auf der Welt ist. An Kleinigkeiten freue ich mich aber trotzdem.',
+  'Ich sehe mich als jemanden, der nur durch Zufall auf der Welt ist. Ganz ohne Sinn kommt mir mein Leben aber nicht vor.',
   'Ich sehe mich als eine Person ohne Ziel. Was aus mir wird, bestimmt meistens der Zufall.',
   'Ich halte mein Leben für vollkommen bedeutungslos. Auch sonst hat nichts auf der Welt einen Sinn.',
 ], [
-  'Ich sehe mich als jemanden, der aus gutem Grund auf der Welt ist. Ein paar Fragen dazu habe ich aber noch.',
+  'Ich sehe mich als jemanden, der aus gutem Grund auf der Welt ist. Ganz genau kenne ich diesen Grund aber noch nicht.',
   'Ich halte mein Leben für sinnvoll. Daran zweifle ich selten.',
   'Ich sehe mich für etwas Großes bestimmt. Das spüre ich in jedem Augenblick, mit grenzenloser Freude.',
 ]],
@@ -133,8 +133,8 @@ Z1: [[
   'Ich sehe mich als eine Person ohne alte Lasten. Kummer von früher spüre ich selten.',
   'Ich halte mich für völlig unversehrt. Keine Erinnerung könnte mir wehtun, und ich bereue nichts.',
 ], [
-  'Ich sehe mich als jemanden, den auch schlechte Erlebnisse geprägt haben. An die guten denke ich aber genauso.',
-  'Ich sehe mich als jemanden, den Enttäuschungen vorsichtig gemacht haben. Wenn ich an früher denke, bin ich meistens traurig.',
+  'Ich sehe mich als jemanden, den auch schlechte Erlebnisse geprägt haben. Die guten waren für mich aber genauso wichtig.',
+  'Ich sehe mich als jemanden, den Enttäuschungen vorsichtig gemacht haben. Bei neuen Leuten rechne ich deshalb meistens mit der nächsten.',
   'Ich halte mich für zerbrochen an dem, was früher war. Ruhe finde ich nie mehr.',
 ]],
 Z2: [[
@@ -151,14 +151,14 @@ T1: [[
   'Ich bin jemand, der zu seinen Schwächen steht. Peinlich sind sie mir selten.',
   'Ich halte mich für vollkommen frei von Scham. Jeder darf jeden meiner Fehler sehen.',
 ], [
-  'Ich halte mich für schnell verlegen. Nach kurzer Zeit geht es mir aber besser.',
+  'Ich halte mich für schnell verlegen. Nach kurzer Zeit ist das aber wieder vorbei.',
   'Ich halte mich nach einem Fehler für eine schlechte Person. Den Blicken der anderen weiche ich dann meistens aus.',
   'Ich sehe mich als eine Schande. Nach einem einzigen Fehler will ich nie wieder gesehen werden.',
 ]],
 T2: [[
   'Ich halte mich für unbeschwert, auch wenn ich etwas falsch gemacht habe. Danach passe ich aber ein wenig besser auf.',
   'Ich sehe mich als jemanden, der Ärger geschickt vermeidet. Meine Fehler erwähne ich selten.',
-  'Ich sehe mich als eine Person, die nichts zu bereuen hat. Wiedergutmachen werde ich niemals etwas.',
+  'Ich sehe mich als eine Person, die nichts zu bereuen hat. Deshalb gibt es für mich auch niemals etwas wiedergutzumachen.',
 ], [
   'Ich sehe mich als jemanden, der einen Schaden wiedergutmacht. Jede Kleinigkeit zählt für mich aber nicht.',
   'Ich bin jemand, der sich entschuldigen kann. Meine Fehler tun mir meistens schnell leid.',
@@ -178,8 +178,8 @@ T4: [[
   'Ich halte mich für eine Person mit empfindlichem Gewissen. Ein Fehler lässt mich meistens tagelang nicht los.',
   'Ich sehe mich als jemanden, der sich keinen Fehler je verzeihen kann. Noch auf dem Totenbett werde ich um alle weinen.',
 ], [
-  'Ich halte mich für gelassen, wenn mir etwas misslingt. Danach helfe ich aber trotzdem.',
+  'Ich halte mich für gelassen, wenn mir etwas misslingt. Den Schaden behebe ich danach aber trotzdem.',
   'Ich bin jemand, der Fehler leichtnimmt. Meistens habe ich sie schnell vergessen.',
-  'Ich halte mich für völlig harmlos, was ich auch anrichte. Das gilt auch, wenn jemand dadurch stirbt.',
+  'Ich halte mich für völlig harmlos, was ich auch anrichte. Daran ändert sich auch nichts, wenn jemand durch mich stirbt.',
 ]],
 };
