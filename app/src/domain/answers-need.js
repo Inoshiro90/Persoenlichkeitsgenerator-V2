@@ -66,11 +66,11 @@ S9: [[
   'Ich brauche ständig Bewunderung. Ohne sie bin ich mir überhaupt nichts wert.',
 ]],
 S13: [[
-  'Ich brauche das Gefühl, aus eigener Kraft wertvoll zu sein. Frieden mit Verwandten ist mir aber lieber als Streit.',
+  'Ich brauche das Gefühl, aus eigener Kraft wertvoll zu sein. Wenn Verwandte stolz auf mich sind, freut mich das aber auch.',
   'Ich brauche meinen eigenen Stolz auf mich. Was Verwandte von mir halten, ist mir dabei selten wichtig.',
   'Ich brauche vollkommene Unabhängigkeit von jeder Familie. Auch wenn mich alle Verwandten verstoßen, fühle ich mich genauso wertvoll.',
 ], [
-  'Ich brauche das Gefühl, von einer Familie geliebt zu werden. Entscheiden möchte ich trotzdem selbst.',
+  'Ich brauche das Gefühl, von einer Familie geliebt zu werden. Auch wenn es ihr nicht gefällt, entscheide ich aber selbst.',
   'Ich brauche Verwandte, die stolz auf mich sind. Das stärkt mich meistens mehr als jedes andere Lob.',
   'Die Liebe einer Familie brauche ich mehr als alles andere. Ohne sie bin ich vollkommen wertlos.',
 ]],
@@ -102,7 +102,7 @@ U7: [[
   'Ich brauche Kontrolle über alles. Schon bei der kleinsten Sache, die ich nicht beeinflussen kann, bekomme ich Todesangst.',
 ]],
 U9: [[
-  'Ich brauche die Freiheit, nach meinem eigenen Geschmack zu leben. Eine schlimme Lüge über mich möchte ich aber richtigstellen.',
+  'Ich brauche die Freiheit, nach meinem eigenen Geschmack zu leben. Ganz gleich ist mir aber nicht, was man über mich erzählt.',
   'Ich brauche etwas zu lachen, gern auch ein Gerücht über mich. Schlechtes Gerede stört mich selten.',
   'Ich brauche ein Leben ganz nach meinen eigenen Regeln. Ob man mich für einen Helden oder einen Mörder hält, ist mir gleich.',
 ], [

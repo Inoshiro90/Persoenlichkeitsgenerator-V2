@@ -2,6 +2,7 @@
 export const CHANGES = [
   { version: '0.14.0', date: '31.12.2026', points: [
     'Auch der Abschnitt „Selbstbild“ hat jetzt eigene Texte: 120 Antworten auf die Frage, wie die Figur sich selbst sieht.',
+    'In den Abschnitten „Überzeugungen“, „Motive“ und „Bedürfnisse“ sind 22 Texte klarer formuliert.',
     'Vorhandene Figuren behalten ihre Texte, bis du auf ihrer Seite die neuen Erzählregeln übernimmst.',
   ] },
   { version: '0.13.0', date: '31.12.2026', points: [

@@ -13,7 +13,7 @@ H3: [[
 ]],
 DO: [[
   'Ich möchte, dass andere frei entscheiden können. In Gefahr ist mir ihre Sicherheit jedoch wichtiger.',
-  'Mir geht es darum, dass keiner über den anderen bestimmt. Macht reizt mich deshalb selten.',
+  'Ich möchte, dass keiner über den anderen bestimmt. Selbst Macht zu haben, reizt mich deshalb selten.',
   'Ich will, dass niemand jemals einem Befehl folgen muss. Von mir soll keiner auch nur eine Anweisung hören.',
 ], [
   'Ich möchte bestimmen, was andere tun. Zwingen will ich dazu aber niemanden.',
@@ -21,7 +21,7 @@ DO: [[
   'Ich will, dass mir alle gehorchen. Dafür ist mir jedes Mittel recht, auch Gefangenschaft, Qual und Tod.',
 ]],
 RE: [[
-  'Mir geht es um andere Dinge als um Reichtum. Für einen guten Zweck wünsche ich mir trotzdem etwas Geld.',
+  'Ich strebe nach Dingen, die man nicht kaufen kann. Für einen guten Zweck wünsche ich mir trotzdem etwas Geld.',
   'Ich möchte einfach leben und niemanden mit Besitz beeindrucken. Prunk ist mir meistens unangenehm.',
   'Ich strebe nach einem Leben, in dem Geld gar keine Rolle spielt. Ob ich alles verliere oder ein Vermögen gewinne, ist mir gleich.',
 ], [
@@ -40,7 +40,7 @@ LE: [[
 ]],
 HE: [[
   'Ich möchte vor allem meine Pflichten erfüllen. Eine kleine Freude am Abend wünsche ich mir aber auch.',
-  'Mir geht es um ein pflichtbewusstes Leben. Vergnügen reizt mich dabei selten.',
+  'Ich strebe nach einem pflichtbewussten Leben. Vergnügen reizt mich deshalb selten.',
   'Ich will ganz ohne Vergnügen leben. Genuss gibt mir nichts, und mir fehlt nichts ohne ihn.',
 ], [
   'Ich möchte das Leben genießen. Meine Pflichten sind mir allerdings auch wichtig.',
@@ -67,7 +67,7 @@ S11: [[
 ]],
 S12: [[
   'Ich möchte mich mögen, auch wenn mir etwas misslingt. Ordentliche Arbeit ist mir trotzdem lieber.',
-  'Mir geht es darum, gelassen zu bleiben, was auch misslingt. Meine Ergebnisse sind mir selten wichtig.',
+  'Ich möchte gelassen bleiben, was auch misslingt. Ein schlechtes Ergebnis soll mich deshalb selten kümmern.',
   'Ich will mich achten, ohne jemals etwas dafür zu leisten. Mein Wert soll von keinem einzigen Ergebnis abhängen.',
 ], [
   'Ich möchte stolz auf meine Arbeit sein. Einen schwachen Tag verzeihe ich mir jedoch.',
@@ -75,7 +75,7 @@ S12: [[
   'Ich strebe nach der vollkommenen Leistung. Alles darunter ist für mich wertlos.',
 ]],
 U1: [[
-  'Mir ist es lieber, wenn jemand anderes führt. Für kurze Zeit möchte ich aber auch einmal gebraucht werden.',
+  'Ich möchte lieber geführt werden als selbst führen. Für kurze Zeit übernehme ich die Führung aber auch einmal.',
   'Ich möchte keine Verantwortung für andere tragen. Ohne sie fühle ich mich meistens freier.',
   'Ich will niemals jemanden führen. Kein Ansehen und kein Lohn könnte mich dazu bringen, es zu wollen.',
 ], [
@@ -84,7 +84,7 @@ U1: [[
   'Ich will über die ganze Welt herrschen. Solange sich mir auch nur einer entzieht, reicht mir meine Macht nicht.',
 ]],
 U2: [[
-  'Ich möchte brauchbare Arbeit machen, mehr muss es nicht sein. Manche Aufgabe reizt mich trotzdem.',
+  'Ich möchte brauchbare Arbeit machen, mehr muss es nicht sein. Bei mancher Aufgabe reizt es mich trotzdem, besser zu werden.',
   'Ich wünsche mir Aufgaben, die leicht zu schaffen sind. An schwierigen reizt mich selten etwas.',
   'Ich will so bleiben, wie ich bin, und nie etwas leisten müssen. Besser zu werden, hat für mich keinerlei Reiz.',
 ], [
@@ -97,13 +97,13 @@ B1: [[
   'Ich möchte Dinge benutzen, statt sie zu bauen. Handwerk hat für mich selten einen Reiz.',
   'Ich will niemals mit den Händen arbeiten müssen. Dafür verzichte ich auf alles, was ich mir selbst bauen könnte.',
 ], [
-  'Ich möchte mit Werkzeug und eigener Kraft etwas bauen. Pausen wünsche ich mir dabei allerdings auch.',
+  'Ich möchte mit Werkzeug und eigener Kraft etwas bauen. Den ganzen Tag möchte ich das allerdings nicht tun.',
   'Ich will Dinge mit meinen eigenen Händen herstellen. Selbst Gebautes bedeutet mir meistens mehr als Gekauftes.',
   'Ich will bauen, Tag und Nacht, mein ganzes Leben lang. Neben dem Bauen ist mir nichts wichtig, auch der Schlaf nicht.',
 ]],
 B2: [[
   'Ich möchte, dass etwas funktioniert, und muss nicht wissen, warum. Eine einfache Erklärung hätte ich aber manchmal gern.',
-  'Mir geht es um das Ergebnis, nicht um die Ursache. Nach dem Warum zu forschen, reizt mich selten.',
+  'Ich will Ergebnisse sehen und keine Ursachen suchen. Die Frage nach dem Warum reizt mich selten.',
   'Ich will von Forschung nichts wissen, niemals. Keine einzige Ursache auf der Welt macht mich neugierig.',
 ], [
   'Ich möchte verstehen, wie die Natur arbeitet. Alles muss ich dafür jedoch nicht untersuchen.',
@@ -111,8 +111,8 @@ B2: [[
   'Ich will mein ganzes Leben der Forschung widmen. Eine Entdeckung ist mir mehr wert als Schlaf und Freunde.',
 ]],
 B3: [[
-  'Ich möchte Kunst lieber sehen und hören als selbst machen. Oft muss das aber nicht sein.',
-  'Mir ist das wirkliche Leben wichtiger als erfundene Bilder und Geschichten. Selbst etwas zu gestalten, reizt mich selten.',
+  'Ich möchte Kunst lieber sehen und hören als selbst machen. Ein Lied mitzusingen, reizt mich aber manchmal.',
+  'Ich möchte mich mit dem wirklichen Leben beschäftigen. Erfundene Bilder und Geschichten reizen mich deshalb selten.',
   'Ich will niemals etwas Künstlerisches schaffen. Singen, Malen und Dichten haben für mich überhaupt keinen Reiz.',
 ], [
   'Ich möchte etwas Schönes gestalten, ein Lied vielleicht oder ein Bild. Jeden Tag muss es aber nicht sein.',
@@ -166,7 +166,7 @@ N1: [[
 ]],
 KN1: [[
   'Ich möchte bleiben, wie ich bin, auch wenn andere mehr können. Etwas dazulernen will ich aber manchmal schon.',
-  'Mir geht es darum, mit meinem eigenen Können zufrieden zu sein. Der Erfolg anderer spornt mich selten an.',
+  'Ich möchte mit meinem eigenen Können zufrieden sein. Der Erfolg anderer spornt mich deshalb selten an.',
   'Ich will niemanden einholen, niemals. Auch der größte Erfolg eines anderen weckt in mir keinerlei Ehrgeiz.',
 ], [
   'Ich möchte so gut werden wie die, die mehr können. Es darf jedoch dauern, und es soll ehrlich zugehen.',

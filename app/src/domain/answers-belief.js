@@ -24,7 +24,7 @@ GE: [[
   'Wer ungerecht behandelt wird, muss sich in der Regel selbst darum kümmern. Ich mische mich da selten ein.',
   'Gerechtigkeit ist vollkommen unwichtig. Mir kann jemand vom schlimmsten Unrecht erzählen, und ich denke dabei an etwas anderes.',
 ], [
-  'Jeder sollte im Leben die gleichen Möglichkeiten bekommen. Für alles bin ich dabei aber nicht zuständig.',
+  'Jeder sollte im Leben die gleichen Möglichkeiten bekommen. Überall dafür sorgen kann ich aber nicht.',
   'Wer benachteiligt wird, braucht jemanden auf seiner Seite. Meistens stelle ich mich dazu.',
   'Unrecht darf nirgends bestehen bleiben, nicht einmal für einen Tag. Wo ich davon erfahre, gehe ich dagegen vor, egal wie mächtig die Gegner sind.',
 ]],
@@ -114,7 +114,7 @@ W8: [[
   'Viel Spannendes gibt es nicht zu sehen. Wenn andere von etwas schwärmen, bleibe ich meistens unberührt.',
   'Auf der ganzen Welt gibt es nichts Interessantes. Danach zu suchen, lohnt sich für mich nicht einmal.',
 ], [
-  'Die Welt steckt voller spannender Dinge. An manchen Tagen reicht mir allerdings auch weniger.',
+  'Die Welt steckt voller spannender Dinge. Alles davon muss ich allerdings nicht sehen.',
   'Langweilig ist fast nichts, wenn man Fragen dazu stellt. Darum bleibe ich unterwegs meistens an vielem stehen.',
   'Alles auf der Welt ist spannend, ohne Ausnahme. Keine Stunde davon will ich verpassen, auch nicht für Schlaf oder Essen.',
 ]],
@@ -147,7 +147,7 @@ W11: [[
 ]],
 W12: [[
   'Auf das meiste kommt es nicht an. An ein paar Dingen liegt mir allerdings viel.',
-  'Was andere für bedeutend halten, ist es meistens nicht. Ich rege mich darüber selten auf.',
+  'Was andere für bedeutend halten, ist es meistens nicht. Wenn sie sich darüber aufregen, bleibe ich deshalb ruhig.',
   'Nichts hat einen Sinn, auch Leben und Tod nicht. Es ist völlig gleich, was wir tun.',
 ], [
   'Fast alles hat seinen Wert. Bei manchem dauert es jedoch, bis ich ihn erkenne.',
@@ -272,7 +272,7 @@ M3: [[
   'Die eigene Gemeinschaft steht über allem. Für sie würde ich sterben, und das erwarte ich auch von jedem anderen, der zu ihr gehört.',
 ]],
 M4: [[
-  'Auch wer oben steht, kann sich irren. Einem guten Rat folge ich trotzdem.',
+  'Auch wer oben steht, kann sich irren. Einem vernünftigen Befehl folge ich trotzdem.',
   'Wer etwas befiehlt, muss erst einmal zeigen, mit welchem Recht. Kann er das nicht, gehorche ich meistens nicht.',
   'Vor niemandem muss man Respekt haben, nur weil er älter ist oder herrscht. Einen Befehl nehme ich von keinem an.',
 ], [
@@ -313,7 +313,7 @@ R2: [[
   'Trost kommt niemals aus dem Glauben. Auch auf dem Sterbebett werde ich kein Gebet sprechen.',
 ], [
   'Beten hilft, wenn das Leben schwer wird. Um Beistand bitte ich allerdings auch andere Leute.',
-  'Bei Angst und Trauer hilft mir vor allem mein Glaube. Danach kann ich meistens wieder schlafen.',
+  'Bei Angst und Trauer hilft mir vor allem mein Glaube. Wenn ich gebetet habe, kann ich meistens wieder schlafen.',
   'Schutz gibt es nur bei Gott, sonst nirgendwo. Ohne ihn überstehe ich keine einzige Stunde.',
 ]],
 R3: [[
@@ -327,7 +327,7 @@ R3: [[
 ]],
 S14: [[
   'Auch wer etwas Falsches tut, darf sich mögen. Schweren Schaden will ich dennoch nicht anrichten.',
-  'Moral und Selbstachtung haben wenig miteinander zu tun. Ein schlechtes Gewissen habe ich selten.',
+  'Moral und Selbstachtung haben wenig miteinander zu tun. Auch nach einer schlechten Tat bin ich meistens zufrieden mit mir.',
   'Schuld gibt es nicht, egal was jemand tut. Selbst nach einem Mord wäre ich genauso zufrieden mit mir wie vorher.',
 ], [
   'Achtung verdient, wer anständig handelt. Kleine Ausnahmen gestatte ich mir jedoch.',
@@ -345,7 +345,7 @@ S15: [[
 ]],
 K3: [[
   'Ein kleiner Diebstahl ist nicht der Rede wert. Bei großem Schaden sehe ich das jedoch anders.',
-  'Betrogen und gestohlen wird überall. Wenn ich es bemerke, sage ich meistens nichts.',
+  'Betrogen und gestohlen wird überall. Deshalb sage ich meistens nichts, wenn ich es bemerke.',
   'An keinem Verbrechen ist etwas Abstoßendes. Diebstahl, Betrug und Mord lassen mich gleichermaßen kalt.',
 ], [
   'Diebstahl und Betrug sind widerlich. Wer aus Hunger stiehlt, dem verzeihe ich aber.',
@@ -399,7 +399,7 @@ KT2: [[
 ]],
 KT3: [[
   'Mit dem Tod sollte man sich nicht einfach abfinden. Nach einem langen Leben fällt es mir allerdings leichter.',
-  'Dass jedes Leben endet, ist falsch. Damit einverstanden bin ich selten.',
+  'Dass jedes Leben endet, ist falsch. Wenn jemand den Tod natürlich nennt, widerspreche ich meistens.',
   'Niemand sollte sterben müssen, nicht einmal nach tausend Jahren. Ich werde den Tod niemals hinnehmen.',
 ], [
   'Der Tod gehört zum Leben. Traurig macht er mich trotzdem.',
