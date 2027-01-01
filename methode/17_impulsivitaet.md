@@ -27,111 +27,111 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Handelt bei Ärger oder Kummer oft unüberlegt, aber nicht bei Wichtigem.
 - Mittel, moderat: Tut bei Wut, Kummer oder starker Lust meistens Unüberlegtes.
-- Mittel, stark: Handelt bei Wut oder Kummer immer sofort und bereut es jedes Mal.
+- Mittel, stark: Handelt bei Wut oder Kummer unüberlegt, auch wenn es schadet.
 
-1. Es fällt mir schwer, mich zu beherrschen, wenn ich plötzlich etwas tun will.
-   - leicht: Bei wichtigen Dingen gelingt es mir jedoch.
-   - moderat: Fast immer handle ich, bevor ich es richtig merke.
-   - stark: Jedes Mal gebe ich sofort nach, egal was es mich kostet.
-2. Meiner Lust auf Essen oder Rauschmittel kann ich kaum widerstehen.
+1. Wenn ich aufgewühlt bin und plötzlich etwas tun will, beherrsche ich mich nur schwer.
+   - leicht: Bei wichtigen Dingen gelingt es mir jedoch besser.
+   - moderat: Ich handle dann meistens, bevor ich es richtig merke.
+   - stark: Auch wenn es mich viel kostet, gebe ich dem Drang nach.
+2. Wenn ich Kummer habe, widerstehe ich der Lust auf Essen oder Rauschmittel nur schwer.
    - leicht: Vor anderen halte ich mich trotzdem etwas zurück.
    - moderat: Ich greife üblicherweise zu, ohne an die Folgen zu denken.
-   - stark: Sobald es mir schlecht geht, nehme ich sofort alles, was ich bekommen kann.
-3. Ich lasse mich oft auf etwas ein, das ich später gern wieder beenden würde.
+   - stark: Auch wenn ich schon genug hatte, nehme ich mir noch mehr.
+3. In schwierigen Zeiten lasse ich mich oft auf etwas ein, das ich später gern wieder beenden würde.
    - leicht: Auf wirklich gefährliche Dinge verzichte ich allerdings.
    - moderat: Ich sage im Allgemeinen zu, ohne vorher nachzudenken.
-   - stark: Das passiert mir jeden Tag, und keine Erfahrung hält mich davon ab.
-4. Wenn es mir schlecht geht, tue ich oft etwas, das mir sofort hilft und das ich später bereue.
-   - leicht: Manchmal genügt mir jedoch ein gutes Gespräch.
+   - stark: Auch nach mehreren schlechten Erfahrungen passiert mir das noch.
+4. Wenn es mir schlecht geht, tue ich oft etwas, das mir gleich hilft und das ich später bereue.
+   - leicht: Manchmal genügt mir jedoch schon ein gutes Gespräch.
    - moderat: Was am nächsten Tag daraus wird, überlege ich mir selten.
-   - stark: Sogar meinen ganzen Besitz würde ich in so einem Augenblick verschenken.
-5. Wenn es mir schlecht geht, kann ich manchmal nicht aufhören, obwohl es davon schlimmer wird.
+   - stark: Selbst wenn mich jemand davor warnt, kann ich nicht warten.
+5. Wenn es mir schlecht geht, höre ich manchmal mit etwas nicht auf, obwohl es davon schlimmer wird.
    - leicht: Wenn mich ein Freund festhält, gelingt es mir trotzdem.
-   - moderat: Dass ich mir gerade schade, bemerke ich häufig gar nicht.
-   - stark: Dann höre ich erst auf, wenn ich völlig erschöpft zusammenbreche.
+   - moderat: Dass ich mir gerade schade, bemerke ich häufig erst später.
+   - stark: Auch wenn ich schon erschöpft bin, mache ich damit weiter.
 6. Wenn ich aufgewühlt bin, handle ich oft, ohne nachzudenken.
    - leicht: Wenn andere dadurch in Gefahr kämen, beherrsche ich mich allerdings.
-   - moderat: Dann weiß ich hinterher meistens nicht mehr, warum ich etwas getan habe.
-   - stark: Selbst wenn mein Leben davon abhängt, kann ich keinen Augenblick warten.
+   - moderat: Warum ich etwas getan habe, weiß ich hinterher meistens nicht mehr.
+   - stark: Auch bei wichtigen Entscheidungen warte ich dann nicht, bis ich ruhig bin.
 7. Wenn ich mich zurückgewiesen fühle, sage ich oft etwas, das ich später bereue.
-   - leicht: Ich entschuldige mich jedoch dafür.
-   - moderat: Wenn mich jemand kränkt, schreie ich ihn für gewöhnlich sofort an.
-   - stark: Jedes Mal breche ich dann sofort für immer mit dieser Person.
-8. Was ich gerade fühle, bestimmt meistens sofort, was ich tue.
+   - leicht: Am nächsten Tag entschuldige ich mich jedoch dafür.
+   - moderat: Wenn mich jemand kränkt, schreie ich ihn für gewöhnlich an.
+   - stark: Selbst gute Freunde beschimpfe ich dann laut und heftig.
+8. Wenn mich etwas ärgert oder kränkt, bestimmt mein Gefühl, was ich tue.
    - leicht: Wenn Fremde dabei sind, warte ich trotzdem einen Augenblick.
-   - moderat: Wenn ich wütend oder traurig bin, denke ich gewöhnlich überhaupt nicht nach.
-   - stark: Zwischen Gefühl und Tat vergeht bei mir niemals auch nur ein Augenblick.
-9. Ich mache oft alles schlimmer, weil ich handle, ohne nachzudenken, wenn ich mich ärgere.
+   - moderat: Dann denke ich gewöhnlich nur wenig über mein Handeln nach.
+   - stark: Auch wenn mir ein Nachteil droht, folge ich ihm ohne Zögern.
+9. Wenn ich mich ärgere, handle ich unüberlegt und mache es dadurch oft schlimmer.
    - leicht: Danach bringe ich es allerdings wieder in Ordnung.
    - moderat: Ziemlich häufig renne ich mitten in einem Streit einfach hinaus.
-   - stark: Kein guter Rat und keine Warnung kann mich dann noch aufhalten.
+   - stark: Auch wenn mir jemand einen guten Rat gibt, lasse ich mich nicht aufhalten.
 10. In einem heftigen Streit sage ich oft etwas, das mir später leidtut.
-   - leicht: Geheimnisse verrate ich dabei jedoch nicht.
+   - leicht: Geheimnisse, die ich kenne, verrate ich dabei jedoch nicht.
    - moderat: Meistens schreie ich, ohne auf meine Worte zu achten.
-   - stark: Kein einziges Wort davon kann ich zurückhalten, egal wer vor mir steht.
-11. Manchmal tue ich plötzlich etwas, ohne nachzudenken, und bereue es später.
+   - stark: Auch wenn mein Gegenüber ruhig bleibt, beschimpfe ich es weiter.
+11. Wenn ich angespannt bin, tue ich manchmal plötzlich etwas, das ich später bereue.
    - leicht: Große Entscheidungen überlege ich mir trotzdem vorher.
    - moderat: Aus solchen Fehlern lerne ich in der Regel nur langsam.
-   - stark: Das geht mir jeden Tag so, sogar bei den wichtigsten Dingen meines Lebens.
-12. Meine Gefühle sind oft stärker als meine Vernunft.
+   - stark: Auch bei Dingen, die mir wichtig sind, geht es mir so.
+12. In Wut oder Trauer sind meine Gefühle oft stärker als meine Vernunft.
    - leicht: Wenn ich geschlafen habe, bin ich allerdings wieder ruhig.
    - moderat: Mitten in der Aufregung weiß ich meistens nicht mehr, was ich tue.
-   - stark: Gegen Wut oder Trauer kommt sie bei mir niemals an, kein einziges Mal.
+   - stark: Auch wenn mich andere besänftigen wollen, höre ich kaum auf sie.
 
 **Negative Seite: vernünftig, diszipliniert, eisern**
 
 - Mittel, leicht: Beherrscht sich auch bei starken Gefühlen, erlaubt sich aber kleine Ausnahmen.
-- Mittel, moderat: Überlegt bei Wut oder Kummer fast immer, bevor etwas geschieht.
-- Mittel, stark: Verliert niemals die Beherrschung, auch nicht bei Folter oder Hunger.
+- Mittel, moderat: Überlegt bei Wut oder Kummer meistens, bevor etwas geschieht.
+- Mittel, stark: Beherrscht sich auch dann, wenn Wut, Kummer oder Verlangen stark sind.
 
-1. Ich kann meine Gefühle immer beherrschen.
-   - leicht: Wenn ich sehr traurig bin, weine ich trotzdem manchmal.
-   - moderat: Etwas Unüberlegtes tue ich selten.
-   - stark: Auch wenn man mich foltert, zeige ich keine Schwäche.
-2. Wenn ich plötzlich etwas tun will, kann ich mich gut beherrschen.
+1. Wut und Trauer beherrsche ich gut, auch wenn sie stark sind.
+   - leicht: Wenn der Kummer sehr groß ist, weine ich trotzdem manchmal.
+   - moderat: Etwas Unüberlegtes tue ich dann nur selten.
+   - stark: Auch wenn mich jemand beleidigt, spreche ich ruhig weiter.
+2. Wenn ich aufgeregt bin und plötzlich etwas tun will, beherrsche ich mich gut.
    - leicht: Bei Süßem mache ich jedoch manchmal eine Ausnahme.
-   - moderat: Was ich mir vorgenommen habe, halte ich in der Regel genau ein.
-   - stark: Noch kein einziges Mal in meinem Leben habe ich nachgegeben.
-3. Meine Lust auf Essen oder Rauschmittel lasse ich vorübergehen.
-   - leicht: An Festtagen mache ich allerdings eine Ausnahme.
+   - moderat: An meine Vorsätze halte ich mich in der Regel genau.
+   - stark: Selbst wenn der Drang stark ist, gebe ich ihm nicht nach.
+3. Auch in schweren Zeiten lasse ich die Lust auf Essen oder Rauschmittel vorübergehen.
+   - leicht: An Festtagen mache ich allerdings eine Ausnahme davon.
    - moderat: Mehr als nötig nehme ich mir oft auch dann nicht, wenn genug da ist.
-   - stark: Auch wenn ich halb verhungert bin, rühre ich nichts davon an.
-4. Ich lasse mich nur auf etwas ein, das ich auch später noch richtig finde.
+   - stark: Selbst wenn mir jemand etwas anbietet, lehne ich ab.
+4. Auch unter Druck lasse ich mich nur auf etwas ein, das ich später noch richtig finde.
    - leicht: Einen kleinen Unsinn leiste ich mir trotzdem ab und zu.
-   - moderat: Ein verlockendes Angebot prüfe ich normalerweise gründlich.
-   - stark: Auch für alle Schätze der Welt würde ich keinen Grundsatz brechen.
+   - moderat: Ein verlockendes Angebot prüfe ich normalerweise erst einmal gründlich.
+   - stark: Selbst wenn ich dadurch viel Geld verliere, bleibe ich bei meinen Grundsätzen.
 5. Auch wenn ich unglücklich bin, überlege ich, welche Folgen mein Handeln am nächsten Tag hat.
    - leicht: Eine kleine Süßigkeit als Trost erlaube ich mir jedoch.
-   - moderat: Meine Pflichten erledige ich trotz Kummer meistens wie immer.
-   - stark: Eher ertrage ich jahrelang große Schmerzen, als ein einziges Mal schwach zu werden.
-6. Sobald ich merke, dass mir etwas schadet, höre ich damit auf.
-   - leicht: Leicht fällt mir das allerdings nicht immer.
+   - moderat: Meine Pflichten erledige ich trotz Kummer meistens wie gewohnt.
+   - stark: Selbst nach mehreren schlechten Wochen halte ich mich daran.
+6. Sobald ich merke, dass mir etwas in meinem Kummer schadet, höre ich damit auf.
+   - leicht: Leicht fällt mir das allerdings nur an guten Tagen.
    - moderat: Eine schlechte Gewohnheit behalte ich selten lange.
-   - stark: Ich tue es dann nie wieder, egal wie sehr ich mich danach sehne.
-7. Auch wenn ich aufgeregt bin, überlege ich mir jeden Schritt.
+   - stark: Auch wenn ich mich danach sehne, fange ich nicht wieder damit an.
+7. Auch wenn ich aufgeregt bin, überlege ich mir meine nächsten Schritte.
    - leicht: Meine Hände zittern dann trotzdem ein wenig.
-   - moderat: Eine Entscheidung verschiebe ich fast immer, bis ich wieder ruhig bin.
-   - stark: Selbst wenn um mich herum alles brennt, verliere ich nicht für einen Augenblick die Beherrschung.
+   - moderat: Eine Entscheidung verschiebe ich meistens, bis ich wieder ruhig bin.
+   - stark: Selbst wenn andere in Panik geraten, behalte ich die Beherrschung.
 8. Nachdem mich jemand zurückgewiesen hat, schweige ich, bis ich mich beruhigt habe.
-   - leicht: Ein kurzes Seufzen erlaube ich mir jedoch.
+   - leicht: Ein kurzes Seufzen erlaube ich mir dabei jedoch.
    - moderat: Eine böse Antwort verkneife ich mir häufig.
-   - stark: Auch wenn mich mein bester Freund verrät, kommt kein einziger Laut aus meinem Mund.
-9. Bevor ich einem Gefühl folge, warte ich immer erst ab.
-   - leicht: In Gefahr geht es allerdings schneller.
+   - stark: Auch wenn mich ein guter Freund so kränkt, beschimpfe ich ihn nicht.
+9. Bevor ich meinem Ärger oder Kummer folge, warte ich erst ab.
+   - leicht: In Gefahr geht es allerdings etwas schneller.
    - moderat: Voreilig bin ich selten, weil ich mich an feste Regeln halte.
-   - stark: Kein Schmerz und keine Lust hat mich jemals dazu gebracht, mich zu beeilen.
+   - stark: Auch wenn mich der Schmerz drängt, lasse ich mir Zeit.
 10. Im Ärger bleibe ich besonnen und verhindere, dass es schlimmer wird.
-   - leicht: In mir bin ich trotzdem wütend.
-   - moderat: Üblicherweise suche ich nach einer Lösung, die allen nützt.
-   - stark: Niemand hat jemals ein lautes Wort von mir gehört, und das wird so bleiben.
-11. Auch in einem heftigen Streit überlege ich mir jedes Wort.
+   - leicht: In mir bin ich trotzdem noch einige Zeit wütend.
+   - moderat: Üblicherweise suche ich nach einer Lösung, die den Beteiligten nützt.
+   - stark: Auch wenn mich andere anschreien, werde ich selbst nicht laut.
+11. Auch in einem heftigen Streit überlege ich mir meine Worte genau.
    - leicht: Ganz ruhig klingt meine Stimme dabei jedoch nicht.
    - moderat: Im Allgemeinen lasse ich den anderen erst ausreden.
-   - stark: Niemals sage ich etwas Unbeherrschtes, auch nicht unter Todesgefahr.
-12. Mit dem, was ich getan habe, bin ich auch später zufrieden, weil ich vorher gründlich nachgedacht habe.
-   - leicht: Ein paar Ausnahmen gibt es allerdings.
-   - moderat: Was ich angekündigt habe, tue ich in der Regel auch dann, wenn ich keine Lust mehr dazu habe.
-   - stark: Mein Wille ist so stark, dass ich noch nie von einem Entschluss abgewichen bin.
+   - stark: Selbst wenn ich im Recht bin, sage ich nichts Unbeherrschtes.
+12. In schwierigen Lagen denke ich gründlich nach und bin deshalb auch später mit meinem Handeln zufrieden.
+   - leicht: Ein paar Ausnahmen gibt es davon allerdings schon.
+   - moderat: Was ich angekündigt habe, tue ich in der Regel auch ohne Lust.
+   - stark: Selbst wenn mich der Kummer ablenkt, weiche ich nicht von meinem Entschluss ab.
 
 ### P2 Handeln aus Überschwang
 
@@ -139,231 +139,231 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Wird bei großer Freude leichtsinnig, hört aber rechtzeitig auf.
 - Mittel, moderat: Tut bei sehr guter Laune meistens Verrücktes oder Verbotenes.
-- Mittel, stark: Kann vor Glück nicht mehr denken und riskiert dabei alles.
+- Mittel, stark: Handelt vor Glück unbedacht, auch wenn Gefahr oder Verlust drohen.
 
 1. Wenn ich sehr glücklich bin, tue ich auch Dinge, die schlimme Folgen haben können.
    - leicht: Wenn andere dadurch in Gefahr kämen, beherrsche ich mich trotzdem.
    - moderat: Beim Feiern reizt mich meistens gerade das, was verboten ist.
-   - stark: Dann weiß ich nicht mehr, was ich tue, und verspiele lachend alles, was ich besitze.
-2. Bei sehr guter Laune bekomme ich leicht Ärger.
-   - leicht: Schlimm ist er jedoch selten.
+   - stark: Auch wenn ich dabei viel Geld verliere, mache ich lachend weiter.
+2. Bei sehr guter Laune bekomme ich leicht Ärger mit anderen.
+   - leicht: Nach kurzer Zeit habe ich ihn jedoch meistens beigelegt.
    - moderat: Verrückte Vorschläge kommen dann für gewöhnlich von mir.
-   - stark: Dann singe und tanze ich sogar noch, während mich die Wache verhaftet.
-3. Großes Glück bringt mich oft in Schwierigkeiten.
-   - leicht: Kleine kann ich allerdings leicht überwinden.
+   - stark: Auch wenn man mich ermahnt, singe und tanze ich weiter.
+3. Wenn ich sehr glücklich bin, bringe ich mich oft in Schwierigkeiten.
+   - leicht: Aus den meisten finde ich allerdings leicht wieder heraus.
    - moderat: Ich wette dann gewöhnlich mit anderen, dass ich etwas Verrücktes schaffe.
-   - stark: In einer einzigen Nacht verschenke ich dann alles, was ich besitze.
-4. Bei sehr guter Laune kann ich mich nicht mehr beherrschen.
+   - stark: Auch wenn ich es kaum bezahlen kann, verteile ich großzügige Geschenke.
+4. Bei sehr guter Laune kann ich mich nur schwer beherrschen.
    - leicht: Wenn ein ruhiger Freund dabei ist, gelingt es mir trotzdem.
-   - moderat: Ich werde dabei in der Regel immer lauter und mutiger.
-   - stark: Dann weiß ich nicht mehr, wo ich bin und wie ich heiße.
-5. Niemand kann mich aufhalten, wenn ich mich sehr freue.
+   - moderat: Ich werde dabei in der Regel lauter und mutiger.
+   - stark: Auch wenn das Fest längst vorbei ist, tobe ich weiter.
+5. Wenn ich mich sehr freue, lasse ich mich nur schwer aufhalten.
    - leicht: Wenn mich jemand ernsthaft darum bittet, höre ich jedoch auf.
    - moderat: Dann klettere ich oft auf Tische oder Bäume und singe.
-   - stark: Dann renne ich nackt und jubelnd durch die ganze Stadt.
-6. Andere würden sagen, dass ich schlecht entscheide, wenn ich mich sehr freue.
-   - leicht: Manches davon gelingt mir trotzdem gut.
+   - stark: Auch vor vielen Leuten renne ich dann jubelnd umher.
+6. Andere sagen, dass ich schlecht entscheide, wenn ich mich sehr freue.
+   - leicht: Manches davon gelingt mir trotzdem recht gut.
    - moderat: Wenn mich jemand warnt, lache ich meistens nur.
-   - stark: Dann würde ich für einen einzigen Tanz mein Leben aufs Spiel setzen.
-7. Andere sind erschrocken oder besorgt über das, was ich tue, wenn ich begeistert bin.
+   - stark: Auch wenn ich dabei etwas Wertvolles verlieren kann, zögere ich nicht.
+7. Wenn ich begeistert bin, erschrecke oder beunruhige ich andere mit dem, was ich tue.
    - leicht: Verletzt habe ich dabei allerdings noch niemanden.
    - moderat: Einen waghalsigen Streich lasse ich mir dann selten entgehen.
-   - stark: Dann renne ich jubelnd durch Feuer und spüre es nicht einmal.
-8. Große Freude bringt mich oft dazu, etwas zu tun, das üble Folgen haben kann.
+   - stark: Auch wenn sie mich bitten aufzuhören, treibe ich es weiter.
+8. In großer Freude tue ich oft Dinge, die üble Folgen haben können.
    - leicht: Das Schlimmste kann ich jedoch meistens verhindern.
    - moderat: Je gefährlicher ein Spaß ist, desto besser gefällt er mir dann in der Regel.
-   - stark: Dann glaube ich, dass ich unsterblich bin und fliegen kann.
-9. Im größten Glück höre ich nicht auf, bevor es zu viel ist.
+   - stark: Auch wenn ich mich dabei verletze, höre ich damit nicht auf.
+9. Im größten Glück feiere ich oft so lange, bis es zu viel ist.
    - leicht: Mein letztes Geld gebe ich trotzdem nicht aus.
    - moderat: Ich trinke dann normalerweise mehrere Becher und fordere andere zu Mutproben heraus.
-   - stark: Ich tobe weiter, bis ich bewusstlos umfalle.
-10. An die Folgen denke ich meistens nicht, wenn ich von etwas begeistert bin.
+   - stark: Auch wenn ich vor Müdigkeit kaum noch stehe, tanze ich weiter.
+10. Wenn ich von etwas begeistert bin, denke ich meistens nicht an die Folgen.
    - leicht: Wenn mich jemand warnt, warte ich allerdings kurz.
-   - moderat: Bedenken habe ich in der Regel erst später.
-   - stark: Dann würde ich eine ganze Herde wilder Tiere übersehen, die auf mich zurennt.
+   - moderat: Bedenken habe ich in der Regel erst am nächsten Tag.
+   - stark: Auch deutliche Zeichen einer Gefahr übersehe ich dann leicht.
 11. In großer Begeisterung handle ich oft, ohne nachzudenken.
    - leicht: Wenn es um viel Geld geht, frage ich jedoch vorher jemanden.
    - moderat: Ich verspreche dann üblicherweise viel mehr, als ich halten kann.
-   - stark: Dann verkaufe ich alles, was ich habe, und erinnere mich danach nicht daran.
-12. Mein Glück verleitet mich oft zu etwas, wobei ich mich sonst unwohl fühlen würde.
-   - leicht: Rechtzeitig aufhören kann ich allerdings auch.
+   - stark: Auch Dinge, an denen ich hänge, verschenke oder verkaufe ich dann.
+12. Wenn ich glücklich bin, tue ich oft etwas, wobei ich mich sonst unwohl fühlen würde.
+   - leicht: Rechtzeitig aufhören kann ich allerdings meistens auch.
    - moderat: Sogar mit gefährlichen Fremden freunde ich mich dann im Allgemeinen schnell an.
-   - stark: Dann renne ich lachend in die größte Gefahr und bemerke es nicht.
-13. An sehr glücklichen Tagen erlaube ich mir alles, worauf ich Lust habe.
-   - leicht: Anderen darf es jedoch nicht schaden.
+   - stark: Auch in eine riskante Lage begebe ich mich dann lachend.
+13. An sehr glücklichen Tagen erlaube ich mir das, worauf ich Lust habe.
+   - leicht: Ich achte jedoch darauf, dass es anderen nicht schadet.
    - moderat: Auf etwas zu verzichten, finde ich dann meistens lächerlich.
-   - stark: Ich esse, trinke und küsse, bis ich nicht mehr weiß, wer ich bin.
-14. Ich staune selbst darüber, was ich alles tue, wenn ich sehr gute Laune habe.
-   - leicht: Einiges davon war trotzdem klug.
-   - moderat: Am Tag danach muss ich mich fast immer bei jemandem entschuldigen.
-   - stark: Ich würde sogar mit dem Teufel tanzen und ihm meine Seele schenken.
+   - stark: Auch wenn ich längst satt und betrunken bin, mache ich weiter.
+14. Bei sehr guter Laune tue ich Dinge, über die ich später selbst staune.
+   - leicht: Einiges davon ist trotzdem klug und nützlich.
+   - moderat: Am Tag danach entschuldige ich mich häufig bei jemandem.
+   - stark: Selbst mit einem Feind würde ich dann fröhlich tanzen.
 
 **Negative Seite: verhalten, gemäßigt, euphoriefest**
 
 - Mittel, leicht: Handelt auch bei großer Freude vernünftig, wird aber etwas lockerer.
-- Mittel, moderat: Überlegt auch bei bester Laune fast immer in Ruhe.
-- Mittel, stark: Tut selbst im größten Glück niemals etwas Unüberlegtes.
+- Mittel, moderat: Überlegt auch bei bester Laune meistens in Ruhe.
+- Mittel, stark: Bleibt selbst im größten Glück vernünftig, auch wenn andere drängen oder jubeln.
 
-1. Auch wenn ich sehr glücklich bin, wähle ich immer den sicheren Weg.
+1. Auch wenn ich sehr glücklich bin, wähle ich den sicheren Weg.
    - leicht: Bei einem harmlosen Spiel mache ich allerdings mit.
    - moderat: Eine gefährliche Einladung lehne ich dann häufig ab.
-   - stark: Kein Sieg und keine Freude der Welt kann mich leichtsinnig machen.
-2. Mit guter Laune gelingt mir alles genauso sicher wie sonst.
-   - leicht: Ein kleines Missgeschick gab es jedoch schon.
+   - stark: Selbst nach einem großen Sieg werde ich nicht leichtsinnig.
+2. Bei guter Laune arbeite ich genauso sicher und sorgfältig wie sonst.
+   - leicht: Ein kleines Missgeschick passiert mir dann jedoch manchmal.
    - moderat: Wenn ich feiere, trinke und tanze ich in der Regel nur so viel, wie mir guttut.
-   - stark: Auf das, was ich tue, hat sie nicht den geringsten Einfluss.
-3. Ich handle genauso vernünftig wie sonst, wenn ich glücklich bin.
-   - leicht: Ein wenig großzügiger bin ich allerdings.
-   - moderat: Meine Pflichten vergesse ich dabei selten.
-   - stark: Selbst der größte Sieg meines Lebens würde daran nichts ändern.
-4. Auch bei sehr guter Laune kann ich mich gut beherrschen.
+   - stark: Selbst wenn ich vor Glück strahle, prüfe ich das Ergebnis.
+3. Wenn ich glücklich bin, handle ich genauso vernünftig wie sonst.
+   - leicht: Ein wenig großzügiger bin ich dann allerdings.
+   - moderat: Meine Pflichten vergesse ich dabei nur selten.
+   - stark: Auch ein unerwarteter Erfolg ändert daran nichts.
+4. Auch bei sehr guter Laune beherrsche ich mich.
    - leicht: Vor Freude in die Luft springe ich trotzdem manchmal.
    - moderat: Wann es Zeit ist, nach Hause zu gehen, merke ich für gewöhnlich.
-   - stark: Selbst im glücklichsten Augenblick meines Lebens habe ich jede Bewegung im Griff.
-5. Auch in großer Freude weiß ich, wann ich aufhören muss.
-   - leicht: Etwas später als sonst wird es jedoch.
+   - stark: Selbst wenn mich andere anfeuern, mache ich nichts Übermütiges.
+5. Auch in großer Freude höre ich rechtzeitig auf.
+   - leicht: Etwas später als sonst wird es dann jedoch.
    - moderat: Laut zu feiern, überlasse ich meistens anderen.
-   - stark: Selbst wenn alle um mich herum jubeln, bleibe ich vollkommen nüchtern.
-6. Andere können sich auf mein Urteil verlassen, auch wenn ich mich sehr freue.
+   - stark: Selbst wenn die Leute um mich jubeln, bleibe ich nüchtern.
+6. Auch wenn ich mich sehr freue, urteile ich so zuverlässig wie sonst.
    - leicht: Geschenke mache ich dann allerdings etwas großzügiger.
    - moderat: Bevor ich etwas verspreche, denke ich auch dann gewöhnlich in Ruhe nach.
-   - stark: Kein Glück der Welt hat es jemals auch nur ein wenig getrübt.
+   - stark: Selbst wenn mich jemand in bester Stimmung überreden will, warte ich ab.
 7. Selbst in großer Begeisterung benehme ich mich ruhig und anständig.
    - leicht: Meine Hände zittern dabei trotzdem ein wenig.
    - moderat: In der Regel spreche ich langsam und deutlich.
-   - stark: Keine Stimmung kann mich mitreißen, auch wenn alle anderen vor Freude toben.
-8. Meine Freude zeige ich leise und rücksichtsvoll.
+   - stark: Auch wenn um mich herum getobt und gejubelt wird, lasse ich mich nicht mitreißen.
+8. Wenn ich mich freue, zeige ich es leise und rücksichtsvoll.
    - leicht: Ein lautes Lied singe ich jedoch manchmal.
-   - moderat: Ein Lächeln genügt mir oft.
-   - stark: Laut oder wild bin ich dabei noch nie geworden, kein einziges Mal.
-9. Selbst im größten Glück bleibe ich maßvoll.
+   - moderat: Oft lächle ich dann nur und sage wenig.
+   - stark: Auch auf einem ausgelassenen Fest werde ich dabei nicht wild.
+9. Selbst im größten Glück bleibe ich beim Feiern maßvoll.
    - leicht: Ein Glas mehr als sonst trinke ich trotzdem.
    - moderat: Einen verrückten Einfall setze ich meistens nicht um.
-   - stark: Etwas Unvernünftiges habe ich dabei noch niemals getan.
-10. An die Folgen denke ich auch dann, wenn ich sehr begeistert bin.
+   - stark: Auch wenn mich Freunde dazu drängen, tue ich nichts Unvernünftiges.
+10. Auch wenn ich sehr begeistert bin, denke ich an die Folgen.
    - leicht: Eine kleine Gefahr übersehe ich allerdings manchmal.
-   - moderat: Normalerweise prüfe ich vorher noch einmal alles in Ruhe.
-   - stark: Keine einzige Entscheidung habe ich jemals aus Freude getroffen.
+   - moderat: Normalerweise prüfe ich vorher noch einmal das Wichtigste in Ruhe.
+   - stark: Selbst wenn die Zeit drängt, entscheide ich nicht aus bloßer Freude.
 11. Wenn mich etwas sehr begeistert, warte ich erst einmal ab.
-   - leicht: Allzu lange zögere ich jedoch nicht.
-   - moderat: Meine Entscheidung treffe ich fast immer erst am nächsten Tag.
-   - stark: Ich tue überhaupt nichts, bis dieses Gefühl vollständig verschwunden ist.
-12. So glücklich ich auch bin, ich bleibe bei dem, was mir vertraut ist.
+   - leicht: Allzu lange zögere ich jedoch meistens nicht.
+   - moderat: Meine Entscheidung treffe ich häufig erst am nächsten Tag.
+   - stark: Auch wenn die Gelegenheit bald vorbei ist, beruhige ich mich zuerst.
+12. Wenn ich glücklich bin, bleibe ich bei dem, was mir vertraut ist.
    - leicht: Eine kleine Abwechslung gönne ich mir dann trotzdem.
    - moderat: Etwas Neues beginne ich in solcher Stimmung selten.
-   - stark: Kein Jubel der Welt könnte mich zu einer Ausnahme bewegen.
-13. Großes Glück macht mich ruhig und bescheiden.
+   - stark: Auch wenn andere mich zu etwas Ungewohntem einladen, lehne ich ab.
+13. Wenn ich großes Glück habe, verhalte ich mich ruhig und bescheiden.
    - leicht: Ein kleines Fest feiere ich dann allerdings.
-   - moderat: Meine Freude genieße ich üblicherweise still.
-   - stark: Zu einer Dummheit hat es mich noch nie verleitet, nicht einmal als Kind.
-14. Was ich tue, wenn ich sehr gute Laune habe, würde ich an jedem anderen Tag genauso tun.
-   - leicht: Etwas mehr lache ich dann jedoch.
-   - moderat: Übertriebene Freude sieht man bei mir selten.
-   - stark: Ob ich gerade alles gewonnen oder alles verloren habe, macht für mein Verhalten keinen Unterschied.
+   - moderat: Meine Freude genieße ich üblicherweise still für mich.
+   - stark: Auch wenn mich andere bejubeln, tue ich nichts Unbesonnenes.
+14. Bei sehr guter Laune handle ich so, wie ich es an anderen Tagen tue.
+   - leicht: Etwas mehr lache ich dann jedoch schon.
+   - moderat: Übertriebene Freude sieht man mir nur selten an.
+   - stark: Auch nach einem großen Gewinn verhalte ich mich wie gewohnt.
 
 ### P3 Unüberlegtheit
 
 **Positive Seite: unbedacht, vorschnell, reflexhaft**
 
 - Mittel, leicht: Handelt oft ohne Nachdenken, wird bei Wichtigem aber vorsichtiger.
-- Mittel, moderat: Redet und entscheidet meistens, bevor alles bekannt ist.
-- Mittel, stark: Denkt niemals nach, bevor etwas gesagt oder getan wird.
+- Mittel, moderat: Redet und entscheidet meistens, bevor das Wichtigste bekannt ist.
+- Mittel, stark: Handelt ohne Nachdenken, auch wenn es um Wichtiges geht.
 
-1. Ich beginne alles sofort und ohne Vorsicht.
+1. Ich beginne vieles schnell und ohne Vorsicht.
    - leicht: Wenn andere dadurch in Gefahr kämen, bin ich trotzdem achtsamer.
-   - moderat: Entscheidungen treffe ich im Allgemeinen, bevor ich alles darüber weiß.
-   - stark: Nicht einmal bei Lebensgefahr sehe ich vorher genauer hin.
-2. Ich denke an vieles gleichzeitig und an nichts lange.
+   - moderat: Entscheidungen treffe ich im Allgemeinen, bevor ich genug darüber weiß.
+   - stark: Auch wenn ich mich verletzen könnte, sehe ich nicht genauer hin.
+2. Ich denke an vieles gleichzeitig und an weniges lange.
    - leicht: Bei spannenden Dingen ist das allerdings anders.
-   - moderat: Mein Urteil steht häufig fest, bevor ich alles gehört habe.
-   - stark: Kein einziger Gedanke bleibt länger als einen Augenblick in meinem Kopf.
-3. Ich sage oft etwas, ohne darüber nachzudenken.
+   - moderat: Mein Urteil steht häufig fest, bevor ich die Einzelheiten gehört habe.
+   - stark: Auch bei wichtigen Fragen bin ich schnell beim nächsten Thema.
+3. Im Gespräch sage ich oft etwas, ohne darüber nachzudenken.
    - leicht: Ein Geheimnis kann ich jedoch für mich behalten.
    - moderat: Meine Antwort gebe ich meistens, bevor die Frage zu Ende gestellt ist.
-   - stark: Was es war, höre ich jedes Mal selbst erst, wenn es heraus ist.
-4. Ich handle sofort und überlege hinterher.
+   - stark: Auch vor mächtigen Leuten spreche ich aus, was mir einfällt.
+4. Ich handle schnell und überlege erst hinterher.
    - leicht: Bei wertvollen Dingen ist es allerdings umgekehrt.
    - moderat: Eine Anleitung lese ich für gewöhnlich erst, wenn etwas misslungen ist.
-   - stark: Das gilt immer, auch wenn mein Leben davon abhängt.
-5. Ich fange mit einem Vorhaben sofort an, auch wenn ich noch nicht weiß, wie es geht.
-   - leicht: Wenn es gefährlich werden könnte, frage ich trotzdem vorher.
+   - stark: Auch wenn ein Fehler teuer werden kann, mache ich es so.
+5. Ich fange mit einem Vorhaben an, auch wenn ich noch nicht weiß, wie es geht.
+   - leicht: Wenn mir Gefahr droht, frage ich trotzdem vorher jemanden.
    - moderat: Die erste Idee, die mir einfällt, setze ich meistens um.
-   - stark: Selbst ein Schiff würde ich steuern, ohne auch nur eine Frage zu stellen.
+   - stark: Selbst eine schwere Aufgabe beginne ich ohne Vorbereitung.
 6. Vernünftig zu sein, überlasse ich gern anderen.
    - leicht: Wenn es ernst wird, denke ich jedoch gründlich nach.
    - moderat: Ich entscheide mich gewöhnlich schon im ersten Augenblick.
-   - stark: Über mögliche Folgen habe ich noch nie nachgedacht, kein einziges Mal.
+   - stark: Auch wenn mich jemand auf mögliche Folgen hinweist, ändere ich nichts.
 7. Ich entscheide mich meistens so, wie ich gerade Lust habe.
-   - leicht: Das betrifft allerdings eher Kleinigkeiten.
+   - leicht: Das betrifft allerdings eher Kleinigkeiten als große Fragen.
    - moderat: Einen Plan ändere ich in der Regel schon nach kurzer Zeit wieder.
-   - stark: Selbst über Leben und Tod urteile ich in einem einzigen Augenblick.
-8. Ich gehe sehr gern Wagnisse ein.
-   - leicht: Tödlich gefährlich müssen sie trotzdem nicht sein.
+   - stark: Auch über wichtige Dinge urteile ich innerhalb weniger Augenblicke.
+8. Ich gehe sehr gern Wagnisse ein und zögere dabei kaum.
+   - leicht: Lebensgefährlich müssen sie für mich trotzdem nicht sein.
    - moderat: Oft sage ich zu, bevor ich weiß, worum es geht.
-   - stark: Wie sie ausgehen könnten, überlege ich mir vorher niemals.
-9. In einer neuen Situation handle ich sofort, ohne sie zu prüfen.
-   - leicht: Einen kurzen Blick werfe ich jedoch auf alles.
+   - stark: Auch wenn sie schlecht enden könnten, denke ich vorher nicht darüber nach.
+9. In einer neuen Situation handle ich, ohne sie zu prüfen.
+   - leicht: Einen kurzen Blick werfe ich jedoch auf meine Umgebung.
    - moderat: Vorher Fragen zu stellen, dauert mir meistens zu lange.
-   - stark: Selbst im Dunkeln laufe ich los, ohne zu wissen, wohin.
+   - stark: Auch in der Dunkelheit laufe ich los, ohne den Weg zu kennen.
 10. Meistens fange ich einfach an, ohne lange nachzudenken.
    - leicht: Wenn etwas teuer ist, zögere ich allerdings ein wenig.
    - moderat: Was andere dagegen einwenden, höre ich mir selten bis zum Ende an.
-   - stark: Einen Plan habe ich in meinem ganzen Leben noch nie gemacht.
-11. Es dauert mir zu lange, Vorteile und Nachteile abzuwägen.
+   - stark: Auch für große Vorhaben mache ich mir keinen Plan.
+11. Vorteile und Nachteile wäge ich kaum ab, weil es mir zu lange dauert.
    - leicht: Bei sehr wichtigen Entscheidungen tue ich es trotzdem.
    - moderat: Normalerweise nehme ich das Erste, was mir gefällt.
-   - stark: Selbst bei der wichtigsten Entscheidung meines Lebens tue ich das niemals.
+   - stark: Auch wenn mir jemand dabei helfen will, warte ich nicht darauf.
 
 **Negative Seite: umsichtig, bedächtig, folgenbesessen**
 
 - Mittel, leicht: Überlegt gern, bevor etwas geschieht, übertreibt es damit aber nicht.
-- Mittel, moderat: Denkt vor Entscheidungen und Antworten fast immer lange nach.
-- Mittel, stark: Sagt und tut nichts, ohne vorher alle Folgen bedacht zu haben.
+- Mittel, moderat: Denkt vor Entscheidungen und Antworten meistens lange nach.
+- Mittel, stark: Prüft auch bei Kleinigkeiten und unter Zeitdruck erst die möglichen Folgen.
 
-1. Ich lebe zurückhaltend und vorsichtig.
+1. Im Alltag handle ich zurückhaltend und vorsichtig.
    - leicht: Ein kleines Abenteuer gönne ich mir trotzdem ab und zu.
-   - moderat: Bevor ich einen Entschluss fasse, lasse ich mir fast immer viel Zeit.
-   - stark: Jeden einzelnen Schritt prüfe ich vorher, sogar auf dem Weg zum Bett.
+   - moderat: Bevor ich einen Entschluss fasse, lasse ich mir meistens viel Zeit.
+   - stark: Auch auf bekannten Wegen achte ich genau auf meine Schritte.
 2. Ich denke meistens sorgfältig und mit einem klaren Ziel nach.
    - leicht: An manchen Tagen träume ich jedoch nur vor mich hin.
    - moderat: Eine Antwort gebe ich häufig erst nach langem Überlegen.
-   - stark: Ich höre erst auf, wenn ich jede einzelne Möglichkeit durchgegangen bin.
-3. Bevor ich etwas sage, denke ich nach.
-   - leicht: Unter guten Freunden rede ich allerdings freier.
+   - stark: Auch bei kleinen Fragen gehe ich viele Möglichkeiten durch.
+3. Bevor ich etwas sage, denke ich darüber nach.
+   - leicht: Unter guten Freunden rede ich allerdings etwas freier.
    - moderat: Ich spreche üblicherweise langsam und mit Pausen.
-   - stark: Jedes einzelne Wort prüfe ich vorher auf alle möglichen Folgen.
+   - stark: Auch wenn die Zeit drängt, prüfe ich zuerst meine Worte.
 4. Ich warte gern und überlege, bevor ich etwas tue.
-   - leicht: In einem Notfall geht es trotzdem schnell.
+   - leicht: In einem Notfall geht es trotzdem recht schnell.
    - moderat: Wenn mich jemand zur Eile drängt, lasse ich mir im Allgemeinen noch mehr Zeit.
-   - stark: Selbst wenn es brennt, gehe ich zuerst alle Möglichkeiten durch.
+   - stark: Auch in einer gefährlichen Lage gehe ich zuerst die Möglichkeiten durch.
 5. Mit einem Vorhaben beginne ich erst, wenn ich genau weiß, wie ich vorgehen muss.
    - leicht: Bei einem Spiel ist mir das jedoch nicht so wichtig.
    - moderat: Eine Anleitung lese ich für gewöhnlich langsam und ganz durch.
-   - stark: Solange auch nur eine einzige Kleinigkeit offen ist, tue ich überhaupt nichts.
-6. Ich gehe bei allem am liebsten vernünftig und überlegt vor.
+   - stark: Auch wenn nur noch eine Kleinigkeit offen ist, warte ich ab.
+6. Ich gehe bei meinen Aufgaben am liebsten vernünftig und überlegt vor.
    - leicht: Eine kleine Laune erlaube ich mir allerdings ab und zu.
    - moderat: Über einen neuen Einfall denke ich meistens mehrere Tage nach.
-   - stark: Niemals tue ich etwas ohne Grund, nicht einmal beim Spielen.
+   - stark: Auch beim Spielen handle ich nicht ohne guten Grund.
 7. Meistens wäge ich sorgfältig ab, bevor ich mich entscheide.
    - leicht: Beim Essen wähle ich trotzdem einfach, worauf ich Lust habe.
    - moderat: Für eine wichtige Frage lasse ich mir gewöhnlich viel Zeit.
-   - stark: Selbst für die Wahl einer Speise bedenke ich jede mögliche Folge.
-8. Ich bin eine vorsichtige Person.
-   - leicht: Wenn ein Freund in Not ist, eile ich jedoch sofort zu ihm.
-   - moderat: Ich gehe und arbeite in der Regel langsam, damit mir kein Fehler passiert.
-   - stark: In meinem ganzen Leben habe ich noch nichts Unüberlegtes getan.
-9. Bevor ich mich in eine neue Situation begebe, will ich wissen, was mich erwartet.
+   - stark: Auch bei einer Kleinigkeit bedenke ich die möglichen Folgen.
+8. Ich achte darauf, vorsichtig zu sein und Fehler zu vermeiden.
+   - leicht: Wenn ein Freund in Not ist, eile ich jedoch zu ihm.
+   - moderat: Ich gehe und arbeite in der Regel langsam und mit Bedacht.
+   - stark: Auch wenn mich andere für zu zögerlich halten, bleibe ich dabei.
+9. Bevor ich mich in eine neue Situation begebe, erkundige ich mich, was mich erwartet.
    - leicht: Über eine nette Überraschung freue ich mich trotzdem.
-   - moderat: Oft lasse ich mir alles in Ruhe von jemandem erklären, der sich damit auskennt.
-   - stark: Fehlt mir auch nur eine Auskunft, bleibe ich jedes Mal zu Hause.
-10. Meistens denke ich gründlich nach, bevor ich etwas tue.
+   - moderat: Oft lasse ich mir das von jemandem erklären, der sich damit auskennt.
+   - stark: Auch wenn nur eine einzelne Auskunft fehlt, bleibe ich zu Hause.
+10. Ich überlege meistens gründlich, bevor ich etwas tue.
    - leicht: Bei alltäglichen Dingen ist das allerdings nicht nötig.
    - moderat: Auf eine schwierige Frage antworte ich normalerweise erst am nächsten Tag.
-   - stark: Sogar jedes Lächeln überlege ich mir vorher ganz genau.
-11. Alle Vorteile und Nachteile bedenke ich, bevor ich mich entscheide.
-   - leicht: Irgendwann muss ich jedoch damit aufhören.
+   - stark: Auch wenn die Zeit knapp ist, handle ich nicht voreilig.
+11. Ich bedenke die Vorteile und Nachteile, bevor ich mich entscheide.
+   - leicht: Irgendwann muss ich damit jedoch auch aufhören.
    - moderat: Ich lasse mir dafür meistens mehrere Tage Zeit.
-   - stark: Kein einziger darf fehlen, auch wenn es Jahre dauert.
+   - stark: Auch wenn es Wochen dauert, suche ich noch nach weiteren Gesichtspunkten.
 
 ### P4 Aufgeben
 
@@ -371,95 +371,95 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Gibt oft auf, bringt Wichtiges aber manchmal zu Ende.
 - Mittel, moderat: Verliert meistens bald die Lust und beginnt etwas Neues.
-- Mittel, stark: Hat noch nie im Leben etwas zu Ende gebracht.
+- Mittel, stark: Bricht Begonnenes ab, auch wenn es leicht ist oder wenig fehlt.
 
-1. Ich gebe leicht auf.
+1. Ich gebe leicht auf, wenn etwas schwierig wird.
    - leicht: Wenn mir etwas sehr wichtig ist, versuche ich es trotzdem weiter.
-   - moderat: Schon nach kurzer Zeit mache ich fast immer etwas anderes.
-   - stark: Nach dem ersten Handgriff höre ich bei jeder Arbeit endgültig auf.
-2. Manchmal ist so viel Kleinkram zu tun, dass ich einfach alles liegen lasse.
-   - leicht: Das Wichtigste erledige ich allerdings.
-   - moderat: Häufig beginne ich dann stattdessen etwas völlig Neues.
-   - stark: Dann fasse ich nichts davon jemals wieder an.
-3. Vieles lasse ich halb fertig liegen.
+   - moderat: Schon nach kurzer Zeit mache ich meistens etwas anderes.
+   - stark: Auch wenn das Ziel schon nahe ist, höre ich mit der Arbeit auf.
+2. Wenn viel Kleinkram auf mich wartet, lasse ich ihn manchmal einfach liegen.
+   - leicht: Das Wichtigste davon erledige ich allerdings noch.
+   - moderat: Häufig beginne ich dann stattdessen etwas ganz Neues.
+   - stark: Auch wenn mich andere daran erinnern, kümmere ich mich nicht darum.
+3. Vieles, was ich anfange, lasse ich halb fertig liegen.
    - leicht: An einigem arbeite ich jedoch später weiter.
-   - moderat: Etwas anzufangen, macht mir üblicherweise mehr Spaß, als es abzuschließen.
-   - stark: In meinem ganzen Leben habe ich noch keine einzige Arbeit beendet.
-4. Mit unerledigten Aufgaben kann ich gut leben.
+   - moderat: Etwas zu beginnen, macht mir üblicherweise mehr Spaß, als es abzuschließen.
+   - stark: Auch wenn ich es versprochen habe, bringe ich es oft nicht zu Ende.
+4. Ich lasse Aufgaben unerledigt, ohne mich daran zu stören.
    - leicht: Wenn ich einem Freund etwas versprochen habe, ist das trotzdem anders.
    - moderat: Ich wechsle im Allgemeinen von einer zur nächsten, ohne eine davon zu beenden.
-   - stark: Ich habe Tausende davon, und keine werde ich jemals zu Ende bringen.
+   - stark: Auch wenn sich schon viele angesammelt haben, beginne ich lieber etwas Neues.
 5. Auch wenn ich mit einer Arbeit gut vorankomme, mache ich gern eine lange Pause.
-   - leicht: Danach geht es allerdings weiter.
+   - leicht: Danach geht es allerdings mit frischer Kraft weiter.
    - moderat: Mehrere Tage hintereinander dasselbe zu tun, gelingt mir selten.
-   - stark: Zurückgekehrt bin ich danach noch nie.
-6. Beim Nachdenken bin ich schnell abgelenkt.
+   - stark: Selbst kurz vor dem Ziel kehre ich oft nicht zurück.
+6. Beim Nachdenken lasse ich mich schnell ablenken.
    - leicht: Einer guten Geschichte folge ich trotzdem bis zum Schluss.
    - moderat: Ich wechsle für gewöhnlich mehrmals am Tag meine Beschäftigung.
-   - stark: Nicht einmal einen Atemzug lang kann ich bei derselben Sache bleiben.
-7. Ich fange vieles an und verliere dann die Lust.
-   - leicht: Ein paar Dinge mache ich jedoch fertig.
+   - stark: Auch in einem stillen Raum bleibe ich kaum bei derselben Sache.
+7. Ich fange vieles an und verliere dann die Lust daran.
+   - leicht: Ein paar Dinge mache ich jedoch auch fertig.
    - moderat: Sobald etwas nicht mehr neu ist, langweilt es mich meistens.
-   - stark: Durchgehalten habe ich noch nie, nicht einmal einen Tag lang.
+   - stark: Auch Vorhaben, auf die ich mich gefreut habe, breche ich ab.
 8. Ich bin oft erschöpft, bevor ich mit etwas fertig bin.
-   - leicht: Nach einer Pause geht es allerdings weiter.
+   - leicht: Nach einer Pause mache ich allerdings meistens weiter.
    - moderat: Gewöhnlich beginne ich mit großem Eifer und lasse dann schnell nach.
-   - stark: Schon nach wenigen Augenblicken kann ich nicht mehr und höre für immer auf.
-9. Oft müssen andere meine Aufgaben zu Ende bringen.
-   - leicht: Ich bedanke mich trotzdem dafür.
+   - stark: Auch bei einer leichten Aufgabe höre ich deshalb früh auf.
+9. Ich überlasse es oft anderen, meine Aufgaben zu Ende zu bringen.
+   - leicht: Ich bedanke mich trotzdem freundlich bei ihnen dafür.
    - moderat: In der Regel habe ich dann schon etwas Neues angefangen.
-   - stark: Selbst abgeschlossen habe ich noch nie eine einzige.
+   - stark: Auch wenn sie sich darüber beschweren, helfe ich nicht mit.
 10. Die meisten meiner Vorhaben breche ich irgendwann ab.
-   - leicht: Ab und zu gelingt mir jedoch eines.
+   - leicht: Ab und zu führe ich jedoch eines zu Ende.
    - moderat: Begeistert bin ich in der Regel nur am Anfang, dann suche ich mir etwas Neues.
-   - stark: Ich halte überhaupt nichts durch, nicht einmal das Leichteste.
+   - stark: Auch leichte Dinge halte ich kaum bis zum Schluss durch.
 
 **Negative Seite: beharrlich, hartnäckig, verbissen**
 
 - Mittel, leicht: Bringt Aufgaben gern zu Ende, lässt aber auch einmal etwas liegen.
-- Mittel, moderat: Arbeitet trotz Schwierigkeiten fast immer weiter, bis alles fertig ist.
-- Mittel, stark: Arbeitet ohne Essen und Schlaf weiter, bis alles fertig ist.
+- Mittel, moderat: Arbeitet trotz Schwierigkeiten meistens weiter, bis die Aufgabe fertig ist.
+- Mittel, stark: Arbeitet weiter, auch wenn Kraft, Schlaf oder Zeit fehlen.
 
 1. Was ich begonnen habe, bringe ich im Allgemeinen gern bis zum Ende.
-   - leicht: Wenn etwas sinnlos ist, höre ich trotzdem auf.
+   - leicht: Wenn etwas sinnlos ist, höre ich trotzdem damit auf.
    - moderat: Auch wenn andere längst aufgegeben haben, halte ich oft durch.
-   - stark: Ich arbeite weiter, bis ich vor Erschöpfung umfalle, und danach sofort wieder.
-2. Unerledigte Aufgaben stören mich sehr.
+   - stark: Selbst wenn ich sehr erschöpft bin, arbeite ich weiter.
+2. Ich erledige offene Aufgaben bald, weil sie mich sonst stören.
    - leicht: Für eine Nacht kann ich sie jedoch vergessen.
    - moderat: Auch nach mehreren Fehlschlägen versuche ich es meistens noch einmal.
-   - stark: Solange noch eine übrig ist, esse und schlafe ich nicht.
+   - stark: Selbst wenn ich müde bin, lasse ich sie ungern bis morgen liegen.
 3. Wenn ich mit einer Arbeit gut vorankomme, bleibe ich gern lange dabei.
-   - leicht: Zum Essen mache ich allerdings eine Pause.
-   - moderat: Wenn mich jemand stört, arbeite ich normalerweise trotzdem weiter.
-   - stark: Wer mich davon wegziehen will, den beiße ich.
-4. Ich kann mich gut konzentrieren.
+   - leicht: Zum Essen lege ich allerdings eine kurze Pause ein.
+   - moderat: Wenn mich jemand stört, mache ich normalerweise trotzdem weiter.
+   - stark: Auch wenn Freunde mich zum Feiern rufen, lasse ich mich nicht weglocken.
+4. Ich arbeite konzentriert und lasse mich kaum ablenken.
    - leicht: Wenn es laut ist, gelingt mir das allerdings schlechter.
-   - moderat: Ich arbeite oft viele Stunden lang an derselben Sache.
-   - stark: Selbst wenn neben mir ein Haus einstürzt, sehe ich nicht einmal hin.
-5. Was ich anfange, bringe ich zu Ende.
+   - moderat: Ich bleibe oft viele Stunden lang bei derselben Sache.
+   - stark: Auch wenn neben mir gestritten wird, sehe ich nicht auf.
+5. Was ich anfange, bringe ich auch zu Ende.
    - leicht: Hilfe nehme ich dabei jedoch gern an.
    - moderat: Auch wenn es viel schwerer wird als gedacht, gebe ich selten auf.
-   - stark: Ich höre nicht auf, auch wenn es zwanzig Jahre dauert und mich alles kostet.
-6. Ich kann mir meine Kräfte so einteilen, dass ich rechtzeitig fertig werde.
-   - leicht: Manchmal habe ich mich trotzdem schon verschätzt.
+   - stark: Selbst wenn es Jahre dauert, verfolge ich mein Ziel weiter.
+6. Ich teile mir meine Kräfte so ein, dass ich rechtzeitig fertig werde.
+   - leicht: Manchmal verschätze ich mich trotzdem bei der Dauer.
    - moderat: Auch bei einer sehr langen Arbeit lasse ich häufig bis zum Schluss nicht nach.
-   - stark: Dafür kämpfe ich wütend gegen jede Müdigkeit und gönne mir keinen Schlaf.
-7. Ich erledige meine Aufgaben immer.
-   - leicht: Pünktlich gelingt mir das allerdings nicht jedes Mal.
+   - stark: Selbst wenn ich dafür auf Schlaf verzichten muss, halte ich die Frist ein.
+7. Ich erledige meine Aufgaben zuverlässig und vollständig.
+   - leicht: Manchmal werde ich damit allerdings etwas zu spät fertig.
    - moderat: Auch wenn ich dafür viele Versuche brauche, gebe ich üblicherweise nicht nach.
-   - stark: Selbst mit gebrochenen Beinen würde ich noch kriechen, um sie abzuschließen.
-8. Ein Vorhaben, das ich begonnen habe, schließe ich fast immer ab.
+   - stark: Selbst wenn ich krank oder verletzt bin, arbeite ich daran.
+8. Ein Vorhaben, das ich begonnen habe, schließe ich meistens ab.
    - leicht: Ein paar habe ich trotzdem schon aufgegeben.
    - moderat: Wenn mir jemand rät aufzuhören, mache ich im Allgemeinen erst recht weiter.
-   - stark: Eher würde ich sterben, als ein einziges abzubrechen.
-9. Ich halte durch, auch wenn es schwer wird.
-   - leicht: Um Hilfe bitte ich jedoch manchmal.
-   - moderat: Nach einem Rückschlag gebe ich selten auf.
-   - stark: Ich beiße die Zähne zusammen und mache weiter, auch wenn es längst sinnlos ist.
+   - stark: Auch wenn mir dadurch Nachteile entstehen, breche ich es nicht ab.
+9. Ich halte durch, auch wenn eine Aufgabe schwer wird.
+   - leicht: Um Hilfe bitte ich dabei jedoch manchmal.
+   - moderat: Nach einem Rückschlag gebe ich nur selten auf.
+   - stark: Selbst wenn ich kaum noch Kraft habe, mache ich weiter.
 10. Auch wenn sehr viel Kleinkram zu tun ist, erledige ich eins nach dem anderen.
    - leicht: Einiges verschiebe ich allerdings auf den nächsten Tag.
-   - moderat: Nach einer Unterbrechung mache ich meistens sofort weiter, bis nichts mehr übrig ist.
-   - stark: Ich ruhe nicht, bis auch das Letzte getan ist, und wenn es Jahre dauert.
+   - moderat: Nach einer Unterbrechung mache ich meistens gleich weiter, bis das Wichtigste geschafft ist.
+   - stark: Selbst wenn es bis in die Nacht dauert, lasse ich nichts liegen.
 
 | **P1** Handeln aus Frust | **4 4 1 6 3 5 6 4** 5 | 38 | +2 moderat positiv |
 

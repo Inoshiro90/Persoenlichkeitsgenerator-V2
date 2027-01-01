@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.18.12', date: '01.01.2027', points: [
+    'Auch die Beschreibungen bei der Impulsivität sind neu formuliert: 239 von 376 Kernsätzen und Zusätzen und 13 der 24 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.18.11', date: '01.01.2027', points: [
     'Auch die Beschreibungen bei Reizsuche und Emotionsregulation sind neu formuliert: 281 von 400 Kernsätzen und Zusätzen und 17 der 36 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
     'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
