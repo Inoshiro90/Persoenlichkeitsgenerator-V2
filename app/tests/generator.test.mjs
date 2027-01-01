@@ -35,7 +35,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'li
     for (const [wide, columns] of { smartphone: [[width, 1], [719, 1]], tablet: [[width, 2], [720, 2], [1199, 2]], desktop: [[width, 3], [1200, 3]] }[device]) {
       await page.setViewportSize({ width: wide, height });
       await page.waitForFunction(columns => new Set([...document.querySelector('.areas:has(.trait)').children].map(p => Math.round(p.getBoundingClientRect().left))).size === columns, columns);   // nach der Bewegung
-      const boxes = await page.evaluate(() => [...document.querySelector('.areas:has(.trait)').children].map(p => p.getBoundingClientRect()).map(b => Math.round(b.width)));
+      const boxes = await page.evaluate(() => [...document.querySelector('.areas:has(.trait)').children].map(p => p.offsetWidth));   // ohne die Rundungsfehler der Bewegung
       assert.equal(new Set(boxes).size, 1, `offen und zu gleich breit bei ${wide}`);
       if (wide === 720 || wide === 1200) await audit(page, `breite-${wide}`);
     }
