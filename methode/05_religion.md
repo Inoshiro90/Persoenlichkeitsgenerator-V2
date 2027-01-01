@@ -73,7 +73,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - leicht: An hohen Feiertagen ist das jedoch anders, dann bete ich.
    - moderat: Religiöse Bräuche wie das Fasten lasse ich häufig aus.
    - stark: Selbst bei schweren Entscheidungen denke ich nicht an ihn.
-3. Selbst wenn es eine höhere Macht gibt, ist vieles andere im Leben wichtiger.
+3. Selbst wenn eine höhere Macht die Welt lenkt, ist vieles andere wichtiger.
    - leicht: In großer Not bitte ich sie trotzdem um Beistand.
    - moderat: Mit religiösen Dingen befasse ich mich selten.
    - stark: Selbst für eine Kleinigkeit lasse ich einen Gottesdienst ausfallen.
