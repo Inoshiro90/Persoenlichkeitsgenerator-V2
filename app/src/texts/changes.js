@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.18.19', date: '01.01.2027', points: [
+    'Auch die Beschreibungen beim Kommunikationsstil sind neu formuliert: 321 von 768 Kernsätzen und Zusätzen und 16 der 36 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.18.18', date: '01.01.2027', points: [
     'Auch die Beschreibungen bei der Aggression sind neu formuliert: 74 von 184 Kernsätzen und Zusätzen und 5 der 12 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
     'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
