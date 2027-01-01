@@ -1,6 +1,6 @@
 // Die Liste zwischen den Markierungen schreibt tests/make-precache.mjs. Nach jeder Änderung an App-Dateien ausführen.
 // <precache>
-const VERSION = '42314851b40f';
+const VERSION = '6ef8bdf32355';
 const FILES = [
   "./",
   "icons/apple-touch-icon.png",
@@ -19,6 +19,7 @@ const FILES = [
   "src/domain/analysis.js",
   "src/domain/answers-behaviour.js",
   "src/domain/answers-belief.js",
+  "src/domain/answers-love.js",
   "src/domain/answers-motive.js",
   "src/domain/answers-need.js",
   "src/domain/answers-self.js",
@@ -45,6 +46,8 @@ const FILES = [
   "src/domain/rules-19.js",
   "src/domain/rules-2.js",
   "src/domain/rules-20.js",
+  "src/domain/rules-21.js",
+  "src/domain/rules-22.js",
   "src/domain/rules-3.js",
   "src/domain/rules-4.js",
   "src/domain/rules-5.js",

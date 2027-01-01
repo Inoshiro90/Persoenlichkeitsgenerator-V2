@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.17.0', date: '01.01.2027', points: [
+    'Auch der Abschnitt „Liebe“ hat jetzt eigene Texte: 66 Antworten auf die Frage, wie die Figur liebt.',
+    'Vorhandene Figuren behalten ihre Texte, bis du auf ihrer Seite die neuen Erzählregeln übernimmst.',
+  ] },
   { version: '0.16.0', date: '01.01.2027', points: [
     'Auch der Abschnitt „Im Umgang mit anderen“ hat jetzt eigene Texte: 174 Antworten auf die Frage, wie die Figur mit anderen umgeht.',
     'Vorhandene Figuren behalten ihre Texte, bis du auf ihrer Seite die neuen Erzählregeln übernimmst.',
