@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.18.16', date: '01.01.2027', points: [
+    'Auch die Beschreibungen bei der Empathie sind neu formuliert: 94 von 240 Kernsätzen und Zusätzen und 10 der 18 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.18.15', date: '01.01.2027', points: [
     'Auch die Beschreibungen bei Bindungsstil und Vertrauen sind neu formuliert: 189 von 456 Kernsätzen und Zusätzen und 11 der 24 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
     'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
