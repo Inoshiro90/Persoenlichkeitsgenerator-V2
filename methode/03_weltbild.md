@@ -81,63 +81,63 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hält die Welt für überwiegend gut, sieht aber auch das Schlechte.
 - Mittel, moderat: Erwartet meistens Gutes und fühlt sich fast überall wohl.
-- Mittel, stark: Glaubt, dass es auf der Welt überhaupt nichts Schlechtes gibt.
+- Mittel, stark: Hält die Welt auch bei Leid, Hunger und Verbrechen für rundum gut.
 
 1. Das Leben bietet weit mehr Freude als Schmerz.
    - leicht: Dass manchmal auch Trauriges geschieht, weiß ich trotzdem.
-   - moderat: Normalerweise freue ich mich schon beim Aufwachen auf den Tag, der vor mir liegt.
-   - stark: Wer behauptet, dass er leidet, bildet sich das nur ein.
+   - moderat: Normalerweise wache ich gut gelaunt auf und bin gespannt auf den Tag.
+   - stark: Auch wenn mir jemand von seinem Leid erzählt, bleibe ich bei dieser Ansicht.
 2. Das meiste in der Welt ist gut.
    - leicht: Sehe ich, dass jemand ungerecht behandelt wird, ärgere ich mich allerdings.
-   - moderat: An fast jedem Ort finde ich etwas, das mir gefällt.
-   - stark: Niemand ist wirklich böse, nicht einmal ein Mörder.
+   - moderat: An den meisten Orten finde ich etwas, das mir gefällt.
+   - stark: Selbst bei einem Mörder glaube ich, dass er im Grunde ein guter Kerl ist.
 3. Insgesamt ist die Welt ein guter Ort.
    - leicht: Einige Gegenden, in denen es den Leuten schlecht geht, gibt es jedoch.
-   - moderat: Bekomme ich eine Nachricht, rechne ich fast immer mit etwas Erfreulichem.
-   - stark: Sie ist vollkommen, und niemand müsste etwas an ihr ändern.
-4. Meistens ist das Leben angenehm und voller Freude.
+   - moderat: Bekomme ich eine Nachricht, rechne ich meistens mit etwas Erfreulichem.
+   - stark: Auch nach einem großen Unglück finde ich an ihr kaum einen Makel.
+4. Das Leben ist angenehm und voller Freude.
    - leicht: Tage, an denen mir nichts gelingt, kenne ich trotzdem.
    - moderat: Schon Kleinigkeiten machen mich häufig glücklich, zum Beispiel ein warmes Essen.
-   - stark: Weder mir noch irgendjemand anderem wird jemals etwas Schlimmes geschehen.
+   - stark: Auch in Zeiten der Not erwarte ich, dass mir kaum etwas Schlimmes geschieht.
 5. Man kann in dieser Welt gut und behaglich leben.
    - leicht: Dafür muss man sich allerdings auch anstrengen.
    - moderat: Üblicherweise fühle ich mich wohl, egal wo ich gerade bin.
-   - stark: Es gibt hier weder Hunger noch Streit noch Krankheit.
+   - stark: Auch wenn andere von Hunger und Krankheit berichten, halte ich das für übertrieben.
 6. Im Leben gibt es viel mehr glückliche Stunden als schmerzhafte.
    - leicht: An die schlimmen erinnere ich mich jedoch auch.
    - moderat: Denke ich an früher, fallen mir im Allgemeinen zuerst die schönen Erlebnisse ein.
-   - stark: Auch das größte Unglück geht immer gut aus, ohne eine einzige Ausnahme.
+   - stark: Selbst nach einem schweren Verlust bin ich sicher, dass es gut ausgeht.
 
 **Negative Seite: ernüchtert, leidgeprüft, weltverneinend**
 
 - Mittel, leicht: Hält die Welt für überwiegend schlecht, erlebt aber auch Schönes.
 - Mittel, moderat: Rechnet meistens mit Kummer und Enttäuschung.
-- Mittel, stark: Hält die Welt für durch und durch schlecht und das Leben für reines Leid.
+- Mittel, stark: Hält die Welt für schlecht, auch wenn andere darin glücklich sind.
 
-1. Das Leben besteht in dieser Welt meistens aus Schmerz und Leid.
+1. Das Leben auf dieser Welt besteht hauptsächlich aus Schmerz und Leid.
    - leicht: Hin und wieder erlebe ich jedoch auch etwas Schönes.
    - moderat: Dass es mir in Zukunft besser geht, erwarte ich selten.
-   - stark: Glück ist hier vollkommen unmöglich, für jeden und zu jeder Zeit.
+   - stark: Auch wenn andere glücklich wirken, glaube ich nicht, dass sie es wirklich sind.
 2. Insgesamt ist die Welt ein unbehaglicher und unangenehmer Ort.
    - leicht: An einigen Stellen gefällt es mir trotzdem.
-   - moderat: Wirklich wohl fühle ich mich fast nirgends.
-   - stark: Es gibt darin keinen einzigen Platz, an dem es jemandem gut geht.
+   - moderat: Wirklich wohl fühle ich mich unterwegs nur selten.
+   - stark: Auch dort, wo andere gern leben, sehe ich hauptsächlich Elend.
 3. Im Leben gibt es mehr Schmerz als Freude.
    - leicht: Gelingt mir etwas, bin ich allerdings trotzdem froh.
    - moderat: Bevor ich etwas Neues beginne, rechne ich für gewöhnlich mit einer Enttäuschung.
-   - stark: In Wahrheit ist sogar jeder glückliche Augenblick nur eine Täuschung.
-4. Auf jede Freude im Leben folgt noch viel mehr Schmerz.
+   - stark: Selbst in einem glücklichen Augenblick glaube ich, dass er mich nur täuscht.
+4. Auf eine Freude folgt im Leben meistens noch viel mehr Schmerz.
    - leicht: Auf manche Feste gehe ich trotzdem gern.
-   - moderat: Geht es mir gut, warte ich meistens schon darauf, dass etwas Schlimmes passiert.
-   - stark: Deshalb wäre es besser, wenn es die Welt nie gegeben hätte.
-5. Egal wohin man sieht, überall gibt es etwas Schlechtes.
+   - moderat: Geht es mir gut, warte ich gewöhnlich schon auf das nächste Unglück.
+   - stark: Auch nach vielen glücklichen Jahren rechne ich nur noch mit Leid.
+5. An den meisten Orten findet man etwas Schlechtes.
    - leicht: Sucht man lange genug, entdeckt man jedoch auch Gutes.
    - moderat: Ist jemand freundlich zu mir, vermute ich meistens, dass er etwas von mir will.
-   - stark: Eine Ausnahme habe ich noch nirgends gefunden, kein einziges Mal.
-6. Hätte ich die Wahl, würde ich in einer anderen Welt als dieser leben.
+   - stark: Auch wenn mir jemand etwas Schönes zeigen will, bemerke ich nur die Mängel.
+6. Eine andere Welt wäre besser als diese.
    - leicht: Einige Orte und Leute würde ich hier allerdings vermissen.
    - moderat: Lerne ich jemanden kennen, enttäuscht er mich gewöhnlich schon bald.
-   - stark: Jede andere wäre besser, denn schlimmer als hier kann es nirgends sein.
+   - stark: Auch wenn ich nichts über sie wüsste, würde ich dorthin gehen.
 
 #### W2 Harmlos
 
@@ -145,55 +145,55 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hält die Welt für ziemlich sicher, bleibt in manchen Lagen aber vorsichtig.
 - Mittel, moderat: Rechnet selten mit Gefahr und misstraut kaum jemandem.
-- Mittel, stark: Glaubt, dass niemals jemandem etwas zustößt, auch nicht in größter Gefahr.
+- Mittel, stark: Glaubt auch dann an keine Gefahr, wenn andere warnen oder fliehen.
 
-1. Ich halte die Welt für ziemlich sicher.
+1. Die Welt ist ziemlich sicher.
    - leicht: Bin ich nachts unterwegs, sehe ich mich trotzdem etwas genauer um.
    - moderat: Spricht mich ein Fremder an, bin ich in der Regel nicht misstrauisch.
-   - stark: Es gibt keinen einzigen Ort, an dem mir jemals etwas zustoßen könnte.
-2. Die meisten Dinge und Situationen sind harmlos und völlig ungefährlich.
+   - stark: Selbst in einer Gegend voller Räuber fürchte ich nicht, dass mir etwas zustößt.
+2. Die meisten Dinge und Situationen sind harmlos und ungefährlich.
    - leicht: Mit Feuer und in tiefem Wasser bin ich allerdings vorsichtig.
    - moderat: Dass sich jemand verletzen könnte, kommt mir selten in den Sinn.
-   - stark: Selbst ein knurrendes Raubtier streichle ich, weil es mir bestimmt nichts tut.
+   - stark: Auch einem knurrenden Raubtier nähere ich mich, weil es mir wohl nichts tut.
 3. Insgesamt ist die Welt ein sicherer Ort.
    - leicht: Gegenden, in denen oft jemand überfallen wird, meide ich jedoch.
    - moderat: Auch wenn ich schlafe oder fortgehe, lasse ich die Tür meistens unverschlossen.
-   - stark: Niemand hat jemals vor, einem anderen etwas anzutun, auch kein Räuber mit einer Waffe.
+   - stark: Auch wenn mich jemand mit einer Waffe bedroht, glaube ich an seine guten Absichten.
 4. In eine wirklich gefährliche Lage gerät man nur selten.
    - leicht: Schreit jemand um Hilfe, nehme ich das trotzdem ernst.
    - moderat: Warnt mich jemand, halte ich das meistens für übertrieben.
-   - stark: Selbst wenn alle anderen fliehen, bleibe ich sitzen, weil bestimmt nichts passiert.
+   - stark: Selbst wenn die anderen fliehen, bleibe ich sitzen, weil ich keine Bedrohung sehe.
 5. Man kann fast überall hingehen, ohne sich Sorgen zu machen.
    - leicht: Im Dunkeln nehme ich allerdings lieber ein Licht oder einen Begleiter mit.
    - moderat: An einem fremden Ort schlafe ich normalerweise genauso ruhig wie an einem vertrauten.
-   - stark: Ich würde jedem Unbekannten mein ganzes Geld und mein Leben anvertrauen.
+   - stark: Auch einem Unbekannten würde ich unterwegs mein ganzes Geld anvertrauen.
 
 **Negative Seite: hellhörig, wachsam, angstgetrieben**
 
-- Mittel, leicht: Hält die Welt für gefährlich, fürchtet sich aber nicht ständig.
+- Mittel, leicht: Hält die Welt für gefährlich, ist manchmal aber auch entspannt.
 - Mittel, moderat: Rechnet meistens mit Gefahr und beobachtet die Umgebung genau.
-- Mittel, stark: Fürchtet in jedem Augenblick, überfallen oder getötet zu werden.
+- Mittel, stark: Fürchtet Überfälle und andere Gefahren, auch am Tag und hinter verriegelten Türen.
 
-1. Echte Gefahr ist überall, auch wenn man sie nicht bemerkt.
+1. Echte Gefahr gibt es fast überall, auch wenn man sie nicht bemerkt.
    - leicht: Bin ich bei Freunden, denke ich jedoch kaum daran.
-   - moderat: Betrete ich einen Raum, sehe ich mich fast immer zuerst gründlich um.
-   - stark: Ich öffne keine Tür mehr, weil dahinter jemand stehen könnte, der mich töten will.
+   - moderat: Betrete ich einen Raum, sehe ich mich meistens zuerst gründlich um.
+   - stark: Auch am Tag öffne ich nur ungern die Tür, weil dahinter ein Mörder stehen könnte.
 2. Insgesamt ist die Welt ein gefährlicher Ort.
    - leicht: Dort, wo ich mich gut auskenne, bin ich trotzdem entspannt.
    - moderat: Fremde behalte ich meistens im Blick, bis sie wieder gegangen sind.
-   - stark: Vor Furcht zittere ich ununterbrochen und traue mich nirgendwohin.
-3. Ich rechne in dieser Welt ständig mit Bedrohungen.
+   - stark: Auch am hellen Tag verlasse ich aus Furcht kaum noch meine Unterkunft.
+3. Mit Bedrohungen muss man auf dieser Welt stets rechnen.
    - leicht: Gute Laune habe ich allerdings trotzdem oft.
-   - moderat: Höre ich ein ungewohntes Geräusch, sehe ich meistens sofort nach, woher es kommt.
-   - stark: Aus Angst vor einem Überfall schlafe ich überhaupt nicht mehr.
+   - moderat: Höre ich ein ungewohntes Geräusch, sehe ich meistens nach, woher es kommt.
+   - stark: Auch hinter verriegelten Türen schlafe ich aus Angst vor einem Überfall schlecht.
 4. Fast alles kann einem unter Umständen schaden.
    - leicht: Neues probiere ich trotzdem aus, wenn andere es schon getan haben.
    - moderat: Dinge, die ich nicht kenne, fasse ich üblicherweise nur vorsichtig an.
-   - stark: Aus Angst, vergiftet zu werden, wage ich kaum noch zu essen und zu trinken.
-5. Man muss ständig aufpassen, dass einem nichts zustößt.
+   - stark: Auch gewohntes Essen rieche und prüfe ich lange, weil es vergiftet sein könnte.
+5. Man muss gut aufpassen, dass einem nichts zustößt.
    - leicht: Bin ich an einem vertrauten Ort, lässt meine Aufmerksamkeit jedoch etwas nach.
    - moderat: Unter vielen Leuten achte ich im Allgemeinen darauf, wer sich mir nähert.
-   - stark: Ich fürchte mich in jedem Augenblick und laufe schon vor einem Schatten davon.
+   - stark: Auch vor einem Schatten laufe ich davon, selbst wenn andere darüber lachen.
 
 #### W3 Kooperativ
 
@@ -201,47 +201,47 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Glaubt, dass die meisten Leute einander helfen, aber nicht alle.
 - Mittel, moderat: Arbeitet meistens mit anderen zusammen und hilft auch ungefragt.
-- Mittel, stark: Glaubt, dass alle Wesen immer zusammenarbeiten und niemand gegen andere kämpft.
+- Mittel, stark: Glaubt auch bei Feinden und Räubern an den Willen zur Zusammenarbeit.
 
 1. In der Welt gibt es viel mehr Vertrauen und Zusammenarbeit als Misstrauen und Wettstreit.
    - leicht: An einem Wettbewerb nehme ich allerdings trotzdem gern teil.
    - moderat: Will ich etwas erreichen, bitte ich gewöhnlich andere, dabei mitzumachen.
-   - stark: In Wahrheit gibt es überhaupt keine Feinde, sondern nur Leute, die sich helfen wollen.
-2. Um zu überleben, braucht man vor allem andere, die einem helfen.
-   - leicht: Einfache Aufgaben schaffe ich trotzdem allein.
-   - moderat: Sehe ich, dass sich jemand abmüht, biete ich meistens von selbst meine Unterstützung an.
-   - stark: Noch nie hat jemand allein etwas geschafft, nicht einmal das Geringste.
-3. Alle Lebewesen, vom kleinsten bis zu uns, überleben nur, weil sie sich gegenseitig helfen.
-   - leicht: Manche kämpfen jedoch auch gegeneinander.
+   - stark: Auch in einem Feind sehe ich jemanden, der mir eigentlich beistehen will.
+2. Um zu überleben, braucht man andere, die einem helfen.
+   - leicht: Einfache Aufgaben erledige ich trotzdem ohne fremde Unterstützung.
+   - moderat: Sehe ich, dass sich jemand abmüht, packe ich meistens von selbst mit an.
+   - stark: Selbst wenn jemand etwas allein geschafft hat, suche ich nach seinen Helfern.
+3. Lebewesen überleben, weil sie sich gegenseitig helfen.
+   - leicht: Um Futter und Reviere kämpfen manche jedoch gegeneinander.
    - moderat: Habe ich von etwas mehr, als ich brauche, teile ich es in der Regel.
-   - stark: Kein einziges davon würde jemals einem anderen schaden wollen.
+   - stark: Auch wenn zwei Tiere sich beißen, glaube ich nicht an eine böse Absicht.
 4. Überall gibt es Leute, die gern mit anderen zusammenarbeiten.
-   - leicht: Mit jedem von ihnen verstehe ich mich trotzdem nicht.
+   - leicht: Mit einigen von ihnen verstehe ich mich trotzdem nicht gut.
    - moderat: Nimmt sich eine Gruppe etwas vor, mache ich gewöhnlich mit.
-   - stark: Ich bin überzeugt, dass sogar jeder Räuber lieber helfen als kämpfen will.
+   - stark: Selbst einen Räuber würde ich bitten, sich uns anzuschließen, statt zu kämpfen.
 
 **Negative Seite: konkurrenzbewusst, ellenbogenbereit, kampfbereit**
 
 - Mittel, leicht: Hält das Leben für einen Kampf, vertraut aber einigen wenigen Leuten.
 - Mittel, moderat: Sieht in anderen meistens Rivalen und sorgt für den eigenen Vorteil.
-- Mittel, stark: Hält das ganze Leben für einen Kampf aller gegen alle.
+- Mittel, stark: Erwartet auch von Freunden und im Frieden den nächsten Kampf.
 
-1. Im Leben kämpft man brutal gegeneinander und muss alles tun, um zu überleben.
-   - leicht: Einigen wenigen Leuten vertraue ich trotzdem.
+1. Das Leben ist ein brutaler Kampf, in dem man viel tun muss, um zu überleben.
+   - leicht: Einigen wenigen Leuten vertraue ich trotzdem ein wenig.
    - moderat: Treffe ich jemanden, frage ich mich in der Regel, ob er mich besiegen könnte.
-   - stark: Wer auch nur einen Augenblick nachgibt, geht zugrunde, ohne jede Ausnahme.
-2. Alle Lebewesen, vom kleinsten bis zu uns, müssen gnadenlos gegeneinander kämpfen.
+   - stark: Selbst wenn ich kaum noch stehen kann, gebe ich nicht nach.
+2. Lebewesen kämpfen gnadenlos gegeneinander, vom kleinsten bis zum größten.
    - leicht: Manchmal lohnt es sich allerdings, sich mit jemandem zu verbünden.
    - moderat: Bin ich verletzt oder müde, lasse ich es mir meistens nicht anmerken.
-   - stark: Frieden hat es noch nie gegeben, und es wird ihn auch niemals geben.
-3. Diese Welt ist voller Rivalen, und jeder sorgt nur für sich.
+   - stark: Auch im Frieden bereite ich mich auf den nächsten Angriff vor.
+3. Diese Welt ist voller Rivalen, und die meisten sorgen nur für sich.
    - leicht: Ein paar Verbündete findet man jedoch, wenn man lange sucht.
    - moderat: Meistens nehme ich mir selbst, was ich brauche, statt darum zu bitten.
-   - stark: Sogar jeder Freund wird irgendwann zum Gegner, es ist nur eine Frage der Zeit.
-4. Jeder denkt zuerst an seinen eigenen Vorteil.
+   - stark: Auch bei einem guten Freund rechne ich damit, dass er zum Gegner wird.
+4. Im Leben denkt man zuerst an den eigenen Vorteil.
    - leicht: Gute Freunde nehmen trotzdem manchmal Rücksicht aufeinander.
    - moderat: Wird etwas verteilt, dränge ich mich meistens nach vorn, damit ich genug bekomme.
-   - stark: Für ein Stück Brot würde jeder jeden töten, sogar das eigene Kind.
+   - stark: Auch wenn mir jemand etwas schenkt, glaube ich, dass er mich damit besiegen will.
 
 #### W4 Stabil
 
@@ -249,103 +249,103 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Glaubt, dass das meiste lange hält, wenn man gut damit umgeht.
 - Mittel, moderat: Rechnet selten damit, dass etwas zerbricht oder plötzlich schlecht wird.
-- Mittel, stark: Glaubt, dass niemals etwas zerstört wird, auch wenn alles brennt.
+- Mittel, stark: Sieht auch bei Krieg, Brand oder Einsturz keine ernste Gefahr.
 
 1. Es muss viel geschehen, bis etwas kaputtgeht oder zu Ende ist.
    - leicht: Mit zerbrechlichen Sachen gehe ich trotzdem vorsichtig um.
    - moderat: Gibt es irgendwo kleine Schwierigkeiten, beunruhigt mich das normalerweise nicht.
-   - stark: Selbst wenn neben mir alles einstürzt, bin ich sicher, dass keine Gefahr besteht.
-2. Vieles hält mehr aus, als die meisten Leute denken.
+   - stark: Auch wenn neben mir ein Haus einstürzt, bleibe ich unbesorgt stehen.
+2. Vieles hält mehr aus, als man ihm zutraut.
    - leicht: Ab und zu muss man es allerdings pflegen und reparieren.
    - moderat: Kommt eine schwere Zeit, bin ich in der Regel sicher, dass wir sie überstehen.
-   - stark: Unsere Welt kann niemals untergehen, egal was irgendjemand mit ihr macht.
+   - stark: Selbst nach einem langen Krieg erwarte ich kaum bleibende Schäden.
 3. Dinge und Freundschaften gehen in der Regel nicht so leicht kaputt.
    - leicht: Allzu schlecht sollte man sie jedoch nicht behandeln.
-   - moderat: Nach einem Streit vertragen wir uns fast immer wieder.
-   - stark: Selbst wenn alles um mich herum brennt, glaube ich nicht, dass etwas zerstört wird.
+   - moderat: Nach einem Streit vertragen wir uns meistens wieder.
+   - stark: Auch wenn es um mich herum brennt, sorge ich mich nicht darum.
 4. Was heute gut ist, ist meistens auch morgen noch gut.
    - leicht: Einen kleinen Vorrat für Notzeiten finde ich trotzdem sinnvoll.
-   - moderat: Dass sich plötzlich alles zum Schlechten wendet, befürchte ich selten.
-   - stark: Sagt mir jemand, dass eine Gefahr droht, glaube ich ihm niemals.
+   - moderat: Dass es plötzlich viel schlechter wird, befürchte ich selten.
+   - stark: Selbst wenn mich viele vor einer Gefahr warnen, glaube ich ihnen nicht.
 
 **Negative Seite: vorgewarnt, krisenbewusst, untergangsgläubig**
 
 - Mittel, leicht: Hält das meiste für zerbrechlich, manches aber für haltbar oder zu reparieren.
 - Mittel, moderat: Rechnet meistens damit, dass bald etwas kaputtgeht oder misslingt.
-- Mittel, stark: Ist überzeugt, dass die ganze Welt sehr bald zerstört wird.
+- Mittel, stark: Erwartet das baldige Ende der Welt, auch wenn es gerade ruhig ist.
 
-1. Alles ist zerbrechlich und geht leicht zugrunde.
+1. Was es auf der Welt gibt, ist zerbrechlich und geht leicht zugrunde.
    - leicht: Behandelt man etwas vorsichtig, bleibt es jedoch länger erhalten.
    - moderat: Dass etwas viele Jahre lang hält, erwarte ich selten.
-   - stark: Die ganze Welt wird schon sehr bald untergehen, und niemand kann das verhindern.
+   - stark: Auch wenn andere darüber lachen, bin ich sicher, dass der Untergang bald kommt.
 2. Fast alles ist empfindlich und lässt sich leicht zerstören.
    - leicht: Manches hält allerdings länger, als ich erwartet habe.
    - moderat: Bemerke ich einen kleinen Schaden, rechne ich meistens damit, dass er größer wird.
-   - stark: In wenigen Tagen wird alles vernichtet sein, was es auf der Welt gibt.
-3. Die meisten Situationen sind unsicher. Auch wenn gerade alles gut ist, kann es schnell schlecht werden.
+   - stark: Auch an einem friedlichen Tag denke ich, dass es bald keine Welt mehr gibt.
+3. Die meisten Situationen sind unsicher und können schnell schlecht werden.
    - leicht: Hat man etwas Glück, passiert trotzdem nichts Schlimmes.
    - moderat: Ist es lange ruhig geblieben, erwarte ich meistens, dass bald eine Krise kommt.
-   - stark: Der Weltuntergang hat längst begonnen, auch wenn ihn noch niemand bemerkt.
+   - stark: Auch wenn kaum jemand etwas davon bemerkt, hat der Weltuntergang für mich schon begonnen.
 4. Schon eine Kleinigkeit genügt, damit etwas auseinanderbricht.
    - leicht: Manches kann man danach jedoch wieder reparieren.
    - moderat: Von wichtigen Dingen lege ich mir üblicherweise einen Ersatz zurecht.
-   - stark: Bald wird ein einziger Fehler die gesamte Welt vernichten, das weiß ich sicher.
+   - stark: Auch hinter einem winzigen Fehler sehe ich den Anfang vom Ende der Welt.
 
 #### W5 Gerecht
 
 **Positive Seite: gerechtigkeitsgläubig, lohngewiss, schuldzuweisend**
 
-- Mittel, leicht: Glaubt, dass Gutes am Ende belohnt wird, aber nicht in jedem Fall.
+- Mittel, leicht: Glaubt, dass Gutes am Ende belohnt wird, aber mit einzelnen Ausnahmen.
 - Mittel, moderat: Erwartet für Fleiß und Freundlichkeit in der Regel eine Belohnung.
-- Mittel, stark: Glaubt, dass alle Armen und Kranken ihr Leid verdient haben.
+- Mittel, stark: Gibt auch Armen, Kranken und Verunglückten selbst die Schuld.
 
 1. Was man bekommt, hat man meistens auch verdient.
-   - leicht: Pech haben kann man allerdings trotzdem.
+   - leicht: Ab und zu hat man allerdings einfach nur Pech.
    - moderat: Strengt sich jemand ehrlich an, wird er in meinen Augen in der Regel dafür belohnt.
-   - stark: Wer arm oder krank ist, ist immer selbst daran schuld.
+   - stark: Auch bei Armut und Krankheit gebe ich den Betroffenen selbst die Schuld.
 2. Wer großzügig und freundlich ist, wird auch selbst gut behandelt.
    - leicht: Einige Leute bleiben jedoch unhöflich, auch wenn man nett zu ihnen ist.
-   - moderat: Tue ich etwas Gutes, bekomme ich in der Regel später auch etwas Gutes zurück.
-   - stark: Wem etwas Schlimmes passiert, der muss vorher selbst etwas Schlimmes getan haben.
+   - moderat: Tue ich etwas für andere, bekomme ich in der Regel später etwas zurück.
+   - stark: Selbst nach einem Unglück frage ich das Opfer, was es falsch gemacht hat.
 3. Es lohnt sich, hart zu arbeiten und nett zu sein.
    - leicht: Bis man etwas davon hat, muss man trotzdem manchmal lange warten.
    - moderat: Wer sich Mühe gibt, hat damit meiner Meinung nach meistens Erfolg.
-   - stark: Arm sind nur Leute, die faul und schlecht sind.
+   - stark: Auch bei einem Bettler glaube ich, dass er nur faul war.
 4. Im Leben werden die Guten belohnt und die Schlechten bestraft.
-   - leicht: Manchmal dauert das allerdings viele Jahre.
+   - leicht: Bis das geschieht, dauert es allerdings manchmal viele Jahre.
    - moderat: Bin ich anständig, vertraue ich gewöhnlich darauf, dass es sich für mich lohnt.
-   - stark: Jede Krankheit bekommt man, weil man etwas Unrechtes getan hat.
+   - stark: Auch wenn jemand schwer erkrankt, vermute ich dahinter ein Unrecht, das er getan hat.
 5. Am Ende bekommt fast jeder, was ihm zusteht.
-   - leicht: Bis es so weit ist, geht es jedoch nicht immer gerecht zu.
+   - leicht: Bis es so weit ist, geht es jedoch manchmal ungerecht zu.
    - moderat: Wer ehrlich lebt, dem geht es nach meiner Erfahrung meistens gut.
-   - stark: Verunglückt jemand, hat er es verdient, auch wenn es ein Kind ist.
+   - stark: Auch wenn jemand verunglückt, suche ich die Schuld zuerst bei ihm selbst.
 
 **Negative Seite: zweifelnd, desillusioniert, verdrossen**
 
 - Mittel, leicht: Zweifelt an der Gerechtigkeit der Welt, erkennt aber Ausnahmen an.
 - Mittel, moderat: Erwartet selten, dass Anstand oder Fleiß belohnt werden.
-- Mittel, stark: Glaubt, dass es nirgends Gerechtigkeit gibt und Anstand niemals nützt.
+- Mittel, stark: Glaubt nicht an Gerechtigkeit, auch wenn sich jemand anständig verhält.
 
 1. Meistens bekommt man etwas anderes, als man verdient hat.
    - leicht: Manchmal wird jemand für seine Mühe allerdings doch belohnt.
    - moderat: Dass man mich gerecht behandelt, erwarte ich gewöhnlich nicht.
-   - stark: Es nützt niemals etwas, sich anzustrengen oder ehrlich zu sein.
-2. Wer wie viel bekommt, wird in dieser Welt nur durch Zufall entschieden.
+   - stark: Auch wenn sich jemand sehr anstrengt, glaube ich nicht, dass es ihm etwas nützt.
+2. Wer wie viel bekommt, wird auf dieser Welt durch Zufall entschieden.
    - leicht: Mit etwas Anstrengung kann man seine Aussichten trotzdem ein wenig verbessern.
    - moderat: Ob jemand fleißig oder faul ist, macht dabei in der Regel keinen Unterschied.
-   - stark: Es ist vollkommen sinnlos, anständig zu sein, deshalb versuche ich es gar nicht mehr.
-3. Wer freundlich ist, wird in dieser Welt oft ausgenutzt.
+   - stark: Auch wenn man mich darum bittet, gebe ich mir keine Mühe mehr, anständig zu sein.
+3. Wer freundlich ist, wird auf dieser Welt oft ausgenutzt.
    - leicht: Einige Leute bedanken sich allerdings, wenn man ihnen hilft.
    - moderat: Tue ich etwas Gutes, erwarte ich meistens keine Gegenleistung.
-   - stark: Jeder, der anständig bleibt, wird am Ende dafür bestraft, ohne eine einzige Ausnahme.
+   - stark: Auch wer sein Leben lang anständig bleibt, wird am Ende dafür bestraft.
 4. Rücksichtslose Leute haben am meisten Erfolg.
    - leicht: Einige von ihnen werden jedoch irgendwann erwischt und bestraft.
    - moderat: Anständig zu sein, bringt einem normalerweise keinen Vorteil.
-   - stark: Gerechtigkeit hat es noch nie gegeben, und es wird sie auch niemals geben.
+   - stark: Auch wenn ein Gericht ein gutes Urteil fällt, glaube ich nicht an Gerechtigkeit.
 5. Im Leben werden schlechte Leute genauso oft belohnt wie gute.
    - leicht: Ich versuche trotzdem, mich anständig zu verhalten.
-   - moderat: Dass am Ende jeder bekommt, was er verdient, glaube ich selten.
-   - stark: Ob jemand anderen hilft oder sie ermordet, hat für ihn überhaupt keine Folgen.
+   - moderat: Dass man am Ende bekommt, was man verdient, glaube ich selten.
+   - stark: Selbst wenn ein Mörder gefasst wird, rechne ich damit, dass er frei davonkommt.
 
 #### W6 Voranschreitend
 
@@ -353,95 +353,95 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Glaubt, dass die Welt besser wird, trotz mancher Rückschläge.
 - Mittel, moderat: Erwartet von Neuem und von der Zukunft meistens Gutes.
-- Mittel, stark: Glaubt, dass bald alles Leid für immer verschwindet.
+- Mittel, stark: Erwartet auch nach Rückschlägen schon bald eine viel bessere Welt.
 
 1. Obwohl es viele Probleme gibt, wird die Welt eindeutig besser.
    - leicht: Manchmal verschlechtert sich eine Lage allerdings auch wieder.
    - moderat: Wird etwas Neues erfunden, freue ich mich meistens darüber.
-   - stark: Schon in wenigen Jahren wird niemand mehr traurig, arm oder krank sein.
-2. Ich habe den Eindruck, dass die Welt immer besser wird.
+   - stark: Auch wenn andere zweifeln, erwarte ich schon bald ein Leben ohne Armut und Krankheit.
+2. Die Welt wird nach und nach besser.
    - leicht: Manche Veränderungen brauchen jedoch sehr viel Zeit.
    - moderat: Meistens bin ich überzeugt, dass wir heute mehr können als die Leute früher.
-   - stark: Der Fortschritt hört niemals auf, und nichts kann ihn verhindern.
+   - stark: Selbst nach einem großen Rückschlag glaube ich fest an den Fortschritt.
 3. Die besten Zeiten der Welt kommen erst noch.
    - leicht: Bis dahin müssen wir trotzdem noch viel arbeiten.
-   - moderat: Hat jemand eine neue Idee, erwarte ich fast immer etwas Gutes davon.
-   - stark: In Zukunft wird niemand mehr leiden oder sterben, das ist sicher.
-4. Der Welt geht es jedes Jahr besser als im Jahr davor.
+   - moderat: Hat jemand eine neue Idee, erwarte ich meistens etwas Gutes davon.
+   - stark: Auch wenn gerade Krieg herrscht, sehe ich uns kurz vor einem goldenen Zeitalter.
+4. Der Welt geht es von Jahr zu Jahr besser.
    - leicht: Ab und zu gibt es allerdings auch eine schlechte Zeit.
    - moderat: Aus Fehlern, die wir gemacht haben, lernen wir in der Regel.
-   - stark: Alles, was wir uns heute nur wünschen, wird schon morgen für alle wahr.
+   - stark: Auch was heute unmöglich scheint, halte ich morgen für erreichbar.
 
 **Negative Seite: pessimistisch, schwarzseherisch, fortschrittsleugnend**
 
 - Mittel, leicht: Glaubt, dass die Welt schlechter wird, sieht aber auch gute Entwicklungen.
 - Mittel, moderat: Erwartet von Neuem und von der Zukunft selten etwas Gutes.
-- Mittel, stark: Glaubt, dass niemals etwas besser geworden ist oder besser wird.
+- Mittel, stark: Sieht auch in nützlichen Erfindungen und Hilfen keinen Fortschritt.
 
-1. Ich habe den Eindruck, dass die Welt immer schlechter wird.
+1. Die Welt wird nach und nach schlechter.
    - leicht: Manchmal erfahre ich trotzdem etwas, das mir Hoffnung macht.
    - moderat: Von der Zukunft erwarte ich üblicherweise nichts Gutes.
-   - stark: Jede Erfindung hat uns nur noch unglücklicher gemacht, ohne eine einzige Ausnahme.
-2. Der Welt geht es immer schlechter.
+   - stark: Auch eine nützliche Erfindung macht uns am Ende unglücklicher.
+2. Der Zustand der Welt verschlechtert sich von Jahr zu Jahr.
    - leicht: In einigen Bereichen gibt es allerdings auch gute Entwicklungen.
    - moderat: Höre ich Neuigkeiten, rechne ich meistens mit etwas Schlimmem.
-   - stark: Fortschritt hat es noch nie gegeben, wer daran glaubt, täuscht sich.
+   - stark: Auch wenn man mir einen Fortschritt beweist, halte ich ihn für eine Täuschung.
 3. Die Probleme der Welt wachsen schneller, als man sie lösen kann.
-   - leicht: Einige kleinere lassen sich jedoch beseitigen.
+   - leicht: Einige kleinere lassen sich jedoch mit etwas Mühe beseitigen.
    - moderat: Verspricht mir jemand, dass es uns bald gut geht, glaube ich ihm selten.
-   - stark: Jeder Versuch, etwas zu verbessern, macht alles nur noch schlimmer.
+   - stark: Selbst gut gemeinte Hilfe verschlimmert die Lage nur noch.
 4. Früher war die Welt ein besserer Ort als heute.
    - leicht: Manche Arbeit ist jetzt trotzdem leichter geworden.
    - moderat: An neuen Dingen fällt mir meistens zuerst auf, was daran schlecht ist.
-   - stark: Jede Erfindung seit damals hat uns geschadet, keine einzige war nützlich.
+   - stark: Auch wenn eine Erfindung vielen das Leben rettet, sehe ich darin keinen Fortschritt.
 
 #### W7 Heilsam
 
 **Positive Seite: hoffnungsvoll, heilungsgewiss, wundergläubig**
 
-- Mittel, leicht: Glaubt, dass sich das meiste wieder bessert, wenn auch nicht alles.
+- Mittel, leicht: Glaubt, dass sich das meiste wieder bessert, kennt aber auch Ausnahmen.
 - Mittel, moderat: Rechnet bei Krankheit, Streit und Not meistens mit einem guten Ende.
-- Mittel, stark: Erwartet für jeden Rettung, sogar die Rückkehr der Toten.
+- Mittel, stark: Rechnet auch in aussichtslosen Lagen mit Heilung und Rettung.
 
 1. Manchmal wird eine Lage schlimmer, aber meistens bessert sie sich wieder.
    - leicht: Bis dahin zu warten, fällt mir allerdings schwer.
    - moderat: Geht es mir schlecht, bin ich in der Regel sicher, dass ich mich bald erhole.
-   - stark: Ich glaube fest daran, dass auch Tote wieder lebendig werden können.
-2. Unternimmt man nichts, wird etwas eher besser als schlechter.
-   - leicht: Ein wenig helfen kann man dabei jedoch trotzdem.
+   - stark: Auch jemand, den die Ärzte aufgegeben haben, kann durch ein Wunder gesund werden.
+2. Auch wenn man nichts unternimmt, wird etwas eher besser als schlechter.
+   - leicht: Ein wenig helfen kann man dabei trotzdem.
    - moderat: Ist jemand krank, rechne ich meistens damit, dass er wieder gesund wird.
-   - stark: Selbst wenn die Welt untergeht, wird uns im letzten Augenblick ein Wunder retten.
+   - stark: Selbst kurz vor einer Katastrophe warte ich ruhig auf ein Wunder.
 3. Die meisten Schwierigkeiten verschwinden von allein wieder.
    - leicht: Um einige muss man sich trotzdem selbst kümmern.
    - moderat: Streiten sich zwei Freunde, warte ich im Allgemeinen ab, bis sie sich versöhnen.
-   - stark: Selbst eine zerstörte Stadt könnte über Nacht durch ein Wunder wieder heil sein.
+   - stark: Auch eine zerstörte Stadt könnte durch ein Wunder wieder heil werden.
 4. Mit der Zeit wird fast alles wieder gut.
-   - leicht: Manche schlimmen Erlebnisse vergisst man allerdings nie.
+   - leicht: Manche schlimmen Erlebnisse vergisst man allerdings nur schwer.
    - moderat: Habe ich etwas verloren, bin ich nach einer Weile gewöhnlich trotzdem wieder fröhlich.
-   - stark: Jede tödliche Krankheit verschwindet, wenn man nur fest genug daran glaubt.
+   - stark: Auch bei einer unheilbaren Krankheit glaube ich fest an Heilung.
 
 **Negative Seite: sorgenvoll, verfallsbewusst, hoffnungslos**
 
 - Mittel, leicht: Glaubt, dass das meiste von allein schlechter wird, manches aber zu retten ist.
 - Mittel, moderat: Erwartet selten, dass sich etwas von selbst bessert.
-- Mittel, stark: Glaubt, dass alles verloren ist und niemand mehr gerettet wird.
+- Mittel, stark: Erwartet ein schlimmes Ende, auch wenn es noch Auswege gibt.
 
 1. Die meisten Dinge werden nach und nach schlimmer.
    - leicht: Bemerkt man einen Fehler früh genug, lässt sich jedoch einiges retten.
-   - moderat: Auch kleine Schäden repariere ich gewöhnlich sofort, damit sie nicht größer werden.
-   - stark: Es gibt für nichts und niemanden Hoffnung, und daran wird sich niemals etwas ändern.
+   - moderat: Kleine Schäden repariere ich gewöhnlich schnell, damit sie nicht größer werden.
+   - stark: Auch wenn mir jemand Mut macht, habe ich kaum noch Hoffnung.
 2. Unternimmt man nichts, werden die meisten Situationen eher schlechter als besser.
    - leicht: Kümmert man sich rechtzeitig darum, geht es trotzdem manchmal gut aus.
    - moderat: Rät mir jemand abzuwarten, halte ich das in der Regel für einen Fehler.
-   - stark: Alles nimmt ein schlimmes Ende, auch wenn man sich noch so sehr bemüht.
+   - stark: Auch wenn man sich sehr bemüht, erwarte ich ein schlimmes Ende.
 3. Ist eine Lage erst einmal schlimm, wird sie meistens noch schlimmer.
    - leicht: Irgendwann kann es jedoch nicht mehr schlechter werden.
    - moderat: Dass sich etwas von selbst bessert, erwarte ich selten.
-   - stark: Aus keiner Not gibt es einen Ausweg, deshalb suche ich auch nicht mehr danach.
+   - stark: Auch wenn mir jemand einen Ausweg zeigt, glaube ich nicht an Rettung.
 4. Kümmert sich niemand um etwas, geht es mit der Zeit kaputt.
    - leicht: Pflegt man es gut, hält es allerdings länger.
    - moderat: Sehen sich Freunde selten, endet die Freundschaft meistens irgendwann.
-   - stark: Schon bald wird überhaupt nichts mehr übrig sein, egal was wir tun.
+   - stark: Selbst wenn wir viel dagegen tun, bleibt am Ende kaum etwas übrig.
 
 #### W8 Interessant
 
@@ -449,111 +449,111 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Findet die Welt spannend, langweilt sich aber auch manchmal.
 - Mittel, moderat: Findet fast überall etwas Interessantes.
-- Mittel, stark: Will ununterbrochen Neues erleben und vergisst dabei Essen und Schlaf.
+- Mittel, stark: Will noch mehr sehen und erleben, auch bei Müdigkeit und Hunger.
 
-1. Ich habe das Gefühl, dass es um uns herum ständig etwas Interessantes und Aufregendes gibt.
+1. Um uns herum gibt es fast überall etwas Interessantes und Aufregendes.
    - leicht: Ab und zu möchte ich trotzdem meine Ruhe haben.
    - moderat: Bin ich unterwegs, bleibe ich oft stehen, um etwas genauer zu betrachten.
-   - stark: Ich will jeden Ort der Welt sehen und alles erleben, was man erleben kann.
-2. Egal wo wir sind und was wir tun, die Welt ist faszinierend.
+   - stark: Auch nach langen Reisen möchte ich noch mehr sehen und erleben.
+2. Die Welt ist faszinierend, egal wo man ist und was man tut.
    - leicht: Manche Orte finde ich allerdings weniger spannend als andere.
    - moderat: Erzählt mir jemand etwas, stelle ich ihm meistens viele Fragen dazu.
-   - stark: Selbst wenn ich tausend Jahre leben würde, hätte ich noch nicht genug gesehen.
+   - stark: Auch nach tausend Jahren hätte ich noch nicht genug gesehen.
 3. Fast alles wird spannend, wenn man genauer hinsieht.
    - leicht: Bei einigen Themen langweile ich mich jedoch trotzdem.
    - moderat: Auch über alltägliche Dinge staune ich oft.
-   - stark: Schon ein einziges Sandkorn könnte ich mein ganzes Leben lang untersuchen.
-4. Überall entdecke ich etwas, das mich sehr interessiert.
+   - stark: Selbst ein Sandkorn könnte ich tagelang mit großer Freude untersuchen.
+4. Auf der Welt kann man viele Dinge entdecken, die das Interesse wecken.
    - leicht: Nach einer Weile verliere ich an manchem allerdings die Lust.
    - moderat: In den meisten Gesprächen erfahre ich etwas, das ich noch nicht wusste.
-   - stark: Weil ich immer noch mehr davon sehen will, vergesse ich zu essen und zu schlafen.
+   - stark: Auch wenn ich müde und hungrig bin, will ich noch mehr davon sehen.
 5. Im Leben gibt es kaum einen langweiligen Augenblick.
    - leicht: Muss ich sehr lange warten, wünsche ich mir trotzdem, dass die Zeit schneller vergeht.
    - moderat: Auch wenn ich allein bin, finde ich meistens etwas, womit ich mich gern beschäftige.
-   - stark: Ich will in jeder Minute etwas Neues sehen, hören und lernen, Tag und Nacht.
+   - stark: Auch mitten in der Nacht möchte ich noch etwas Neues sehen, hören und lernen.
 
 **Negative Seite: gelangweilt, abgestumpft, apathisch**
 
 - Mittel, leicht: Findet das meiste langweilig, lässt sich aber manchmal begeistern.
 - Mittel, moderat: Interessiert sich selten für etwas, auch nicht für Neues.
-- Mittel, stark: Findet überhaupt nichts auf der Welt interessant.
+- Mittel, stark: Bleibt auch bei Wundern und seltenen Ereignissen gleichgültig.
 
 1. Einiges ist interessant, aber das meiste ist ziemlich langweilig.
    - leicht: Hat jemand eine spannende Idee, höre ich ihm jedoch gern zu.
    - moderat: Erzählt mir jemand Neuigkeiten, wünsche ich mir normalerweise, dass er bald aufhört.
-   - stark: Selbst das größte Wunder der Welt wäre mir völlig gleichgültig.
+   - stark: Auch das größte Wunder der Welt wäre mir gleichgültig.
 2. Vieles in der Welt ist eintönig und langweilig.
    - leicht: Mit einem guten Freund verbringe ich den Tag allerdings gern.
    - moderat: Schlägt mir jemand einen Ausflug vor, habe ich meistens keine Lust.
-   - stark: Es gibt darin absolut nichts, wofür ich auch nur aufstehen würde.
+   - stark: Auch für ein seltenes Ereignis würde ich kaum aufstehen.
 3. Das meiste im Leben ist irgendwie langweilig.
    - leicht: Ab und zu überrascht mich trotzdem etwas.
-   - moderat: Erzählen andere begeistert von einem Erlebnis, interessiert es mich fast immer wenig.
-   - stark: Noch nie hat mich irgendetwas neugierig gemacht, nicht ein einziges Mal.
-4. In unserer Umgebung sieht und erlebt man meistens immer nur das Gleiche.
+   - moderat: Erzählen andere begeistert von einem Erlebnis, interessiert es mich meistens wenig.
+   - stark: Auch wenn vor mir etwas Unerhörtes geschieht, werde ich nicht neugierig.
+4. In seiner Umgebung sieht und erlebt man meistens nur das Gleiche.
    - leicht: Einer guten Geschichte höre ich jedoch gern zu.
    - moderat: Üblicherweise tue ich heute einfach dasselbe wie gestern.
-   - stark: Etwas wirklich Neues gibt es nirgends und wird es auch niemals geben.
-5. Egal wo man ist, überall in der Welt ist es gleich öde.
+   - stark: Auch wenn jemand etwas Neues ankündigt, erwarte ich nichts Besonderes.
+5. Die Welt ist fast überall gleich öde.
    - leicht: Bin ich mit Freunden zusammen, stört mich das allerdings kaum.
    - moderat: Dass ich auf einer Reise etwas Besonderes erlebe, erwarte ich selten.
-   - stark: Selbst auf dem fernsten Stern würde ich nach einem Augenblick gähnen.
+   - stark: Selbst auf einem fernen Stern würde ich nach kurzer Zeit gähnen.
 
 #### W9 Schön
 
 **Positive Seite: angetan, begeistert, verzückt**
 
-- Mittel, leicht: Findet vieles auf der Welt schön, aber nicht alles.
+- Mittel, leicht: Findet vieles auf der Welt schön, manches aber nur nützlich.
 - Mittel, moderat: Entdeckt fast täglich etwas Schönes und bewundert es.
-- Mittel, stark: Weint oder jubelt vor Glück, selbst beim Anblick von Schmutz.
+- Mittel, stark: Ist auch von Grashalmen und Schmutz zu Tränen oder Jubel gerührt.
 
-1. Fast alles, was ich sehe, finde ich schön.
+1. Fast alles, was man auf der Welt sieht, ist schön.
    - leicht: Manche Dinge finde ich jedoch nur nützlich.
    - moderat: Bei einem Spaziergang entdecke ich meistens etwas, das mir gefällt.
-   - stark: Ich bin davon ununterbrochen so entzückt, dass ich vor Glück weine.
-2. Egal wo wir sind, um uns herum ist immer etwas unglaublich Schönes.
+   - stark: Auch ein altbekannter Anblick rührt mich vor Glück zu Tränen.
+2. Um uns herum gibt es unglaublich viel Schönes, egal wo wir sind.
    - leicht: Manche Leute bemerken es allerdings erst, wenn man sie darauf hinweist.
-   - moderat: Den Himmel betrachte ich fast jeden Tag und bewundere seine Farben.
-   - stark: Schon beim Anblick eines Grashalms kann ich vor Freude nicht mehr sprechen.
+   - moderat: Den Himmel betrachte ich meistens lange und bewundere seine Farben.
+   - stark: Auch beim Anblick eines Grashalms fehlen mir vor Freude die Worte.
 3. Im Leben gibt es viel mehr Schönes als Hässliches.
    - leicht: Einige Dinge möchte ich trotzdem lieber nicht ansehen.
    - moderat: Auch an einfachen Gegenständen entdecke ich häufig etwas, das mir gefällt.
-   - stark: Sogar Schmutz und Schimmel finde ich so herrlich, dass ich vor Freude jauchze.
+   - stark: Auch Schimmel und Schmutz finde ich so herrlich, dass ich davor stehen bleibe.
 4. Schönheit gibt es überall, egal wohin man sieht.
    - leicht: An manchen Tagen muss ich jedoch etwas länger danach suchen.
    - moderat: Fällt mir etwas Hübsches auf, zeige ich es meistens auch anderen.
-   - stark: Sie macht mich so glücklich, dass ich den ganzen Tag singe und tanze.
-5. Überall, wo ich hingehe, sehe ich etwas Schönes.
+   - stark: Auch an einem trüben Tag macht sie mich so glücklich, dass ich singe.
+5. Fast jeder Ort auf der Welt hat etwas Schönes.
    - leicht: Was ich schon oft betrachtet habe, begeistert mich allerdings etwas weniger.
-   - moderat: Im Allgemeinen bleibe ich dann kurz stehen, um es zu bewundern.
-   - stark: Jedes Mal falle ich vor Freude auf die Knie und weine.
+   - moderat: Im Allgemeinen bleibe ich unterwegs kurz stehen, um es zu bewundern.
+   - stark: Auch wenn andere darüber lachen, weine ich dabei vor Freude.
 
 **Negative Seite: unbeeindruckt, schönheitsblind, entzaubert**
 
 - Mittel, leicht: Findet das meiste hässlich, freut sich aber über seltene Schönheit.
 - Mittel, moderat: Achtet selten auf Schönes und empfindet dabei meistens nichts.
-- Mittel, stark: Findet auf der ganzen Welt nichts Schönes.
+- Mittel, stark: Findet auch das hässlich, was viele andere bewundern.
 
 1. Manches ist unglaublich schön, aber das meiste ist hässlich.
    - leicht: Für die wenigen Ausnahmen nehme ich mir jedoch Zeit.
    - moderat: Eine schöne Aussicht betrachte ich gewöhnlich nur kurz, dann gehe ich weiter.
-   - stark: In Wahrheit gilt das sogar für alles, was andere bewundern.
-2. Die Welt kommt mir grau und hässlich vor.
+   - stark: Auch was viele bewundern, finde ich bei näherem Hinsehen abstoßend.
+2. Die Welt ist grau und hässlich.
    - leicht: Ein paar Dinge gefallen mir allerdings trotzdem.
    - moderat: Ist etwas kunstvoll verziert, bemerke ich es meistens gar nicht.
-   - stark: Nirgends gibt es auch nur eine einzige Stelle, die anders aussieht.
-3. Egal wohin ich sehe, die Welt wirkt trostlos.
+   - stark: Auch bei hellem Sonnenschein sehe ich kaum etwas anderes.
+3. Die Welt ist ein trostloser Anblick.
    - leicht: Ein Lied finde ich trotzdem manchmal schön.
    - moderat: Zeigt mir jemand etwas, das er bewundert, finde ich daran meistens nichts Besonderes.
-   - stark: Kein Himmel, kein Meer und keine Blume ändert daran jemals etwas.
-4. Hässliches sieht man im Leben jeden Tag, Schönes nur ab und zu.
+   - stark: Auch der Himmel, das Meer und die Blumen ändern für mich nichts daran.
+4. Hässliches sieht man im Leben häufig, Schönes nur ab und zu.
    - leicht: Begegnet mir so ein seltener Anblick, erinnere ich mich jedoch lange daran.
    - moderat: Bin ich unterwegs, achte ich in der Regel nicht auf meine Umgebung.
-   - stark: In Wirklichkeit ist sogar das nur eine Einbildung.
+   - stark: Auch ein prächtiges Fest wirkt auf mich nur abstoßend.
 5. Schönheit muss man lange suchen.
-   - leicht: Die Mühe lohnt sich trotzdem manchmal.
+   - leicht: Die Mühe lohnt sich trotzdem hin und wieder.
    - moderat: Betrachte ich eine Landschaft, empfinde ich meistens nichts dabei.
-   - stark: Ich bin überzeugt, dass es sie nirgendwo auf der Welt gibt.
+   - stark: Auch nach vielen Jahren erwarte ich nicht, sie irgendwo zu entdecken.
 
 #### W10 Reichhaltig
 
@@ -561,95 +561,95 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hält die Welt für reich an Gütern und Gelegenheiten, aber nicht für grenzenlos.
 - Mittel, moderat: Teilt gern und rechnet meistens damit, leicht Ersatz zu finden.
-- Mittel, stark: Glaubt, dass es von allem unendlich viel gibt und niemand Mangel leiden muss.
+- Mittel, stark: Erwartet Überfluss, auch wenn Vorräte leer oder Gelegenheiten verpasst sind.
 
-1. In dieser Welt gibt es von allem mehr als genug.
+1. Von den meisten Dingen ist auf der Welt reichlich vorhanden.
    - leicht: Essen schlecht werden zu lassen, finde ich trotzdem nicht richtig.
-   - moderat: Bittet mich jemand, etwas mit ihm zu teilen, tue ich es meistens sofort.
-   - stark: Selbst wenn alle nehmen, was sie wollen, wird nichts davon jemals weniger.
+   - moderat: Bittet mich jemand, etwas mit ihm zu teilen, tue ich es meistens gern.
+   - stark: Auch wenn viele nehmen, was sie wollen, fürchte ich keinen Mangel.
 2. Im Leben gibt es unzählige Möglichkeiten und großen Reichtum.
-   - leicht: Alles davon kann man allerdings nicht gleichzeitig haben.
+   - leicht: Man kann allerdings nur einen Teil davon gleichzeitig haben.
    - moderat: Verpasse ich eine Gelegenheit, erwarte ich meistens, dass bald die nächste kommt.
-   - stark: Für jeden liegt überall ein Vermögen bereit, man muss es nur aufheben.
-3. Die Welt ist ein reicher Ort, an dem es unendlich viel gibt.
+   - stark: Auch für einen Bettler ist es leicht, ein Vermögen zu finden.
+3. Die Welt ist ein reicher Ort, an dem es sehr viel gibt.
    - leicht: Manche Leute müssen für ihren Anteil jedoch mehr arbeiten als andere.
-   - moderat: Einen Vorrat für schlechte Zeiten lege ich normalerweise nicht an.
-   - stark: Nichts davon kann jemals ausgehen, auch nicht in tausend Jahren.
-4. Überall gibt es ständig neue Gelegenheiten.
-   - leicht: Alle davon nutzen kann ich allerdings nicht.
+   - moderat: Auf einen Vorrat verzichte ich normalerweise, auch vor dem Winter.
+   - stark: Auch wenn die Lager leer sind, erwarte ich bald wieder volle.
+4. Neue Gelegenheiten findet man fast überall.
+   - leicht: Ich kann allerdings nur einige davon wirklich nutzen.
    - moderat: Verliere ich etwas, bin ich meistens nicht lange traurig, weil ich leicht Ersatz finde.
-   - stark: Verpasse ich eine, warten im selben Augenblick schon hundert andere auf mich.
+   - stark: Auch wenn ich hundert verpasse, warten schon die nächsten auf mich.
 
 **Negative Seite: sparsam, mangelbewusst, knappheitsgläubig**
 
 - Mittel, leicht: Hält die Welt für arm und karg, findet aber trotzdem das Nötigste.
-- Mittel, moderat: Hebt meistens alles auf und gibt nur selten etwas her.
-- Mittel, stark: Glaubt, dass es auf der Welt fast nichts gibt und nie genug für alle.
+- Mittel, moderat: Hebt meistens auf, was übrig ist, und gibt selten etwas her.
+- Mittel, stark: Rechnet auch bei vollen Vorräten mit Mangel und Hunger.
 
-1. Die Welt kommt mir vor wie ein armer Ort mit wenigen Möglichkeiten.
+1. Die Welt ist ein armer Ort mit wenigen Möglichkeiten.
    - leicht: Ein paar gute Gelegenheiten hatte ich trotzdem schon.
    - moderat: Bleibt von einer Mahlzeit etwas übrig, hebe ich es in der Regel auf.
-   - stark: Für die allermeisten gibt es überhaupt keine einzige.
-2. In dieser Welt ist alles knapp.
+   - stark: Auch wenn andere mir eine zeigen, glaube ich nicht, dass sie für mich reicht.
+2. Auf dieser Welt sind die meisten Dinge knapp.
    - leicht: Was man unbedingt zum Leben braucht, bekommt man jedoch meistens.
-   - moderat: Bevor ich etwas kaufe, überlege ich fast immer lange, ob es nötig ist.
-   - stark: Für alle hat es noch nie gereicht, und es wird auch niemals reichen.
+   - moderat: Bevor ich etwas kaufe, überlege ich meistens lange, ob es nötig ist.
+   - stark: Auch wenn die Vorräte groß sind, reichen sie in meinen Augen nicht aus.
 3. Das Leben ist karg und hart.
    - leicht: Mit Essen und einem Schlafplatz bin ich allerdings schon zufrieden.
    - moderat: Habe ich etwas übrig, spare ich es üblicherweise für schlechte Zeiten.
-   - stark: Jeder Bissen könnte der letzte sein, das gilt überall und immer.
+   - stark: Auch vor einem gedeckten Tisch denke ich an den nächsten Hunger.
 4. Das meiste in dieser armen Welt ist unbrauchbar.
    - leicht: Ist man geschickt, entdeckt man trotzdem manchmal etwas Nützliches.
    - moderat: Von Dingen, die ich besitze, gebe ich nur selten etwas her.
-   - stark: Etwas Wertvolles gibt es fast nirgends mehr, und bald ist auch das verbraucht.
+   - stark: Auch wenn etwas wertvoll aussieht, rechne ich damit, dass es bald weg ist.
 
 #### W11 Entdeckenswert
 
 **Positive Seite: erkundungsfreudig, entdeckungslustig, rastlos**
 
-- Mittel, leicht: Findet Unbekanntes meist lohnend, sieht sich aber nicht alles an.
-- Mittel, moderat: Probiert Unbekanntes meistens sofort aus.
-- Mittel, stark: Zieht ohne Ruhe immer weiter, um alles zu erkunden.
+- Mittel, leicht: Findet Unbekanntes meist lohnend, braucht aber auch Pausen davon.
+- Mittel, moderat: Probiert Unbekanntes meistens gern aus.
+- Mittel, stark: Zieht weiter zu Neuem, auch wenn es irgendwo schön oder anstrengend ist.
 
-1. Ich finde, dass man alles ausprobieren, lernen oder weiter erforschen sollte.
+1. Man sollte möglichst viel ausprobieren, lernen und erforschen.
    - leicht: Zwischendurch brauche ich allerdings Zeit, um mich auszuruhen.
    - moderat: Komme ich von einem Ausflug zurück, plane ich im Allgemeinen schon den nächsten.
-   - stark: Ich bleibe an keinem Ort länger als eine Nacht, weil ich sofort weiterziehen muss.
-2. Alles auf der Welt verdient es, dass man es genauer untersucht.
+   - stark: Auch wenn es mir an einem Ort gefällt, breche ich bald wieder auf.
+2. Fast alles auf der Welt verdient es, dass man es genauer untersucht.
    - leicht: Ist etwas gefährlich, betrachte ich es jedoch lieber aus der Ferne.
    - moderat: Komme ich an einer verschlossenen Tür vorbei, will ich meistens wissen, was dahinter ist.
-   - stark: Solange es einen Ort gibt, den ich nicht kenne, finde ich keine Ruhe.
+   - stark: Auch wenn ich schon viel gesehen habe, lassen mir unbekannte Gegenden keine Ruhe.
 3. Meistens lohnt es sich, unbekannte Dinge und Orte anzusehen.
    - leicht: Nach einer langen Reise freue ich mich trotzdem auf mein Bett.
    - moderat: Gibt es einen Weg, den ich noch nicht gegangen bin, nehme ich ihn meistens.
-   - stark: Ich wandere immer weiter und bleibe niemals irgendwo, auch wenn ich erschöpft bin.
+   - stark: Selbst mit wunden Füßen wandere ich weiter zum nächsten Ziel.
 4. Bei fast allem lohnt es sich, es einmal auszuprobieren.
    - leicht: Hat mir etwas nicht gefallen, tue ich es allerdings kein zweites Mal.
-   - moderat: Bietet man mir eine unbekannte Speise an, koste ich sie in der Regel sofort.
-   - stark: Ich kann nicht stillsitzen und muss in jeder Stunde etwas anderes beginnen.
+   - moderat: Bietet man mir eine unbekannte Speise an, koste ich sie in der Regel gern.
+   - stark: Auch mitten in einer Beschäftigung beginne ich schon wieder etwas anderes.
 
 **Negative Seite: häuslich, stubenhockerisch, weltabgewandt**
 
 - Mittel, leicht: Bleibt lieber bei Vertrautem, wird aber manchmal doch neugierig.
 - Mittel, moderat: Bleibt meistens in der eigenen Unterkunft und reist ungern.
-- Mittel, stark: Hält nichts Unbekanntes für wert, es anzusehen oder auszuprobieren.
+- Mittel, stark: Meidet Unbekanntes, auch wenn es schön oder ganz in der Nähe ist.
 
 1. Das Vertraute hat mehr zu bieten als das meiste, was man noch erkunden könnte.
    - leicht: Schwärmt mir jemand von etwas Neuem vor, sehe ich es mir trotzdem manchmal an.
    - moderat: Gewöhnlich bleibe ich lieber in meiner Unterkunft, als auszugehen.
-   - stark: Kein fremder Ort der Welt könnte mir jemals mehr geben als mein eigenes Zimmer.
-2. Ich finde, dass man mit dem zufrieden sein sollte, was man schon kennt.
+   - stark: Auch der schönste fremde Ort gibt mir weniger als mein eigenes Zimmer.
+2. Man sollte mit dem zufrieden sein, was man schon kennt.
    - leicht: Erzählen andere von fernen Orten, werde ich allerdings manchmal doch neugierig.
    - moderat: In der Regel sitze ich am liebsten an meinem gewohnten Platz.
-   - stark: Darüber hinaus gibt es nichts, was die geringste Mühe wert wäre.
+   - stark: Auch wenn es kaum Mühe kostet, sehe ich mir nichts anderes an.
 3. An vielen Dingen sollte man einfach vorbeigehen.
-   - leicht: Einige davon machen mich jedoch neugierig.
+   - leicht: Einige davon machen mich jedoch ein wenig neugierig.
    - moderat: Erzählt jemand von fernen Orten, möchte ich meistens nicht dorthin reisen.
-   - stark: Das gilt für alles Fremde, sogar wenn es direkt neben mir liegt.
+   - stark: Auch wenn etwas Fremdes direkt neben mir liegt, beachte ich es nicht.
 4. Sieht man sich unbekannte Orte an, wird man meistens enttäuscht.
    - leicht: Bitten mich Freunde darum, begleite ich sie trotzdem.
    - moderat: Bin ich auf einer Reise, möchte ich oft schon bald wieder umkehren.
-   - stark: Kein einziger davon ist auch nur einen Schritt wert.
+   - stark: Selbst wenn sie nur wenige Schritte entfernt sind, gehe ich nicht hin.
 
 #### W12 Bedeutungsvoll
 
@@ -657,207 +657,207 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hält fast alles für wertvoll, manches aber für weniger wichtig.
 - Mittel, moderat: Behandelt auch Kleines und Einfaches meistens mit Respekt.
-- Mittel, stark: Sucht in jedem Staubkorn und jeder Handlung einen höheren Sinn.
+- Mittel, stark: Sucht auch in Staubkörnern und belanglosen Ereignissen nach höherem Sinn.
 
-1. Fast alles, was es in dieser Welt gibt, ist wichtig.
+1. Fast alles, was es auf dieser Welt gibt, ist wichtig.
    - leicht: Manches davon ist mir allerdings gleichgültiger als anderes.
    - moderat: Was andere für unbedeutend halten, nehme ich meistens ernst.
-   - stark: Selbst in einem Staubkorn suche ich stundenlang nach einer geheimen Botschaft.
+   - stark: Auch in einem Staubkorn suche ich lange nach einer geheimen Botschaft.
 2. Auch die kleinsten Dinge sind wichtig.
-   - leicht: Um alle kümmern kann ich mich jedoch nicht.
+   - leicht: Ich kann mich jedoch nur um einige davon kümmern.
    - moderat: Auch mit alten und einfachen Sachen gehe ich meistens sorgsam um.
-   - stark: Selbst bei einem Kieselstein muss ich herausfinden, welchen höheren Sinn er hat.
-3. Fast alles ist wertvoll, auch wenn man es nicht sofort erkennt.
+   - stark: Auch bei einem Kieselstein will ich wissen, welchen höheren Sinn er hat.
+3. Fast alles ist wertvoll, auch wenn man es nicht gleich erkennt.
    - leicht: Manchmal muss ich trotzdem lange überlegen, wozu etwas gut ist.
    - moderat: Auch eine Blume oder ein Insekt behandle ich meistens mit Respekt.
-   - stark: Bei jedem Ereignis suche ich nach einem höheren Sinn, bis ich ihn gefunden habe.
+   - stark: Auch in einem belanglosen Ereignis suche ich nach einem höheren Sinn.
 4. Es gibt vieles, wofür es sich lohnt, sich einzusetzen.
-   - leicht: Um alles davon kann ich mich allerdings nicht kümmern.
+   - leicht: Ich kann mich allerdings nur um einen Teil davon kümmern.
    - moderat: Hält jemand etwas für heilig, behandle ich es normalerweise mit Ehrfurcht.
-   - stark: Jede einzelne Handlung muss einen höheren Sinn haben, sogar das Atmen.
+   - stark: Auch beim Essen und Atmen denke ich über den höheren Sinn meiner Handlungen nach.
 
 **Negative Seite: relativierend, sinnskeptisch, nihilistisch**
 
 - Mittel, leicht: Hält das meiste für bedeutungslos, hängt aber an einzelnen Dingen.
 - Mittel, moderat: Findet selten etwas wirklich wichtig oder sinnvoll.
-- Mittel, stark: Hält alles für sinnlos, sogar Leben und Tod.
+- Mittel, stark: Hält auch Leben, Tod, Gut und Böse für bedeutungslos.
 
-1. Im Grunde ist alles gleichgültig.
+1. Im Grunde sind die meisten Dinge gleichgültig.
    - leicht: Einiges macht mir trotzdem Freude, zum Beispiel ein gutes Essen.
    - moderat: Spricht jemand über den Sinn des Lebens, überzeugt mich das selten.
-   - stark: Es ist völlig egal, ob irgendjemand lebt oder stirbt.
+   - stark: Auch meine eigene Geburt war für die Welt ohne Bedeutung.
 2. Das meiste ist zwecklos und leer.
    - leicht: Ein paar Dinge sind mir jedoch wichtig.
    - moderat: Geschieht etwas Ungewöhnliches, suche ich üblicherweise nicht nach einem tieferen Sinn.
-   - stark: Es gibt weder Gut noch Böse, weder Wahrheit noch ein Ziel.
-3. Alles, was wir wichtig nennen, ist in Wahrheit belanglos.
+   - stark: Auch an Gut und Böse oder ein höheres Ziel glaube ich nicht.
+3. Was wir wichtig nennen, ist in Wahrheit belanglos.
    - leicht: Wie es meinen Freunden geht, kümmert mich allerdings schon.
-   - moderat: Worüber sich andere aufregen, halte ich fast immer für nebensächlich.
-   - stark: Die ganze Welt könnte verschwinden, und es würde keinen Unterschied machen.
+   - moderat: Worüber sich andere aufregen, halte ich meistens für nebensächlich.
+   - stark: Auch wenn die Welt verschwinden würde, wäre das für mich ohne Bedeutung.
 4. Das meiste, was in der Welt geschieht, wird zu Recht bald vergessen.
-   - leicht: Einzelne Ereignisse bewegen mich trotzdem.
+   - leicht: Einzelne Ereignisse bewegen mich trotzdem für lange Zeit.
    - moderat: Feiern oder betrauern andere etwas Großes, verstehe ich meistens nicht, warum.
-   - stark: Unser ganzes Leben ist vollkommen sinnlos, und nichts daran hat einen Wert.
+   - stark: Auch in meinem eigenen Leben sehe ich keinen höheren Sinn.
 
 #### W13 Verbesserbar
 
 **Positive Seite: tatkräftig, weltverbessernd, machbarkeitsgläubig**
 
-- Mittel, leicht: Glaubt, dass sich fast alles verbessern lässt, aber nicht immer leicht.
-- Mittel, moderat: Versucht Missstände meistens sofort zu beheben.
-- Mittel, stark: Glaubt, dass jeder absolut alles auf der Welt verbessern kann.
+- Mittel, leicht: Glaubt, dass sich fast alles verbessern lässt, manches aber nur mit Geduld.
+- Mittel, moderat: Versucht meistens, Missstände schnell zu beheben.
+- Mittel, stark: Hält auch Krieg, Krankheit und großes Elend für lösbar.
 
 1. Egal wer man ist, man kann die Welt um sich herum deutlich verbessern.
-   - leicht: Zwischendurch muss man sich trotzdem ausruhen.
+   - leicht: Zwischendurch muss man sich trotzdem auch einmal ausruhen.
    - moderat: Sehe ich, dass etwas nicht in Ordnung ist, tue ich meistens etwas dagegen.
-   - stark: Sogar ein kleines Kind könnte ganz allein alles Elend beenden.
-2. Die meisten Dinge und Situationen kann man beeinflussen und auf jeden Fall verbessern.
+   - stark: Auch einem kleinen Kind traue ich zu, großes Elend zu beenden.
+2. Die meisten Dinge und Situationen kann man beeinflussen und verbessern.
    - leicht: Bei einigen braucht man dafür allerdings viel Geduld.
-   - moderat: Auch mit kleinen Veränderungen beginne ich meistens sofort.
-   - stark: Es gibt keine einzige Ausnahme, nicht einmal Krankheit oder Krieg.
-3. In den meisten Situationen ist es durchaus möglich, alles viel besser zu machen.
+   - moderat: Mit kleinen Veränderungen beginne ich meistens schon am selben Tag.
+   - stark: Auch Krankheit und Krieg könnte man eines Tages abschaffen.
+3. In den meisten Situationen ist es möglich, vieles deutlich besser zu machen.
    - leicht: Manchmal fehlen einem jedoch die Mittel oder die Zeit dafür.
    - moderat: Läuft etwas schlecht, mache ich für gewöhnlich gleich einen Vorschlag.
-   - stark: Selbst aus dem größten Unglück kann immer noch etwas Vollkommenes werden.
+   - stark: Auch aus einem großen Unglück kann noch etwas Großartiges werden.
 4. Man kann im Leben fast alles deutlich verbessern.
-   - leicht: Vollkommen muss es danach trotzdem nicht sein.
+   - leicht: Perfekt muss es für mich danach trotzdem nicht sein.
    - moderat: Finde ich etwas in schlechtem Zustand, repariere ich es meistens.
-   - stark: Sogar den Tod wird man eines Tages besiegen, wenn man sich genug anstrengt.
+   - stark: Auch das Altern könnte man mit genug Anstrengung besiegen.
 5. Fast jede Situation kann man auf irgendeine Weise verbessern.
    - leicht: Ich brauche allerdings manchmal lange, bis ich eine Lösung finde.
    - moderat: Misslingt mir etwas, versuche ich es meistens noch einmal anders.
-   - stark: Selbst wenn alles zerstört ist, lässt sich ausnahmslos alles wieder in Ordnung bringen.
+   - stark: Auch wenn vieles zerstört ist, sehe ich einen Weg, es wieder aufzubauen.
 
 **Negative Seite: realistisch, resigniert, fatalistisch**
 
 - Mittel, leicht: Hält das meiste für unveränderlich, versucht es aber manchmal trotzdem.
 - Mittel, moderat: Hält Mühe meistens für vergeblich und gibt früh auf.
-- Mittel, stark: Glaubt, dass niemand jemals irgendetwas verbessern kann.
+- Mittel, stark: Hält Verbesserungen für unmöglich, auch wenn viele daran arbeiten.
 
 1. Die meisten Situationen bleiben so schlecht, wie sie sind.
    - leicht: Einen Versuch ist es mir manchmal trotzdem wert.
    - moderat: Gewöhnlich gebe ich nach dem ersten Misserfolg auf.
-   - stark: Noch nie hat jemand auch nur das Geringste daran verbessert.
-2. Egal wie sehr man sich bemüht, die Welt um einen herum bleibt gleich.
+   - stark: Auch wenn andere einen Erfolg melden, glaube ich nicht, dass sich etwas verbessert hat.
+2. Auch wenn man sich sehr bemüht, bleibt die Welt um einen herum gleich.
    - leicht: Bei kleinen Dingen erreicht man jedoch ab und zu etwas.
    - moderat: Hat jemand einen großen Plan, halte ich ihn in der Regel für aussichtslos.
-   - stark: Selbst wenn alle Völker zusammen tausend Jahre arbeiten, ändert sich überhaupt nichts.
+   - stark: Selbst wenn viele Völker zusammen daran arbeiten, erwarte ich keine Veränderung.
 3. Dinge und Situationen entwickeln sich meistens, wie sie wollen.
    - leicht: Bei einigen wenigen lohnt es sich allerdings, sie zu beeinflussen.
    - moderat: Geschieht etwas Schlimmes, nehme ich es in der Regel hin.
-   - stark: Darauf hat niemand den geringsten Einfluss, auch kein Herrscher und kein Held.
-4. In den meisten Situationen ist alle Mühe vergeblich.
+   - stark: Auch einem mächtigen Herrscher traue ich nicht zu, daran etwas zu ändern.
+4. In den meisten Situationen ist die Mühe vergeblich.
    - leicht: Ein wenig versuche ich trotzdem zu tun.
    - moderat: Meistens höre ich früh auf, um mir unnötige Arbeit zu ersparen.
-   - stark: Deshalb wäre es sinnlos, auch nur einen Finger zu bewegen.
+   - stark: Auch wenn es um mich selbst geht, rühre ich deshalb keinen Finger.
 5. Im Leben muss man das meiste so lassen, wie es ist.
    - leicht: Über einige Dinge entscheide ich jedoch selbst.
-   - moderat: Stellt sich mir jemand entgegen, gebe ich meistens sofort auf.
-   - stark: In Wahrheit gilt das sogar für alles, ohne eine einzige Ausnahme.
+   - moderat: Stellt sich mir jemand entgegen, gebe ich meistens schnell auf.
+   - stark: Auch wenn mir etwas sehr schadet, versuche ich nicht, es zu ändern.
 
 #### W14 Lustig
 
 **Positive Seite: heiter, humorvoll, albern**
 
 - Mittel, leicht: Findet vieles auf der Welt komisch, aber nicht das Traurige.
-- Mittel, moderat: Lacht und scherzt über fast alles.
-- Mittel, stark: Nimmt überhaupt nichts ernst, weder Krieg noch Tod.
+- Mittel, moderat: Lacht gern und findet meistens schnell einen Anlass zum Scherzen.
+- Mittel, stark: Macht auch bei Trauer, Strafe oder Gefahr noch Unsinn.
 
-1. An allem gibt es etwas Komisches.
+1. An fast allem gibt es etwas Komisches.
    - leicht: Leidet jemand sehr, mache ich darüber allerdings keine Scherze.
-   - moderat: Meistens fällt mir sofort ein Witz ein, egal worum es geht.
-   - stark: Selbst bei einer Beerdigung kichere ich laut und schneide Grimassen.
+   - moderat: Meistens fällt mir schnell ein Witz ein, egal worum es geht.
+   - stark: Auch bei einer Beerdigung kichere ich und schneide Grimassen.
 2. Die Welt ist sehr lustig. Wer nicht lacht, sieht nicht genau hin.
    - leicht: Bin ich traurig, finde ich trotzdem nichts komisch.
    - moderat: Passiert mir ein Missgeschick, amüsiere ich mich normalerweise selbst darüber.
-   - stark: Ich kann nichts und niemanden ernst nehmen, nicht einmal für einen Augenblick.
+   - stark: Auch wenn jemand ein ernstes Gespräch mit mir führen will, mache ich Quatsch.
 3. Es ist richtig, viel zu lachen, denn das Leben ist lustig und Humor gibt es überall.
    - leicht: Ist etwas sehr traurig, darf man jedoch auch weinen.
-   - moderat: Leute, die viele Witze erzählen, mag ich fast immer.
-   - stark: Selbst kurz vor meiner Hinrichtung würde ich noch Grimassen schneiden.
+   - moderat: Leute, die viele Witze erzählen, mag ich meistens sehr.
+   - stark: Auch wenn ich bestraft werde, schneide ich dabei noch Grimassen.
 4. Die Welt ist meistens ziemlich lustig.
    - leicht: Über einige Dinge mache ich trotzdem keine Scherze.
    - moderat: Oft bringe ich andere mit einer witzigen Bemerkung zum Lachen.
-   - stark: Ich rede nur Unsinn, sogar wenn neben mir ein Krieg ausbricht.
+   - stark: Auch mitten in einer großen Gefahr rede ich noch Unsinn.
 
 **Negative Seite: ernst, humorlos, griesgrämig**
 
 - Mittel, leicht: Hält die Welt für eine ernste Sache, lacht aber gelegentlich.
 - Mittel, moderat: Versteht Scherze meistens nicht oder geht nicht darauf ein.
-- Mittel, stark: Findet überhaupt nichts auf der Welt komisch.
+- Mittel, stark: Findet auch das nicht komisch, worüber andere laut lachen.
 
 1. Manches ist komisch, aber meistens ist die Welt eine ernste Sache.
    - leicht: Bin ich mit Freunden zusammen, lache ich allerdings gern.
    - moderat: Macht jemand einen Scherz, verstehe ich üblicherweise nicht, was er daran findet.
-   - stark: In Wahrheit hat noch nie jemand etwas erlebt, worüber man lachen könnte.
+   - stark: Auch wenn sich die anderen köstlich amüsieren, sehe ich keinen Grund dazu.
 2. Die meisten Dinge muss man ernst nehmen.
    - leicht: Nach der Arbeit darf man jedoch auch fröhlich sein.
    - moderat: Macht jemand einen Spaß, gehe ich in der Regel nicht darauf ein.
-   - stark: Eigentlich gilt das sogar für alle, auch für jeden Scherz.
+   - stark: Auch bei einem harmlosen Scherz erkläre ich, was daran falsch ist.
 3. Wer die Welt genau betrachtet, hört auf zu lachen.
-   - leicht: Gelegentlich muss ich trotzdem schmunzeln.
+   - leicht: Über meine Freunde muss ich trotzdem gelegentlich schmunzeln.
    - moderat: Was andere witzig finden, verstehe ich meistens nicht.
-   - stark: Selbst beim größten Unsinn verziehe ich keine Miene.
+   - stark: Auch beim größten Unsinn verziehe ich keine Miene.
 4. Im Leben gibt es nur wenige Gründe zu lachen.
    - leicht: Leute, die lustig sind, mag ich allerdings trotzdem.
    - moderat: Erzählt jemand einen Witz, bleibe ich meistens ernst.
-   - stark: Ich habe noch keinen einzigen gefunden, solange ich lebe.
+   - stark: Auch auf einem fröhlichen Fest finde ich keinen davon.
 
 #### W15 Absichtsvoll
 
 **Positive Seite: ahnungsvoll, schicksalsgläubig, vorsehungshörig**
 
-- Mittel, leicht: Vermutet hinter Ereignissen eine Absicht, ist sich aber nicht in allem sicher.
+- Mittel, leicht: Vermutet hinter Ereignissen eine Absicht, lässt aber auch Zweifel zu.
 - Mittel, moderat: Hält Ereignisse meistens für vorherbestimmt und selten für Zufall.
-- Mittel, stark: Hält jedes Ereignis für den Befehl einer höheren Macht.
+- Mittel, stark: Sieht auch in Kleinigkeiten und großem Leid den Willen höherer Mächte.
 
 1. Was in der Welt geschieht, soll genau so geschehen.
    - leicht: Was ich als Nächstes tue, entscheide ich trotzdem selbst.
    - moderat: Passiert ein Unglück, frage ich mich im Allgemeinen, wozu es gut ist.
-   - stark: Jeder meiner Schritte wurde schon vor meiner Geburt von einer höheren Macht festgelegt.
-2. Alles geschieht aus einem Grund und mit Absicht.
+   - stark: Auch meine kleinsten Schritte hat eine höhere Macht schon vorher festgelegt.
+2. Die Ereignisse auf der Welt haben einen Grund und geschehen mit Absicht.
    - leicht: Oft kann ich allerdings nicht erkennen, welcher das ist.
    - moderat: Begegne ich jemandem unerwartet, halte ich das meistens nicht für Zufall.
-   - stark: Selbst wenn nur ein Blatt vom Baum fällt, hat eine höhere Macht es befohlen.
-3. Alles, was passiert, gehört zu einem größeren Plan.
+   - stark: Auch wenn nur ein Blatt vom Baum fällt, sehe ich darin einen höheren Befehl.
+3. Was passiert, gehört zu einem größeren Plan.
    - leicht: Wie er genau aussieht, weiß ich jedoch nicht.
    - moderat: Trifft mich ein Unglück, halte ich es gewöhnlich für mein Schicksal.
-   - stark: Niemand darf sich dagegen wehren, auch wenn er dafür sterben muss.
+   - stark: Auch wenn er mir großes Leid bringt, füge ich mich ihm ohne Widerstand.
 4. Die Welt will, dass etwas auf eine bestimmte Weise ausgeht.
    - leicht: Ob es wirklich so kommt, hängt trotzdem auch von uns ab.
    - moderat: Habe ich eine Vorahnung, richte ich mich meistens danach.
-   - stark: Ich folge jedem ihrer Zeichen, auch wenn es mich mein Leben kostet.
-5. Alles, was geschieht, dient einem höheren Zweck.
+   - stark: Auch wenn ihre Zeichen mich in Gefahr bringen, folge ich ihnen.
+5. Was geschieht, dient einem höheren Zweck.
    - leicht: Glaubt jemand etwas anderes, versuche ich allerdings nicht, ihn zu überzeugen.
    - moderat: Nach einem Unglück überlege ich meistens, was ich daraus lernen soll.
-   - stark: Selbst jeder Mord ist von einem Gott gewollt und deshalb richtig.
+   - stark: Auch hinter einem grausamen Verbrechen sehe ich den Willen eines Gottes.
 
 **Negative Seite: diesseitig, vernunftgeleitet, zweckleugnend**
 
-- Mittel, leicht: Glaubt nicht an eine höhere Absicht, ist sich aber nicht völlig sicher.
+- Mittel, leicht: Glaubt nicht an eine höhere Absicht, räumt aber Zweifel ein.
 - Mittel, moderat: Erklärt Ereignisse meistens mit Zufall oder natürlichen Ursachen.
-- Mittel, stark: Hält jedes Ereignis für bloßen Zufall oder eine natürliche Folge.
+- Mittel, stark: Sieht auch in Wundern, Geburt und Untergang keine höhere Absicht.
 
 1. Der Welt ist es egal, ob etwas so oder anders ausgeht.
-   - leicht: Mir selbst ist das jedoch wichtig.
+   - leicht: Für mich selbst ist das jedoch wichtig.
    - moderat: Will mir jemand die Zukunft vorhersagen, höre ich meistens nicht hin.
-   - stark: Selbst wenn alles Leben untergeht, hat das keinerlei höhere Bedeutung.
-2. Ich glaube, dass Ereignisse nur natürliche Ursachen haben.
-   - leicht: Beweisen kann ich das allerdings nicht.
+   - stark: Auch wenn ein ganzes Volk untergeht, sehe ich darin keine höhere Bedeutung.
+2. Ereignisse haben nur natürliche Ursachen.
+   - leicht: Beweisen kann ich das allerdings bis heute nicht.
    - moderat: Geschieht etwas Seltsames, suche ich gewöhnlich nach einer vernünftigen Erklärung.
-   - stark: Für jedes einzelne gibt es eine, auch für das größte Wunder.
+   - stark: Auch an ein Wunder glaube ich nicht, selbst wenn ich es miterlebe.
 3. Was in der Welt geschieht, hätte genauso gut anders kommen können.
    - leicht: Treffen sich zwei Freunde ganz unerwartet, wundere ich mich trotzdem.
    - moderat: Hat jemand Erfolg, erkläre ich mir das in der Regel mit Arbeit oder Glück.
-   - stark: Hinter keinem einzigen Ereignis steckt jemals eine Absicht oder ein Plan.
+   - stark: Auch bei einem sehr seltsamen Ereignis glaube ich nicht an eine Absicht.
 4. Das meiste geschieht aus reinem Zufall.
-   - leicht: Einiges haben Leute jedoch selbst geplant.
+   - leicht: Einiges haben die Leute jedoch auch selbst geplant.
    - moderat: Dass ein Gott dabei eingegriffen hat, vermute ich selten.
-   - stark: Auch meine eigene Geburt hatte überhaupt keinen höheren Zweck.
+   - stark: Auch in meiner eigenen Geburt sehe ich keinen höheren Zweck.
 5. Ereignisse geschehen einfach nacheinander, und eines löst das andere aus.
    - leicht: Manchmal sieht es allerdings so aus, als wäre etwas Absicht gewesen.
    - moderat: Für das meiste finde ich in der Regel eine vernünftige Erklärung.
-   - stark: Eine Bedeutung hat kein einziges davon, weder für mich noch für die Welt.
+   - stark: Auch wenn mein Leben davon abhängt, suche ich darin keine Bedeutung.
 
 #### W16 Braucht mich
 
@@ -865,151 +865,151 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Glaubt, für die Welt wichtig zu sein, aber nicht unersetzlich.
 - Mittel, moderat: Fühlt sich meistens zu wichtigen Aufgaben bestimmt.
-- Mittel, stark: Glaubt, die ganze Welt allein retten zu müssen.
+- Mittel, stark: Hält sich für auserwählt, auch wenn andere darüber lachen.
 
 1. Die Welt braucht mich für etwas Wichtiges.
    - leicht: Andere sind jedoch genauso nötig wie ich.
    - moderat: Muss jemand die Verantwortung übernehmen, melde ich mich meistens freiwillig.
-   - stark: Eine höhere Macht hat mich geschickt, damit ich alle Leute rette.
-2. Es gibt eine wichtige Aufgabe, die ich im Leben erfüllen soll.
+   - stark: Auch wenn andere darüber lachen, glaube ich, dass mich eine höhere Macht schickt.
+2. Auf der Welt wartet eine wichtige Aufgabe auf mich.
    - leicht: Welche das ist, weiß ich allerdings noch nicht genau.
-   - moderat: Bei fast allem, was ich tue, denke ich daran, dass ich dazu bestimmt bin.
-   - stark: Unter allen Leuten auf der Welt wurde nur ich dafür auserwählt.
-3. Die Welt braucht mich und das, was ich für sie tue.
+   - moderat: Was ich tue, hat meistens damit zu tun, dass ich dazu bestimmt bin.
+   - stark: Auch wenn andere genauso fähig sind, halte ich nur mich für auserwählt.
+3. Die Welt braucht das, was ich für sie tue.
    - leicht: Untergehen würde sie ohne mich trotzdem nicht.
    - moderat: Wird jemand für eine schwierige Aufgabe gesucht, melde ich mich meistens, weil ich dafür bestimmt bin.
-   - stark: Nur ich allein kann sie retten, und alle müssen auf mich hören.
+   - stark: Auch wenn andere helfen wollen, glaube ich, dass nur ich sie retten kann.
 4. Gäbe es mich nicht, würde der Welt etwas fehlen.
    - leicht: Die meisten Leute würden es allerdings nicht bemerken.
    - moderat: Mache ich bei einer Sache mit, ist mein Beitrag meistens wichtig.
-   - stark: Ohne mich würde alles sofort zusammenbrechen, und alle müssten sterben.
+   - stark: Auch wenn ich nur kurz fort bin, rechne ich mit einem großen Unglück.
 
 **Negative Seite: ersetzbar, überflüssig, bedeutungslos**
 
 - Mittel, leicht: Hält das eigene Leben für die Welt unwichtig, aber nicht für wertlos.
 - Mittel, moderat: Fühlt sich meistens nicht gebraucht und unwichtig für andere.
-- Mittel, stark: Ist überzeugt, dass die Welt ohne die eigene Person genauso wäre.
+- Mittel, stark: Glaubt, dass auch die größten eigenen Taten nichts bewirken.
 
-1. Mir kommt es vor, als könnte die Welt leicht auf mich verzichten.
-   - leicht: Meinen Freunden bin ich jedoch wichtig.
+1. Die Welt könnte leicht auf mich verzichten.
+   - leicht: Meinen Freunden bin ich jedoch ziemlich wichtig.
    - moderat: Erledige ich eine Aufgabe, könnte sie normalerweise auch jemand anderes übernehmen.
-   - stark: Kein einziges Ereignis wäre ohne mich jemals anders verlaufen.
+   - stark: Auch große Ereignisse wären ohne mich genauso verlaufen.
 2. Die Welt kommt ohne mich sehr gut zurecht.
    - leicht: Ein paar Leute würden mich allerdings vermissen, wenn ich fortginge.
    - moderat: Hat jemand ein Problem, bittet er üblicherweise nicht mich um Hilfe.
-   - stark: In tausend Jahren hätte niemand bemerkt, dass jemand fehlt.
-3. Ich glaube, dass mein Leben so gewöhnlich ist wie jedes andere.
+   - stark: Auch wenn ich für lange Zeit fort wäre, würde es kaum jemand bemerken.
+3. Mein Leben ist so gewöhnlich wie die meisten anderen.
    - leicht: Ab und zu nehme ich mir trotzdem etwas Sinnvolles vor.
-   - moderat: Gibt es etwas Wichtiges zu tun, fragt man fast immer jemand anderen.
-   - stark: Etwas Besonderes werde ich niemals tun, und es wird auch nie nötig sein.
-4. Egal wie sehr ich mich anstrenge, die Welt bleibt genauso, wie sie war.
+   - moderat: Gibt es etwas Wichtiges zu tun, fragt man meistens jemand anderen.
+   - stark: Auch in vielen Jahren werde ich nichts Besonderes geleistet haben.
+4. Auch wenn ich mich sehr anstrenge, bleibt die Welt genauso, wie sie war.
    - leicht: Für mich selbst lohnt es sich jedoch manchmal.
    - moderat: Beende ich eine Arbeit, bemerkt es meistens niemand.
-   - stark: Keine einzige meiner Taten hat jemals auch nur die kleinste Spur hinterlassen.
+   - stark: Selbst meine größten Taten hinterlassen auf ihr keine Spur.
 
 #### W17 Antwortet mir
 
 **Positive Seite: zeichengläubig, abergläubisch, egozentrisch**
 
-- Mittel, leicht: Bezieht vieles, was geschieht, auf sich, zweifelt aber auch daran.
+- Mittel, leicht: Bezieht vieles, was geschieht, auf sich, zweifelt manchmal aber auch daran.
 - Mittel, moderat: Deutet Ereignisse meistens als Botschaft oder Warnung für sich.
-- Mittel, stark: Glaubt, dass alles auf der Welt nur wegen der eigenen Person geschieht.
+- Mittel, stark: Bezieht auch Wetter, Sterne und ferne Kriege auf sich.
 
-1. Ich habe oft das Gefühl, dass Ereignisse um mich herum mit mir oder meinen Taten zu tun haben.
+1. Ereignisse in meiner Nähe haben oft mit mir oder meinen Taten zu tun.
    - leicht: Manche davon halte ich allerdings für Zufall.
    - moderat: Fällt vor mir etwas zu Boden, sehe ich darin meistens einen Hinweis für mich.
-   - stark: Selbst das Wetter ändert sich nur wegen meiner Laune.
-2. Wenn ich nicht weiß, warum etwas geschieht, vermute ich oft, dass es an mir liegt.
+   - stark: Auch wenn es regnet, glaube ich, dass meine schlechte Laune schuld daran ist.
+2. Geschieht etwas Unerklärliches, liegt es oft an mir.
    - leicht: Findet sich ein anderer Grund, glaube ich das jedoch auch.
    - moderat: Vor einer Reise achte ich meistens auf Dinge, die Unglück bringen.
-   - stark: An jedem Krieg und jeder Dürre bin ich schuld.
-3. Wenn um mich herum etwas geschieht, denke ich zuerst, dass es mit mir oder meinen Taten zu tun hat.
+   - stark: Auch für einen Krieg in der Ferne gebe ich mir die Schuld.
+3. Was um mich herum geschieht, hat zuerst einmal mit mir oder meinen Taten zu tun.
    - leicht: Überlege ich länger, ändere ich meine Meinung allerdings manchmal.
    - moderat: Habe ich etwas Seltsames geträumt, halte ich es meistens für eine Warnung.
-   - stark: Sogar die Sterne bewegen sich nur für mich.
-4. Vieles um mich herum scheint meinetwegen zu geschehen oder mit mir verbunden zu sein.
-   - leicht: Völlig sicher bin ich mir trotzdem nicht.
+   - stark: Auch die Sterne am Himmel bewegen sich nur für mich.
+4. Vieles um mich herum geschieht meinetwegen oder ist mit mir verbunden.
+   - leicht: Beweisen könnte ich das trotzdem nicht so leicht.
    - moderat: Vor wichtigen Entscheidungen achte ich gewöhnlich auf Vorzeichen.
-   - stark: Die ganze Welt gibt es nur, weil es mich gibt.
-5. Ich frage mich bei jedem Ereignis zuerst, was ich damit zu tun habe.
+   - stark: Auch die Welt selbst gibt es nur wegen mir.
+5. Mit den meisten Ereignissen in meiner Nähe habe ich etwas zu tun.
    - leicht: Manchmal stelle ich jedoch fest, dass ich gar nicht beteiligt war.
    - moderat: An Tagen, die Unglück bringen, beginne ich meistens nichts Wichtiges.
-   - stark: Alles, was irgendwo auf der Welt passiert, passiert nur wegen mir.
+   - stark: Auch was in einem fernen Land passiert, beziehe ich auf mich.
 
 **Negative Seite: außenstehend, unangesprochen, zeichenblind**
 
-- Mittel, leicht: Bezieht Ereignisse kaum auf sich, schließt es aber nicht ganz aus.
+- Mittel, leicht: Bezieht Ereignisse kaum auf sich, denkt bei Hinweisen aber darüber nach.
 - Mittel, moderat: Vermutet selten, dass etwas mit der eigenen Person zu tun hat.
-- Mittel, stark: Glaubt, dass kein einziges Ereignis etwas mit der eigenen Person zu tun hat.
+- Mittel, stark: Bezieht Ereignisse nicht auf sich, auch wenn vieles dafür spricht.
 
-1. Wenn um mich herum etwas geschieht, denke ich zuerst, dass es andere betrifft.
-   - leicht: Spricht mich jemand direkt an, höre ich ihm trotzdem zu.
+1. Was um mich herum geschieht, betrifft meistens andere.
+   - leicht: Spricht mich jemand mit Namen an, höre ich ihm trotzdem zu.
    - moderat: Flüstern Fremde in meiner Nähe, vermute ich selten, dass sie über mich reden.
-   - stark: Mir gilt davon überhaupt nichts, selbst wenn es direkt vor meinen Füßen passiert.
+   - stark: Auch wenn direkt vor meinen Füßen etwas passiert, beziehe ich es nicht auf mich.
 2. Was um mich herum geschieht, würde auch ohne mich geschehen.
    - leicht: Ab und zu greife ich jedoch selbst ein.
    - moderat: Gewöhnlich sehe ich anderen nur zu, statt mitzumachen.
-   - stark: Kein einziges Ereignis hat jemals auch nur das Geringste mit mir zu tun.
-3. Wenn ich nicht weiß, warum etwas geschieht, vermute ich den Grund bei anderen.
+   - stark: Auch mitten in einem Ereignis fühle ich mich davon nicht gemeint.
+3. Geschieht etwas Unerklärliches, liegt es wahrscheinlich an anderen.
    - leicht: Weist mich jemand auf meinen Anteil hin, denke ich allerdings darüber nach.
    - moderat: Halten andere etwas für ein Vorzeichen, beachte ich es in der Regel nicht.
-   - stark: An mir liegt es niemals, auch wenn alles dafür spricht.
-4. Geschieht etwas um mich herum, halte ich es zuerst für Zufall.
+   - stark: Auch wenn vieles dafür spricht, dass ich schuld bin, glaube ich es nicht.
+4. Was um mich herum geschieht, ist meistens Zufall.
    - leicht: Wiederholt es sich mehrmals, werde ich trotzdem nachdenklich.
    - moderat: Dass es etwas für mich bedeuten könnte, vermute ich selten.
-   - stark: Eine Botschaft an mich war noch nie dabei und wird auch nie dabei sein.
+   - stark: Auch wenn mein Name darin vorkommt, sehe ich keine Botschaft an mich.
 5. Der Welt ist es gleichgültig, ob ich da bin oder was ich tue.
    - leicht: Einigen wenigen Leuten bin ich allerdings wichtig.
    - moderat: Wünsche ich mir etwas, geschieht es deshalb in der Regel nicht.
-   - stark: Noch nie hat sie mir irgendein Zeichen gegeben, nicht ein einziges Mal.
+   - stark: Auch wenn andere ein Zeichen für mich darin sehen, erkenne ich keines.
 
 #### W18 Verbunden
 
 **Positive Seite: eingebunden, ganzheitlich, entgrenzt**
 
-- Mittel, leicht: Glaubt, dass alles zusammenhängt, erkennt aber nicht immer, wie.
-- Mittel, moderat: Bedenkt meistens, wie etwas mit allem anderen zusammenhängt.
-- Mittel, stark: Fühlt sich vollkommen eins mit der ganzen Welt.
+- Mittel, leicht: Glaubt an einen Zusammenhang der Dinge, erkennt aber oft nicht, welchen.
+- Mittel, moderat: Bedenkt meistens, womit eine Sache sonst noch zusammenhängt.
+- Mittel, stark: Fühlt sich auch mit fremden Völkern, Flüssen und Sternen eins.
 
-1. Alles, was es gibt, ist mit allem anderen verbunden.
+1. Auf der Welt ist das eine mit dem anderen verbunden.
    - leicht: Manches ist mir trotzdem näher als anderes.
    - moderat: Geht es jemandem schlecht, spüre ich das meistens auch selbst.
-   - stark: Zwischen mir und der übrigen Welt gibt es keine Grenze.
-2. Alle Dinge wirken getrennt und unabhängig, aber in Wahrheit gehören sie zusammen.
-   - leicht: Bin ich beschäftigt, denke ich jedoch nicht immer daran.
-   - moderat: Bei einem Problem überlege ich meistens zuerst, was alles damit zu tun hat.
-   - stark: Ich bin zugleich der Stein, der Fluss, der Himmel und jedes Lebewesen.
-3. Alles hängt vollkommen miteinander zusammen.
-   - leicht: Wie genau, kann ich allerdings nicht immer erkennen.
+   - stark: Auch zwischen mir und einem fremden Volk sehe ich keine Grenze.
+2. Die Dinge wirken getrennt und unabhängig, aber in Wahrheit gehören sie zusammen.
+   - leicht: Bin ich beschäftigt, denke ich jedoch nur selten daran.
+   - moderat: Bei einem Problem überlege ich meistens zuerst, was noch damit zu tun hat.
+   - stark: Auch wenn ich allein bin, fühle ich mich eins mit dem Fluss und dem Himmel.
+3. Was es auf der Welt gibt, hängt eng miteinander zusammen.
+   - leicht: Wie genau, kann ich allerdings oft nicht erkennen.
    - moderat: Bevor ich etwas tue, überlege ich normalerweise, welche Folgen es für andere hat.
-   - stark: Zwischen mir und einem fernen Stern gibt es keinerlei Unterschied.
-4. Verändert man eine einzige Sache, verändert sich überall etwas mit.
+   - stark: Auch zwischen mir und einem fernen Stern sehe ich kaum einen Unterschied.
+4. Verändert man eine Sache, verändert sich an vielen Orten etwas mit.
    - leicht: Manchmal bemerkt man das trotzdem erst viel später.
-   - moderat: Betrachte ich etwas, denke ich meistens auch an alles, was damit zusammenhängt.
-   - stark: Ich bin keine einzelne Person mehr, sondern eins mit der ganzen Welt.
+   - moderat: Betrachte ich etwas, denke ich meistens auch an das, was damit zusammenhängt.
+   - stark: Auch mich selbst empfinde ich als Teil eines Ganzen und kaum als einzelne Person.
 
 **Negative Seite: abgrenzend, isoliert, zusammenhangslos**
 
 - Mittel, leicht: Betrachtet die meisten Dinge einzeln, sieht aber manche Zusammenhänge.
 - Mittel, moderat: Sieht selten Verbindungen zwischen Dingen oder zu anderen Leuten.
-- Mittel, stark: Glaubt, dass nichts auf der Welt mit etwas anderem zusammenhängt.
+- Mittel, stark: Sieht auch zwischen sehr ähnlichen Dingen keine Verbindung.
 
 1. Die meisten Dinge stehen einzeln für sich.
-   - leicht: Einige beeinflussen sich allerdings doch gegenseitig.
+   - leicht: Einige davon beeinflussen sich allerdings doch gegenseitig.
    - moderat: Was andere betrifft, hat meiner Meinung nach meistens keine Bedeutung für mich.
-   - stark: Zwischen ihnen gibt es überhaupt keine Verbindung, nirgendwo auf der Welt.
-2. Jedes Ding ist unabhängig von allen anderen.
-   - leicht: Manche passen trotzdem gut zueinander.
+   - stark: Auch wenn zwei davon gleichzeitig geschehen, sehe ich darin keine Verbindung.
+2. Was es auf der Welt gibt, ist voneinander unabhängig.
+   - leicht: Manche Dinge und Leute passen trotzdem gut zueinander.
    - moderat: Was mich beschäftigt, erzähle ich in der Regel niemandem.
-   - stark: Selbst wenn eines untergeht, ändert sich an den übrigen nicht das Geringste.
-3. Die Dinge wirken, als gehörten sie zusammen, aber in Wahrheit ist jedes für sich allein.
+   - stark: Auch wenn etwas davon untergeht, erwarte ich am Übrigen keine Veränderung.
+3. Die Dinge wirken, als gehörten sie zusammen, aber in Wahrheit sind sie getrennt.
    - leicht: Gemeinsam mit anderen zu feiern, gefällt mir jedoch.
    - moderat: Sagt jemand, dass wir uns ähnlich sind, sehe ich das meistens anders.
-   - stark: Sogar jeder Tropfen im Meer hat mit den anderen Tropfen nichts zu tun.
-4. Jede Sache sollte man für sich allein betrachten.
-   - leicht: Einige Ausnahmen kenne ich allerdings.
+   - stark: Auch die Tropfen im Meer haben in meinen Augen nichts miteinander zu tun.
+4. Man sollte eine Sache für sich allein betrachten.
+   - leicht: Ein paar Ausnahmen davon kenne ich allerdings auch.
    - moderat: Behauptet jemand, dass zwei Ereignisse zusammenhängen, bezweifle ich es meistens.
-   - stark: Wer nach einer Verbindung sucht, wird niemals auch nur eine einzige finden.
+   - stark: Auch wenn etwas fast gleich aussieht, suche ich keine Verbindung.
 
 #### W19 Hierarchisch
 
@@ -1017,55 +1017,55 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Ordnet fast alles nach Wert und Rang, lässt aber Zweifel und Änderungen zu.
 - Mittel, moderat: Behandelt andere meistens nach Rang und Titel.
-- Mittel, stark: Weist jedem Wesen und jedem Ding einen festen, unveränderlichen Rang zu.
+- Mittel, stark: Gibt auch Käfern, Steinen und Sandkörnern einen festen Rang.
 
-1. Leute, Tiere, Pflanzen und fast alles andere kann man danach ordnen, wie wichtig oder gut sie sind.
+1. Leute, Tiere und Pflanzen kann man danach sortieren, wie wichtig oder gut sie sind.
    - leicht: Bei manchen weiß ich jedoch nicht, welcher Platz ihnen zusteht.
    - moderat: Hat jemand einen höheren Rang als ich, behandle ich ihn üblicherweise besonders respektvoll.
-   - stark: Für jedes einzelne Wesen steht der Platz fest, und zwar für immer.
+   - stark: Auch einen Käfer ordne ich in Gedanken genau ein.
 2. Das meiste in der Welt kann man danach ordnen, wie wichtig es ist.
    - leicht: Über die richtige Reihenfolge streiten sich allerdings manche.
    - moderat: Trägt jemand einen Titel, spreche ich ihn in der Regel damit an.
-   - stark: Sogar zwischen zwei Sandkörnern gibt es einen klaren Unterschied im Wert.
-3. Fast nichts ist gleich gut. Die meisten Lebewesen sind besser oder schlechter als andere.
-   - leicht: Freundlich behandle ich trotzdem alle.
+   - stark: Auch zwischen zwei Sandkörnern erkenne ich einen Unterschied im Wert.
+3. Die meisten Lebewesen sind besser oder schlechter als andere.
+   - leicht: Ich behandle sie trotzdem so freundlich, wie ich kann.
    - moderat: Lerne ich jemanden kennen, frage ich im Allgemeinen nach seinem Rang und Titel.
-   - stark: Zwei gleichwertige findet man auf der ganzen Welt nicht, auch keine Zwillinge.
+   - stark: Auch von Zwillingen halte ich einen für wertvoller.
 4. Rangordnungen gibt es fast überall, und sie zeigen echte Unterschiede.
    - leicht: Durch gute Arbeit kann man jedoch einen höheren Platz erreichen.
    - moderat: Wie höflich ich jemanden anspreche, hängt gewöhnlich von seinem Titel ab.
-   - stark: Keine davon ist jemals zufällig entstanden, und keine darf man infrage stellen.
-5. Fast alles in der Welt steht im Rang entweder über oder unter etwas anderem.
+   - stark: Auch wenn eine davon ungerecht wirkt, dulde ich keinen Zweifel daran.
+5. Fast alles auf der Welt steht im Rang über oder unter etwas anderem.
    - leicht: Mit der Zeit kann sich daran allerdings etwas ändern.
-   - moderat: Bevor ich mich setze, warte ich in der Regel, bis alle Höhergestellten sitzen.
-   - stark: Das gilt für jeden Stein, jeden Stern und jedes Lebewesen, ohne eine einzige Ausnahme.
+   - moderat: Bevor ich mich setze, warte ich in der Regel, bis die Höhergestellten sitzen.
+   - stark: Auch Steine und Sterne ordne ich danach, was davon höher steht.
 
 **Negative Seite: partnerschaftlich, egalitär, rangblind**
 
-- Mittel, leicht: Hält alle Lebewesen für gleich viel wert, erkennt aber Unterschiede an.
-- Mittel, moderat: Behandelt Leute mit hohem und niedrigem Rang fast immer gleich.
-- Mittel, stark: Hält alle Wesen und Dinge für vollkommen gleichwertig.
+- Mittel, leicht: Hält Lebewesen für gleich viel wert, erkennt aber Unterschiede an.
+- Mittel, moderat: Behandelt Leute mit hohem und niedrigem Rang meistens gleich.
+- Mittel, stark: Hält auch Götter, Herrscher und Läuse für gleichwertig.
 
-1. Das meiste auf der Welt steht auf derselben Stufe.
+1. Auf der Welt steht das meiste auf derselben Stufe.
    - leicht: Muss eine Gruppe schnell handeln, sollte trotzdem jemand die Führung übernehmen.
    - moderat: Nennt mir jemand seinen Titel, beeindruckt mich das selten.
-   - stark: Kein einziges Ding ist jemals besser oder schlechter als ein anderes.
-2. Leute, Tiere und Pflanzen sind alle gleich viel wert.
+   - stark: Auch zwischen einem Kunstwerk und einem Stein sehe ich keinen Unterschied im Wert.
+2. Eine Person hat den gleichen Wert wie ein Tier oder eine Pflanze.
    - leicht: Fleisch und Früchte esse ich jedoch trotzdem.
    - moderat: Einen Bettler grüße ich meistens so höflich wie einen Reichen.
-   - stark: Eine Laus zählt für mich genauso viel wie ein Herrscher.
-3. In der Welt ist alles gleich wichtig.
+   - stark: Auch eine Laus zählt für mich so viel wie ein Herrscher.
+3. Auf der Welt ist das eine so wichtig wie das andere.
    - leicht: Ist etwas dringend, erledige ich es allerdings zuerst.
    - moderat: Verlangt jemand wegen seines Ranges eine besondere Behandlung, lehne ich das meistens ab.
-   - stark: Ein Staubkorn bedeutet genauso viel wie ein ganzer Stern.
-4. Alle Lebewesen sind gleichrangig.
-   - leicht: Manche können trotzdem mehr als andere.
+   - stark: Auch ein Staubkorn bedeutet mir genauso viel wie ein Stern.
+4. Lebewesen haben untereinander den gleichen Rang.
+   - leicht: Manche können trotzdem mehr oder Schwierigeres als andere.
    - moderat: Bekommt jemand Vorrechte, finde ich das gewöhnlich ungerecht.
-   - stark: Das gilt immer und überall, auch zwischen einem Gott und einem Wurm.
+   - stark: Auch einen Gott stelle ich nicht über einen Wurm.
 5. Rangordnungen haben sich Leute nur ausgedacht.
    - leicht: Spreche ich mit einem Herrscher, bleibe ich jedoch höflich.
    - moderat: Mit Vorgesetzten rede ich in der Regel genauso wie mit Freunden.
-   - stark: In Wirklichkeit steht niemand jemals über irgendjemandem, auch kein Held.
+   - stark: Auch ein gefeierter Held steht für mich nicht über den anderen.
 
 #### W20 Wandelbar
 
@@ -1073,55 +1073,55 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Glaubt, dass sich fast alles verändert, behält aber manches Vertraute bei.
 - Mittel, moderat: Stellt sich meistens schnell auf Veränderungen ein.
-- Mittel, stark: Glaubt, dass nichts auf der Welt auch nur einen Augenblick gleich bleibt.
+- Mittel, stark: Erwartet auch bei Steinen, Bergen und alten Ordnungen schnellen Wandel.
 
-1. Mir kommt es vor, als würde sich alles ständig verändern.
+1. Die Welt verändert sich andauernd.
    - leicht: Auf gute Freunde kann man sich trotzdem verlassen.
    - moderat: Habe ich einen Plan gemacht, passe ich ihn meistens noch mehrmals an.
-   - stark: Kein Stein und kein Stern ist jetzt noch derselbe wie eben.
-2. Mir kommt es vor, als wäre alles ständig in Bewegung und als wäre nichts sicher.
-   - leicht: Einige Dinge tue ich allerdings jeden Tag gleich.
+   - stark: Auch ein Stein ist für mich jetzt nicht mehr derselbe wie eben.
+2. Die Welt ist in Bewegung, und wenig darin ist sicher.
+   - leicht: Einige Dinge tue ich allerdings seit Jahren gleich.
    - moderat: Verläuft etwas nicht wie geplant, stelle ich mich meistens schnell darauf ein.
-   - stark: Nicht einmal der Boden unter mir ist morgen noch da, wo er heute ist.
-3. Alles ändert sich ständig und gerät dadurch durcheinander.
+   - stark: Auch beim Boden unter mir rechne ich damit, dass er morgen woanders ist.
+3. Auf der Welt ändert sich vieles und gerät dadurch durcheinander.
    - leicht: Ab und zu gibt es jedoch auch ruhige Zeiten.
    - moderat: Etwas ganz neu zu beginnen, gefällt mir meistens.
-   - stark: Eine Ordnung, die auch nur einen Tag hält, hat es noch nie gegeben.
-4. Ich habe das Gefühl, dass sich alles jederzeit ändern kann.
-   - leicht: Einige Gewohnheiten behalte ich trotzdem.
-   - moderat: Muss ich von einem Ort Abschied nehmen, freue ich mich meistens auf den nächsten.
-   - stark: Jeden Augenblick könnte eine vollkommen andere Welt beginnen.
+   - stark: Auch eine alte Ordnung kann morgen schon zerfallen sein.
+4. Fast alles kann sich über Nacht ändern.
+   - leicht: Einige alte Gewohnheiten behalte ich trotzdem gern bei.
+   - moderat: Muss ich von einem Ort Abschied nehmen, freue ich mich meistens auf einen neuen.
+   - stark: Auch in ruhigen Zeiten erwarte ich, dass gleich eine andere Welt beginnt.
 5. Fast nichts bleibt so, wie es war.
    - leicht: An manches von früher erinnere ich mich allerdings gern.
    - moderat: Wird etwas Gewohntes durch etwas Neues ersetzt, ist mir das normalerweise recht.
-   - stark: In Wahrheit gilt das sogar für alles, auch für Berge, Götter und Gesetze.
+   - stark: Auch Berge und Götter sind in meinen Augen schon morgen andere.
 
 **Negative Seite: beharrend, unbeweglich, wandelleugnend**
 
 - Mittel, leicht: Glaubt, dass das meiste gleich bleibt, erlebt aber auch Überraschungen.
 - Mittel, moderat: Hält meistens an Gewohnheiten fest und wartet bei Neuem ab.
-- Mittel, stark: Glaubt, dass sich auf der Welt niemals etwas verändert.
+- Mittel, stark: Sieht auch nach Kriegen oder vielen Jahren keine Veränderung.
 
 1. Das meiste bleibt über lange Zeit ziemlich gleich.
    - leicht: Kleine Veränderungen bemerke ich jedoch ab und zu.
-   - moderat: Schlägt jemand etwas Neues vor, warte ich fast immer erst einmal ab.
-   - stark: In Wahrheit ist es sogar seit Anbeginn der Zeit vollkommen unverändert.
-2. Manchmal denke ich, dass die Welt stillsteht.
+   - moderat: Schlägt jemand etwas Neues vor, warte ich meistens erst einmal ab.
+   - stark: Auch nach vielen Jahren erkenne ich keinen Unterschied zu früher.
+2. Im Grunde steht die Welt still.
    - leicht: In aufregenden Zeiten glaube ich das allerdings nicht.
-   - moderat: Meine Tage verlaufen meistens alle gleich.
-   - stark: In tausend Jahren wird jeder Tag noch genau wie heute aussehen.
+   - moderat: Meine Tage verlaufen meistens nach dem gleichen Muster.
+   - stark: Auch in tausend Jahren sieht es hier noch so aus wie heute.
 3. Auf das meiste in der Welt kann man sich verlassen, weil es so bleibt, wie es ist.
-   - leicht: Manchmal werde ich trotzdem überrascht.
+   - leicht: Manchmal werde ich trotzdem von etwas überrascht.
    - moderat: Habe ich mir etwas angewöhnt, mache ich es selten anders.
-   - stark: Kein Krieg und keine Flut könnte daran jemals irgendetwas ändern.
-4. Die Welt erlebe ich als ruhig und gleichförmig.
+   - stark: Auch ein Krieg oder eine Flut ändert nichts daran.
+4. Das Leben auf der Welt verläuft ruhig und gleichförmig.
    - leicht: Ab und zu passiert jedoch etwas Aufregendes.
    - moderat: Dass sich plötzlich vieles ändert, erwarte ich in der Regel nicht.
-   - stark: Etwas Neues hat es darin noch nie gegeben, kein einziges Mal.
-5. Ich habe das Gefühl, dass immer alles so bleibt, wie es ist.
+   - stark: Auch wenn andere etwas neu nennen, war es für mich schon früher da.
+5. Die meisten Dinge bleiben so, wie sie sind.
    - leicht: Über eine schöne Überraschung freue ich mich trotzdem.
    - moderat: Wird etwas Neues beliebt, warte ich üblicherweise, bis es wieder vergessen ist.
-   - stark: Selbst Geburt und Tod sind nur Wiederholungen von etwas, das es schon immer gab.
+   - stark: Auch große Umbrüche sind für mich nur Wiederholungen von Altem.
 
 #### W21 Annehmbar
 
@@ -1129,47 +1129,47 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Nimmt die Welt meist, wie sie ist, ändert aber manchmal etwas.
 - Mittel, moderat: Findet sich mit den meisten Situationen ab und beschwert sich selten.
-- Mittel, stark: Nimmt alles hin, wie es ist, und will nichts verändern.
+- Mittel, stark: Nimmt auch Krieg, Hunger und eigenen Schmerz hin.
 
 1. Es ist meistens besser, eine Situation hinzunehmen, als sie ändern zu wollen.
    - leicht: Leidet jemand unter großem Unrecht, greife ich allerdings ein.
    - moderat: Kommt etwas anders als erhofft, finde ich mich im Allgemeinen schnell damit ab.
-   - stark: Das gilt für mich immer, sogar bei Krieg, Hunger und Tod.
+   - stark: Auch im Krieg und bei Hunger halte ich mich daran.
 2. Die meisten Situationen im Leben sind gut genug, so wie sie sind.
    - leicht: Eine Kleinigkeit würde ich trotzdem manchmal ändern.
    - moderat: Einen Grund, mich zu beschweren, finde ich selten.
-   - stark: Ich habe noch nie eine erlebt, an der ich etwas geändert hätte.
+   - stark: Auch wenn mir etwas wehtut, verlange ich nichts anderes.
 3. Die Welt ist gut, wie sie ist, und man sollte nichts an ihr ändern.
    - leicht: Geht etwas kaputt, sollte man es jedoch reparieren.
    - moderat: Fordert jemand einen großen Umbruch, bleibe ich gewöhnlich gelassen und stimme nicht zu.
-   - stark: Kein einziges Sandkorn sollte an einer anderen Stelle liegen.
-4. Man lebt besser, wenn man hinnimmt, was in der Welt geschieht.
+   - stark: Auch wenn mir jemand einen Fehler zeigt, würde ich ihn nicht beseitigen.
+4. Man lebt besser, wenn man die Ereignisse der Welt hinnimmt.
    - leicht: Einige Wünsche will ich mir allerdings trotzdem erfüllen.
    - moderat: Regen sich andere über Missstände auf, bleibe ich meistens ruhig.
-   - stark: Ich sage zu allem Ja, auch zum größten Unglück.
+   - stark: Auch zu einem großen Unglück sage ich Ja.
 
 **Negative Seite: unzufrieden, anklagend, reformwütig**
 
 - Mittel, leicht: Will die Welt verbessern, nimmt manches aber trotzdem hin.
 - Mittel, moderat: Spricht Missstände und Schuldige meistens offen an.
-- Mittel, stark: Will alles auf der Welt verbessern und nimmt nichts einfach hin.
+- Mittel, stark: Will auch kleine Fehler beheben, selbst wenn es viel Kraft kostet.
 
 1. Die meisten Situationen im Leben muss man verbessern, statt sie hinzunehmen.
    - leicht: Kleine Mängel lasse ich trotzdem manchmal so, wie sie sind.
    - moderat: Behandelt jemand andere schlecht, beschwere ich mich meistens öffentlich über ihn.
-   - stark: Keine einzige darf so bleiben, wie sie ist, auch nicht die beste.
-2. Man muss die Welt so weit wie möglich verbessern, statt alles so hinzunehmen, wie es ist.
+   - stark: Auch wenn andere eine davon gut finden, fordere ich eine Änderung.
+2. Man muss die Welt verbessern, statt die Dinge so hinzunehmen, wie sie sind.
    - leicht: Bin ich erschöpft, ruhe ich mich allerdings erst einmal aus.
-   - moderat: Geschieht ein Unrecht, sage ich gewöhnlich vor allen, wer daran schuld ist.
-   - stark: Solange noch irgendwo ein Fehler ist, höre ich nicht auf.
-3. Man muss die Welt ständig verbessern, und zwar jeden Tag.
+   - moderat: Geschieht ein Unrecht, sage ich gewöhnlich öffentlich, wer daran schuld ist.
+   - stark: Auch wegen eines kleinen Fehlers fange ich wieder von vorn an.
+3. Man muss täglich daran arbeiten, die Welt zu verbessern.
    - leicht: Gelingt mir etwas, freue ich mich jedoch darüber.
-   - moderat: Fast überall fallen mir Fehler auf, und ich sage auch, wer sie gemacht hat.
-   - stark: Ich gönne mir keine Pause, bis wirklich alles vollkommen ist.
+   - moderat: Meistens fallen mir Fehler auf, und ich sage auch, wer sie gemacht hat.
+   - stark: Selbst nach einer schlaflosen Nacht gönne ich mir dabei kaum eine Pause.
 4. Man sollte eine Situation ändern, statt sie einfach hinzunehmen.
    - leicht: Ist das unmöglich, versuche ich trotzdem, damit zurechtzukommen.
    - moderat: Bin ich mit etwas nicht einverstanden, werfe ich es den Verantwortlichen meistens vor.
-   - stark: Das gilt für ausnahmslos jede, egal wie viel Kraft es kostet.
+   - stark: Auch wenn es mich viel Kraft kostet, lasse ich nichts auf sich beruhen.
 
 #### W22 Verständlich
 
@@ -1177,47 +1177,47 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hält die Welt für leicht verständlich, braucht aber manchmal eine Erklärung.
 - Mittel, moderat: Versteht auch Schwieriges meistens schnell und kann es anderen erklären.
-- Mittel, stark: Glaubt, dass sich alles auf der Welt mühelos verstehen lässt.
+- Mittel, stark: Hält auch uralte Rätsel und schwierige Fragen für leicht lösbar.
 
 1. Wie die Welt funktioniert, ist leicht genug zu verstehen.
-   - leicht: Manchmal überrascht sie mich trotzdem noch.
+   - leicht: Ab und zu überrascht sie mich trotzdem noch.
    - moderat: Wie mehrere Dinge zusammenhängen, erkenne ich in der Regel schnell.
-   - stark: Kein einziges Rätsel bleibt übrig, wenn man nur genau hinsieht.
+   - stark: Auch ein uraltes Rätsel lässt sich ohne große Mühe lösen.
 2. Fast alles kann man ohne große Mühe verstehen.
    - leicht: Ist etwas sehr schwierig, brauche ich allerdings eine Erklärung.
    - moderat: Begreift jemand etwas nicht, kann ich es ihm meistens erläutern.
-   - stark: Das gilt ohne Ausnahme, sogar für den Anfang und das Ende der Zeit.
-3. Wenn man sich etwas Mühe gibt, kann man fast alles in der Welt begreifen.
-   - leicht: Einige Geheimnisse wird jedoch niemand lösen.
+   - stark: Auch der Anfang und das Ende der Zeit sind für mich klar.
+3. Wenn man sich etwas Mühe gibt, kann man fast alles auf der Welt begreifen.
+   - leicht: Einige Geheimnisse bleiben jedoch wahrscheinlich noch lange ungelöst.
    - moderat: Ist mir etwas unklar, finde ich die Erklärung meistens in kurzer Zeit.
-   - stark: Sogar ein kleines Kind könnte an einem einzigen Tag alles davon lernen.
+   - stark: Auch ein kleines Kind könnte das meiste davon schnell lernen.
 4. Das meiste in der Welt ist leicht zu verstehen.
    - leicht: Warum sich manche Leute streiten, begreife ich trotzdem nicht.
    - moderat: Wirkt etwas verwirrend, erkenne ich in der Regel bald, worum es geht.
-   - stark: Unlösbare Fragen gibt es nicht, weder am Himmel noch auf der Erde.
+   - stark: Auch wenn Gelehrte an einer Frage scheitern, halte ich sie für einfach.
 
 **Negative Seite: ratlos, überfordert, orientierungslos**
 
 - Mittel, leicht: Findet die Welt verwirrend, kommt mit alltäglichen Aufgaben aber zurecht.
 - Mittel, moderat: Versteht Schwieriges meistens nur mit großer Mühe.
-- Mittel, stark: Versteht überhaupt nichts und findet sich nirgends zurecht.
+- Mittel, stark: Findet sich auch in vertrauter Umgebung und bei einfachen Fragen nicht zurecht.
 
 1. Vieles ist so verwirrend, dass man es kaum verstehen oder lernen kann.
    - leicht: Erklärt mir jemand etwas geduldig, begreife ich es jedoch manchmal.
    - moderat: Sprechen andere über schwierige Dinge, kann ich ihnen meistens nur mit Mühe folgen.
-   - stark: Ich weiß weder, wohin ich gehen soll, noch, was ich als Nächstes tun muss.
-2. Vieles in der Welt ist zu verwirrend und zu schwer zu verstehen.
+   - stark: Auch an einem gewöhnlichen Tag weiß ich nicht, was ich als Nächstes tun muss.
+2. Vieles auf der Welt ist zu verwirrend und zu schwer zu verstehen.
    - leicht: Mit alltäglichen Aufgaben komme ich allerdings zurecht.
    - moderat: Muss ich etwas Neues lernen, weiß ich normalerweise nicht, wo ich anfangen soll.
-   - stark: Ich begreife überhaupt nichts, weder was geschieht noch was andere zu mir sagen.
-3. Die Welt ist für mich das größte Rätsel.
+   - stark: Auch wenn jemand langsam mit mir spricht, begreife ich kaum, was er sagt.
+3. Die Welt ist ein großes Rätsel.
    - leicht: Wie ich meine tägliche Arbeit erledige, weiß ich trotzdem.
-   - moderat: Wie zwei Ereignisse zusammenhängen, verstehe ich fast nie.
-   - stark: Ich finde mich nirgends zurecht und muss bei jedem Schritt fragen, wohin.
-4. Fast alles ist komplizierter, als die meisten Leute denken.
+   - moderat: Wie zwei Ereignisse zusammenhängen, verstehe ich selten.
+   - stark: Auch in vertrauter Umgebung muss ich fragen, wohin ich gehen soll.
+4. Fast alles ist komplizierter, als man zunächst annimmt.
    - leicht: Beschäftige ich mich lange damit, verstehe ich jedoch einiges.
    - moderat: Erklärt mir jemand etwas, bin ich danach oft noch verwirrter als vorher.
-   - stark: Selbst auf die einfachste Frage weiß ich keine Antwort und keinen Rat.
+   - stark: Auch auf eine einfache Frage weiß ich keine Antwort.
 
 | **W1** Angenehm | **5 4** 5 3 6 3 6 6 6 | 44 | +3 stark positiv |
 
