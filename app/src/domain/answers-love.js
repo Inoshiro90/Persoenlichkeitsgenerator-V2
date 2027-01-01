@@ -8,39 +8,39 @@ U4: [[
   'Wenn mir jemand sehr nahekommen will, ziehe ich mich von ihm zurück. Auch wenn er lange um mich wirbt, gehe ich keine feste Bindung mit ihm ein.',
 ], [
   'Ich suche die Nähe von jemandem, den ich liebe, und zeige ihm meine Zuneigung. Zwischendurch gehe ich allerdings auch gern meine eigenen Wege.',
-  'Was mich freut oder bedrückt, erzähle ich meistens zuerst der Person, die ich liebe. Auch meine freie Zeit verbringe ich am liebsten mit ihr.',
-  'Wenn ich jemanden liebe, möchte ich mit ihm denken, fühlen und entscheiden wie eine Person. Auch wenn wir den ganzen Tag zusammen waren, suche ich weiter seine Nähe.',
+  'Was mich freut oder bedrückt, teile ich meistens zuerst mit der Person, die ich liebe. Auch wenn sie nicht bei mir ist, denke ich oft an sie.',
+  'Wenn ich jemanden liebe, möchte ich mit ihm denken, fühlen und entscheiden wie eine Person. Auch wenn wir nur kurz getrennt sind, bin ich in Gedanken weiter bei ihm.',
 ]],
 U8: [[
   'Wenn jemand, den ich liebe, eine Zeit lang fortwill, lasse ich ihn gehen. Nach einigen Tagen vermisse ich ihn aber ein wenig.',
   'Wenn sich jemand, der mir nahesteht, lange nicht meldet, mache ich mir selten Sorgen. Auch nach einem Streit warte ich meistens ruhig ab.',
   'Wenn jemand eine Liebe oder Freundschaft mit mir beendet, nehme ich es ruhig hin. Auch wenn wir uns viele Jahre kannten, vermisse ich ihn danach nicht.',
 ], [
-  'Wenn sich jemand, den ich liebe, von mir entfernt, fürchte ich, ihn zu verlieren. Ein freundliches Wort von ihm beruhigt mich jedoch wieder.',
+  'Wenn sich jemand, der mir nahesteht, vor mir verschließt, fürchte ich, ihn zu verlieren. Ein freundliches Wort von ihm beruhigt mich jedoch wieder.',
   'Wenn jemand, den ich liebe, nach einem Streit schweigt, denke ich meistens an eine Trennung. Deshalb gehe ich ihm oft nach und bitte ihn um ein Gespräch.',
-  'Wenn jemand, den ich liebe, fortgehen will, halte ich ihn fest und bitte ihn zu bleiben. Auch wenn er nur kurz weg ist, habe ich große Angst um unsere Beziehung.',
+  'Wenn jemand, den ich liebe, den Kontakt abbricht, gehe ich ihm nach und bitte ihn zu bleiben. Auch wenn er nur wenige Tage schweigt, habe ich große Angst um unsere Beziehung.',
 ]],
 K2: [[
-  'Ich spreche offen über Sex und finde die meisten Vorlieben normal. Wenn mir selbst etwas nicht gefällt, sage ich allerdings nein.',
-  'Ich genieße Zärtlichkeit und Sex und schäme mich meistens nicht dafür. Auch wenn andere darüber reden, werde ich nur selten verlegen.',
+  'Wenn andere offen über Sex reden, höre ich zu und rede mit. Berührt mich ein Fremder ungefragt, weise ich ihn allerdings ab.',
+  'Auch eine Nacht mit jemandem, den ich kaum kenne, reizt mich meistens. Für meine Freude an Zärtlichkeit und nackter Haut schäme ich mich nur selten.',
   'Ich bin neugierig auf Formen von Sex, die andere abstoßend finden. Auch wenn mir etwas ganz fremd ist, empfinde ich davor keinen Ekel.',
 ], [
-  'Wenn andere ausführlich über Sex reden, ist mir das unangenehm. Mit jemandem, dem ich vertraue, spreche ich aber auch darüber.',
-  'Wenn ein Gespräch auf Sex kommt, wechsle ich meistens das Thema. Auch nackte Haut sehe ich nur selten gern.',
-  'Nackte Körper und Berührungen ekeln mich, deshalb halte ich Abstand. Auch wenn ich jemanden sehr gernhabe, möchte ich nicht mit ihm schlafen.',
+  'Wenn Fremde in meiner Nähe Sex haben, finde ich das eklig. Mit jemandem, den ich liebe, genieße ich Zärtlichkeit aber trotzdem.',
+  'Wenn mich jemand begehrt, den ich kaum kenne, ekelt mich das meistens. Auch bei Gesprächen über Sex wechsle ich oft das Thema.',
+  'Schon der Gedanke an Sex und nackte Körper ekelt mich. Auch wenn ich jemanden sehr gernhabe, möchte ich solche Berührungen nicht.',
 ]],
 J1: [[
   'Wenn mir ein Partner sagt, dass er mich liebt, glaube ich ihm. Nach einem heftigen Streit frage ich mich allerdings manchmal, ob das noch gilt.',
   'Wenn ein Partner viel Zeit mit anderen verbringt, bleibe ich meistens gelassen. Nach seinen Gefühlen für mich frage ich ihn nur selten.',
-  'Ich verlasse mich darauf, dass mich ein Partner auf Dauer liebt. Auch wenn er lange schweigt oder weit weg ist, zweifle ich nicht an seiner Liebe.',
+  'Ich verlasse mich darauf, dass mich ein Partner so liebt, wie ich bin. Auch wenn er lange schweigt oder weit weg ist, zweifle ich nicht daran.',
 ], [
   'Ich frage mich oft, ob mich ein Partner so sehr liebt wie ich ihn. Wenn er mir seine Zuneigung zeigt, werde ich aber wieder ruhiger.',
-  'Ich bitte einen Partner oft, mir seine Liebe zu bestätigen. Wenn er nur kurz antwortet, frage ich meistens gleich noch einmal nach.',
+  'Wenn ein Partner ohne mich unterwegs ist, fürchte ich oft, dass ihm jemand anderes besser gefällt. Deshalb bitte ich ihn meistens, mir seine Liebe zu bestätigen.',
   'Schon wenn ein Partner stiller ist als sonst, fürchte ich, dass er mich verlassen will. Auch wenn er mir seine Liebe versichert, bleibt diese Angst bestehen.',
 ]],
 J2: [[
   'In der Liebe suche ich Umarmungen und lange Gespräche. Ein paar Gedanken behalte ich allerdings auch vor einem Partner für mich.',
-  'Was mich beschäftigt, erzähle ich einem Partner meistens noch am selben Tag. Was er mir sagt, glaube ich ihm, und ich frage nur selten nach.',
+  'Was mich beschäftigt, bespreche ich meistens noch am selben Tag mit einem Partner. Wenn ich nicht weiterweiß, verlasse ich mich oft auf seine Hilfe.',
   'Ich zeige einem Partner meine Gefühle so, wie sie gerade sind. Auch wenn ich mich für einen Gedanken schäme, spreche ich ihn vor ihm aus.',
 ], [
   'Wenn mir ein Partner sehr nahekommt, gehe ich erst einmal etwas auf Abstand. An guten Tagen lasse ich mich aber gern von ihm umarmen.',
