@@ -9,7 +9,7 @@ E1: [[
 ], [
   'Wenn es gefährlich wird, bekomme ich Herzklopfen und halte mich zurück. Ist die Aufgabe wichtig, überwinde ich mich aber trotzdem.',
   'Gefährliche Orte und Arbeiten meide ich meistens. Wenn ich mich verletzen könnte, bitte ich oft jemand anderen, es zu übernehmen.',
-  'Bei körperlicher Gefahr gerate ich in Panik und kann kaum noch überlegen. Auch wenn andere mir versichern, dass wenig passieren kann, will ich nur weg.',
+  'Körperliche Gefahr versetzt mich in Panik, und ich überlege dann kaum noch. Auch wenn andere mir versichern, dass wenig passieren kann, will ich nur weg.',
 ]],
 E2: [[
   'Wenn eine wichtige Entscheidung bevorsteht, warte ich sie ruhig ab. Hängt sehr viel davon ab, schlafe ich in der Nacht davor allerdings etwas schlechter.',
@@ -61,7 +61,7 @@ P1: [[
   'Auch bei starkem Ärger überlege ich meistens, welche Folgen mein Handeln hat. Dass ich aus Kummer etwas Unkluges tue, kommt nur selten vor.',
   'Ich behalte meine Beherrschung, auch wenn ich wütend, hungrig oder verzweifelt bin. Selbst wenn mich etwas sehr lockt, warte ich, bis ich wieder klar denke.',
 ], [
-  'In einem heftigen Streit sage ich leicht etwas, das mir später leidtut. Bei wichtigen Entscheidungen nehme ich mich jedoch zusammen.',
+  'Im Streit sage ich leicht Dinge, die ich später gern zurücknehmen würde. Bei wichtigen Entscheidungen nehme ich mich jedoch zusammen.',
   'Bei Kummer oder Wut tue ich meistens das, was mir gleich Erleichterung bringt. Später wünsche ich mir oft, ich hätte damit noch gewartet.',
   'Sobald ich wütend oder traurig werde, handle ich, bevor ich darüber nachdenke. Auch wenn ich das schon oft bereut habe, tue ich es beim nächsten Mal wieder.',
 ]],
