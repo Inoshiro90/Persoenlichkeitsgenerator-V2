@@ -10,7 +10,7 @@ import { calculate, rollDice, traitsOf } from '../src/domain/engine.js';
 import { currentMethod as method, getMethod } from '../src/domain/methods.js';
 import { answers, derive, getRules, rulesFor } from '../src/domain/narrative.js';
 import { portrait } from '../src/domain/portrait.js';
-import similar from '../src/domain/similar.js';
+import similar from '../src/domain/similar-2.js';
 
 const { quick, balanced, full } = method.scopes, start = () => ({ ...emptyNarrative(method.version), version: 4 });   // Regeltexte aller Rubriken gibt es bis Version 4
 const levels = values => Object.fromEntries(Object.entries(values).map(([id, level]) => [id, { level }]));
@@ -18,7 +18,7 @@ const rule = (support = '') => ({ speculative: ['growth'], rules: [{ id: 'T1', c
   support: support ? support.split(' ').map(id => ({ id, side: 1 })) : [], text: 'x' }] });
 const evidence = (values, support) => derive(rule(support), levels(values))[0]?.evidence;
 
-for (const [version, number] of [[1, 3], [2, 4], [1, 5], [2, 6], [1, 7], [2, 8], [1, 9], [2, 10], [1, 11], [2, 12], [1, 13], [2, 14], [1, 15], [2, 16], [1, 17], [2, 18], [1, 19], [2, 20], [1, 21], [2, 22], [1, 23], [2, 24]]) test(`Regelwerk ${number}: nur vorhandene Eigenschaften, eindeutige Kennungen, Sprachregeln`, () => {
+for (const [version, number] of [[1, 3], [2, 4], [1, 5], [2, 6], [1, 7], [2, 8], [1, 9], [2, 10], [1, 11], [2, 12], [1, 13], [2, 14], [1, 15], [2, 16], [1, 17], [2, 18], [1, 19], [2, 20], [1, 21], [2, 22], [1, 23], [2, 24], [1, 25], [2, 26]]) test(`Regelwerk ${number}: nur vorhandene Eigenschaften, eindeutige Kennungen, Sprachregeln`, () => {
   const method = getMethod(version), rules = getRules(number);
   const ids = new Set(traitsOf(method, full).map(trait => trait.id)), all = rules.rules;
   assert.equal(new Set(all.map(r => r.id)).size, all.length);
@@ -192,7 +192,7 @@ test('Antworten: die auffälligste Eigenschaft kommt immer vor, höchstens drei 
       const own = found.filter(e => e.category === s);
       assert.ok(own.length <= 3 && (own.length > 0) === ids.some(id => c.results[id]), s);
       assert.ok(own.every((e, n) => !n || distance(own[n - 1].trait) >= distance(e.trait)), 'die auffälligste zuerst');
-      assert.ok(own.every((a, n) => own.slice(n + 1).every(b => !related(byId.get(a.trait), byId.get(b.trait)) && !similar.some(p => p.includes(a.trait) && p.includes(b.trait)))));
+      assert.ok(own.every((a, n) => own.slice(n + 1).every(b => !similar.some(p => p.includes(a.trait) && p.includes(b.trait)))));
     }
     assert.deepEqual(checkCharacter(structuredClone(c)), c);
     const { traits, texts } = show(c), [first] = heads;
@@ -224,7 +224,7 @@ test('Umstellung auf neue Regeln: bearbeitete Texte entfallener Regeln werden ei
   old = changeNarrative(changeNarrative(old, 'hide', { id: 'S01' }), 'edit', { id: 'E01', text: 'Meine Entwicklung' });
   old = changeNarrative(changeNarrative(old, 'edit', { id: 'K01', text: 'Mein Konflikt' }), 'add', { id: 'eigen', category: 'conflict', text: 'Selbst' });
   const news = newerRules({ ...c, narrative: old }), { version, edits, own } = checkNarrative(news.narrative);
-  assert.deepEqual({ version, edits, own }, { version: 24, edits: {},
+  assert.deepEqual({ version, edits, own }, { version: 26, edits: {},
     own: [{ id: 'eigen', category: 'conflict', text: 'Selbst' }, { id: 'alt-M01', category: 'motive', text: 'Mein Motiv' }, { id: 'alt-K01', category: 'conflict', text: 'Mein Konflikt' }, { id: 'alt-E01', category: 'growth', text: 'Meine Entwicklung' }] });
   assert.ok(news.added.length > 0 && news.removed.length > 0);
   assert.equal(newerRules({ ...c, narrative: news.narrative }), undefined);
@@ -245,10 +245,18 @@ test('Umstellung von Regelwerk 6: nur Entwicklung und ersetzte Kernsätze entfal
   assert.ok(narrativeEntries(c).every(e => e.category !== 'growth'));
 });
 
-test('Ähnliche Eigenschaften: jedes Paar einmal, im selben Abschnitt, nicht schon über die Würfel erkannt', () => {
-  const byId = new Map(traitsOf(method, full).map(trait => [trait.id, trait])), { sections } = rulesFor(method.version);
+test('Ähnliche Eigenschaften: jedes Paar einmal und nur vorhandene, gemeinsame Würfel allein schließen erst ab Regelwerk 25 nicht mehr aus', () => {
+  const byId = new Map(traitsOf(method, full).map(trait => [trait.id, trait]));
   assert.equal(new Set(similar.map(p => p.toSorted().join())).size, similar.length);
-  for (const [a, b] of similar) assert.ok(a !== b && Object.values(sections).some(ids => ids.includes(a) && ids.includes(b)) && !related(byId.get(a), byId.get(b)), `${a} ${b}`);
+  for (const [a, b] of similar) assert.ok(a !== b && byId.has(a) && byId.has(b), `${a} ${b}`);
+  // Fairness (H2) und Sexueller Ekel (K2) teilen vier Würfel, sagen aber Verschiedenes. Hedonismus (HE) und Leben im Augenblick (Z3) sagen fast dasselbe.
+  const shown = (version, ...top) => {
+    const results = Object.fromEntries([...byId.keys()].map(id => [id, top.includes(id) ? { sum: 54, level: 3 } : { sum: 32, level: 1 }])), sentences = Object.fromEntries([...byId.keys()].map(id => [id, 0]));
+    const found = answers(method, getRules(version), { instruments: full, results, sentences }).map(e => e.trait);
+    return top.filter(id => found.includes(id)).length;
+  };
+  assert.ok(related(byId.get('H2'), byId.get('K2')));
+  assert.deepEqual([shown(24, 'H2', 'K2'), shown(26, 'H2', 'K2'), shown(24, 'HE', 'Z3'), shown(26, 'HE', 'Z3')], [1, 2, 2, 1]);
 });
 
 test('Überzeugungen, Motive, Bedürfnisse, Selbstbild, Verhaltensmuster, Umgang, Liebe und Druck: je Eigenschaft und Stufe ein eigener Text, die alte Moral behält ihre Kernsätze', () => {

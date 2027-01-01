@@ -1,5 +1,10 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.19.0', date: '02.01.2027', points: [
+    'Die Erzähltexte wählen genauer aus: 24 Paare von Eigenschaften, die fast dasselbe sagen, erscheinen nicht mehr zusammen, zum Beispiel Hedonismus und Leben im Augenblick.',
+    '171 Paare, die Verschiedenes sagen, dürfen jetzt zusammen erscheinen, zum Beispiel Handwerk und Technik und Verwaltung. Auffällige Eigenschaften fehlen dadurch seltener.',
+    'Die Texte selbst bleiben gleich. Vorhandene Figuren behalten ihre Auswahl, bis du die neuen Erzählregeln übernimmst.',
+  ] },
   { version: '0.18.29', date: '01.01.2027', points: [
     'Auch die Beschreibungen bei Geheimnissen, Glück und Ehre sind neu formuliert: 126 von 248 Kernsätzen und Zusätzen und 7 der 18 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Damit sind alle vierzig Bereiche durchgesehen.',
     'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
