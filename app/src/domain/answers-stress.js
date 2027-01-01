@@ -9,7 +9,7 @@ E1: [[
 ], [
   'Wenn es gefährlich wird, bekomme ich Herzklopfen und halte mich zurück. Ist die Aufgabe wichtig, überwinde ich mich aber trotzdem.',
   'Gefährliche Orte und Arbeiten meide ich meistens. Wenn ich mich verletzen könnte, bitte ich oft jemand anderen, es zu übernehmen.',
-  'Schon ein lautes Geräusch oder eine steile Stelle bringt mich in Panik. Auch wenn andere mir versichern, dass wenig passieren kann, will ich nur weg.',
+  'Bei körperlicher Gefahr gerate ich in Panik und kann kaum noch überlegen. Auch wenn andere mir versichern, dass wenig passieren kann, will ich nur weg.',
 ]],
 E2: [[
   'Wenn eine wichtige Entscheidung bevorsteht, warte ich sie ruhig ab. Hängt sehr viel davon ab, schlafe ich in der Nacht davor allerdings etwas schlechter.',
@@ -61,7 +61,7 @@ P1: [[
   'Auch bei starkem Ärger überlege ich meistens, welche Folgen mein Handeln hat. Dass ich aus Kummer etwas Unkluges tue, kommt nur selten vor.',
   'Ich behalte meine Beherrschung, auch wenn ich wütend, hungrig oder verzweifelt bin. Selbst wenn mich etwas sehr lockt, warte ich, bis ich wieder klar denke.',
 ], [
-  'Wenn ich mich ärgere, sage oder tue ich leicht etwas Unüberlegtes. Bei wichtigen Dingen nehme ich mich jedoch zusammen.',
+  'In einem heftigen Streit sage ich leicht etwas, das mir später leidtut. Bei wichtigen Entscheidungen nehme ich mich jedoch zusammen.',
   'Bei Kummer oder Wut tue ich meistens das, was mir gleich Erleichterung bringt. Später wünsche ich mir oft, ich hätte damit noch gewartet.',
   'Sobald ich wütend oder traurig werde, handle ich, bevor ich darüber nachdenke. Auch wenn ich das schon oft bereut habe, tue ich es beim nächsten Mal wieder.',
 ]],
@@ -72,7 +72,7 @@ V1: [[
 ], [
   'Wenn ein Problem auftaucht, überlege ich mir eine Lösung und fange damit an. Zwischendurch mache ich allerdings auch Pausen, um mich zu erholen.',
   'Wenn es ein Problem gibt, beginne ich meistens noch am selben Tag mit der Lösung. Dabei gehe ich oft nach einem festen Plan vor.',
-  'Ich arbeite so lange an einem Problem, bis es gelöst ist. Auch wenn mehrere Versuche gescheitert sind und ich erschöpft bin, mache ich weiter.',
+  'Ich arbeite so lange an einem Problem, bis es gelöst ist, und lasse anderes dafür liegen. Auch wenn mehrere Versuche gescheitert sind, mache ich weiter.',
 ]],
 V2: [[
   'Wenn ich Sorgen habe, suche ich zuerst selbst nach einer Lösung. Bietet mir jemand einen guten Rat an, nehme ich ihn aber manchmal an.',
@@ -107,7 +107,7 @@ V5: [[
   'Bei einem Problem denke ich so angestrengt nach, dass ich wenig anderes wahrnehme. Auch wenn ich müde und hungrig bin, kreisen meine Gedanken weiter darum.',
 ], [
   'Wenn mich etwas bedrückt, suche ich mir eine Beschäftigung, die mir Freude macht. Am Abend denke ich allerdings oft doch wieder daran.',
-  'Wenn ich Sorgen habe, arbeite ich meistens viel oder höre mir Geschichten an. Oft träume ich dabei auch von einem schöneren Ort.',
+  'Wenn ich Sorgen habe, arbeite ich meistens viel oder träume von einem schöneren Ort. Oft schlafe ich dann auch länger als sonst.',
   'Ich fülle meinen Tag mit Arbeit, damit ich nicht an meine Sorgen denke. Auch wenn ich erschöpft bin, suche ich mir gleich die nächste Aufgabe.',
 ]],
 V6: [[
@@ -125,7 +125,7 @@ Y1: [[
   'Ich bleibe friedlich, wenn mich jemand reizt oder mir etwas misslingt. Auch wenn er mich anschreit oder schubst, erhebe ich weder Stimme noch Hand.',
 ], [
   'Wer mich provoziert, macht mich wütend, und das sage ich ihm deutlich. Manchmal atme ich aber auch tief durch und gehe weg.',
-  'Wenn mich jemand ärgert, schreie ich ihn meistens gleich an. Hört er dann nicht auf, schlage ich oft auch zu.',
+  'Wenn mich jemand ärgert, schreie ich ihn meistens gleich an. Auch wenn ich ein Spiel verliere, werde ich oft wütend und schlage auf Dinge ein.',
   'Wer mich provoziert, den schlage ich, sobald er in meiner Nähe ist. Auch wenn andere mich festhalten wollen, reiße ich mich los und mache weiter.',
 ]],
 KS5: [[
@@ -133,7 +133,7 @@ KS5: [[
   'Auch wenn mich jemand heftig kritisiert, antworte ich meistens sachlich. Meiner Stimme merkt man nur selten an, dass mich etwas beschäftigt.',
   'Ich spreche über Trauriges und Schlimmes im selben Ton wie über das Wetter. Auch wenn mein Gegenüber weint oder schreit, bleibt meine Stimme gleich.',
 ], [
-  'Wenn ich über meine Sorgen rede, werde ich angespannt und spreche schneller. Hört mir jemand freundlich zu, beruhige ich mich aber wieder.',
+  'Wenn ich über meine Sorgen rede oder kritisiert werde, sieht man mir die Anspannung an. Hört mir jemand freundlich zu, beruhige ich mich aber wieder.',
   'Wenn mich ein Gespräch aufregt, verspreche ich mich meistens oder gerate ins Stottern. Oft zittern mir dabei auch die Hände.',
   'Sobald ein Gespräch meine Gefühle berührt, fange ich an zu weinen und zu zittern. Auch wenn mich jemand trösten will, bringe ich lange keinen ganzen Satz heraus.',
 ]],
@@ -178,7 +178,7 @@ KV5: [[
   'Wenn ich mit jemandem uneins bin, gehe ich meistens noch am selben Tag auf ihn zu. Einen Ärger behalte ich nur selten für mich.',
   'Ich trage einen Streit offen aus und sage deutlich, worum es mir geht. Auch wenn der andere ausweicht oder weggeht, folge ich ihm und spreche weiter.',
 ], [
-  'Wenn ein Streit droht, versuche ich, die Stimmung zu beruhigen. Bei etwas Wichtigem sage ich aber trotzdem meine Meinung.',
+  'Wenn ein Streit droht, sage ich, dass unsere Ansichten gar nicht so verschieden sind. Bei etwas Wichtigem nenne ich aber trotzdem meine Meinung.',
   'Sobald andere zu streiten anfangen, schweige ich meistens oder verlasse den Raum. Dass ich anderer Meinung bin, behalte ich oft für mich.',
   'Wenn ein Streit beginnt, gehe ich weg oder verstecke mich. Auch wenn mir jemand unrecht tut, schweige ich, damit es ruhig bleibt.',
 ]],
@@ -206,7 +206,7 @@ KB1: [[
   'Eine Beleidigung lasse ich stehen und gehe weiter meiner Arbeit nach. Auch wenn jemand vor vielen Leuten meinen Ruf beschädigt, wehre ich mich nicht dagegen.',
 ], [
   'Wenn jemand schlecht über Leute spricht, die zu mir gehören, verteidige ich sie. Eine unbedachte Bemerkung nehme ich allerdings hin.',
-  'Wenn mich jemand beleidigt, verlange ich meistens gleich eine Entschuldigung. Über übles Gerede gegen meine Leute sehe ich nur selten hinweg.',
+  'Wenn mich jemand beleidigt, verlange ich meistens gleich eine Entschuldigung. Wenn ich zu üblem Gerede über meine Leute schweige, schäme ich mich oft dafür.',
   'Wer mich oder meine Leute beleidigt, den stelle ich zur Rede und fordere Genugtuung. Auch wenn es lange her ist und er mächtiger ist als ich, verzichte ich nicht darauf.',
 ]],
 };
