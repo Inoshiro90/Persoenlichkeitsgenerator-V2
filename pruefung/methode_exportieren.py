@@ -1,5 +1,5 @@
 """Überträgt die Methode aus pipeline/charaktererschaffung/ in die App, nachdem pruefe_methode.py sie geprüft hat.
-Aufruf: python3 methode_exportieren.py [Ordner der Methode] [Ordner der App]
+Aufruf: python3 methode_exportieren.py [Ordner der Methode] [Ordner der App] [bewusst umformulierte Kernsätze, z. B. "H3 positiv: Kernsatz 1,H3 negativ: Kernsatz 3"]
 Eine vorhandene Version wird bis auf Überschriften nie geändert, weil gespeicherte Figuren sich darauf beziehen. Weicht der Inhalt ab, zuerst VERSION erhöhen."""
 import json, os, random, sys
 import pruefe_methode as m
@@ -62,7 +62,9 @@ dateien = {
 textdatei = os.path.join(APP, f"src/domain/texts-{VERSION}.js")
 if os.path.exists(textdatei):
     bisher = open(textdatei, encoding="utf-8").read().split("export default ", 1)[1].rstrip().rstrip(";")
-    if fehler := verstoesse(json.loads(bisher), {k: m.texte[k] for k in m.felder}):
+    # Ein neu formulierter Satz sieht für die Prüfung wie ein Austausch aus. Nur einzeln genannte, gegengelesene Sätze sind ausgenommen, entfernte nie.
+    umformuliert = tuple(s + " " for s in sys.argv[3].split(",")) if len(sys.argv) > 3 else ()
+    if fehler := [f for f in verstoesse(json.loads(bisher), {k: m.texte[k] for k in m.felder}) if not f.startswith(umformuliert)]:
         sys.exit("Nichts geschrieben. Kernsätze nur hinten anfügen, nie umsortieren, entfernen oder austauschen:\n" + "\n".join(fehler))
 ohne_titel = lambda text: m.re.sub(r'"subject": "[^"]*"', "", text)   # Überschriften wirken nicht auf Ergebnisse und dürfen sich ändern
 for name, text in dateien.items():

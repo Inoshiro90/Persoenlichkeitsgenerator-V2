@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.18.1', date: '01.01.2027', points: [
+    'Die langen Beschreibungen beim Temperament sind neu formuliert: 558 von 800 Kernsätzen und Zusätzen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.18.0', date: '01.01.2027', points: [
     'Auch der Abschnitt „Unter Druck und im Streit“ hat jetzt eigene Texte: 138 Antworten auf die Frage, was die Figur tut, wenn es schwierig wird. Damit haben alle acht Abschnitte eigene Texte.',
     'Vorhandene Figuren behalten ihre Texte, bis du auf ihrer Seite die neuen Erzählregeln übernimmst.',
