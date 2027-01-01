@@ -176,7 +176,7 @@
 5. Ich brauche Tage, an denen ich nicht auf die Zeit achten muss.
    - leicht: Zu einem Fest komme ich allerdings pünktlich.
    - moderat: Häufig esse ich erst, wenn ich hungrig bin, egal wie spät es ist.
-   - stark: Auch wenn ich den Wochentag nicht weiß, fehlt mir nichts.
+   - stark: Auch wenn es schon Abend wird, beeile ich mich nicht.
 6. Ich brauche die Freiheit, meine Pläne kurz vorher noch zu ändern.
    - leicht: Auf einer langen Reise halte ich mich jedoch daran.
    - moderat: Üblicherweise verabrede ich mich, ohne eine genaue Zeit zu nennen.

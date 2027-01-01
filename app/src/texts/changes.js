@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.18.24', date: '01.01.2027', points: [
+    'Auch die Beschreibungen bei der Unentschlossenheit sind neu formuliert: 50 von 120 Kernsätzen und Zusätzen und 2 der 6 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.18.23', date: '01.01.2027', points: [
     'Auch die Beschreibungen beim Bedürfnis nach Eindeutigkeit sind neu formuliert: 178 von 328 Kernsätzen und Zusätzen und 14 der 30 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
     'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
