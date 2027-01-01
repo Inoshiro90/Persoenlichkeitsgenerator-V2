@@ -19,55 +19,55 @@
 
 - Mittel, leicht: Kennt den Sinn des eigenen Lebens, hat aber noch offene Fragen.
 - Mittel, moderat: Zweifelt selten am Sinn des eigenen Lebens und ist meistens erfüllt.
-- Mittel, stark: Spürt in jedem Augenblick mit grenzenloser Freude den Sinn des eigenen Lebens.
+- Mittel, stark: Ist auch in schweren Zeiten vom Sinn des eigenen Lebens begeistert.
 
-1. Ich weiß, welchen Sinn mein Leben hat.
+1. Ich bin jemand, der den Sinn seines Lebens kennt.
    - leicht: Einige Fragen dazu kann ich jedoch noch nicht beantworten.
    - moderat: Bevor ich etwas entscheide, überlege ich meistens, ob es dazu passt.
-   - stark: Jeden Augenblick spüre ich ihn mit grenzenloser Freude.
-2. Mein Leben hat eindeutig einen Sinn.
+   - stark: Auch an schweren Tagen spüre ich ihn deutlich.
+2. Ich halte mein Leben für eindeutig sinnvoll.
    - leicht: An traurigen Tagen denke ich allerdings kaum daran.
    - moderat: Nach einem Rückschlag zweifle ich selten daran.
-   - stark: Eine heilige Begeisterung erfüllt mich ganz und wird niemals enden.
-3. Ich weiß gut, was meinem Leben Bedeutung gibt.
+   - stark: Auch nach einem großen Unglück bin ich davon überzeugt.
+3. Ich sehe mich als jemanden, der weiß, was seinem Leben Bedeutung gibt.
    - leicht: Im Laufe der Zeit ändert sich trotzdem manches davon.
-   - moderat: Zufrieden und erfüllt bin ich deshalb fast jeden Tag.
-   - stark: Dafür würde ich jeden Schmerz mit Freude ertragen.
-4. Ich habe eine Lebensaufgabe entdeckt, die mich erfüllt.
-   - leicht: Etwas freie Zeit brauche ich daneben jedoch.
+   - moderat: Deshalb bin ich meistens zufrieden und erfüllt.
+   - stark: Auch viele Mühen nehme ich dafür mit Freude auf mich.
+4. Ich sehe mich als jemanden, der seine Lebensaufgabe gefunden hat.
+   - leicht: Etwas freie Zeit wünsche ich mir daneben jedoch auch.
    - moderat: Auch wenn sie mich viel Mühe kostet, bin ich gewöhnlich glücklich damit.
-   - stark: Für nichts anderes lebe ich, und jeder Atemzug gehört ihr.
-5. Ich weiß genau, wofür ich lebe.
+   - stark: Selbst wenn ich dafür auf vieles verzichte, begeistert sie mich.
+5. Ich bin jemand, der genau weiß, wofür er lebt.
    - leicht: Es jemandem zu erklären, fällt mir trotzdem schwer.
    - moderat: In der Regel freue ich mich beim Aufwachen auf das, was ich vorhabe.
-   - stark: Alles, was ich denke, fühle und tue, ist voller Begeisterung nur darauf gerichtet.
+   - stark: Auch bei kleinen Aufgaben denke ich mit Begeisterung daran.
 
 **Negative Seite: unerfüllt, ziellos, sinnentleert**
 
 - Mittel, leicht: Sieht kaum einen Sinn im eigenen Leben, freut sich aber über Kleinigkeiten.
 - Mittel, moderat: Lebt meistens ohne Ziel und überlässt vieles dem Zufall.
-- Mittel, stark: Findet in nichts auf der Welt eine Bedeutung.
+- Mittel, stark: Findet im eigenen Leben kaum eine Bedeutung, auch nicht in Erfolgen.
 
-1. Mein Leben kommt mir zufällig und beliebig vor.
-   - leicht: Einige schöne Stunden erlebe ich trotzdem.
+1. Ich halte mein Leben für zufällig und beliebig.
+   - leicht: Einige schöne Stunden gibt es darin trotzdem.
    - moderat: Was ich am nächsten Tag tun will, weiß ich oft nicht.
-   - stark: Es ist völlig leer, und nichts darin bedeutet mir etwas.
-2. Wozu mein Leben gut sein soll, ist mir ein Rätsel.
+   - stark: Auch wenn ich etwas erreiche, bedeutet es mir nicht viel.
+2. Ich sehe mein Leben als ein Rätsel ohne Lösung.
    - leicht: Für meine Freunde bin ich jedoch manchmal nützlich.
-   - moderat: Ein großes Vorhaben beginne ich selten.
-   - stark: Nichts, was ich tue, hat auch nur den geringsten Zweck.
-3. Ich lebe einfach von einem Tag zum nächsten.
-   - leicht: Über Kleinigkeiten freue ich mich allerdings.
+   - moderat: Ein großes Vorhaben beginne ich deshalb nur selten.
+   - stark: Auch wenn ich viel arbeite, erkenne ich darin keinen Zweck.
+3. Ich bin jemand, der von einem Tag zum nächsten lebt.
+   - leicht: Über Kleinigkeiten freue ich mich allerdings ab und zu.
    - moderat: Was ich tue, überlasse ich meistens dem Zufall.
-   - stark: Nichts davon hat für mich irgendeine Bedeutung.
-4. Wenn mich jemand fragt, was meinem Leben Bedeutung gibt, schweige ich ratlos.
+   - stark: Auch schöne Erlebnisse haben für mich kaum eine Bedeutung.
+4. Ich bin jemand, der nicht weiß, was seinem Leben Bedeutung gibt.
    - leicht: Was mir Freude macht, kann ich trotzdem sagen.
    - moderat: Ein festes Ziel habe ich normalerweise nicht.
-   - stark: Nichts hat jemals einen Wert für mich gehabt, und so wird es immer bleiben.
-5. Meine Tage sind mit Beschäftigungen gefüllt, die mir gleichgültig sind.
-   - leicht: Einige davon machen mir jedoch Spaß.
+   - stark: Auch wenn ich lange nachdenke, finde ich nichts Wertvolles daran.
+5. Ich finde, dass meine Tage mit unwichtigen Beschäftigungen gefüllt sind.
+   - leicht: Einige davon machen mir jedoch ein wenig Spaß.
    - moderat: Ein Vorhaben gebe ich üblicherweise bald wieder auf, weil ich nicht weiß, wohin es führen soll.
-   - stark: In mir ist alles leer, und nichts auf der Welt kann das ändern.
+   - stark: Auch ein großer Erfolg würde daran kaum etwas ändern.
 
 ### L2 Sinnsuche
 
@@ -75,55 +75,55 @@
 
 - Mittel, leicht: Sucht nach dem Sinn des Lebens, genießt aber auch den Alltag.
 - Mittel, moderat: Denkt und spricht häufig über den Sinn des Lebens.
-- Mittel, stark: Sucht rastlos und ohne Ende nach dem Sinn des Lebens.
+- Mittel, stark: Sucht nach dem Sinn des Lebens, auch unter großen Mühen.
 
-1. Ich suche nach etwas, das meinem Leben Sinn gibt, denn noch habe ich es nicht gefunden.
-   - leicht: Bis es so weit ist, genieße ich trotzdem den Tag.
-   - moderat: Vor dem Einschlafen denke ich fast immer über die Welt und meinen Platz darin nach.
-   - stark: Ich ziehe von Ort zu Ort und kann nirgends bleiben.
-2. Ich will unbedingt herausfinden, welchen Zweck mein Leben hat.
+1. Ich suche nach etwas, das meinem Leben Sinn gibt.
+   - leicht: Bis ich es gefunden habe, genieße ich trotzdem den Tag.
+   - moderat: Vor dem Einschlafen denke ich meistens über die Welt und meinen Platz darin nach.
+   - stark: Auch wenn ich dafür weit reisen muss, gebe ich nicht auf.
+2. Ich will herausfinden, welchen Zweck mein Leben hat.
    - leicht: Meine täglichen Pflichten vergesse ich dabei allerdings nicht.
-   - moderat: Mit anderen spreche ich häufig über solche Fragen.
-   - stark: Ich denke Tag und Nacht daran und komme niemals zur Ruhe.
-3. Ich suche ständig nach etwas, das mein Leben bedeutsam macht.
+   - moderat: Mit anderen spreche ich meistens gern über solche Fragen.
+   - stark: Auch nachts denke ich darüber nach und komme kaum zur Ruhe.
+3. Ich strebe nach etwas, das mein Leben bedeutsam macht.
    - leicht: Mit kleinen Freuden bin ich jedoch zeitweise auch zufrieden.
    - moderat: Von weisen Leuten lasse ich mir im Allgemeinen gern ihre Ansichten erklären.
-   - stark: Dafür würde ich sofort alles verlassen und nie wieder irgendwo bleiben.
-4. Ich glaube, dass es für mich eine Bestimmung gibt, und die will ich finden.
-   - leicht: Ich lasse mir trotzdem Zeit damit.
+   - stark: Auch mein Zuhause würde ich dafür verlassen.
+4. Ich will die Bestimmung finden, die es für mich gibt.
+   - leicht: Viel Zeit lasse ich mir trotzdem dabei.
    - moderat: Wenn sich etwas in meinem Leben ändert, frage ich mich für gewöhnlich, was es bedeutet.
-   - stark: Rastlos suche ich an jedem Ort der Welt danach und höre niemals auf.
-5. Die Frage, welchen Sinn das Leben hat, beschäftigt mich.
+   - stark: Auch nach langer vergeblicher Mühe suche ich weiter danach.
+5. Ich möchte wissen, welchen Sinn das Leben hat.
    - leicht: An Tagen, an denen ich viel zu tun habe, denke ich allerdings kaum daran.
    - moderat: Was Weise und Gelehrte darüber sagen, interessiert mich meistens sehr.
-   - stark: Solange ich keine Antwort habe, kann ich weder essen noch schlafen.
+   - stark: Auch beim Essen und beim Einschlafen beschäftigt mich diese Frage.
 
 **Negative Seite: wunschlos, fragenlos, sinnvergessen**
 
 - Mittel, leicht: Sucht keinen Sinn im Leben, denkt aber manchmal kurz darüber nach.
 - Mittel, moderat: Fragt sich selten, wozu das Leben gut ist.
-- Mittel, stark: Fragt niemals nach dem Sinn des Lebens.
+- Mittel, stark: Fragt auch in schweren Zeiten nicht nach dem Sinn des Lebens.
 
-1. Ich genieße mein Leben so, wie es gerade kommt.
+1. Ich möchte mein Leben so genießen, wie es gerade kommt.
    - leicht: Wenn mich jemand nach dem Warum fragt, überlege ich jedoch kurz.
    - moderat: Mit dem, was ich habe, bin ich gewöhnlich zufrieden.
-   - stark: Über einen tieferen Sinn habe ich noch nie nachgedacht.
-2. Mein Leben ist einfach da, so wie die Sonne und der Regen.
+   - stark: Auch in schweren Zeiten will ich nicht nach einem tieferen Sinn suchen.
+2. Ich möchte mein Leben hinnehmen wie die Sonne und den Regen.
    - leicht: Bei einer Beerdigung denke ich allerdings manchmal über seinen Zweck nach.
    - moderat: Was zu tun ist, erledige ich in der Regel, ohne nach dem Warum zu fragen.
-   - stark: Wozu es gut ist, habe ich mich noch keinen Augenblick gefragt.
-3. Mein Leben ist mir bedeutsam genug, so wie es ist.
+   - stark: Auch wenn andere darüber reden, will ich nicht wissen, wozu es gut ist.
+3. Ich will kein bedeutsameres Leben als das, das ich habe.
    - leicht: Auf eine neue Reise freue ich mich trotzdem.
-   - moderat: Ob es einen tieferen Sinn hat, frage ich mich in der Regel nicht.
-   - stark: Nach mehr werde ich niemals suchen, bis zu meinem Tod.
-4. Für mich genügt es, einfach am Leben zu sein.
+   - moderat: Ob es einen tieferen Sinn hat, frage ich mich selten.
+   - stark: Auch wenn mir etwas Trauriges geschieht, suche ich nicht nach mehr.
+4. Ich will einfach am Leben sein, das genügt mir.
    - leicht: Wenn mir jemand eine Bestimmung vorschlägt, höre ich ihm jedoch zu.
-   - moderat: Fragen nach dem großen Ganzen stelle ich mir oft wochenlang nicht.
-   - stark: Einen höheren Zweck brauche ich dafür niemals, auch nicht im größten Unglück.
-5. Mit der Frage nach dem Sinn meines Lebens habe ich abgeschlossen.
-   - leicht: Alle paar Jahre denke ich trotzdem noch einmal darüber nach.
+   - moderat: Fragen nach dem großen Ganzen stelle ich mir selten.
+   - stark: Auch im Unglück wünsche ich mir keinen höheren Zweck.
+5. Ich möchte mich mit der Frage nach dem Sinn nicht mehr beschäftigen.
+   - leicht: Nach einigen Jahren denke ich trotzdem wieder einmal darüber nach.
    - moderat: Um praktische Dinge kümmere ich mich meistens lieber.
-   - stark: Selbst auf dem Sterbebett werde ich sie mir nicht noch einmal stellen.
+   - stark: Auch im hohen Alter will ich sie mir nicht stellen.
 
 | **L1** Sinnerleben | **6 5 4 2 1 4 5 4 4** | 35 | +2 moderat positiv |
 
