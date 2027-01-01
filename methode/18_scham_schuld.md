@@ -27,207 +27,207 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Schämt sich nach eigenen Fehlern, fühlt sich bald aber wieder besser.
 - Mittel, moderat: Hält sich nach Fehlern meistens für schlecht und meidet die Blicke anderer.
-- Mittel, stark: Versteckt sich nach einem Fehler vor Scham für immer.
+- Mittel, stark: Versteckt sich nach Fehlern vor Scham, auch wenn andere verzeihen.
 
-1. Wenn ich eine Verabredung mit einem Freund vergesse, halte ich mich für rücksichtslos.
+1. Ich halte mich für rücksichtslos, wenn ich eine Verabredung mit einem Freund vergesse.
    - leicht: Nachdem wir darüber gesprochen haben, geht es mir jedoch besser.
    - moderat: Danach traue ich mich in der Regel nicht, ihn anzusehen.
-   - stark: Vor Scham wage ich mich wochenlang nicht mehr aus dem Haus.
-2. Etwas zu verstecken, das ich bei der Arbeit zerbrochen habe, beschämt mich so, dass ich dort aufhören möchte.
+   - stark: Auch wenn er mir verziehen hat, schäme ich mich noch dafür.
+2. Wenn ich bei der Arbeit etwas zerbreche und verstecke, finde ich, dass ich dort nicht mehr hingehöre.
    - leicht: Nach einer Weile gebe ich es allerdings zu.
    - moderat: Für gewöhnlich werde ich rot, sobald mich jemand darauf anspricht.
-   - stark: Nie wieder könnte ich dort jemandem in die Augen sehen.
-3. Misslingt mir eine Aufgabe, weil ich zu spät angefangen habe, fühle ich mich unfähig.
-   - leicht: Beim nächsten Erfolg vergesse ich das trotzdem.
+   - stark: Auch Wochen später kann ich den anderen kaum in die Augen sehen.
+3. Ich halte mich für unfähig, wenn mir eine Aufgabe misslingt, weil ich zu spät angefangen habe.
+   - leicht: Beim nächsten Erfolg vergesse ich das trotzdem wieder.
    - moderat: Damit mich niemand auslacht, spreche ich meistens nicht darüber.
-   - stark: Dann glaube ich, dass mich ausnahmslos alle verachten und verspotten.
-4. Beschuldigt man jemand anderen für meinen Fehler, schweige ich beschämt und gehe ihm aus dem Weg.
-   - leicht: Später sage ich ihm jedoch die Wahrheit.
+   - stark: Auch wenn mich andere trösten, glaube ich, dass sie mich verachten.
+4. Ich bin jemand, der beschämt schweigt, wenn ein anderer für meinen Fehler beschuldigt wird.
+   - leicht: Später sage ich ihm jedoch meistens die Wahrheit.
    - moderat: Mein Gesicht wird gewöhnlich heiß, wenn ich seinen Namen höre.
-   - stark: Müsste ich ihm noch einmal begegnen, könnte ich diese Schande nicht ertragen.
-5. Verletze ich beim Spielen aus Versehen einen Freund, fühle ich mich zu ungeschickt für alles.
+   - stark: Auch nach langer Zeit gehe ich ihm noch aus dem Weg.
+5. Ich halte mich für ungeschickt, wenn ich beim Spielen aus Versehen einen Freund verletze.
    - leicht: Wenn er selbst darüber lacht, vergeht das allerdings.
    - moderat: Weiter mitmachen will ich danach in der Regel nicht.
-   - stark: Nie wieder spreche ich ihn an, so sehr schäme ich mich.
-6. Ein Tier aus Versehen zu verletzen, gibt mir das Gefühl, schrecklich zu sein.
+   - stark: Auch wenn er es längst vergessen hat, ist es mir peinlich.
+6. Ich finde mich schrecklich, wenn ich aus Versehen ein Tier verletze.
    - leicht: Wenn es sich erholt, urteile ich trotzdem milder über mich.
-   - moderat: Anderen erzähle ich davon meistens nichts.
-   - stark: Meiner Meinung nach sollte mir jeder ins Gesicht spucken.
-7. Nach einem unerwartet schlechten Prüfungsergebnis komme ich mir dumm vor.
-   - leicht: Auf anderen Gebieten kenne ich mich jedoch aus.
+   - moderat: Anderen erzähle ich meistens nichts von diesem Unfall.
+   - stark: Auch wenn mich niemand gesehen hat, schäme ich mich sehr.
+7. Ich halte mich für dumm, wenn ich in einer Prüfung unerwartet schlecht abschneide.
+   - leicht: Auf anderen Gebieten kenne ich mich jedoch gut aus.
    - moderat: Damit niemand darüber lacht, verschweige ich es oft.
-   - stark: Mit dieser Schande kann ich mich nirgends mehr zeigen.
-8. Habe ich schlecht über einen abwesenden Freund geredet, komme ich mir niederträchtig vor.
+   - stark: Auch wenn es vielen so ging, zeige ich mich danach ungern.
+8. Ich halte mich für niederträchtig, wenn ich schlecht über einen abwesenden Freund geredet habe.
    - leicht: Sobald ich mich bei ihm entschuldigt habe, geht es mir allerdings besser.
    - moderat: Beim nächsten Treffen bin ich normalerweise unsicher und wortkarg.
-   - stark: Vor lauter Scham gehe ich ihm und allen anderen für immer aus dem Weg.
-9. Werde ich für einen großen Fehler getadelt, möchte ich mich verstecken.
+   - stark: Auch wenn er nichts davon weiß, weiche ich seinen Blicken aus.
+9. Ich bin jemand, der sich am liebsten verstecken möchte, wenn er für einen großen Fehler getadelt wird.
    - leicht: Nach einer Weile kann ich den anderen trotzdem wieder ins Gesicht sehen.
-   - moderat: Besonders unangenehm ist es mir häufig, wenn andere dabei zuhören.
-   - stark: Dann schäme ich mich so sehr, dass ich nie mehr unter Leute gehen will.
-10. Läuft mir ein Tier weg, auf das ich aufpassen sollte, halte ich mich für unfähig.
+   - moderat: Besonders unangenehm ist es mir häufig, wenn jemand dabei zuhört.
+   - stark: Auch Wochen danach bleibe ich deshalb lieber allein.
+10. Ich halte mich für unfähig, wenn mir ein Tier wegläuft, auf das ich aufpassen sollte.
    - leicht: Wenn ich es wiederfinde, vergeht dieses Gefühl jedoch.
    - moderat: Dem Besitzer kann ich üblicherweise kaum ins Gesicht schauen.
-   - stark: Vor Scham verlasse ich noch in derselben Nacht für immer den Ort.
-11. Auf einer Feier etwas zu beschmutzen, ist mir so peinlich, dass ich gern woanders wäre.
-   - leicht: Wenn der Gastgeber darüber lacht, geht es mir allerdings besser.
+   - stark: Auch wenn er mir keine Vorwürfe macht, würde ich am liebsten wegziehen.
+11. Ich bin jemand, dem es sehr peinlich ist, auf einer Feier etwas zu beschmutzen.
+   - leicht: Wenn der Gastgeber darüber lacht, fühle ich mich allerdings besser.
    - moderat: Danach sitze ich im Allgemeinen still in einer Ecke.
-   - stark: Noch Jahre später schäme ich mich dafür so sehr, dass ich zu keinem Fest mehr gehe.
+   - stark: Auch wenn es kaum jemand bemerkt hat, möchte ich gleich nach Hause gehen.
 
 **Negative Seite: locker, unbeschämt, schmerzbefreit**
 
 - Mittel, leicht: Mag sich auch nach eigenen Fehlern, will es aber besser machen.
 - Mittel, moderat: Schämt sich selten für Fehler und spricht offen darüber.
-- Mittel, stark: Schämt sich für keinen Fehler, egal wer dabei zusieht.
+- Mittel, stark: Schämt sich kaum für Fehler, auch wenn andere zusehen.
 
-1. Auch nach einer vergessenen Verabredung halte ich mich für einen guten Freund.
+1. Ich halte mich auch nach einer vergessenen Verabredung für einen guten Freund.
    - leicht: Beim nächsten Mal bin ich allerdings pünktlich.
-   - moderat: Vorwürfe deswegen sind mir fast immer gleichgültig.
-   - stark: Auch wenn es hundertmal geschieht, schäme ich mich nicht im Geringsten.
-2. Zerbricht mir bei der Arbeit etwas und ich verstecke es, arbeite ich unbeschwert weiter.
+   - moderat: Vorwürfe, die mir deswegen jemand macht, sind mir meistens gleichgültig.
+   - stark: Auch wenn es mehrmals geschieht, schäme ich mich kaum dafür.
+2. Ich sehe mich auch dann als tüchtig, wenn ich bei der Arbeit etwas zerbreche und verstecke.
    - leicht: Wenn mich jemand danach fragt, gebe ich es jedoch zu.
-   - moderat: Rot werde ich dabei selten.
-   - stark: Selbst wenn alles herauskommt, werde ich kein bisschen rot.
-3. Scheitere ich, weil ich zu spät angefangen habe, vertraue ich trotzdem auf mein Können.
-   - leicht: In Zukunft beginne ich allerdings früher.
+   - moderat: Rot werde ich deswegen nur selten vor anderen.
+   - stark: Auch wenn es herauskommt, blicke ich den Leuten ruhig ins Gesicht.
+3. Ich halte mich für fähig, auch wenn ich etwas zu spät angefangen habe und scheitere.
+   - leicht: In Zukunft beginne ich allerdings etwas früher.
    - moderat: Von einem Fehlschlag erzähle ich für gewöhnlich ganz offen.
-   - stark: Auch wenn ich tausendmal versage und mich alle auslachen, spüre ich keine Scham.
-4. Jemandem, der für meinen Fehler beschuldigt wird, sehe ich offen in die Augen.
+   - stark: Auch wenn mich andere auslachen, schäme ich mich nicht dafür.
+4. Ich bin jemand, der einem anderen offen in die Augen sieht, wenn dieser für meinen Fehler beschuldigt wird.
    - leicht: Zum Trost lade ich ihn danach jedoch zum Essen ein.
    - moderat: Wenn etwas peinlich ist, lächle ich meistens nur.
-   - stark: Auch wenn alle die Wahrheit erfahren, schäme ich mich keinen Augenblick.
-5. Trotz eines Missgeschicks, bei dem sich ein Freund verletzt, halte ich mich für geschickt.
+   - stark: Auch wenn die Wahrheit bekannt wird, werde ich nicht verlegen.
+5. Ich halte mich für geschickt, auch wenn sich ein Freund durch mein Missgeschick verletzt.
    - leicht: Beim nächsten Versuch passe ich allerdings besser auf.
    - moderat: Über meine Fehler lache ich in der Regel.
-   - stark: Dass mich alle deswegen beschimpfen, ist mir niemals peinlich.
-6. Auch wenn ich aus Versehen ein Tier verletze, mag ich mich genauso wie vorher.
-   - leicht: Leid tut es mir trotzdem.
+   - stark: Auch wenn er mich deswegen beschimpft, ist es mir kaum peinlich.
+6. Ich finde mich auch dann liebenswert, wenn ich aus Versehen ein Tier verletzt habe.
+   - leicht: Es tut mir trotzdem leid, dass es passiert ist.
    - moderat: Ein schlechtes Gewissen habe ich deswegen selten.
-   - stark: Selbst wenn es eine ganze Herde wäre, würde ich mich für nichts schämen.
-7. Trotz einer schlechten Prüfung halte ich mich weiter für klug.
-   - leicht: Vor der nächsten lerne ich jedoch mehr.
-   - moderat: Mein Ergebnis erzähle ich gewöhnlich jedem und lache darüber.
-   - stark: Selbst wenn ich von tausend Leuten der Letzte bin, gehe ich stolz hinaus.
-8. Einem Freund, über den ich schlecht geredet habe, begegne ich ganz unbefangen.
+   - stark: Auch wenn mich jemand dabei gesehen hat, schäme ich mich nicht.
+7. Ich halte mich für klug, auch wenn ich in einer Prüfung schlecht war.
+   - leicht: Vor der nächsten lerne ich jedoch etwas mehr.
+   - moderat: Mein Ergebnis erzähle ich gewöhnlich anderen und lache darüber.
+   - stark: Auch wenn die meisten besser waren, gehe ich stolz hinaus.
+8. Ich bin jemand, der einem Freund unbefangen begegnet, auch nachdem er schlecht über ihn geredet hat.
    - leicht: Vor ihm wiederholen würde ich es allerdings nicht.
-   - moderat: Verlegen werde ich dabei selten.
-   - stark: Auch wenn er alles weiß, spüre ich keine Spur von Scham.
-9. Tadelt man mich für einen großen Fehler, bleibe ich ruhig stehen und höre zu.
-   - leicht: Angenehm ist es mir trotzdem nicht.
+   - moderat: Verlegen werde ich bei einem solchen Treffen selten.
+   - stark: Selbst wenn man ihm davon erzählt hat, schäme ich mich kaum.
+9. Ich bin jemand, der ruhig zuhört, wenn man ihn für einen großen Fehler tadelt.
+   - leicht: Angenehm ist mir ein solches Gespräch trotzdem nicht.
    - moderat: Laute Vorwürfe bringen mich in der Regel nicht in Verlegenheit.
-   - stark: Man könnte mich vor der ganzen Stadt beschimpfen, und ich würde nur gähnen.
-10. Auch wenn mir ein Tier weggelaufen ist, traue ich mir zu, weiter auf Tiere aufzupassen.
+   - stark: Auch wenn viele Leute dabei sind, möchte ich mich nicht verstecken.
+10. Ich halte mich für zuverlässig im Umgang mit Tieren, auch wenn mir eines weggelaufen ist.
    - leicht: Ob das Tor geschlossen ist, prüfe ich danach jedoch zweimal.
-   - moderat: Vorwürfe deswegen berühren mich selten.
-   - stark: Selbst wenn keines mehr da wäre, würde ich mich vor niemandem schämen.
-11. Habe ich auf einer Feier etwas beschmutzt, feiere ich vergnügt weiter.
+   - moderat: Vorwürfe des Besitzers machen mich nur selten verlegen.
+   - stark: Auch wenn es verschwunden bleibt, schäme ich mich vor niemandem.
+11. Ich bin jemand, der auf einer Feier vergnügt weitermacht, auch wenn er etwas beschmutzt hat.
    - leicht: Mit einem Lappen wische ich es vorher allerdings kurz ab.
    - moderat: Dass mich dabei jemand vorwurfsvoll ansieht, stört mich in der Regel nicht.
-   - stark: Auch wenn alle auf mich zeigen, ist mir das überhaupt nicht peinlich.
+   - stark: Auch wenn mehrere Gäste auf mich zeigen, ist mir das nicht peinlich.
 
 ### T2 Schuldgefühl
 
 **Positive Seite: einsichtig, reumütig, sühnebesessen**
 
-- Mittel, leicht: Will eigene Fehler wiedergutmachen, aber nicht jede Kleinigkeit.
+- Mittel, leicht: Will eigene Fehler wiedergutmachen, nimmt Kleinigkeiten aber nicht so genau.
 - Mittel, moderat: Bereut eigene Fehler meistens schnell und entschuldigt sich.
-- Mittel, stark: Ruht nicht, bis jeder noch so kleine Schaden wiedergutgemacht ist.
+- Mittel, stark: Sucht nach Wiedergutmachung, auch wenn der Schaden klein oder längst vergeben ist.
 
-1. Habe ich eine Verabredung mit einem Freund vergessen, will ich es so bald wie möglich wiedergutmachen.
+1. Ich bin jemand, der eine vergessene Verabredung mit einem Freund bald wiedergutmachen will.
    - leicht: Bei einer kleinen Verspätung ist mir das jedoch nicht so wichtig.
    - moderat: Eine Entschuldigung bekommt er oft noch am selben Tag.
-   - stark: Ich gebe nicht auf, bis er mir vollständig verziehen hat, auch wenn es Jahre dauert.
-2. Zerbreche ich bei der Arbeit etwas und verstecke es, bin ich unruhig, bis es repariert ist.
+   - stark: Auch wenn er mir längst verziehen hat, suche ich nach einem Ausgleich.
+2. Ich bin jemand, der unruhig wird, wenn er bei der Arbeit etwas zerbrochen und versteckt hat.
    - leicht: Bei etwas Wertlosem ist mir das allerdings nicht so wichtig.
    - moderat: Nach kurzer Zeit gestehe ich es meistens.
-   - stark: Den Schaden ersetze ich jedes Mal hundertfach, auch wenn er winzig ist.
-3. Für eine Aufgabe, die misslingt, weil ich zu spät angefangen habe, verdiene ich Tadel.
+   - stark: Auch einen winzigen Schaden will ich mehrfach ersetzen.
+3. Ich finde, dass ich Tadel verdiene, wenn ich eine Aufgabe zu spät anfange und sie misslingt.
    - leicht: Beschimpfen sollte man mich deswegen trotzdem nicht.
    - moderat: Ich bereue es normalerweise sehr und entschuldige mich.
-   - stark: Danach arbeite ich Tag und Nacht, bis alles vollkommen in Ordnung ist.
-4. Wird jemand anderes für meinen Fehler beschuldigt, bin ich unglücklich und will es richtigstellen.
+   - stark: Auch wenn niemand es verlangt, arbeite ich danach viele Stunden zusätzlich.
+4. Ich halte mich für verpflichtet, es richtigzustellen, wenn jemand anderes für meinen Fehler beschuldigt wird.
    - leicht: Zuerst muss ich dafür jedoch etwas Mut sammeln.
-   - moderat: Die Wahrheit sage ich fast immer noch am gleichen Tag.
-   - stark: Keinen Augenblick ruhe ich, bis jeder Einzelne weiß, dass ich es war.
-5. Hat sich ein Freund durch mein Versehen verletzt, entschuldige ich mich und kümmere mich um ihn.
+   - moderat: Die Wahrheit sage ich meistens noch am gleichen Tag.
+   - stark: Selbst wenn mir dadurch Nachteile entstehen, finde ich sonst keine Ruhe.
+5. Wenn ich einen Freund aus Versehen verletze, finde ich, dass ich mich um ihn kümmern muss.
    - leicht: Bei einem kleinen Kratzer mache ich mir allerdings keine Vorwürfe.
    - moderat: Dass ich nicht vorsichtiger war, bereue ich häufig noch am nächsten Tag.
-   - stark: Tag und Nacht bleibe ich an seinem Bett, bis er vollkommen gesund ist.
-6. Es tut mir leid, wenn ich aus Unachtsamkeit ein Tier verletze.
-   - leicht: Rückgängig machen kann ich es jedoch nicht mehr.
-   - moderat: Üblicherweise versorge ich seine Wunde, so gut ich kann, und mache mir Vorwürfe.
-   - stark: Ich pflege es, bis es vollkommen gesund ist, egal wie lange es dauert.
-7. Wenn ich in einer Prüfung schlecht bin, denke ich, dass ich mehr hätte lernen sollen.
+   - stark: Auch wenn die Wunde längst verheilt ist, bringe ich ihm noch Geschenke.
+6. Ich sehe mich als jemanden, dem es leidtut, wenn er aus Unachtsamkeit ein Tier verletzt.
+   - leicht: Ändern kann ich es danach jedoch nicht mehr.
+   - moderat: Üblicherweise versorge ich seine Wunde und mache mir Vorwürfe.
+   - stark: Auch wenn es lange dauert, pflege ich es wieder gesund.
+7. Ich finde, dass ich mehr hätte lernen sollen, wenn ich in einer Prüfung schlecht bin.
    - leicht: Besonders leicht war sie allerdings auch nicht.
-   - moderat: Im Allgemeinen bereue ich dann jede Stunde, in der ich faul war.
-   - stark: Danach lerne ich ohne jede Pause, bis ich keinen einzigen Fehler mehr mache.
-8. Nachdem ich schlecht über einen Freund geredet habe, entschuldige ich mich und erzähle Gutes über ihn.
+   - moderat: Im Allgemeinen bereue ich dann die Stunden, in denen ich faul war.
+   - stark: Auch wenn ich müde bin, übe ich danach bis in die Nacht.
+8. Ich finde, dass ich mich entschuldigen muss, wenn ich schlecht über einen Freund geredet habe.
    - leicht: Wenn er nichts davon erfahren hat, schweige ich jedoch manchmal.
    - moderat: Für gewöhnlich bereue ich es, sobald ich wieder allein bin.
-   - stark: Ich gehe zu jedem Einzelnen, der es gehört hat, auch bis ans Ende der Welt.
-9. Nach einem großen Fehler denke ich, dass ich besser hätte arbeiten müssen.
-   - leicht: Alles vorhersehen konnte ich allerdings nicht.
+   - stark: Auch denen, die es nur gehört haben, erzähle ich danach Gutes über ihn.
+9. Ich finde nach einem großen Fehler, dass ich besser hätte arbeiten müssen.
+   - leicht: Manches davon konnte ich allerdings nicht vorhersehen.
    - moderat: Ich bereue ihn meistens sehr und gebe ihn offen zu.
-   - stark: Ich höre erst auf, wenn der letzte Rest davon ausgeglichen ist.
-10. Ist mir ein Tier weggelaufen, nehme ich mir vor, in Zukunft besser aufzupassen.
-   - leicht: Ein wenig Pech war trotzdem dabei.
-   - moderat: Den Besitzer bitte ich gewöhnlich sofort um Verzeihung.
-   - stark: Ich suche es Tag und Nacht, bis ich es gefunden habe.
-11. Wenn ich auf einer Feier etwas beschmutze, bleibe ich länger und helfe beim Saubermachen.
+   - stark: Auch wenn der Schaden behoben ist, suche ich nach einem Ausgleich.
+10. Ich bin jemand, der sich vornimmt, besser aufzupassen, wenn ihm ein Tier weggelaufen ist.
+   - leicht: Ein wenig Pech war nach meiner Ansicht trotzdem dabei.
+   - moderat: Den Besitzer bitte ich gewöhnlich gleich um Verzeihung.
+   - stark: Auch wenn andere aufgeben, suche ich es noch tagelang.
+11. Ich halte mich für verpflichtet, beim Saubermachen zu helfen, wenn ich auf einer Feier etwas beschmutze.
    - leicht: Bei einem winzigen Tropfen ist mir das allerdings nicht so wichtig.
    - moderat: Am nächsten Tag entschuldige ich mich in der Regel noch einmal mit einem Geschenk.
-   - stark: Ich gehe erst, wenn das ganze Haus sauberer ist als vorher.
+   - stark: Auch wenn der Gastgeber mich nach Hause schickt, bleibe ich bis zuletzt.
 
 **Negative Seite: leichtherzig, drückebergerisch, verstockt**
 
 - Mittel, leicht: Bereut eigene Fehler kaum, passt danach aber etwas besser auf.
 - Mittel, moderat: Verschweigt eigene Fehler meistens und geht Gesprächen darüber aus dem Weg.
-- Mittel, stark: Bereut niemals etwas und macht keinen Schaden wieder gut.
+- Mittel, stark: Bereut eigene Fehler nicht, auch wenn andere darunter leiden.
 
-1. Nach einer vergessenen Verabredung mache ich einfach weiter wie immer.
+1. Ich bin jemand, der nach einer vergessenen Verabredung einfach weitermacht wie sonst.
    - leicht: Fragt mich der andere danach, entschuldige ich mich jedoch.
    - moderat: Muss ich dann etwas erklären, gehe ich ihm meistens aus dem Weg.
-   - stark: Eine Entschuldigung bekommt dafür niemals jemand von mir.
-2. Obwohl ich bei der Arbeit etwas beschädigt und es verschwiegen habe, schlafe ich gut.
+   - stark: Auch wenn er lange gewartet hat, bereue ich es nicht.
+2. Ich sehe mich als jemanden, der gut schläft, auch wenn er bei der Arbeit einen Schaden verschwiegen hat.
    - leicht: Beim nächsten Mal bin ich allerdings vorsichtiger.
    - moderat: Sobald jemand nach dem Schuldigen sucht, verschwinde ich meistens unauffällig.
-   - stark: Selbst nach vielen Jahren gebe ich es nicht zu und ersetze nichts.
-3. Tadel für eine Aufgabe, mit der ich zu spät begonnen habe, fände ich übertrieben.
+   - stark: Auch nach vielen Jahren gebe ich es nicht zu.
+3. Ich finde, dass ich keinen Tadel verdiene, auch wenn ich eine Aufgabe zu spät begonnen habe.
    - leicht: Einen freundlichen Hinweis nehme ich jedoch an.
    - moderat: Einem Gespräch darüber gehe ich oft aus dem Weg.
-   - stark: Nachholen oder verbessern würde ich sie niemals, egal wer es verlangt.
-4. Bekommt jemand anderes für meinen Fehler Ärger, bin ich froh, dass es mich nicht getroffen hat.
+   - stark: Auch wenn man es von mir verlangt, hole ich sie nicht nach.
+4. Ich finde, dass ich Glück habe, wenn jemand anderes für meinen Fehler Ärger bekommt.
    - leicht: Ein wenig unangenehm ist es mir trotzdem.
    - moderat: Dass ich es war, sage ich normalerweise niemandem.
-   - stark: Selbst wenn er dafür ins Gefängnis kommt, schweige ich und bereue nichts.
-5. Verletzt sich ein Freund beim Spielen mit mir, spiele ich einfach weiter.
-   - leicht: Eine kurze Pause bekommt er allerdings.
-   - moderat: Um eine Entschuldigung drücke ich mich fast immer.
-   - stark: Selbst wenn er nie wieder gesund wird, tut es mir nicht leid.
-6. Ein Tier, das ich aus Versehen verletzt habe, vergesse ich sofort wieder.
+   - stark: Auch wenn er hart bestraft wird, schweige ich.
+5. Ich sehe mich als jemanden, der weiterspielt, auch wenn sich ein Freund dabei verletzt.
+   - leicht: Eine kurze Pause bekommt er allerdings von mir.
+   - moderat: Um eine Entschuldigung drücke ich mich meistens.
+   - stark: Selbst wenn er lange Schmerzen hat, habe ich kein schlechtes Gewissen.
+6. Ich bin jemand, der es bald vergisst, wenn er aus Versehen ein Tier verletzt hat.
    - leicht: Liegt es mitten auf dem Weg, trage ich es jedoch zur Seite.
    - moderat: Bevor mich jemand zur Rede stellt, verschwinde ich üblicherweise schnell.
-   - stark: Reue empfinde ich niemals, weder dafür noch für irgendetwas anderes.
-7. Bei einer schlechten Prüfung freue ich mich, dass ich mir das Lernen erspart habe.
+   - stark: Auch wenn der Besitzer traurig ist, bereue ich nichts.
+7. Ich finde, dass ich mir bei einer schlechten Prüfung wenigstens das Lernen erspart habe.
    - leicht: Ein wenig vorbereiten hätte ich mich trotzdem können.
    - moderat: Fragt mich jemand nach dem Ergebnis, weiche ich meistens aus.
-   - stark: Selbst wenn ich in jeder durchfalle, bereue ich überhaupt nichts.
-8. Dass ich schlecht über einen Freund geredet habe, verschweige ich und tue es bald wieder.
+   - stark: Auch wenn ich mehrmals durchfalle, bereue ich das kaum.
+8. Ich bin jemand, der es für sich behält, wenn er schlecht über einen Freund geredet hat.
    - leicht: Etwas wirklich Schlimmes erfinde ich dabei allerdings nicht.
    - moderat: Wenn er Verdacht schöpft, wechsle ich gewöhnlich schnell das Thema.
-   - stark: Eine Entschuldigung bekommt er niemals, auch wenn unsere Freundschaft daran zerbricht.
-9. Auch nach einem großen Fehler arbeite ich so weiter wie vorher.
+   - stark: Auch wenn er sehr gekränkt ist, entschuldige ich mich nicht.
+9. Ich sehe mich als jemanden, der auch nach einem großen Fehler so weiterarbeitet wie vorher.
    - leicht: Genau denselben möchte ich jedoch nicht noch einmal machen.
    - moderat: Sobald jemand mit mir darüber sprechen will, bin ich häufig verschwunden.
-   - stark: Selbst wenn dadurch alles einstürzt, bereue ich nichts und ersetze nichts.
-10. Auch wenn mir schon einmal ein Tier weggelaufen ist, passe ich genauso auf wie bisher.
+   - stark: Auch wenn anderen dadurch ein Schaden entsteht, ersetze ich ihn nicht.
+10. Ich finde, dass ich gut genug auf Tiere aufpasse, auch wenn mir eines weggelaufen ist.
    - leicht: Das Tor schließe ich danach jedoch etwas sorgfältiger.
-   - moderat: Wenn es gesucht wird, finde ich im Allgemeinen eine Ausrede, um nicht mitzugehen.
-   - stark: Von mir aus kann jedes verhungern oder erfrieren, leid tut es mir nicht.
-11. Was ich auf einer Feier beschmutze, sollen die Gastgeber selbst sauber machen.
-   - leicht: Darauf hinweisen würde ich sie allerdings.
+   - moderat: Wenn es gesucht wird, habe ich im Allgemeinen eine Ausrede, um nicht mitzugehen.
+   - stark: Auch wenn es verloren bleibt, bereue ich nichts.
+11. Ich finde, dass ich nicht putzen muss, wenn ich auf einer Feier etwas beschmutze.
+   - leicht: Auf den Fleck hinweisen würde ich die Gastgeber allerdings.
    - moderat: Für gewöhnlich gehe ich danach nach Hause, ohne dass es jemand merkt.
-   - stark: Selbst wenn alles für immer verdorben ist, hebe ich keinen Krümel auf.
+   - stark: Selbst wenn etwas Teures verdorben ist, ersetze ich es nicht.
 
 ### T3 Schuld abwälzen
 
@@ -235,103 +235,103 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Gibt anderen die Schuld an eigenen Fehlern, zweifelt aber etwas daran.
 - Mittel, moderat: Macht für eigene Fehler meistens andere Leute verantwortlich.
-- Mittel, stark: Sieht die Schuld für jeden eigenen Fehler immer bei anderen.
+- Mittel, stark: Sieht die Schuld bei anderen, auch wenn vieles dagegen spricht.
 
-1. Vergesse ich eine Verabredung, hat mich jemand anderes abgelenkt.
-   - leicht: Daran denken hätte ich trotzdem können.
-   - moderat: Ich nenne meistens sofort einen, der mich aufgehalten hat.
-   - stark: An mir selbst hat es noch nie gelegen, kein einziges Mal.
-2. Zerbricht mir bei der Arbeit etwas, war es schlecht gemacht.
-   - leicht: Sehr vorsichtig war ich allerdings nicht.
+1. Ich halte mich für unschuldig, wenn mich jemand abgelenkt hat und ich eine Verabredung vergesse.
+   - leicht: Von selbst daran denken hätte ich trotzdem können.
+   - moderat: Ich nenne meistens schnell jemanden, der mich aufgehalten hat.
+   - stark: Auch wenn mir das oft passiert, sehe ich den Grund bei anderen.
+2. Ich halte mich für vorsichtig, auch wenn mir bei der Arbeit etwas Schlechtgemachtes zerbricht.
+   - leicht: Besonders behutsam war ich allerdings manchmal nicht.
    - moderat: Die Schuld gebe ich gewöhnlich dem, der es hergestellt hat.
-   - stark: An mir liegt so etwas niemals, kein einziges Mal.
-3. Aufgaben misslingen mir nur, weil der Tag zu kurz ist.
+   - stark: Auch wenn es vorher heil war, suche ich den Fehler nicht bei mir.
+3. Ich finde, dass mir Aufgaben nur misslingen, weil der Tag zu kurz ist.
    - leicht: Etwas früher anfangen hätte ich jedoch können.
    - moderat: In der Regel hat mich außerdem jemand bei der Arbeit gestört.
-   - stark: Mit mir selbst hat das nie etwas zu tun, auch nicht beim hundertsten Mal.
-4. Beschuldigt man jemand anderen für meinen Fehler, denke ich, dass er ohnehin unbeliebt war.
+   - stark: Auch wenn es mehrmals geschieht, halte ich das für den Grund.
+4. Ich halte mich für kaum schuldig, wenn jemand Unbeliebtes für meinen Fehler Ärger bekommt.
    - leicht: Ein wenig leid tut er mir trotzdem.
    - moderat: Oft sage ich mir, dass er bestimmt auch etwas falsch gemacht hat.
-   - stark: Schuld daran ist er immer selbst, niemals ich.
-5. Wer sich beim Spielen durch mich verletzt, hätte besser ausweichen sollen.
-   - leicht: Beim Aufstehen helfe ich ihm allerdings.
+   - stark: Auch wenn ich die Wahrheit kenne, sehe ich die Ursache bei ihm.
+5. Ich halte mich für unschuldig, wenn sich jemand beim Spielen mit mir verletzt, statt auszuweichen.
+   - leicht: Beim Aufstehen helfe ich ihm allerdings gern.
    - moderat: Unachtsam war meiner Meinung nach meistens der andere.
-   - stark: Selbst wenn alle etwas anderes gesehen haben, lag es allein an ihm.
-6. Ein Tier, das ich aus Versehen verletze, hätte nicht dort sein dürfen.
+   - stark: Auch wenn Zuschauer mir widersprechen, bleibe ich bei dieser Ansicht.
+6. Ich finde, dass ich nichts dafür kann, wenn ich ein Tier verletze, das im Weg ist.
    - leicht: Unnötig quälen will ich es jedoch nicht.
    - moderat: Schuld hat normalerweise der, der darauf aufpassen sollte.
-   - stark: Verantwortlich ist dafür immer sein Besitzer und niemals ich.
-7. Dass ich in einer Prüfung schlecht bin, liegt nur daran, dass mich der Prüfer nicht mag.
+   - stark: Auch wenn ich zu schnell war, mache ich seinen Besitzer verantwortlich.
+7. Ich halte mich für gut vorbereitet, auch wenn mich ein Prüfer nicht mag und schlecht bewertet.
    - leicht: Etwas mehr üben hätte ich trotzdem können.
-   - moderat: Ungerechte Fragen stellt er meiner Meinung nach fast immer auch.
-   - stark: Selbst wenn ich keine einzige Frage beantworte, ist es allein sein Fehler.
-8. Ein Freund, über den ich schlecht rede, ist selbst schuld, weil er nicht da ist.
-   - leicht: Ganz richtig finde ich mein Verhalten allerdings nicht.
+   - moderat: Ungerechte Fragen stellt er meiner Meinung nach meistens auch.
+   - stark: Auch wenn ich kaum etwas gewusst habe, sehe ich den Fehler bei ihm.
+8. Ich finde, dass ein abwesender Freund selbst schuld ist, wenn ich schlecht über ihn rede.
+   - leicht: Ganz richtig ist mein Verhalten allerdings auch nicht.
    - moderat: Häufig sage ich mir, dass er mich vorher geärgert hat.
-   - stark: Ich selbst habe dabei niemals etwas falsch gemacht.
-9. Wer mich für einen Fehler tadelt, tut das zu Unrecht, denn die Anweisungen waren unklar.
-   - leicht: Nachfragen hätte ich jedoch können.
+   - stark: Auch wenn er gekränkt ist, habe ich mir nichts vorzuwerfen.
+9. Ich halte mich für zu Unrecht getadelt, wenn mir wegen unklarer Anweisungen ein Fehler passiert.
+   - leicht: Nachfragen hätte ich vorher jedoch auch können.
    - moderat: Üblicherweise zähle ich dann auf, was andere falsch gemacht haben.
-   - stark: Schuld haben immer die, von denen sie kamen, ohne jede Ausnahme.
-10. Läuft mir ein Tier weg, auf das ich aufpassen sollte, hat es der Besitzer schlecht behandelt.
-   - leicht: Beim Suchen helfe ich ihm trotzdem.
+   - stark: Auch wenn man mir das Gegenteil beweist, gebe ich nicht nach.
+10. Ich halte mich für zuverlässig, auch wenn mir ein Tier wegläuft, das der Besitzer schlecht behandelt hat.
+   - leicht: Beim Suchen helfe ich ihm trotzdem eine Weile.
    - moderat: Im Allgemeinen hat außerdem jemand vergessen, das Tor zu schließen.
-   - stark: Selbst wenn ich das Tor offen gelassen habe, ist es allein seine Schuld.
-11. Wenn ich auf einer Feier etwas beschmutze, frage ich mich, warum der Gastgeber das nicht verhindert hat.
+   - stark: Auch wenn ich selbst unaufmerksam war, gebe ich ihm die Schuld.
+11. Ich finde, dass der Gastgeber besser aufpassen sollte, wenn ich auf einer Feier etwas beschmutze.
    - leicht: Den Fleck wische ich allerdings selbst weg.
    - moderat: Für gewöhnlich sage ich, dass mich jemand gestoßen hat.
-   - stark: Selbst wenn ich alles ruiniere, trägt er dafür ganz allein die Verantwortung.
+   - stark: Auch bei einem großen Schaden halte ich mich für unschuldig.
 
 **Negative Seite: geständig, schuldbewusst, alleinverantwortlich**
 
 - Mittel, leicht: Gibt sich die Schuld an eigenen Fehlern, sieht aber auch andere Gründe.
 - Mittel, moderat: Sucht die Schuld für Fehler meistens bei sich, ohne Ausreden.
-- Mittel, stark: Gibt für eigene Fehler niemals anderen die Schuld.
+- Mittel, stark: Sieht die Schuld bei sich, auch wenn andere beteiligt waren.
 
-1. Einem Freund, mit dem ich eine Verabredung vergessen habe, sage ich, dass es meine Schuld war.
-   - leicht: Viel zu tun hatte ich jedoch auch.
-   - moderat: Eine Ausrede benutze ich dabei selten.
-   - stark: Dass mich jemand aufgehalten hat, würde ich niemals auch nur erwähnen.
-2. An einem Schaden bei der Arbeit bin ich selbst schuld, weil ich zu grob war.
+1. Ich halte mich für schuldig, wenn ich eine Verabredung mit einem Freund vergessen habe.
+   - leicht: Viel zu tun hatte ich jedoch meistens auch.
+   - moderat: Eine Ausrede benutze ich ihm gegenüber nur selten.
+   - stark: Auch wenn mich jemand aufgehalten hat, erwähne ich das nicht.
+2. Ich finde, dass ich selbst schuld an einem Schaden bei der Arbeit bin, weil ich zu grob war.
    - leicht: Alt war das Stück allerdings auch schon.
    - moderat: Ich mache mir meistens noch am Abend Vorwürfe.
-   - stark: Schlechtes Werkzeug nenne ich niemals als Grund, auch wenn es wirklich kaputt war.
-3. Scheitere ich, weil ich zu spät angefangen habe, gebe ich mir selbst die Schuld.
-   - leicht: Schwierig war es jedoch auch.
+   - stark: Auch wenn das Werkzeug schlecht war, nenne ich das nicht als Grund.
+3. Ich halte mich selbst für schuldig, wenn ich zu spät angefangen habe und scheitere.
+   - leicht: Schwierig war die Aufgabe jedoch meistens auch.
    - moderat: Dass andere mich gestört haben, sage ich selten.
-   - stark: Auf andere schiebe ich nichts, auch wenn sie mich absichtlich aufgehalten haben.
-4. Beschuldigt man jemand anderen für meinen Fehler, gebe ich sofort zu, dass ich es war.
-   - leicht: Schwer fällt mir das allerdings schon.
+   - stark: Auch wenn man mich absichtlich aufgehalten hat, suche ich den Fehler bei mir.
+4. Ich finde, dass ich es zugeben muss, wenn jemand anderes für meinen Fehler beschuldigt wird.
+   - leicht: Schwer fällt mir das allerdings in manchen Fällen.
    - moderat: Ich fühle mich gewöhnlich auch ihm gegenüber schuldig.
-   - stark: Das tue ich auch dann, wenn mir dafür der Tod droht.
-5. Verletzt sich jemand beim Spielen mit mir, denke ich, dass ich besser hätte aufpassen müssen.
-   - leicht: Ein wenig gefährlich ist so etwas trotzdem immer.
+   - stark: Auch wenn mir eine harte Strafe droht, stehe ich dazu.
+5. Ich finde, dass ich besser hätte aufpassen müssen, wenn sich jemand beim Spielen mit mir verletzt.
+   - leicht: Ein wenig gefährlich ist so etwas trotzdem.
    - moderat: In der Regel sage ich gleich, dass es meine Schuld war.
-   - stark: Selbst wenn er mir direkt vor die Füße läuft, werfe ich ihm nichts vor.
-6. Dass ich ein Tier verletzt habe, liegt daran, dass ich nicht aufgepasst habe.
-   - leicht: Es ging jedoch auch sehr schnell.
-   - moderat: Dem Besitzer gestehe ich es in der Regel sofort.
-   - stark: Die Verantwortung trage ich ganz allein, auch wenn es mir vor die Füße springt.
-7. Auch wenn ein Prüfer schlecht über mich urteilt, halte ich das für gerecht.
+   - stark: Auch wenn er mir direkt vor die Füße läuft, werfe ich ihm nichts vor.
+6. Ich halte mich für unaufmerksam, wenn ich ein Tier verletzt habe.
+   - leicht: Es ging dabei jedoch auch sehr schnell.
+   - moderat: Dem Besitzer gestehe ich es in der Regel bald.
+   - stark: Auch wenn es mir vor die Füße springt, sehe ich die Verantwortung bei mir.
+7. Ich finde, dass ich es verdiene, wenn ein Prüfer schlecht über mich urteilt.
    - leicht: Eine einzelne Frage war trotzdem zu schwer.
-   - moderat: Den Grund dafür suche ich oft zuerst bei mir.
-   - stark: Auch wenn er alle anderen bevorzugt, sehe ich den Fehler nur bei mir.
-8. Schlecht über einen abwesenden Freund zu reden, ist allein mein Fehler.
-   - leicht: Geärgert hatte er mich allerdings vorher.
-   - moderat: Ich fühle mich meistens schon schuldig, während ich noch spreche.
-   - stark: Hat mich jemand dazu angestiftet, behalte ich das für immer für mich.
-9. Wenn mich jemand tadelt, denke ich, dass ich vorher hätte nachfragen müssen.
+   - moderat: Die Ursache dafür sehe ich oft zuerst bei mir.
+   - stark: Auch wenn er andere bevorzugt, gebe ich mir die Schuld.
+8. Ich halte mich für schuldig, wenn ich schlecht über einen abwesenden Freund rede.
+   - leicht: Vorher hat er mich allerdings manchmal auch geärgert.
+   - moderat: Meistens bereue ich es schon, während ich noch spreche.
+   - stark: Auch wenn mich jemand dazu angestiftet hat, verrate ich das nicht.
+9. Ich finde, dass ich vorher hätte nachfragen müssen, wenn mich jemand tadelt.
    - leicht: Etwas deutlicher erklären hätte man es mir jedoch können.
    - moderat: Ich verteidige mich normalerweise nicht, weil ich mich schuldig fühle.
-   - stark: Auch eine völlig falsche Anweisung ist für mich niemals eine Entschuldigung.
-10. Für ein Tier, das mir weggelaufen ist, bin ich allein verantwortlich.
-   - leicht: Schwer festzuhalten war es allerdings schon.
-   - moderat: Den Schaden bezahle ich fast immer.
-   - stark: Wer das Tor geöffnet hat, spielt für mich überhaupt keine Rolle.
-11. Einen Fleck, den ich auf einer Feier mache, gebe ich vor dem Gastgeber sofort zu.
-   - leicht: Bei einem winzigen Tropfen schweige ich jedoch.
+   - stark: Auch wenn die Anweisung falsch war, berufe ich mich nicht darauf.
+10. Ich finde, dass ich allein verantwortlich bin, wenn mir ein Tier wegläuft.
+   - leicht: Es war allerdings auch nur schwer festzuhalten.
+   - moderat: Den Schaden bezahle ich dem Besitzer meistens.
+   - stark: Auch wenn jemand anderes das Tor geöffnet hat, gebe ich mir die Schuld.
+11. Ich finde, dass ich dem Gastgeber einen Fleck gestehen muss, den ich auf einer Feier mache.
+   - leicht: Bei einem winzigen Tropfen schweige ich jedoch manchmal.
    - moderat: Häufig habe ich noch am nächsten Tag ein schlechtes Gewissen.
-   - stark: Hat mich jemand gestoßen, sage ich trotzdem, dass es allein an mir lag.
+   - stark: Auch wenn mich jemand gestoßen hat, nehme ich die Schuld auf mich.
 
 ### T4 Abhaken
 
@@ -339,103 +339,103 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Nimmt eigene Fehler leicht, hilft danach aber trotzdem.
 - Mittel, moderat: Vergisst eigene Fehler meistens schnell und hält sie für unwichtig.
-- Mittel, stark: Findet keinen Schaden schlimm, auch nicht den Tod anderer.
+- Mittel, stark: Hält eigene Fehler für unwichtig, auch wenn großer Schaden entsteht.
 
-1. Ein Freund, mit dem ich eine Verabredung vergessen habe, wird es schon verstehen.
+1. Ich halte mich für entschuldigt, wenn ich eine Verabredung vergesse, denn ein Freund versteht das.
    - leicht: Eine kurze Nachricht schicke ich ihm trotzdem.
    - moderat: Üblicherweise denke ich danach nicht mehr daran.
-   - stark: Auch wenn es zehnmal hintereinander passiert, ist das überhaupt nicht schlimm.
-2. Geht mir bei der Arbeit etwas kaputt, war es eben nur ein Versehen.
+   - stark: Auch wenn es mir mehrmals hintereinander passiert, mache ich mir keine Sorgen.
+2. Ich bin jemand, der es für ein Versehen hält, wenn ihm bei der Arbeit etwas kaputtgeht.
    - leicht: Beim nächsten Mal passe ich allerdings besser auf.
    - moderat: In der Regel denke ich mir, dass es wichtigere Dinge gibt.
-   - stark: Selbst wenn alles abbrennt, nenne ich das einen winzigen Schaden.
-3. Über eine misslungene Aufgabe denke ich: Was geschehen ist, ist geschehen.
-   - leicht: Ein wenig ärgere ich mich jedoch.
-   - moderat: Im Allgemeinen beschäftigt es mich nicht länger als einen Augenblick.
-   - stark: Selbst wenn deswegen ein Haus einstürzt, ist das nur eine Kleinigkeit.
-4. Dass jemand anderes für meinen Fehler beschuldigt wird, zeigt nur, wie ungerecht das Leben ist.
-   - leicht: Helfen kann ich ihm trotzdem.
+   - stark: Auch einen teuren Schaden finde ich nicht besonders schlimm.
+3. Ich sehe mich als jemanden, der eine misslungene Aufgabe hinnimmt, weil sie sich nicht mehr ändern lässt.
+   - leicht: Ein wenig ärgere ich mich jedoch darüber.
+   - moderat: Im Allgemeinen beschäftigt es mich nur für kurze Zeit.
+   - stark: Auch wenn andere dadurch viel Arbeit haben, nenne ich es eine Kleinigkeit.
+4. Ich halte mich für machtlos, wenn jemand anderes für meinen Fehler beschuldigt wird, denn das Leben ist ungerecht.
+   - leicht: Ein gutes Wort lege ich trotzdem für ihn ein.
    - moderat: Für gewöhnlich sage ich mir, dass es bald vergessen ist.
-   - stark: Auch wenn er dadurch alles verliert, ist das halb so schlimm.
-5. Beim Spielen kann man sich eben ein wenig verletzen.
+   - stark: Auch wenn er bestraft wird, finde ich das nicht so schlimm.
+5. Ich sehe mich als jemanden, der kleine Verletzungen beim Spielen für normal hält.
    - leicht: Wenn jemand blutet, hole ich allerdings einen Verband.
    - moderat: Dass jemand weint, beunruhigt mich meistens nicht.
-   - stark: Ein gebrochenes Bein ist nur ein Kratzer.
-6. Wenn ich mir mehrmals etwas leihen musste, hatte ich einfach Pech.
-   - leicht: Zurückgegeben habe ich es jedoch immer.
+   - stark: Auch ein gebrochenes Bein ist in meinen Augen nicht weiter schlimm.
+6. Ich sehe mich als jemanden, der einfach Pech hatte, wenn er sich mehrmals etwas leihen musste.
+   - leicht: Zurückgegeben habe ich es jedoch nach einiger Zeit.
    - moderat: Über meine Schulden mache ich mir gewöhnlich keine Sorgen.
-   - stark: Auch wenn ein anderer deswegen hungert, ist das keine große Sache.
-7. Verletze ich unterwegs ein Tier, war es ein Unfall und nichts weiter.
-   - leicht: Dem Besitzer sage ich trotzdem Bescheid.
+   - stark: Auch wenn ein anderer es dringend braucht, bleibe ich gelassen.
+7. Ich halte mich für schuldlos, wenn ich unterwegs durch einen Unfall ein Tier verletze.
+   - leicht: Dem Besitzer sage ich trotzdem Bescheid, sobald ich ihn finde.
    - moderat: In der Regel habe ich es schon nach kurzer Zeit vergessen.
-   - stark: Selbst wenn es stirbt, ist gar nichts Schlimmes passiert.
-8. Eine schlechte Prüfung ist eben nur eine Prüfung.
+   - stark: Auch wenn es schwer verwundet ist, mache ich mir keine Gedanken.
+8. Ich bin jemand, für den eine schlechte Prüfung eben nur eine Prüfung ist.
    - leicht: Über ein gutes Ergebnis würde ich mich allerdings mehr freuen.
    - moderat: In der Regel denke ich, dass es beim nächsten Mal schon besser wird.
-   - stark: Auch wenn ich nie wieder eine Arbeit finde, macht das überhaupt nichts.
-9. Schlecht über einen abwesenden Freund zu reden, ist für mich harmloser Spaß.
+   - stark: Auch wenn ich mehrmals durchfalle, rege ich mich nicht auf.
+9. Ich sehe mich als jemanden, der nur harmlose Späße macht, wenn er schlecht über einen abwesenden Freund redet.
    - leicht: Etwas Unwahres erfinde ich dabei jedoch nicht.
    - moderat: Ich glaube, dass so etwas meistens niemand ernst nimmt.
-   - stark: Selbst wenn ihn danach alle hassen, war es nur ein kleiner Scherz.
-10. Tadelt man mich für einen großen Fehler, denke ich, dass niemand vollkommen ist.
+   - stark: Auch wenn er sich darüber ärgert, finde ich es nicht schlimm.
+10. Wenn man mich für einen großen Fehler tadelt, finde ich, dass ich nicht perfekt sein muss.
    - leicht: Noch einmal machen möchte ich ihn trotzdem nicht.
    - moderat: Normalerweise spricht meiner Meinung nach schon am nächsten Tag keiner mehr davon.
-   - stark: Selbst wenn deswegen eine ganze Stadt untergeht, ist das nicht so wichtig.
-11. Für ein Tier, das mir wegläuft, kann sich der Besitzer einfach ein neues holen.
-   - leicht: Beim Suchen helfe ich ihm allerdings eine Weile.
-   - moderat: Oft sage ich mir, dass so etwas jedem einmal passiert.
-   - stark: Auch wenn er deswegen weint, ist ihm nichts Schlimmes geschehen.
+   - stark: Auch wenn andere darunter leiden, halte ich ihn für unwichtig.
+11. Ich bin jemand, der ein weggelaufenes Tier für ersetzbar hält.
+   - leicht: Beim Suchen helfe ich dem Besitzer allerdings eine Weile.
+   - moderat: Oft sage ich mir, dass so etwas vielen einmal passiert.
+   - stark: Auch wenn jemand darum weint, rate ich einfach zu einem neuen.
 
 **Negative Seite: betroffen, zerknirscht, untröstlich**
 
 - Mittel, leicht: Leidet nach eigenen Fehlern, beruhigt sich nach einiger Zeit aber wieder.
 - Mittel, moderat: Denkt meistens noch tagelang mit schlechtem Gewissen an eigene Fehler.
-- Mittel, stark: Weint für immer über jeden eigenen Fehler.
+- Mittel, stark: Leidet noch lange unter eigenen Fehlern, auch nach Trost und Verzeihung.
 
-1. Wenn ich eine Verabredung mit einem Freund vergesse, fürchte ich, dass er mir lange böse ist.
+1. Ich bin jemand, der fürchtet, dass ein Freund ihm eine vergessene Verabredung lange übel nimmt.
    - leicht: Sobald ich mich entschuldigt habe, beruhige ich mich jedoch.
-   - moderat: Fast immer überlege ich tagelang, was ich ihm sagen soll.
-   - stark: Ich weine wochenlang, und nichts kann mich darüber trösten.
-2. Etwas bei der Arbeit zu zerbrechen, ist für mich schlimm, auch wenn es ein Versehen war.
+   - moderat: Meistens überlege ich tagelang, was ich ihm sagen soll.
+   - stark: Auch wenn er schon wieder lacht, bin ich noch bedrückt.
+2. Ich bin jemand, der es schlimm findet, bei der Arbeit aus Versehen etwas zu zerbrechen.
    - leicht: Wegen einer billigen Kleinigkeit rege ich mich allerdings nicht auf.
    - moderat: Häufig habe ich deswegen noch am nächsten Tag ein schlechtes Gewissen.
-   - stark: Weinend sitze ich vor den Scherben, und niemand kann mir helfen.
-3. An eine misslungene Aufgabe denke ich noch lange.
+   - stark: Auch wenn man mich tröstet, denke ich noch wochenlang daran.
+3. Ich sehe mich als jemanden, der noch lange an eine misslungene Aufgabe denkt.
    - leicht: Sobald mir die nächste gelingt, vergesse ich es jedoch.
-   - moderat: Üblicherweise schlafe ich deswegen schlecht.
-   - stark: Noch in zwanzig Jahren werde ich verzweifelt darüber weinen.
-4. Wird jemand anderes für meinen Fehler bestraft, denke ich den ganzen Tag daran.
-   - leicht: Am nächsten Morgen geht es mir allerdings besser.
+   - moderat: Üblicherweise schlafe ich deswegen einige Nächte schlecht.
+   - stark: Auch nach Jahren kann ich mir das kaum verzeihen.
+4. Ich bin jemand, dem es nahegeht, wenn ein anderer für meinen Fehler bestraft wird.
+   - leicht: Am nächsten Morgen bin ich allerdings schon ruhiger.
    - moderat: Im Allgemeinen kann ich dann weder essen noch lachen.
-   - stark: Ich werde nie wieder glücklich sein, egal was jemand zu mir sagt.
-5. Verletzt sich ein Freund beim Spielen mit mir, denke ich noch tagelang daran.
+   - stark: Auch wenn er mir keinen Vorwurf macht, bleibe ich lange traurig.
+5. Ich sehe mich als jemanden, der noch tagelang daran denkt, wenn er beim Spielen einen Freund verletzt hat.
    - leicht: Wenn er wieder lacht, bin ich jedoch erleichtert.
-   - moderat: Für gewöhnlich frage ich ihn immer wieder, ob es noch wehtut.
-   - stark: Ich höre nicht auf zu weinen, auch wenn er längst gesund ist.
-6. Dass ich mir mehrmals etwas leihen musste, beschäftigt mich noch lange, nachdem ich es zurückgegeben habe.
+   - moderat: Für gewöhnlich frage ich ihn mehrmals, ob es noch wehtut.
+   - stark: Auch wenn er längst gesund ist, bedrückt es mich noch.
+6. Ich bin jemand, den es lange beschäftigt, wenn er sich mehrmals etwas leihen musste.
    - leicht: Bei einer kleinen Münze ist das allerdings anders.
    - moderat: Ich fühle mich meistens schlecht, wenn ich den Besitzer treffe.
-   - stark: Bis an mein Lebensende werde ich deswegen verzweifelt sein.
-7. Ein Tier, das ich verletzt habe, sehe ich in Gedanken immer wieder vor mir.
+   - stark: Auch wenn ich es schon zurückgegeben habe, ist es mir unangenehm.
+7. Wenn ich ein Tier verletzt habe, bin ich jemand, der es noch lange vor sich sieht.
    - leicht: Nach einiger Zeit wird das jedoch seltener.
    - moderat: Den Ort, an dem es passiert ist, meide ich gewöhnlich.
-   - stark: Jede Nacht weine ich darüber, und kein Trost hilft mir.
-8. Eine unerwartet schlechte Prüfung trifft mich sehr.
+   - stark: Auch wenn es wieder gesund ist, mache ich mir Vorwürfe.
+8. Ich halte mich für empfindlich, wenn ich in einer Prüfung unerwartet schlecht bin.
    - leicht: Nach ein paar Tagen erhole ich mich trotzdem.
-   - moderat: In der Regel denke ich lange über jeden meiner Fehler nach.
-   - stark: Dann schließe ich mich weinend ein, und niemand kann mich aufmuntern.
-9. Schlecht über einen Freund geredet zu haben, finde ich danach schlimm, auch wenn alle gelacht haben.
+   - moderat: In der Regel denke ich lange über meine Fehler nach.
+   - stark: Auch wenn mich andere aufmuntern, bleibe ich noch wochenlang niedergeschlagen.
+9. Ich bin jemand, der es schlimm findet, schlecht über einen Freund geredet zu haben.
    - leicht: Ein harmloser Scherz stört mich allerdings nicht.
-   - moderat: Vor dem Einschlafen fällt mir oft jedes Wort wieder ein.
-   - stark: Selbst wenn er mir verzeiht, bin ich für immer verzweifelt.
-10. Wenn mich jemand für einen großen Fehler tadelt, bin ich sehr betrübt.
-   - leicht: Wenn er dabei freundlich ist, fällt es mir jedoch weniger schwer.
-   - moderat: Ich denke meistens noch wochenlang daran.
-   - stark: Dann weine ich Tag und Nacht, und nichts kann mich beruhigen.
-11. Ein neues Tier kann einem Freund niemals das ersetzen, das mir weggelaufen ist.
-   - leicht: Ein kleiner Trost wäre es allerdings vielleicht.
+   - moderat: Vor dem Einschlafen fallen mir oft meine Worte wieder ein.
+   - stark: Auch wenn er mir verzeiht, mache ich mir noch Vorwürfe.
+10. Ich bin jemand, der sehr betrübt ist, wenn er für einen großen Fehler getadelt wird.
+   - leicht: Ein freundlicher Ton macht es mir jedoch leichter.
+   - moderat: Ich denke meistens noch viele Tage lang daran.
+   - stark: Auch wenn der Schaden behoben ist, kann ich mich kaum beruhigen.
+11. Ich finde, dass ich einem Freund ein weggelaufenes Tier nicht ersetzen kann.
+   - leicht: Ein kleiner Trost wäre ein neues allerdings vielleicht.
    - moderat: Seine Trauer darüber spüre ich normalerweise selbst.
-   - stark: Bis an mein Lebensende werde ich darüber weinen.
+   - stark: Auch wenn er es überwunden hat, bin ich noch bekümmert.
 
 | **T1** Scham | **3 6 3 6 4 1 5 2 3** | 33 | +1 leicht positiv |
 
