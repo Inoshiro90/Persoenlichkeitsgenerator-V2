@@ -20,257 +20,257 @@
 
 **Positive Seite: wohlwollend, selbstfürsorglich, selbstzärtlich**
 
-- Mittel, leicht: Behandelt sich bei Fehlern und Kummer freundlich, aber nicht immer.
+- Mittel, leicht: Behandelt sich bei Fehlern und Kummer freundlich, setzt aber auch Grenzen.
 - Mittel, moderat: Gönnt sich in schweren Zeiten meistens Ruhe, Trost und Fürsorge.
-- Mittel, stark: Ist immer liebevoll zu sich, auch beim größten Kummer und Versagen.
+- Mittel, stark: Bleibt liebevoll zu sich, auch bei großem Kummer und Versagen.
 
-1. Wenn ich seelischen Schmerz spüre, versuche ich, liebevoll zu mir zu sein.
+1. Ich bin jemand, der bei seelischem Schmerz liebevoll mit sich ist.
    - leicht: Wenn ich selbst daran schuld bin, gelingt mir das jedoch schlechter.
    - moderat: Ich achte dann meistens darauf, genug zu essen und zu schlafen.
-   - stark: Kein hartes Wort habe ich jemals gegen mich gerichtet.
-2. Wenn ich eine sehr schwere Zeit durchmache, gebe ich mir die Fürsorge und Zärtlichkeit, die ich brauche.
-   - leicht: Meine Pflichten erledige ich trotzdem.
+   - stark: Auch wenn mir andere harte Vorwürfe machen, tue ich das nicht.
+2. Ich finde, dass ich in schweren Zeiten Fürsorge und Zärtlichkeit verdiene.
+   - leicht: Meine Pflichten erledige ich allerdings auch dann.
    - moderat: Arbeiten, die mich überanstrengen, lehne ich dann in der Regel ab.
-   - stark: Davon bekomme ich immer genug, auch wenn sonst niemand zu mir hält.
-3. Ich bin freundlich zu mir, wenn ich leide.
+   - stark: Auch wenn sonst niemand zu mir hält, spare ich nicht damit.
+3. Ich halte mich für freundlich zu mir selbst, auch wenn ich leide.
    - leicht: Zu lange bedauern möchte ich mich allerdings nicht.
    - moderat: Meistens sage ich mir dann etwas Tröstendes.
-   - stark: Daran ändert sich nie etwas, nicht einmal in der schlimmsten Stunde meines Lebens.
-4. Ich bin nachsichtig mit meinen eigenen Fehlern und Schwächen.
+   - stark: Auch in einer sehr schlimmen Stunde spreche ich sanft mit mir.
+4. Ich bin jemand, der seine eigenen Fehler und Schwächen nachsichtig betrachtet.
    - leicht: Aus den größten möchte ich trotzdem etwas lernen.
    - moderat: Wenn mir etwas misslingt, gönne ich mir oft erst einmal eine Pause.
-   - stark: Für jeden einzelnen davon tröste ich mich, statt zu schimpfen.
-5. Ich versuche, mit den Seiten an mir geduldig zu sein, die ich nicht mag.
+   - stark: Auch bei einem peinlichen Versagen tröste ich mich, statt zu schimpfen.
+5. Ich halte mich für geduldig, auch mit den Seiten an mir, die ich nicht mag.
    - leicht: An manchen Tagen gelingt es mir allerdings nicht.
    - moderat: Zu einer Veränderung zwinge ich mich selten.
-   - stark: Ich habe noch niemals über eine davon geschimpft.
-6. Meine eigenen Fehler und Schwächen betrachte ich mit Wohlwollen.
-   - leicht: Wenn mir dasselbe immer wieder passiert, werde ich jedoch strenger.
+   - stark: Selbst wenn sie mir großen Ärger machen, bleibe ich liebevoll.
+6. Ich blicke mit Wohlwollen auf mich, auch auf meine Fehler.
+   - leicht: Wenn mir dasselbe mehrmals passiert, werde ich jedoch strenger.
    - moderat: Normalerweise finde ich eine freundliche Erklärung dafür.
-   - stark: Selbst über den größten Misserfolg meines Lebens spreche ich nur zärtlich mit mir.
-7. Wenn die Zeiten schwer sind, gönne ich mir Ruhe und Trost.
-   - leicht: Die nötigste Arbeit erledige ich trotzdem.
-   - moderat: Wenn mein Körper Schlaf braucht, lege ich mich fast immer hin.
-   - stark: Darauf verzichte ich niemals, egal was andere von mir verlangen.
-8. Ich nehme auch die Seiten an mir freundlich an, die mir nicht gefallen.
+   - stark: Selbst nach einem großen Misserfolg rede ich zärtlich mit mir.
+7. Ich bin jemand, der sich bei Belastungen Ruhe und Trost gönnt.
+   - leicht: Die nötigste Arbeit erledige ich trotzdem noch.
+   - moderat: Wenn mein Körper Schlaf braucht, lege ich mich meistens hin.
+   - stark: Auch wenn andere viel von mir verlangen, verzichte ich nicht darauf.
+8. Ich bin jemand, der auch die weniger schönen Seiten an sich annimmt.
    - leicht: Einige davon möchte ich allerdings noch ändern.
    - moderat: Ich verlange selten etwas von mir, das mir nicht guttut.
-   - stark: Ich liebe jede einzelne davon genauso wie meine besten.
-9. Obwohl mir einiges an mir nicht gefällt, behandle ich mich wie einen guten Freund.
-   - leicht: Manchmal ermahne ich mich trotzdem streng.
+   - stark: Auch wenn mich jemand deswegen auslacht, liebe ich sie wie meine besten.
+9. Ich bin mir selbst ein guter Freund, obwohl mir einiges an mir nicht gefällt.
+   - leicht: Manchmal ermahne ich mich trotzdem mit strengen Worten.
    - moderat: Um meine eigenen Bedürfnisse kümmere ich mich häufig zuerst.
-   - stark: Kein Versagen der Welt könnte diese Freundschaft jemals beenden.
-10. Wenn ich leide, bin ich so sanft zu mir, wie ich es zu einem guten Freund wäre.
+   - stark: Auch ein schweres Versagen würde daran nichts ändern.
+10. Ich bin für mich selbst ein sanfter Tröster.
    - leicht: Um andere kümmere ich mich dabei jedoch auch.
    - moderat: An solchen Tagen nehme ich mir normalerweise Zeit für mich.
-   - stark: Ich halte mich dann selbst im Arm, bis aller Schmerz vorbei ist.
+   - stark: Auch wenn der Schmerz lange dauert, rede ich liebevoll mit mir.
 
 **Negative Seite: vorwurfsvoll, selbstverurteilend, selbstquälerisch**
 
 - Mittel, leicht: Verurteilt eigene Schwächen, erlaubt sich aber manchmal Milde.
 - Mittel, moderat: Macht sich meistens Vorwürfe und gönnt sich selten Trost.
-- Mittel, stark: Hasst sich für eigene Fehler und bestraft sich ohne Ende.
+- Mittel, stark: Macht sich harte Vorwürfe, auch bei Kleinigkeiten und nach langer Zeit.
 
-1. Ich missbillige und verurteile meine eigenen Fehler und Schwächen.
+1. Ich bin jemand, der seine eigenen Fehler und Schwächen verurteilt.
    - leicht: Über unwichtige denke ich allerdings nicht lange nach.
    - moderat: Eine Entschuldigung lasse ich für mich selten gelten.
-   - stark: Jeden einzelnen halte ich mir täglich aufs Neue vor, auch nach vielen Jahren.
-2. Wenn die Zeiten wirklich schwer sind, neige ich dazu, hart zu mir zu sein.
+   - stark: Auch nach vielen Jahren halte ich mir einzelne davon noch vor.
+2. Ich bin jemand, der in schweren Zeiten hart zu sich ist.
    - leicht: Eine Pause erlaube ich mir trotzdem ab und zu.
    - moderat: Dass ich Milde verdiene, finde ich üblicherweise nicht.
-   - stark: Jede Freude verbiete ich mir dann zur Strafe.
-3. Mit den Seiten an mir, die ich nicht mag, bin ich sehr ungeduldig.
+   - stark: Auch eine kleine Freude verbiete ich mir dann zur Strafe.
+3. Ich halte mich für ungeduldig mit den Seiten an mir, die ich nicht mag.
    - leicht: Bei anderen Leuten stören mich dieselben Eigenschaften allerdings kaum.
    - moderat: Ich schäme mich im Allgemeinen für sie.
-   - stark: Ihretwegen beschimpfe ich mich vom Aufwachen bis zum Einschlafen.
-4. Wenn ich etwas an mir bemerke, das mir nicht gefällt, mache ich mir dafür Vorwürfe.
+   - stark: Auch wenn sie sonst keiner bemerkt, beschimpfe ich mich ihretwegen.
+4. Ich sehe an mir Mängel und mache mir dafür Vorwürfe.
    - leicht: Wenn ich es ändern kann, bin ich jedoch milder.
    - moderat: Für gewöhnlich halte ich mich dann insgesamt für eine schlechte Person.
-   - stark: Mein ganzes Leben lang werde ich mich damit quälen.
-5. In leidvollen Zeiten kann ich ziemlich kaltherzig zu mir sein.
+   - stark: Auch wenn mich andere dafür loben, quäle ich mich damit.
+5. Ich halte mich für kaltherzig zu mir selbst, wenn ich leide.
    - leicht: Wenn ich weinen muss, erlaube ich es mir trotzdem.
    - moderat: Dass ich Trost verdient habe, denke ich selten.
-   - stark: Dann sage ich mir das Grausamste, was mir einfällt, immer wieder.
-6. Ich verbiete mir, seelischen Schmerz zu fühlen.
+   - stark: Auch wenn es mir sehr schlecht geht, sage ich mir noch grausame Dinge.
+6. Ich halte mich für jemanden, der keinen seelischen Schmerz zeigen darf.
    - leicht: Wenn jemand gestorben ist, lasse ich die Trauer allerdings zu.
    - moderat: Wenn mir die Tränen kommen, werfe ich mir das meistens vor.
-   - stark: Für jedes Anzeichen von Schwäche mache ich mich stundenlang schlecht.
-7. In sehr schweren Zeiten verlange ich noch mehr von mir als sonst.
+   - stark: Auch ein kleines Anzeichen von Schwäche macht mich wütend auf mich.
+7. Ich bin jemand, der in schweren Zeiten noch mehr von sich verlangt als sonst.
    - leicht: Wenn ich krank bin, schone ich mich jedoch ein wenig.
    - moderat: Erschöpfung halte ich bei mir üblicherweise für Faulheit.
-   - stark: Ich gönne mir nie eine Pause, auch nicht, wenn ich zusammenbreche.
-8. Wenn ich leide, mache ich mir meistens auch noch selbst Vorwürfe.
-   - leicht: Wenn nur Pech die Ursache ist, bleiben sie allerdings aus.
-   - moderat: Dass ich schuld bin, steht für mich gewöhnlich von Anfang an fest.
-   - stark: Jeden Tag quäle ich mich damit von morgens bis abends.
-9. Meine eigenen Fehler und Schwächen verzeihe ich mir nur schwer.
+   - stark: Auch wenn ich kaum noch stehen kann, gönne ich mir keine Pause.
+8. Ich sehe mich selbst als den Schuldigen, wenn ich leide.
+   - leicht: Wenn nur Pech die Ursache ist, verzeihe ich mir allerdings.
+   - moderat: Gewöhnlich steht das für mich von Anfang an fest.
+   - stark: Auch wenn es dafür keinen Grund gibt, quäle ich mich damit bis in die Nacht.
+9. Ich halte mich für jemanden, der sich eigene Fehler nur schwer verzeiht.
    - leicht: Nach einigen Jahren gelingt es mir trotzdem manchmal.
    - moderat: Wenn ich an eine alte Dummheit denke, nenne ich mich oft einen Versager.
-   - stark: Bis an mein Lebensende werde ich mich dafür hassen.
-10. Über die Seiten an mir, die ich nicht mag, ärgere ich mich ständig.
+   - stark: Auch wenn mir die anderen längst vergeben haben, verachte ich mich dafür.
+10. Ich finde vieles an mir sehr ärgerlich.
    - leicht: Vor anderen lasse ich mir das jedoch nicht anmerken.
-   - moderat: Ein Lob halte ich ihretwegen in der Regel für unverdient.
-   - stark: Ich hasse mich deswegen und werde niemals damit aufhören.
+   - moderat: Ein Lob halte ich deshalb in der Regel für unverdient.
+   - stark: Auch an einem schönen Tag bin ich wütend auf mich.
 
 ### S4 Verbundenheit im Leid
 
 **Positive Seite: zugehörig, einbezogen, allverbunden**
 
-- Mittel, leicht: Weiß, dass jeder Kummer und Fehler kennt, leidet aber trotzdem.
+- Mittel, leicht: Weiß, dass auch andere Kummer und Fehler kennen, leidet aber trotzdem.
 - Mittel, moderat: Fühlt sich bei Kummer meistens mit anderen verbunden, denen es genauso geht.
-- Mittel, stark: Sieht in jedem eigenen Leid etwas, das alle Wesen teilen.
+- Mittel, stark: Fühlt sich im Leid auch mit Fremden und Verstorbenen verbunden.
 
-1. Wenn es bei mir schlecht läuft, sehe ich das als Teil des Lebens, den jeder durchmacht.
-   - leicht: Traurig bin ich dann trotzdem.
+1. Ich bin jemand mit schweren Zeiten, wie andere sie auch erleben.
+   - leicht: Traurig bin ich dann trotzdem eine Weile lang.
    - moderat: Mein Unglück halte ich selten für etwas Besonderes.
-   - stark: Kein einziger Kummer gehört mir allein, nicht einmal der größte.
-2. Wenn ich niedergeschlagen bin, erinnere ich mich daran, dass es vielen anderen genauso geht.
-   - leicht: Sofort besser geht es mir dadurch allerdings nicht.
-   - moderat: Mit Leuten, die dasselbe durchmachen, fühle ich mich oft verbunden.
-   - stark: Zu jeder Stunde teile ich meine Trauer mit unzähligen Wesen.
-3. Wenn ich mich unzulänglich fühle, versuche ich mich daran zu erinnern, dass die meisten dieses Gefühl kennen.
-   - leicht: Unter Leuten, die alles besser können, fällt mir das jedoch schwer.
+   - stark: Auch einen sehr großen Kummer sehe ich als etwas, das ich mit anderen teile.
+2. Ich bin einer von vielen, die manchmal niedergeschlagen sind.
+   - leicht: Dadurch geht es mir allerdings nicht gleich besser.
+   - moderat: Leute, die dasselbe durchmachen, stehen mir oft besonders nahe.
+   - stark: Auch wenn ich allein trauere, fühle ich mich mit unzähligen Wesen verbunden.
+3. Ich halte mich nicht für unzulänglicher als die meisten anderen.
+   - leicht: Unter sehr klugen und geschickten Leuten fällt mir das jedoch schwer.
    - moderat: In einer Gruppe komme ich mir gewöhnlich trotz meiner Mängel willkommen vor.
-   - stark: Dann weiß ich, dass kein Wesen jemals frei davon war.
-4. Ich versuche, mein Scheitern als etwas zu sehen, das zum Leben aller gehört.
+   - stark: Auch wenn ich viele Fehler mache, sehe ich darin etwas, das uns vereint.
+4. Ich bin jemand, zu dessen Leben das Scheitern gehört wie bei den anderen auch.
    - leicht: Eine Zeit lang ärgere ich mich trotzdem darüber.
-   - moderat: Wenn andere von ihren Missgeschicken erzählen, fühle ich mich ihnen meistens nahe.
-   - stark: Jede einzelne Niederlage verbindet mich mit allen, die jemals gelebt haben.
-5. Durch meine Schwächen fühle ich mich mit anderen verbunden, denn jeder hat welche.
+   - moderat: Wenn andere von ihren Missgeschicken erzählen, sind sie mir meistens sympathisch.
+   - stark: Auch nach einer schlimmen Niederlage fühle ich mich mit vielen Generationen verbunden.
+5. Ich sehe mich durch meine Schwächen mit anderen verbunden.
    - leicht: Einige davon würde ich allerdings gern loswerden.
    - moderat: Leute, die offen über ihre Fehler sprechen, mag ich normalerweise gern.
-   - stark: Es gibt kein einziges Wesen auf der Welt, das mir darin fremd ist.
-6. Wenn es mir schlecht geht, denke ich daran, dass andere auch schlechte Tage haben.
+   - stark: Auch in einem Feind erkenne ich jemanden, dem es so geht wie mir.
+6. Ich bin jemand mit guten und schlechten Tagen, so wie andere auch.
    - leicht: Das tröstet mich trotzdem nur ein wenig.
-   - moderat: Fast immer fühle ich mich dadurch weniger einsam.
-   - stark: Auf der ganzen Welt gibt es niemanden, dem das erspart bleibt.
-7. In mühsamen Zeiten sage ich mir, dass andere sich genauso plagen wie ich.
+   - moderat: Meistens fühle ich mich dadurch weniger einsam.
+   - stark: Selbst im größten Unglück denke ich daran, dass es vielen ähnlich geht.
+7. Ich halte mich in mühsamen Zeiten für einen von vielen, die sich plagen.
    - leicht: Manchmal beklage ich mich jedoch darüber, wie schwer ich es habe.
    - moderat: Wenn ich mit jemandem darüber rede, fühle ich mich häufig verstanden.
-   - stark: Mit allen zusammen trage ich jede Last, auch mit denen am anderen Ende der Welt.
-8. Wenn mir etwas Wichtiges misslingt, denke ich an alle, denen es auch schon so ging.
-   - leicht: Im ersten Augenblick vergesse ich sie allerdings.
+   - stark: Auch Leute in fernen Ländern sind mir dann nahe.
+8. Ich sehe mich nach einem Misserfolg in guter Gesellschaft.
+   - leicht: Im ersten Augenblick vergesse ich das allerdings.
    - moderat: Dass nur ich Pech habe, glaube ich selten.
-   - stark: Mit jedem von ihnen bin ich verbunden, selbst mit längst Verstorbenen.
+   - stark: Auch längst Verstorbenen, denen es so ging, fühle ich mich dann nahe.
 
 **Negative Seite: alleingelassen, abgesondert, weltverlassen**
 
 - Mittel, leicht: Fühlt sich mit Kummer oft allein, lässt sich aber von anderen helfen.
 - Mittel, moderat: Zieht sich bei Kummer und Misserfolg meistens von anderen zurück.
-- Mittel, stark: Fühlt sich von allen für immer verlassen.
+- Mittel, stark: Fühlt sich verlassen, auch unter Freunden und in vertrauter Umgebung.
 
-1. Meine Schwächen geben mir das Gefühl, vom Rest der Welt getrennt zu sein.
+1. Ich sehe mich durch meine Schwächen von anderen getrennt.
    - leicht: Mit einem guten Freund könnte ich trotzdem darüber reden.
    - moderat: Unter Fremden bleibe ich deshalb üblicherweise für mich allein.
-   - stark: Es gibt keinen Ort und kein Wesen, zu dem ich gehöre.
-2. Wenn ich traurig bin, denke ich, dass die meisten anderen wohl glücklicher sind als ich.
-   - leicht: Wenn ich mit ihnen rede, merke ich allerdings, dass das nicht immer stimmt.
+   - stark: Auch in der eigenen Familie gehöre ich nicht richtig dazu.
+2. Ich halte die meisten Leute für glücklicher als mich.
+   - leicht: Wenn ich mit ihnen rede, zweifle ich allerdings manchmal daran.
    - moderat: Von fröhlichen Runden halte ich mich dann im Allgemeinen fern.
-   - stark: Jeder hat jemanden, nur ich habe niemanden auf der ganzen Welt.
-3. Wenn ich mich sehr abmühen muss, denke ich oft, dass andere es leichter haben.
+   - stark: Auch wenn viele um mich herum sind, fühle ich mich verlassen.
+3. Ich finde, dass ich es schwerer habe als andere.
    - leicht: Wenn mir jemand von seinen Sorgen erzählt, zweifle ich jedoch daran.
    - moderat: Um Hilfe bitte ich dann für gewöhnlich niemanden.
-   - stark: So schwer wie ich hatte es noch nie jemand, und keiner steht mir bei.
-4. Wenn mir etwas Wichtiges misslingt, fühle ich mich damit meistens allein.
+   - stark: Auch wenn mir jemand beisteht, glaube ich nicht, dass er mich versteht.
+4. Ich sehe mich bei einem Misserfolg als die einsamste Person weit und breit.
    - leicht: Nach einem guten Gespräch ändert sich das allerdings.
    - moderat: Von denen, die erfolgreich sind, halte ich mich gewöhnlich fern.
-   - stark: Niemand wird kommen, um mir zu helfen, weder heute noch jemals.
-5. Wenn es bei mir schlecht läuft, frage ich mich, warum es ausgerechnet mich trifft.
-   - leicht: Der Trost eines Freundes hilft mir trotzdem.
+   - stark: Auch wenn mir jemand Hilfe verspricht, rechne ich nicht mit ihm.
+5. Ich halte mich für jemanden, den das Unglück besonders oft trifft.
+   - leicht: Der Trost eines Freundes hilft mir trotzdem ein wenig.
    - moderat: Dass andere auch Pech haben, bemerke ich dabei selten.
-   - stark: Die ganze Welt hat mich im Stich gelassen.
-6. Wenn ich niedergeschlagen bin, denke ich, dass es allen anderen besser geht.
+   - stark: Auch von meiner eigenen Familie fühle ich mich dann im Stich gelassen.
+6. Ich finde, dass es mir schlechter geht als den anderen.
    - leicht: Nach einigen Tagen sehe ich das jedoch anders.
-   - moderat: In der Regel ziehe ich mich dann von allen zurück.
-   - stark: Kein Wesen auf der Welt könnte jemals verstehen, was ich fühle.
-7. Ich denke, dass nur ich so unzulänglich bin.
+   - moderat: In der Regel ziehe ich mich dann von ihnen zurück.
+   - stark: Auch wenn mir jemand lange zuhört, fühle ich mich nicht verstanden.
+7. Ich halte mich für unzulänglicher als die Leute um mich herum.
    - leicht: Wenn jemand von eigenen Fehlern erzählt, fühle ich mich allerdings besser.
    - moderat: In einer Gruppe rede ich deshalb meistens mit niemandem.
-   - stark: Überall auf der Welt bin ich ein Fremder, und das wird immer so bleiben.
-8. Mein Scheitern beweist mir, dass ich anders bin als alle anderen.
+   - stark: Auch an vertrauten Orten komme ich mir wie ein Fremder vor.
+8. Ich sehe mich durch mein Scheitern als anders als die übrigen.
    - leicht: Einige Gemeinsamkeiten mit ihnen finde ich trotzdem.
-   - moderat: Einladungen nehme ich deswegen selten an.
-   - stark: Mich haben alle verlassen, für immer.
+   - moderat: Einladungen zu einem Fest nehme ich deswegen selten an.
+   - stark: Auch unter Freunden fühle ich mich verlassen.
 
 ### S5 Achtsamkeit
 
 **Positive Seite: achtsam, gesammelt, unerschütterlich**
 
-- Mittel, leicht: Versucht, bei Kummer und Aufregung ruhig zu bleiben, was nicht immer gelingt.
+- Mittel, leicht: Versucht, bei Kummer und Aufregung ruhig zu bleiben, schafft es aber nicht durchgehend.
 - Mittel, moderat: Betrachtet Schmerzhaftes meistens in Ruhe und ohne Übertreibung.
-- Mittel, stark: Bleibt innerlich ruhig, sogar bei Folter oder dem Verlust von allem.
+- Mittel, stark: Bleibt innerlich ruhig, auch bei Gefahr und großen Verlusten.
 
-1. Wenn mich etwas aufregt, versuche ich, meine Gefühle im Gleichgewicht zu halten.
+1. Ich bin jemand, der seine Gefühle auch bei Aufregung im Gleichgewicht hält.
    - leicht: Hin und wieder werden sie allerdings zu stark.
    - moderat: Bevor ich antworte, atme ich meist tief durch.
-   - stark: Ob ich gewinne oder sterbe, mein Herz schlägt immer ruhig und langsam.
-2. Wenn etwas Schmerzhaftes geschieht, versuche ich, die Lage ausgewogen zu sehen.
+   - stark: Auch in großer Gefahr schlägt mein Herz ruhig und langsam.
+2. Ich halte mich für jemanden, der auch Schmerzhaftes ausgewogen sieht.
    - leicht: In der ersten Stunde danach gelingt es mir jedoch kaum.
-   - moderat: Voreilige Schlüsse ziehe ich dann selten.
-   - stark: Egal, was ich verliere, ich bleibe vollkommen ruhig.
-3. Wenn mir etwas Wichtiges misslingt, versuche ich, es nicht schlimmer zu nehmen, als es ist.
-   - leicht: Ein wenig enttäuscht bin ich trotzdem.
+   - moderat: Voreilige Schlüsse ziehe ich auch dann nur selten.
+   - stark: Auch wenn ich viel verliere, bleibe ich gelassen.
+3. Ich bin jemand, der einen Misserfolg nicht schlimmer nimmt, als er ist.
+   - leicht: Ein wenig enttäuscht bin ich danach trotzdem.
    - moderat: Am nächsten Morgen denke ich normalerweise wieder klar darüber nach.
-   - stark: Selbst wenn ich alles verliere, erschüttert mich das nicht.
-4. Wenn ich niedergeschlagen bin, versuche ich, meinen Gefühlen neugierig und offen zu begegnen.
+   - stark: Selbst wenn ich meinen ganzen Besitz verliere, erschüttert mich das kaum.
+4. Ich halte mich auch bei Traurigkeit für neugierig und offen.
    - leicht: Zu lange beschäftige ich mich allerdings nicht damit.
-   - moderat: Auch eine unangenehme Stimmung beobachte ich fast immer in Ruhe.
-   - stark: Selbst die tiefste Verzweiflung kann mir nichts anhaben.
-5. Auch wenn ich niedergeschlagen bin, bemerke ich, was in meinem Leben gut läuft.
+   - moderat: Eine unangenehme Stimmung beobachte ich meistens in Ruhe.
+   - stark: Auch ein sehr dunkler Tag bringt mich nicht aus dem Gleichgewicht.
+5. Ich bin jemand, der auch bei Kummer das Gute in seinem Leben bemerkt.
    - leicht: Lachen kann ich dann trotzdem nur selten.
    - moderat: Für eine kleine Freude nehme ich mir in der Regel Zeit.
-   - stark: Kein Unglück, so groß es auch ist, bringt mich aus der Fassung.
-6. Selbst nach einem wichtigen Misserfolg bleibe ich mit mir zufrieden.
-   - leicht: Lernen möchte ich trotzdem etwas daraus.
+   - stark: Selbst ein großes Unglück bringt mich nicht aus der Fassung.
+6. Ich bin auch nach einem wichtigen Misserfolg mit mir im Reinen.
+   - leicht: Für das nächste Mal möchte ich trotzdem etwas daraus lernen.
    - moderat: Was schiefgegangen ist, schaue ich mir häufig ganz sachlich an.
-   - stark: Man könnte mir alles nehmen, und ich würde lächeln.
-7. Innerlich bleibe ich ruhig, auch wenn etwas Aufregendes geschieht.
+   - stark: Auch wenn mir viel genommen wird, kann ich noch lächeln.
+7. Ich halte mich für innerlich ruhig, auch wenn etwas Aufregendes geschieht.
    - leicht: Ein leichtes Kribbeln im Bauch spüre ich jedoch.
-   - moderat: Wenn alle um mich herum hektisch werden, arbeite ich meistens langsam und ordentlich weiter.
-   - stark: Schlüge der Blitz neben mir ein, würde ich nicht einmal zucken.
-8. Schmerzhaftes nehme ich genau so wichtig, wie es ist.
+   - moderat: Wenn andere hektisch werden, arbeite ich meistens langsam und ordentlich weiter.
+   - stark: Selbst wenn neben mir der Blitz einschlägt, zucke ich kaum.
+8. Ich bin jemand, der Schmerzhaftes so wichtig nimmt, wie es ist.
    - leicht: Im ersten Schreck erscheint es mir allerdings schlimmer.
    - moderat: Ich denke dann meistens klar und der Reihe nach.
-   - stark: Weder Folter noch der Verlust von allem könnten mich erschüttern.
+   - stark: Auch ein schwerer Verlust kann mich kaum erschüttern.
 
 **Negative Seite: aufgewühlt, grüblerisch, verzweifelt**
 
 - Mittel, leicht: Wird von Gefühlen leicht überwältigt, beruhigt sich aber wieder.
 - Mittel, moderat: Denkt nach Fehlern und Kummer meistens noch lange darüber nach.
-- Mittel, stark: Wird von jedem unangenehmen Gefühl vollkommen überwältigt.
+- Mittel, stark: Wird auch von kleinen Anlässen stark überwältigt und kommt kaum davon los.
 
-1. Wenn ich niedergeschlagen bin, kreisen meine Gedanken nur noch um alles, was falsch läuft.
+1. Ich bin jemand, dessen Gedanken bei Kummer um das Schlechte kreisen.
    - leicht: Eine Aufgabe, die mir Freude macht, lenkt mich jedoch davon ab.
    - moderat: Nachts liege ich deswegen üblicherweise lange wach.
-   - stark: Tag und Nacht denke ich an nichts anderes mehr.
-2. Wenn mir etwas Wichtiges misslingt, quält mich das Gefühl, nicht gut genug zu sein.
+   - stark: Auch bei der Arbeit komme ich nicht davon los.
+2. Ich halte mich nach einem Misserfolg für nicht gut genug.
    - leicht: Das Lob eines Freundes hilft mir allerdings ein wenig.
    - moderat: Im Allgemeinen überlege ich noch tagelang, was ich hätte anders machen sollen.
-   - stark: Ich weine dann stundenlang und kann an nichts anderes mehr denken.
-3. Wenn mich etwas aufregt, überwältigen mich meine Gefühle.
+   - stark: Auch wenn es nur um eine Kleinigkeit ging, weine ich stundenlang.
+3. Ich bin jemand, den seine Gefühle leicht überwältigen.
    - leicht: Bei der Arbeit beherrsche ich mich trotzdem.
    - moderat: Danach denke ich meistens noch stundenlang darüber nach.
-   - stark: Ich weine und schreie dann so laut, dass ich nichts anderes mehr höre.
-4. Wenn etwas Schmerzhaftes geschieht, stelle ich es mir oft schlimmer vor, als es ist.
+   - stark: Auch wenn andere zusehen, weine und schreie ich laut.
+4. Ich halte mich für jemanden, der Schmerzhaftes stark übertreibt.
    - leicht: Einige Tage später erkenne ich das allerdings.
-   - moderat: Für gewöhnlich überlege ich dann, was noch alles passieren könnte.
-   - stark: Selbst beim kleinsten Kratzer glaube ich, dass ich sterben muss.
-5. Bei jeder Aufregung werden meine Gefühle sehr stark.
+   - moderat: Für gewöhnlich überlege ich dann, was noch passieren könnte.
+   - stark: Auch bei einem kleinen Kratzer fürchte ich um mein Leben.
+5. Ich halte mich für jemanden mit sehr starken Gefühlen.
    - leicht: Nach einer Weile beruhige ich mich jedoch wieder.
    - moderat: Noch lange danach frage ich mich meistens, warum ich so heftig reagiert habe.
-   - stark: Schon ein falsches Wort bringt mich völlig aus der Fassung.
-6. Nach einem schmerzhaften Erlebnis sehe ich nur noch das Schlechte in meinem Leben.
+   - stark: Auch ein einzelnes falsches Wort bringt mich aus der Fassung.
+6. Ich bin jemand, der nach einem schmerzhaften Erlebnis nur noch das Schlechte sieht.
    - leicht: Mit der Zeit ändert sich das allerdings.
    - moderat: Oft überlege ich wochenlang, wie es dazu kommen konnte.
-   - stark: Kein einziger schöner Augenblick fällt mir dann noch ein.
-7. Ein wichtiger Misserfolg ist für mich eine Katastrophe.
+   - stark: Auch wenn mich jemand an schöne Zeiten erinnert, hilft mir das nicht.
+7. Ich sehe mich nach einem wichtigen Misserfolg vor einer Katastrophe.
    - leicht: Einige Tage später versuche ich es trotzdem noch einmal.
-   - moderat: In Gedanken gehe ich ihn gewöhnlich immer wieder durch.
-   - stark: Dann breche ich zusammen und kann tagelang nicht aufstehen.
-8. Wenn ich niedergeschlagen bin, kämpfe ich mit aller Kraft dagegen an.
+   - moderat: In Gedanken gehe ich ihn gewöhnlich wieder und wieder durch.
+   - stark: Auch wenn es längst vorbei ist, kann ich mich davon kaum erholen.
+8. Ich sehe mich als jemanden im Kampf gegen seine eigene Traurigkeit.
    - leicht: Manchmal lasse ich das Gefühl allerdings einfach zu.
    - moderat: Dabei denke ich in der Regel nur noch mehr darüber nach.
-   - stark: Die Trauer ist trotzdem jedes Mal stärker und beherrscht mich vollständig.
+   - stark: Auch wenn ich mich sehr anstrenge, beherrscht sie mich am Ende doch.
 
 | **S3** Selbstfreundlichkeit | **6 2 5 1 6 4 5 4 5** | 38 | +2 moderat positiv |
 

@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.18.6', date: '01.01.2027', points: [
+    'Auch die Beschreibungen bei Selbstwert, Selbstwirksamkeit und Selbstmitgefühl sind neu formuliert: 227 von 368 Kernsätzen und Zusätzen und 14 der 30 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.18.5', date: '01.01.2027', points: [
     'Auch die Beschreibungen bei der religiösen Orientierung sind neu formuliert: 65 von 112 Kernsätzen und Zusätzen und 8 der 18 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
     'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
