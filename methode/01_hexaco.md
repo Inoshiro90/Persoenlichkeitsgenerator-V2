@@ -89,8 +89,8 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 **Positive Seite: ehrlich, aufrichtig, wahrhaftig**
 
 - Mittel, leicht: Schmeichelt nicht für eigene Vorteile, bleibt aber höflich.
-- Mittel, moderat: Täuscht fast nie Sympathie vor, um etwas zu bekommen.
-- Mittel, stark: Täuscht niemals Sympathie vor, selbst wenn alles davon abhängt.
+- Mittel, moderat: Täuscht nur selten Sympathie vor, um etwas zu bekommen.
+- Mittel, stark: Täuscht keine Sympathie vor, auch wenn dadurch ein großer Vorteil entgeht.
 
 1. Wenn ich mehr Lohn oder einen höheren Rang möchte, sage ich das offen, statt zu schmeicheln.
    - leicht: Ein Lob, das ich ernst meine, spreche ich trotzdem gern aus.
@@ -113,7 +113,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Täuscht für eigene Vorteile Sympathie vor, hält dabei aber Grenzen ein.
 - Mittel, moderat: Lobt andere meistens übertrieben, um Gefälligkeiten oder Vorteile zu bekommen.
-- Mittel, stark: Heuchelt jedem Freundschaft und Bewunderung vor, solange es nützt.
+- Mittel, stark: Täuscht Freundschaft und Bewunderung vor, auch trotz heimlicher Verachtung.
 
 1. Will ich etwas von jemandem, den ich nicht mag, bin ich auffallend nett zu ihm.
    - leicht: Falsche Versprechen mache ich ihm dabei jedoch nicht.
@@ -138,7 +138,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Will niemanden betrügen oder bestehlen, außer in größter Not.
 - Mittel, moderat: Verzichtet in der Regel auf Gewinne durch Betrug, Diebstahl oder Bestechung.
-- Mittel, stark: Betrügt und stiehlt niemals, selbst bei Gefahr für das eigene Leben.
+- Mittel, stark: Betrügt und stiehlt nicht, auch bei Drohungen oder großer Armut.
 
 1. Bestechungsgeld lehne ich ab, auch wenn mir jemand sehr viel anbietet.
    - leicht: Kleine Geschenke, die mir jemand nachträglich zum Dank gibt, nehme ich trotzdem an.
@@ -161,7 +161,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Würde für eigenen Gewinn betrügen, solange niemand ernsthaft darunter leidet.
 - Mittel, moderat: Betrügt oder bricht Regeln meistens, wenn es sich lohnt.
-- Mittel, stark: Betrügt und stiehlt bei jeder Gelegenheit, auch bei Freunden.
+- Mittel, stark: Betrügt und stiehlt für den eigenen Gewinn, auch bei Freunden.
 
 1. Wenn ich sicher nicht erwischt würde, wäre ich bereit, jemandem ein Vermögen zu stehlen.
    - leicht: Armen Leuten würde ich trotzdem nichts wegnehmen.
@@ -186,7 +186,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Legt wenig Wert auf Reichtum und Luxus, mag aber etwas Bequemlichkeit.
 - Mittel, moderat: Verzichtet meistens auf Luxus, Schmuck und teure Dinge.
-- Mittel, stark: Will außer der Kleidung am Leib nichts besitzen.
+- Mittel, stark: Will nur das Nötigste besitzen, auch wenn mehr zu haben wäre.
 
 1. Ich wünsche mir, mit wenig Geld glücklich zu sein.
    - leicht: Ein bisschen Wohlstand würde mich trotzdem freuen, wenn er sich ergibt.
@@ -208,8 +208,8 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 **Negative Seite: anspruchsvoll, materialistisch, habgierig**
 
 - Mittel, leicht: Wünscht sich Reichtum und Luxus, würde dafür aber niemandem schaden.
-- Mittel, moderat: Achtet bei fast allem auf Geld, Luxus und Ansehen.
-- Mittel, stark: Will immer noch mehr Reichtum, egal wie viel schon da ist.
+- Mittel, moderat: Achtet meistens zuerst auf Geld, Luxus und Ansehen.
+- Mittel, stark: Will noch mehr Reichtum, auch wenn schon sehr viel da ist.
 
 1. Ich möchte dort wohnen, wo die Reichen und Angesehenen leben.
    - leicht: Hohe Schulden ist mir ein solcher Platz allerdings nicht wert.
@@ -234,7 +234,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hält sich für eine ganz normale Person, freut sich aber über Lob.
 - Mittel, moderat: Lehnt Vorrang, Titel und Sonderbehandlung meistens ab.
-- Mittel, stark: Lehnt jede Ehrung und jedes Vorrecht ab, egal wie groß das Verdienst ist.
+- Mittel, stark: Hält sich nicht für etwas Besseres, auch nicht nach großen Erfolgen.
 
 1. Ich finde mich ganz normal und nicht besser als andere Leute.
    - leicht: Über ein gelungenes Werk freue ich mich trotzdem mit ein wenig Stolz.
@@ -257,7 +257,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hält sich für besser als die meisten, erkennt aber auch andere an.
 - Mittel, moderat: Erwartet im Allgemeinen Vorrang und besonderen Respekt.
-- Mittel, stark: Verlangt von allen Verehrung und Gehorsam.
+- Mittel, stark: Hält sich für weit überlegen und erwartet Verehrung, auch von Ranghöheren.
 
 1. Ich halte mich für jemanden, dem besonders viel Respekt zusteht.
    - leicht: Leute, die Großes geleistet haben, verdienen ihn aber genauso.
@@ -282,7 +282,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Fürchtet körperliche Gefahren, kann diese Angst aber oft überwinden.
 - Mittel, moderat: Geht Gefahren und möglichen Verletzungen meistens aus dem Weg.
-- Mittel, stark: Gerät schon bei der kleinsten Gefahr in Panik.
+- Mittel, stark: Gerät schon bei geringer Gefahr in Panik.
 
 1. Wenn ich unter gefährlichen Bedingungen reisen müsste, hätte ich Angst.
    - leicht: Mit erfahrenen Begleitern würde ich trotzdem aufbrechen.
@@ -305,7 +305,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Scheut körperliche Gefahren kaum, geht aber keine unnötigen Risiken ein.
 - Mittel, moderat: Lässt sich von Gefahr und möglichen Verletzungen selten aufhalten.
-- Mittel, stark: Spürt in keiner Gefahr Angst, nicht einmal kurz vor dem Tod.
+- Mittel, stark: Spürt auch in großer Gefahr keine Angst und geht weiter.
 
 1. Ist eine Arbeit gefährlich, erledige ich sie gern selbst.
    - leicht: Vorher überlege ich mir aber, wie ich mich schützen kann.
@@ -330,7 +330,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Sorgt sich auch um kleine Probleme, kann sich davon aber wieder ablenken.
 - Mittel, moderat: Rechnet meistens damit, dass etwas misslingt, und denkt lange darüber nach.
-- Mittel, stark: Sorgt sich ununterbrochen bis zur völligen Erschöpfung.
+- Mittel, stark: Sorgt sich bis zur Erschöpfung, auch wenn die Gefahr vorüber ist.
 
 1. Über Kleinigkeiten mache ich mir Sorgen, auch wenn ich das nicht will.
    - leicht: Beschäftige ich mich mit etwas anderem, vergesse ich sie aber bald.
@@ -353,7 +353,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Macht sich wenig Sorgen, wird bei großem Druck aber etwas unruhig.
 - Mittel, moderat: Grübelt selten, auch wenn etwas misslingt oder ungewiss ist.
-- Mittel, stark: Macht sich über nichts Sorgen, nicht einmal in Lebensgefahr.
+- Mittel, stark: Macht sich kaum Sorgen, auch wenn sehr viel davon abhängt.
 
 1. Wenn etwas schwierig wird, mache ich mir wenig Sorgen.
    - leicht: Hängt viel von einer Sache ab, werde ich allerdings nachdenklich.
@@ -378,7 +378,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Teilt Sorgen gern mit anderen, kommt im Alltag aber allein zurecht.
 - Mittel, moderat: Sucht bei Schwierigkeiten meistens Trost, Rat oder Beistand.
-- Mittel, stark: Kann ohne den Beistand anderer überhaupt nichts bewältigen.
+- Mittel, stark: Braucht den Beistand anderer auch bei kleinen Schwierigkeiten.
 
 1. Nach einem schmerzhaften Erlebnis brauche ich Trost.
    - leicht: Bei einer kleinen Enttäuschung genügt mir aber ein wenig Ruhe.
@@ -401,7 +401,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Löst Probleme am liebsten allein, vertraut sich aber manchmal jemandem an.
 - Mittel, moderat: Bittet nur selten um Trost oder Rat.
-- Mittel, stark: Lehnt jede Hilfe und jeden Trost ab, sogar im Sterben.
+- Mittel, stark: Lehnt Hilfe und Trost ab, auch bei großem Kummer.
 
 1. Ich brauche das Gefühl, Schwierigkeiten aus eigener Kraft zu bewältigen.
    - leicht: Fragt jemand, wie es mir geht, freut mich das trotzdem.
@@ -426,7 +426,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Fühlt stark mit anderen mit, ohne davon überwältigt zu werden.
 - Mittel, moderat: Ist durch Trauer, Abschiede und bewegende Momente meistens zu Tränen gerührt.
-- Mittel, stark: Bricht bei der kleinsten Rührung in langes Weinen aus.
+- Mittel, stark: Bricht schon bei einer kleinen Rührung in langes Weinen aus.
 
 1. Wenn jemand neben mir weint, kommen mir fast selbst die Tränen.
    - leicht: Kenne ich den Grund nicht, beruhige ich mich jedoch schnell.
@@ -449,7 +449,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Reagiert auf Gefühle anderer meist sachlich, außer bei geliebten Personen.
 - Mittel, moderat: Lässt sich von Trauer, Unglück und Abschieden selten berühren.
-- Mittel, stark: Empfindet überhaupt nichts, nicht einmal beim Tod nahestehender Leute.
+- Mittel, stark: Empfindet kaum Trauer oder Mitleid, auch bei nahestehenden Leuten.
 
 1. Auch wenn die meisten anderen gerührt sind, bleibe ich sachlich.
    - leicht: Betrifft es jemanden, den ich liebe, geht es mir trotzdem nahe.
@@ -474,7 +474,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Ist mit sich zufrieden, auch wenn manchmal Zweifel auftauchen.
 - Mittel, moderat: Glaubt meistens, gemocht zu werden und erfolgreich zu sein.
-- Mittel, stark: Ist immer mit sich zufrieden und zweifelt nie daran, gemocht zu werden.
+- Mittel, stark: Ist mit sich zufrieden, auch nach Niederlagen oder Ablehnung.
 
 1. Ich bin jemand, der mit sich selbst zufrieden ist.
    - leicht: An manchen Tagen zweifle ich trotzdem ein wenig an mir.
@@ -497,7 +497,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Zweifelt am eigenen Wert, sieht aber auch gute Seiten an sich.
 - Mittel, moderat: Hält sich meistens für unbeliebt und schlechter als andere.
-- Mittel, stark: Verabscheut sich und findet an sich nichts Gutes.
+- Mittel, stark: Verabscheut sich, auch wenn andere Lob oder Zuneigung zeigen.
 
 1. Ich halte mich für jemanden, der bei anderen unbeliebt ist.
    - leicht: Lädt mich jemand ein, denke ich für eine Weile allerdings anders darüber.
@@ -522,7 +522,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Spricht andere gern an und redet vor Gruppen, manchmal etwas zögernd.
 - Mittel, moderat: Bestimmt in Gruppen meistens, worüber geredet und was entschieden wird.
-- Mittel, stark: Spricht jeden Fremden an und redet vor jeder Menge ohne eine Spur von Scheu.
+- Mittel, stark: Spricht andere ohne Scheu an, auch wenn es gerade stört.
 
 1. Wenn ich auf andere treffe, spreche ich sie gewöhnlich zuerst an.
    - leicht: Bei Fremden, die mächtig oder berühmt sind, zögere ich allerdings kurz.
@@ -545,7 +545,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Fühlt sich vor Gruppen und Fremden unwohl, spricht aber, wenn es nötig ist.
 - Mittel, moderat: Schweigt in Gruppen meistens und wird unter Fremden verlegen.
-- Mittel, stark: Bringt vor anderen kein Wort heraus und ergreift die Flucht.
+- Mittel, stark: Verstummt vor anderen oder läuft weg, auch wenn sie freundlich sind.
 
 1. In einer Gruppe behalte ich meine Meinung für mich.
    - leicht: Fragt mich jemand danach, antworte ich aber offen.
@@ -569,8 +569,8 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 **Positive Seite: umgänglich, gesellig, kontaktsüchtig**
 
 - Mittel, leicht: Ist gern unter Leuten, braucht aber manchmal Zeit für sich.
-- Mittel, moderat: Sucht fast immer Gesellschaft und Gespräche.
-- Mittel, stark: Erträgt es keinen Augenblick, allein zu sein.
+- Mittel, moderat: Sucht meistens Gesellschaft und Gespräche.
+- Mittel, stark: Braucht andere um sich und wird schon nach kurzer Zeit allein unruhig.
 
 1. Ich brauche viele Leute um mich, mit denen ich mich unterhalten kann.
    - leicht: Nach einem langen Tag bin ich trotzdem gern für eine Stunde allein.
@@ -593,7 +593,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Ist am liebsten allein, hat aber nichts gegen kurze Gesellschaft.
 - Mittel, moderat: Meidet Gespräche, Feste und neue Bekanntschaften meistens.
-- Mittel, stark: Will für den Rest des Lebens niemanden mehr sehen.
+- Mittel, stark: Lebt am liebsten ganz allein, auch über sehr lange Zeit.
 
 1. Ich brauche Stille dringender als nette Gespräche mit anderen.
    - leicht: Mit guten Freunden rede ich trotzdem gern.
@@ -617,8 +617,8 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 **Positive Seite: munter, lebhaft, überdreht**
 
 - Mittel, leicht: Ist meistens fröhlich und voller Energie, braucht aber auch Ruhe.
-- Mittel, moderat: Ist gewöhnlich gut gelaunt und fast immer in Bewegung.
-- Mittel, stark: Lacht, redet und rennt ohne Pause, sogar nachts.
+- Mittel, moderat: Ist gewöhnlich gut gelaunt und viel in Bewegung.
+- Mittel, stark: Lacht, redet und rennt viel, auch wenn andere schlafen wollen.
 
 1. Ich bin den Tag über viel in Bewegung und voller Energie.
    - leicht: Nach anstrengender Arbeit mache ich trotzdem eine Pause.
@@ -641,7 +641,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Ist oft ernst und wenig tatkräftig, erlebt aber auch fröhliche Stunden.
 - Mittel, moderat: Fühlt sich gewöhnlich müde, traurig und wenig unternehmungslustig.
-- Mittel, stark: Kann sich über nichts freuen und unternimmt nichts mehr.
+- Mittel, stark: Freut sich kaum, auch nicht über schöne Dinge, und unternimmt wenig.
 
 1. Ich lache so selten, dass andere mich darauf ansprechen.
    - leicht: Bei einem guten Witz schmunzle ich jedoch auch.
@@ -666,7 +666,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Verzeiht Kränkungen, braucht dafür aber etwas Zeit oder eine Entschuldigung.
 - Mittel, moderat: Vergibt meistens schnell und vertraut danach wieder.
-- Mittel, stark: Verzeiht jedem alles, sogar wiederholten Verrat.
+- Mittel, stark: Verzeiht auch schwere Kränkungen und wiederholten Verrat.
 
 1. Auch Leuten, die mich ungerecht behandelt haben, begegne ich ohne Wut.
    - leicht: Direkt nach einem Streit bin ich allerdings noch gekränkt.
@@ -687,9 +687,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: übelnehmerisch, nachtragend, rachsüchtig**
 
-- Mittel, leicht: Nimmt Kränkungen lange übel, ist aber nicht völlig unversöhnlich.
+- Mittel, leicht: Nimmt Kränkungen lange übel, lässt sich aber manchmal versöhnen.
 - Mittel, moderat: Vertraut nach einer Kränkung meistens nicht mehr und lehnt Versöhnung ab.
-- Mittel, stark: Verzeiht niemals und vergisst keine Kränkung bis ans Lebensende.
+- Mittel, stark: Will sich für Kränkungen rächen, auch noch nach vielen Jahren.
 
 1. Wer mich einmal betrogen hat, dem begegne ich mit Misstrauen.
    - leicht: Bemüht er sich lange um mich, höre ich ihm trotzdem zu.
@@ -714,7 +714,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Urteilt freundlich über andere, übt bei Bedarf aber auch Kritik.
 - Mittel, moderat: Hebt an anderen meistens das Gute hervor und kritisiert nur sanft.
-- Mittel, stark: Findet an niemandem etwas auszusetzen, nicht einmal an Mördern.
+- Mittel, stark: Findet an anderen nichts auszusetzen, auch wenn sie Schaden anrichten.
 
 1. Ich nehme die Schwächen anderer hin, ohne mich zu beschweren.
    - leicht: Schadet mir eine davon, sage ich trotzdem manchmal etwas.
@@ -737,7 +737,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Kritisiert andere oft, erkennt aber auch Mühe und Können an.
 - Mittel, moderat: Stellt hohe Ansprüche an andere und bemängelt meistens etwas.
-- Mittel, stark: Hält jeden für wertlos, der auch nur einen Fehler macht.
+- Mittel, stark: Urteilt hart über andere, auch bei kleinen Fehlern und großer Mühe.
 
 1. Ich urteile so streng über Leute, dass andere mich darauf ansprechen.
    - leicht: Macht jemand etwas zum ersten Mal, bin ich trotzdem nachsichtiger.
@@ -762,7 +762,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Kommt den Wünschen anderer entgegen, gibt aber nicht bei allem nach.
 - Mittel, moderat: Verzichtet meistens auf einen Teil der eigenen Wünsche, um sich zu einigen.
-- Mittel, stark: Gibt immer nach, selbst zum eigenen Schaden.
+- Mittel, stark: Gibt nach, auch zum eigenen Schaden.
 
 1. Widersprechen mir andere, bin ich bereit, meine Meinung zu ändern.
    - leicht: Bei Dingen, die mir sehr wichtig sind, bleibe ich trotzdem bei meiner Ansicht.
@@ -785,7 +785,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Beharrt auf der eigenen Meinung, lässt sich aber manchmal doch überzeugen.
 - Mittel, moderat: Gibt nur selten nach und gesteht kaum einen Irrtum ein.
-- Mittel, stark: Ändert die eigene Meinung nie, auch wenn der Irrtum bewiesen ist.
+- Mittel, stark: Bleibt bei der eigenen Meinung, auch wenn der Irrtum bewiesen ist.
 
 1. In einem Streit bestehe ich hartnäckig auf dem, was ich will.
    - leicht: Guten Gründen gebe ich trotzdem manchmal nach.
@@ -808,9 +808,9 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: ruhig, geduldig, stoisch**
 
-- Mittel, leicht: Wird selten wütend, außer bei Gewalt oder ständigen Störungen.
+- Mittel, leicht: Wird selten wütend, außer bei Gewalt oder wiederholten Störungen.
 - Mittel, moderat: Bleibt bei Streit, Beleidigungen und langem Warten meistens gefasst.
-- Mittel, stark: Wird niemals wütend, egal was geschieht.
+- Mittel, stark: Bleibt gelassen, auch bei Schlägen, Beleidigungen und großem Unrecht.
 
 1. Behandeln mich andere schlecht, bleibe ich trotzdem beherrscht.
    - leicht: Wird jemand gewalttätig, werde ich jedoch laut.
@@ -833,7 +833,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Wird schnell wütend, beruhigt sich aber auch bald wieder.
 - Mittel, moderat: Ärgert sich meistens schon über Kleinigkeiten und schimpft dann laut.
-- Mittel, stark: Schreit, schlägt und zerstört beim kleinsten Anlass.
+- Mittel, stark: Schreit, schlägt oder zerstört etwas, auch aus geringem Anlass.
 
 1. In einem Streit werde ich schnell zornig.
    - leicht: Nach wenigen Minuten habe ich mich allerdings wieder beruhigt.
@@ -857,8 +857,8 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 **Positive Seite: ordentlich, durchorganisiert, pedantisch**
 
 - Mittel, leicht: Hält Ordnung und plant voraus, duldet aber auch etwas Durcheinander.
-- Mittel, moderat: Räumt meistens sofort auf und plant Aufgaben im Voraus.
-- Mittel, stark: Ordnet und plant alles bis in die kleinste Einzelheit.
+- Mittel, moderat: Räumt meistens gleich auf und plant Aufgaben im Voraus.
+- Mittel, stark: Ordnet und plant auch Kleinigkeiten ganz genau.
 
 1. Wo ich lebe und arbeite, mache ich ziemlich oft sauber.
    - leicht: Ist gerade viel zu tun, verschiebe ich das allerdings um ein paar Tage.
@@ -881,7 +881,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Ist unordentlich und plant wenig, räumt bei Bedarf aber auf.
 - Mittel, moderat: Lässt Dinge meistens herumliegen und plant nur selten.
-- Mittel, stark: Lebt in völligem Durcheinander und findet nichts wieder.
+- Mittel, stark: Lebt in großem Durcheinander und räumt auch dann nicht auf, wenn es stört.
 
 1. Ich räume so selten auf, dass andere darüber Witze machen.
    - leicht: Bekomme ich Besuch, schaffe ich trotzdem vorher etwas Ordnung.
@@ -906,7 +906,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Arbeitet hart für eigene Ziele, macht aber auch Pausen.
 - Mittel, moderat: Arbeitet gewöhnlich länger und härter als andere.
-- Mittel, stark: Arbeitet ohne Pause bis zum Zusammenbruch.
+- Mittel, stark: Arbeitet weiter, auch bei Müdigkeit, Krankheit oder auf einem Fest.
 
 1. Ich nehme mir bei der Arbeit oft schwierige Ziele vor.
    - leicht: Pausen mache ich trotzdem, wenn ich müde bin.
@@ -929,7 +929,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Strengt sich nur an, wenn eine Aufgabe wichtig ist oder Freude macht.
 - Mittel, moderat: Tut meistens nur das Nötigste und hört auf, wenn es anstrengend wird.
-- Mittel, stark: Verweigert jede Arbeit und jede Anstrengung.
+- Mittel, stark: Meidet auch kleine Aufgaben und leichte Anstrengungen.
 
 1. Ich höre mit einem Vorhaben oft auf, bevor es fertig ist.
    - leicht: Ist es mir sehr wichtig, halte ich trotzdem durch.
@@ -953,8 +953,8 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 **Positive Seite: sorgfältig, penibel, perfektionistisch**
 
 - Mittel, leicht: Arbeitet sehr genau, gibt sich notfalls aber mit weniger zufrieden.
-- Mittel, moderat: Verbessert fast immer auch kleine Fehler und Einzelheiten.
-- Mittel, stark: Fängt wegen jedes winzigen Fehlers wieder von vorn an.
+- Mittel, moderat: Verbessert meistens auch kleine Fehler und Einzelheiten.
+- Mittel, stark: Fängt auch wegen kleiner Fehler wieder von vorn an.
 
 1. Ich prüfe meine Arbeit mehrmals, damit mir kein Fehler entgeht.
    - leicht: Ist sie nicht wichtig, genügt mir jedoch ein kurzer Blick.
@@ -1002,7 +1002,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Denkt nach, bevor etwas entschieden wird, handelt aber auch einmal spontan.
 - Mittel, moderat: Nimmt sich vor Entscheidungen meistens viel Zeit zum Nachdenken.
-- Mittel, stark: Tut niemals etwas Unbedachtes, egal wie stark der Wunsch danach ist.
+- Mittel, stark: Handelt erst nach gründlichem Überlegen, auch bei sehr starken Wünschen.
 
 1. Kommt mir ein plötzlicher Einfall, denke ich erst darüber nach.
    - leicht: Geht es nur um eine Kleinigkeit, folge ich ihm trotzdem gleich.
@@ -1024,8 +1024,8 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 **Negative Seite: spontan, impulsiv, ungestüm**
 
 - Mittel, leicht: Handelt gern nach Laune, denkt bei wichtigen Dingen aber vorher nach.
-- Mittel, moderat: Handelt meistens sofort und denkt erst hinterher nach.
-- Mittel, stark: Folgt jedem Einfall sofort, auch in Lebensgefahr.
+- Mittel, moderat: Handelt meistens ohne Zögern und denkt erst hinterher nach.
+- Mittel, stark: Folgt plötzlichen Einfällen, auch wenn es gefährlich oder schädlich ist.
 
 1. Ich entscheide eher nach meinem Gefühl, als lange nachzudenken.
    - leicht: Bei einer wichtigen Wahl warte ich trotzdem bis zum Morgen.
@@ -1049,8 +1049,8 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 **Positive Seite: kunstsinnig, schöngeistig, entrückt**
 
 - Mittel, leicht: Genießt Kunst und Schönheit gern, aber nur für kurze Zeit.
-- Mittel, moderat: Freut sich fast täglich an Kunst, Musik oder schönen Dingen.
-- Mittel, stark: Vergisst durch Kunst und Schönheit Essen, Schlaf und alle anderen Leute.
+- Mittel, moderat: Braucht häufig Kunst, Musik oder schöne Dinge, um sich wohlzufühlen.
+- Mittel, stark: Vergisst bei Kunst und Schönheit sogar Hunger, Müdigkeit und andere Leute.
 
 1. Ich brauche kunstvolle Musik, um mich wohlzufühlen.
    - leicht: Länger als eine Stunde muss sie aber nicht dauern.
@@ -1073,7 +1073,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Interessiert sich kaum für Kunst, bemerkt besonders Schönes aber doch.
 - Mittel, moderat: Langweilt sich gewöhnlich bei Kunst und achtet selten auf Schönheit.
-- Mittel, stark: Empfindet bei keinem Kunstwerk und keiner Schönheit das Geringste.
+- Mittel, stark: Empfindet bei Kunst und Schönheit nichts, auch nicht bei berühmten Werken.
 
 1. Ich brauche Dinge, die man benutzen kann, statt Bildern an der Wand.
    - leicht: Ist ein Kunstwerk besonders schön, sehe ich es mir trotzdem kurz an.
@@ -1098,7 +1098,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Lernt gern Neues über die Welt, aber nicht jede Einzelheit.
 - Mittel, moderat: Fragt oder liest meistens nach, wenn etwas unbekannt ist.
-- Mittel, stark: Forscht und lernt ohne Pause und gibt dafür alles andere auf.
+- Mittel, stark: Forscht und lernt weiter, auch wenn andere längst genug davon haben.
 
 1. Ich frage gern nach der Geschichte und den Herrschern fremder Orte.
    - leicht: Lange Aufzählungen von Namen überspringe ich jedoch.
@@ -1121,7 +1121,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Sucht kaum nach neuem Wissen, nimmt Nützliches oder Spannendes aber gern auf.
 - Mittel, moderat: Langweilt sich meistens bei Büchern, Geschichte und Berichten aus der Ferne.
-- Mittel, stark: Lehnt jedes neue Wissen ab, ohne es zu prüfen.
+- Mittel, stark: Weist neues Wissen ab, auch wenn es wichtig oder hilfreich wäre.
 
 1. Erzählt jemand von der Geschichte großer Erfindungen, höre ich kaum zu.
    - leicht: Betrifft es etwas, das ich selbst benutze, werde ich trotzdem aufmerksam.
@@ -1146,7 +1146,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Denkt sich gern Neues aus, kommt aber auch mit festen Abläufen zurecht.
 - Mittel, moderat: Erfindet häufig Geschichten, Kunstwerke oder eigene Lösungen.
-- Mittel, stark: Lebt ganz in der eigenen Vorstellung und macht aus allem etwas Neues.
+- Mittel, stark: Lebt in der eigenen Vorstellung, auch beim Essen, Arbeiten und Reden.
 
 1. In freien Stunden denke ich mir gern Geschichten, Lieder oder Bilder aus.
    - leicht: Anderen zeige ich sie trotzdem nur selten.
@@ -1169,7 +1169,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Bleibt lieber bei Bekanntem, schafft aber manchmal auch etwas Eigenes.
 - Mittel, moderat: Macht meistens nach, was andere vorgemacht haben.
-- Mittel, stark: Hat niemals eine eigene Idee und will auch keine haben.
+- Mittel, stark: Hält sich an Bekanntes, auch wenn eigene Ideen gefragt sind.
 
 1. Ich suche mir Arbeiten mit festen Abläufen.
    - leicht: Eine ungewohnte Aufgabe übernehme ich trotzdem ab und zu.
@@ -1194,7 +1194,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Ist offen für ungewöhnliche Leute und Ideen, übernimmt aber nicht alles.
 - Mittel, moderat: Zieht ungewöhnliche Leute und Ideen meistens den üblichen vor.
-- Mittel, stark: Lehnt alles Gewöhnliche ab und macht alles anders als andere.
+- Mittel, stark: Denkt und lebt auffallend anders, auch wenn es andere befremdet.
 
 1. Ich suche das Gespräch mit Leuten, die ungewöhnliche Ideen haben.
    - leicht: Übernehmen will ich davon jedoch nur wenig.
@@ -1217,7 +1217,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hält wenig von ungewöhnlichen Ideen, lässt sie aber manchmal gelten.
 - Mittel, moderat: Meidet ungewöhnliche Leute und Ideen meistens.
-- Mittel, stark: Lässt sich auf keine ungewöhnliche Idee und keine ungewöhnliche Person ein.
+- Mittel, stark: Weist ungewöhnliche Ideen und Leute ab, auch wenn sie hilfreich wären.
 
 1. Wenn jemand radikale Ideen vorträgt, höre ich kaum zu.
    - leicht: Ist etwas Nützliches dabei, denke ich trotzdem darüber nach.
@@ -1242,7 +1242,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hilft Schwächeren gern, achtet aber auch auf eigene Grenzen.
 - Mittel, moderat: Stellt das Wohl anderer meistens über das eigene.
-- Mittel, stark: Opfert alles für andere, sogar das eigene Leben.
+- Mittel, stark: Sorgt zuerst für andere, auch bei eigener Not oder Gefahr.
 
 1. Wenn es jemandem schlechter geht als mir, fühle ich mit ihm.
    - leicht: Meine eigenen Aufgaben vernachlässige ich deswegen jedoch nicht.
@@ -1265,7 +1265,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Hat wenig Mitgefühl, hilft in einzelnen Fällen aber doch.
 - Mittel, moderat: Hilft meistens nur, wenn es einen eigenen Vorteil bringt.
-- Mittel, stark: Lässt andere ohne Mitleid leiden und sterben.
+- Mittel, stark: Hilft auch Leuten in großer Not nicht und empfindet kein Mitleid.
 
 1. Jemandem, den ich nicht mag, würde ich ruhigen Gewissens schaden.
    - leicht: Ernsthaft verletzen würde ich ihn trotzdem nicht.
