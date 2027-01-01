@@ -27,80 +27,80 @@
 **Positive Seite: vorbereitet, überraschungsscheu, vorhersagebesessen**
 
 - Mittel, leicht: Weiß gern vorher, was kommt, erträgt aber kleine Überraschungen.
-- Mittel, moderat: Vermeidet meistens alles, was neu oder nicht vorhersehbar ist.
-- Mittel, stark: Lässt sich auf nichts ein, was nicht vollkommen vorhersehbar ist.
+- Mittel, moderat: Vermeidet meistens, was neu oder nicht vorhersehbar ist.
+- Mittel, stark: Meidet Unbekanntes, auch wenn nur eine Kleinigkeit ungewiss ist.
 
 1. Ich esse am liebsten dort, wo ich schon einmal war und weiß, was mich erwartet.
    - leicht: Wenn mich jemand einlädt, mache ich jedoch eine Ausnahme.
-   - moderat: Üblicherweise nehme ich dort immer das gleiche Gericht.
-   - stark: Etwas Unbekanntes würde ich niemals probieren, auch nicht bei größtem Hunger.
-2. Ich begebe mich nur ungern in eine Situation, wenn ich nicht weiß, was mich erwartet.
-   - leicht: Wenn mich ein Freund begleitet, tue ich es allerdings.
-   - moderat: Im Allgemeinen lasse ich mir vorher alles genau beschreiben.
-   - stark: Solange auch nur eine Frage offen ist, bleibe ich weg, ohne jede Ausnahme.
-3. Ich bin ungern mit Leuten zusammen, die etwas Unerwartetes tun könnten.
-   - leicht: Harmlose Scherze stören mich trotzdem nicht.
+   - moderat: Üblicherweise nehme ich dort das gleiche Gericht wie beim letzten Mal.
+   - stark: Auch bei großem Hunger probiere ich nur ungern etwas Unbekanntes.
+2. Ich brauche Gewissheit, was mich erwartet, bevor ich mich in eine Situation begebe.
+   - leicht: Wenn mich ein Freund begleitet, genügt mir allerdings eine Ahnung.
+   - moderat: Im Allgemeinen lasse ich mir vorher den Ablauf genau beschreiben.
+   - stark: Auch wenn nur eine Kleinigkeit offen ist, bleibe ich lieber weg.
+3. Ich brauche Leute um mich, die nichts Unerwartetes tun.
+   - leicht: Harmlose Scherze stören mich bei ihnen trotzdem nicht.
    - moderat: Wenn jemand oft plötzlich seine Pläne ändert, treffe ich ihn für gewöhnlich selten.
-   - stark: Nach der ersten Überraschung sehe ich so jemanden nie wieder.
+   - stark: Auch nach einer gut gemeinten Überraschung bleibe ich noch lange angespannt.
 4. Ich bin am liebsten mit alten Freunden zusammen, weil ich weiß, wie sie sich verhalten.
    - leicht: Ab und zu lerne ich jedoch jemand Neues kennen.
-   - moderat: Mit Unbekannten verabrede ich mich selten.
-   - stark: Fremde kommen für mich niemals infrage, mein ganzes Leben lang.
-5. Unvorhersehbare Situationen sind mir unangenehm.
+   - moderat: Mit Unbekannten verabrede ich mich daher nur selten.
+   - stark: Auch auf einem großen Fest bleibe ich nur bei ihnen.
+5. Ich brauche Situationen, die ich vorhersehen kann.
    - leicht: Über ein Geschenk freue ich mich allerdings.
-   - moderat: Meistens versuche ich, Überraschungen zu vermeiden.
-   - stark: Deshalb verlasse ich niemals meine gewohnten Wege, keinen einzigen Schritt.
-6. Ich mag an Freunden, dass ich immer weiß, wie sie sich verhalten werden.
+   - moderat: Meistens versuche ich deshalb, Überraschungen zu vermeiden.
+   - stark: Auch wenn ein anderer Weg kürzer ist, nehme ich den gewohnten.
+6. Ich mag an Freunden, dass ich weiß, wie sie sich verhalten werden.
    - leicht: Ein kleines Geheimnis dürfen sie trotzdem haben.
-   - moderat: Wer mich mit etwas überrascht, macht mir gewöhnlich keine Freude.
-   - stark: Selbst an einer schönen Überraschung habe ich mich noch nie gefreut.
-7. Ich möchte, dass alles so bleibt, wie es einmal geplant war.
+   - moderat: Wer plötzlich etwas anderes tut, macht mir gewöhnlich keine Freude.
+   - stark: Selbst eine schöne Überraschung ist mir nicht angenehm.
+7. Ich brauche Pläne, auf die ich mich bis zum Schluss verlassen kann.
    - leicht: Wenn das Wetter schlecht ist, bin ich jedoch mit einer Änderung einverstanden.
    - moderat: In der Regel ärgere ich mich, wenn jemand kurz vorher absagt.
-   - stark: Keine einzige Kleinigkeit darf davon jemals abweichen.
+   - stark: Auch eine geringe Abweichung macht mich für lange Zeit unruhig.
 8. Ich begebe mich erst in eine neue Situation, wenn ich weiß, was geschehen wird.
-   - leicht: Ein wenig Ungewissheit ertrage ich allerdings.
+   - leicht: Ein wenig Ungewissheit ertrage ich dabei allerdings.
    - moderat: Oft frage ich vorher jemanden, der so etwas schon erlebt hat.
-   - stark: Selbst den kleinsten Rest von Unsicherheit nehme ich niemals in Kauf.
+   - stark: Auch wenn nur ein kleiner Zweifel bleibt, warte ich lieber ab.
 
 **Negative Seite: überraschungsfreudig, zufallsfreudig, ungewissheitstrunken**
 
-- Mittel, leicht: Mag Überraschungen und Neues, aber nicht in jeder Lage.
+- Mittel, leicht: Mag Überraschungen und Neues, aber nicht in ernsten Lagen.
 - Mittel, moderat: Freut sich meistens über Unerwartetes und ändert Pläne gern plötzlich.
-- Mittel, stark: Liebt jede Überraschung und will niemals vorher wissen, was geschieht.
+- Mittel, stark: Liebt das Unerwartete, auch wenn es gefährlich werden könnte.
 
-1. Ich mag Freunde, die mich ständig mit neuen Einfällen überraschen.
+1. Ich mag Freunde, die mich oft mit neuen Einfällen überraschen.
    - leicht: In einer Notlage möchte ich mich trotzdem auf sie verlassen können.
-   - moderat: Bei verrückten Vorschlägen mache ich meistens sofort mit.
-   - stark: Kein Tag mit ihnen darf jemals so verlaufen, wie ich es erwarte.
+   - moderat: Bei verrückten Vorschlägen mache ich meistens gleich mit.
+   - stark: Auch wenn ich müde bin, freue ich mich über etwas Unerwartetes.
 2. Es macht mir Spaß, Pläne ganz kurz vorher zu ändern.
    - leicht: Bei einer Hochzeit würde ich das jedoch nicht tun.
    - moderat: Normalerweise lasse ich lieber den Zufall entscheiden.
-   - stark: Am liebsten werfe ich jeden einzelnen noch im letzten Augenblick um.
-3. Es gefällt mir, in eine neue Situation zu kommen, in der alles Mögliche geschehen kann.
-   - leicht: Ich möchte allerdings jederzeit wieder gehen können.
+   - stark: Auch wenn schon viel vorbereitet ist, beginne ich gern etwas anderes.
+3. Es gefällt mir, in eine neue Situation zu kommen, in der vieles geschehen kann.
+   - leicht: Ich möchte allerdings selbst bestimmen, wann ich wieder gehe.
    - moderat: Vor etwas Unbekanntem habe ich selten Angst.
-   - stark: Vorher will ich niemals etwas darüber wissen, nicht das Geringste.
-4. Ich esse am liebsten jedes Mal woanders und lasse mich überraschen.
-   - leicht: Ein Lieblingsgericht habe ich trotzdem.
-   - moderat: Fast immer wähle ich einfach irgendetwas, ohne zu wissen, was es ist.
-   - stark: Dieselbe Speise will ich niemals zweimal im Leben bestellen.
-5. Unbekanntes probiere ich gern sofort aus.
+   - stark: Auch wenn es gefährlich werden könnte, will ich vorher nichts darüber wissen.
+4. Ich esse gern an wechselnden Orten und lasse mich überraschen.
+   - leicht: Ein Lieblingsgericht bestelle ich trotzdem hin und wieder.
+   - moderat: Meistens wähle ich einfach irgendetwas, ohne zu wissen, was es ist.
+   - stark: Auch wenn mir etwas geschmeckt hat, nehme ich beim nächsten Mal etwas Neues.
+5. Etwas Unbekanntes probiere ich gern gleich aus.
    - leicht: Einen Vertrag lese ich jedoch genau durch.
    - moderat: Wenn mich jemand davor warnt, höre ich selten darauf.
-   - stark: Davor gewarnt zu werden, würde mir jedes Mal die ganze Freude verderben.
+   - stark: Selbst nach schlechten Erfahrungen freue ich mich auf das nächste Mal.
 6. Ich mag am liebsten Leute, die plötzlich etwas Verrücktes tun.
-   - leicht: Gefährlich sollte es allerdings nicht sein.
-   - moderat: Wenn alle vernünftig sind, langweile ich mich häufig.
-   - stark: Jemand, bei dem ich weiß, was er gleich sagt, langweilt mich sofort.
+   - leicht: Gefährlich sollte es dabei allerdings nicht werden.
+   - moderat: Wenn andere zu vernünftig sind, langweile ich mich häufig.
+   - stark: Auch ein sehr nettes Gespräch ermüdet mich, wenn es vorhersehbar ist.
 7. Neue Bekannte finde ich spannender als alte Freunde, weil sie mich überraschen.
    - leicht: Einige von ihnen möchte ich trotzdem behalten.
    - moderat: Üblicherweise setze ich mich auf einem Fest zu irgendjemandem, den ich nicht kenne.
-   - stark: Am liebsten würde ich jeden Tag nur Fremden begegnen, mein Leben lang.
+   - stark: Auch auf einer langen Reise möchte ich nur Fremden begegnen.
 8. Unvorhersehbare Situationen machen mich munter und fröhlich.
-   - leicht: Danach brauche ich jedoch etwas Ruhe.
-   - moderat: Im Allgemeinen macht es mir Freude, wenn der Zufall alles verändert.
-   - stark: Selbst wenn mein Leben auf dem Spiel steht, genieße ich die Ungewissheit.
+   - leicht: Danach brauche ich jedoch ein wenig Ruhe.
+   - moderat: Im Allgemeinen freue ich mich, wenn der Zufall etwas verändert.
+   - stark: Selbst in einer gefährlichen Lage genieße ich die Ungewissheit.
 
 ### KE2 Geregelter Alltag
 
@@ -108,95 +108,95 @@
 
 - Mittel, leicht: Mag Ordnung und feste Zeiten, macht aber auch Ausnahmen.
 - Mittel, moderat: Plant den Tag meistens genau und hält eine feste Ordnung ein.
-- Mittel, stark: Erträgt es nicht, wenn etwas auch nur leicht vom Plan abweicht.
+- Mittel, stark: Braucht auch bei Kleinigkeiten Ordnung, feste Zeiten und eine genaue Reihenfolge.
 
 1. Ich finde, dass man bei der Arbeit klare Regeln und Ordnung braucht, um Erfolg zu haben.
-   - leicht: Eine kleine Ausnahme ist trotzdem erlaubt.
+   - leicht: Eine kleine Ausnahme stört mich dabei trotzdem nicht.
    - moderat: Meistens lege ich vorher fest, was ich wann erledige.
-   - stark: Ich fange erst an, wenn jedes Werkzeug auf den Millimeter genau gerade liegt.
-2. Ein geordnetes Leben mit festen Zeiten passt gut zu mir.
+   - stark: Auch mit einer kurzen Aufgabe beginne ich erst, wenn mein Werkzeug an seinem Platz liegt.
+2. Ein geordnetes Leben mit festen Zeiten tut mir gut.
    - leicht: Wenn ich frei habe, schlafe ich jedoch länger.
-   - moderat: Normalerweise gehe ich jeden Abend zur gleichen Stunde ins Bett.
-   - stark: Ich esse jeden Tag genau dasselbe, und zwar immer auf die Minute genau.
-3. Ich hasse es, meine Pläne ganz kurz vorher zu ändern.
-   - leicht: In einem Notfall tue ich es allerdings.
-   - moderat: Fast immer weiß ich schon am Morgen, was ich bis zum Abend tun werde.
-   - stark: Wenn sich etwas auch nur um eine Minute verschiebt, ist für mich alles verdorben.
+   - moderat: Normalerweise gehe ich abends zur gleichen Stunde ins Bett.
+   - stark: Selbst an einem Feiertag esse ich auf die Minute genau.
+3. Es tut mir gut, wenn meine Pläne bis zuletzt gleich bleiben.
+   - leicht: In einem Notfall ändere ich sie allerdings.
+   - moderat: Meistens weiß ich schon am Morgen, was ich bis zum Abend erledige.
+   - stark: Auch wenn sich nur eine Kleinigkeit verschiebt, bin ich den Rest des Tages unruhig.
 4. Ich finde, dass Ordnung zu den wichtigsten Eigenschaften gehört, wenn man etwas lernen will.
-   - leicht: Neugier braucht man jedoch auch.
+   - leicht: Ein wenig Neugier braucht man dafür jedoch auch.
    - moderat: Häufig lege ich meine Aufzeichnungen nach Themen ab.
-   - stark: Alles um mich herum sortiere ich jeden Tag neu nach Farbe, Größe und Alter.
+   - stark: Auch was ich kaum benutze, sortiere ich nach Größe und Farbe.
 5. Wenn mein Tag fest geplant ist, kann ich das Leben mehr genießen.
    - leicht: Eine überraschende Einladung nehme ich trotzdem an.
-   - moderat: Üblicherweise esse ich immer zur gleichen Zeit.
-   - stark: Jeder einzelne Handgriff muss auf die Sekunde genau stattfinden.
+   - moderat: Üblicherweise esse ich zur gleichen Zeit wie am Vortag.
+   - stark: Auch kleine Pausen schreibe ich vorher genau auf.
 6. Ich mag es, wenn mein Leben klar geregelt ist.
    - leicht: Auf einer Reise ist mir das allerdings weniger wichtig.
-   - moderat: Aufgaben, die sich jede Woche wiederholen, beruhigen mich im Allgemeinen.
-   - stark: Selbst für das Händewaschen habe ich eine genaue Vorschrift geschrieben.
-7. Ich mag es, wenn jedes Ding einen festen Platz hat und immer dort liegt.
+   - moderat: Aufgaben, die sich wöchentlich wiederholen, beruhigen mich im Allgemeinen.
+   - stark: Auch für das Waschen und Anziehen brauche ich eine genaue Reihenfolge.
+7. Ich brauche für meine Sachen einen festen Platz.
    - leicht: Während der Arbeit darf es jedoch anders aussehen.
    - moderat: Was ich benutzt habe, räume ich für gewöhnlich gleich wieder weg.
-   - stark: Wenn jemand eine Tasse verschiebt, messe ich das ganze Zimmer neu aus.
-8. Der Ort, an dem ich lebe, ist immer aufgeräumt.
-   - leicht: Nach einem Fest dauert es allerdings einen Tag, bis alles wieder sauber ist.
+   - stark: Auch wenn jemand nur eine Tasse verschiebt, fühle ich mich unwohl.
+8. Ich brauche einen aufgeräumten Ort, um mich wohlzufühlen.
+   - leicht: Nach einer Feier darf das Putzen allerdings etwas warten.
    - moderat: Meistens mache ich an festen Tagen gründlich Ordnung.
-   - stark: Ich stehe jede Nacht auf, um alle Falten in den Decken zu glätten.
+   - stark: Auch wenn ich müde bin, glätte ich noch die Falten in der Decke.
 9. Ich lerne am besten, wenn klar festgelegt ist, was ich erreichen und tun soll.
-   - leicht: Manches möchte ich trotzdem selbst entscheiden.
+   - leicht: Manches möchte ich dabei trotzdem selbst entscheiden.
    - moderat: Gewöhnlich mache ich mir dafür einen genauen Zeitplan.
-   - stark: Wenn ich nur einen Augenblick davon abweiche, bestrafe ich mich.
-10. Bei der Arbeit tue ich am liebsten jeden Tag das Gleiche.
+   - stark: Auch eine geringe Abweichung davon bringt mich durcheinander.
+10. Bei der Arbeit tut es mir gut, täglich das Gleiche zu machen.
    - leicht: Wenn eine neue Aufgabe dazukommt, übernehme ich sie jedoch.
    - moderat: In der Regel halte ich mich an eine feste Reihenfolge.
-   - stark: Jede Bewegung muss für immer genau dieselbe bleiben.
+   - stark: Auch nach vielen Jahren möchte ich daran nichts ändern.
 
 **Negative Seite: zwanglos, ungeordnet, strukturlos**
 
 - Mittel, leicht: Lebt lieber ohne feste Ordnung, hält Wichtiges aber ein.
 - Mittel, moderat: Lebt meistens ohne Zeitplan und in Unordnung.
-- Mittel, stark: Lebt ohne jede Ordnung und kennt weder Tag noch Uhrzeit.
+- Mittel, stark: Lebt ohne feste Ordnung, auch wenn dadurch vieles durcheinanderliegt.
 
-1. Der Ort, an dem ich lebe, ist meistens unordentlich.
+1. Ich fühle mich wohl, wenn es bei mir etwas unordentlich ist.
    - leicht: Wenn mich jemand besucht, räume ich trotzdem ein wenig auf.
-   - moderat: Normalerweise lasse ich alles dort liegen, wo ich es zuletzt benutzt habe.
-   - stark: Der ganze Boden ist so voll, dass man nirgends mehr stehen kann.
+   - moderat: Normalerweise lasse ich die Dinge dort liegen, wo ich sie zuletzt benutzt habe.
+   - stark: Auch auf einem vollen Boden finde ich es noch gemütlich.
 2. Ich lerne am besten, wenn ich selbst entscheiden darf, was ich wann tue.
-   - leicht: Ein ungefähres Ziel hilft mir allerdings.
+   - leicht: Ein ungefähres Ziel hilft mir dabei allerdings.
    - moderat: Wenn ich einen Zeitplan habe, vergesse ich ihn oft schon nach kurzer Zeit.
-   - stark: Nichts in meinem Leben hat eine Ordnung, weder Tag noch Nacht.
-3. Bei der Arbeit langweilt es mich, immer dasselbe zu tun.
-   - leicht: Eine kurze Zeit lang stört es mich jedoch nicht.
+   - stark: Auch für Schlaf und Mahlzeiten gibt es bei mir keine feste Ordnung.
+3. Bei der Arbeit brauche ich Abwechslung statt gleicher Abläufe.
+   - leicht: Ein gewohnter Handgriff stört mich jedoch nicht.
    - moderat: Meistens fange ich mit etwas Neuem an, bevor ich das Alte beendet habe.
-   - stark: Ich habe noch nie zwei Tage auf die gleiche Art verbracht.
+   - stark: Auch wenn sich etwas bewährt hat, mache ich es beim nächsten Mal anders.
 4. Ich arbeite am besten, wenn ein wenig Unordnung herrscht.
-   - leicht: Die wichtigsten Dinge finde ich trotzdem.
-   - moderat: Fast immer liegt alles, was ich brauche, durcheinander auf dem Boden.
-   - stark: Ich fange hundert Aufgaben gleichzeitig an und kenne keine Reihenfolge.
-5. Feste Zeiten stören mich.
+   - leicht: Die wichtigsten Dinge finde ich dabei trotzdem.
+   - moderat: Meistens liegt das, was ich brauche, durcheinander auf dem Boden.
+   - stark: Auch bei mehreren Aufgaben zugleich kümmert mich die Reihenfolge nicht.
+5. Ich brauche Tage, an denen ich nicht auf die Zeit achten muss.
    - leicht: Zu einem Fest komme ich allerdings pünktlich.
    - moderat: Häufig esse ich erst, wenn ich hungrig bin, egal wie spät es ist.
-   - stark: Ich weiß nie, welcher Tag heute ist, und will es auch nicht wissen.
-6. Ich ändere meine Pläne auch ganz kurz vorher noch gern.
-   - leicht: Bei einer langen Reise fällt es mir jedoch schwerer.
+   - stark: Auch wenn ich den Wochentag nicht weiß, fehlt mir nichts.
+6. Ich brauche die Freiheit, meine Pläne kurz vorher noch zu ändern.
+   - leicht: Auf einer langen Reise halte ich mich jedoch daran.
    - moderat: Üblicherweise verabrede ich mich, ohne eine genaue Zeit zu nennen.
-   - stark: Eigentlich mache ich nie welche, sondern lebe völlig ohne Ordnung.
-7. Ich finde, dass man zum Lernen vor allem Neugier braucht und Ordnung überflüssig ist.
+   - stark: Selbst wenn schon jemand wartet, lege ich mich ungern fest.
+7. Ich finde, dass man zum Lernen viel Neugier und wenig Ordnung braucht.
    - leicht: Das Wichtigste schreibe ich mir allerdings auf.
    - moderat: Im Allgemeinen lese ich durcheinander, was mich gerade interessiert.
-   - stark: Ich fange überall mittendrin an und bringe niemals etwas zu Ende.
-8. Ich genieße das Leben am meisten, wenn jeder Tag anders ist.
+   - stark: Auch ein schwieriges Buch beginne ich irgendwo in der Mitte.
+8. Ich genieße das Leben am meisten, wenn kein Tag dem anderen gleicht.
    - leicht: Ein paar Gewohnheiten möchte ich trotzdem behalten.
    - moderat: Wann ich schlafen gehe, plane ich selten.
-   - stark: Es gibt für mich weder Morgen noch Abend und überhaupt keine Regeln.
+   - stark: Auch nach langer Zeit habe ich keine feste Stunde für das Aufstehen.
 9. Was ich an einem Tag tue, entscheide ich am liebsten spontan.
-   - leicht: Einige Verabredungen merke ich mir jedoch.
-   - moderat: Für gewöhnlich weiß ich mittags noch nicht, was ich abends tun werde.
-   - stark: Ich habe keine Ahnung, welches Jahr gerade ist.
-10. Es ist mir gleichgültig, wo meine Sachen liegen.
-   - leicht: Auf wertvolle Dinge achte ich allerdings.
+   - leicht: Einige wichtige Verabredungen merke ich mir jedoch.
+   - moderat: Für gewöhnlich weiß ich mittags noch nicht, wo ich abends bin.
+   - stark: Auch wenn ich viel zu erledigen habe, mache ich mir keinen Plan.
+10. Ich fühle mich freier, wenn meine Sachen keinen festen Platz haben.
+   - leicht: Auf wertvolle Dinge gebe ich allerdings besonders acht.
    - moderat: Meistens muss ich lange suchen, wenn ich etwas brauche.
-   - stark: Ich weiß nicht einmal, was ich überhaupt besitze.
+   - stark: Auch wenn ich etwas nicht wiederfinde, bleibe ich gelassen.
 
 ### KE3 Festgelegte Meinung
 
@@ -204,231 +204,231 @@
 
 - Mittel, leicht: Bleibt gern bei einem gefällten Urteil, hört aber manchmal auf andere.
 - Mittel, moderat: Hört sich andere Meinungen selten an und hält sie für unwichtig.
-- Mittel, stark: Hält nur die eigene Meinung für wahr, sogar gegen jeden Beweis.
+- Mittel, stark: Bleibt bei der eigenen Meinung, auch wenn viel dagegen spricht.
 
 1. Fragen, die man auf viele verschiedene Arten beantworten kann, stören mich.
    - leicht: Bei einem Ratespiel gefallen sie mir jedoch.
-   - moderat: Gewöhnlich bin ich mir sofort sicher, was richtig ist.
-   - stark: Nur meine eigene Antwort stimmt, und alle anderen sind falsch.
-2. Es ärgert mich, wenn eine Person allen anderen in der Gruppe widerspricht.
+   - moderat: Gewöhnlich bin ich mir schnell sicher, was richtig ist.
+   - stark: Auch wenn andere zweifeln, halte ich nur meine eigene Lösung für gültig.
+2. Es ärgert mich, wenn eine Person den anderen in der Gruppe widerspricht.
    - leicht: Einen kurzen Einwand finde ich trotzdem in Ordnung.
    - moderat: In der Regel höre ich mir ihre Gründe gar nicht erst an.
-   - stark: Man sollte so jemanden sofort hinauswerfen und nie wieder hereinlassen.
+   - stark: Auch wenn sie höflich bleibt, fordere ich sie auf, zu schweigen.
 3. Ich bilde mir meistens eine Meinung, ohne viele andere nach ihrer zu fragen.
    - leicht: Wenn mir Wissen fehlt, erkundige ich mich allerdings.
    - moderat: Dass jemand gute Gründe gegen mich hat, glaube ich selten.
-   - stark: Danach ändere ich sie nie wieder, egal was geschieht.
+   - stark: Auch wenn viel dagegen spricht, ändere ich sie nicht mehr.
 4. Sobald ich mich entschieden habe, will ich keine andere Meinung mehr hören.
    - leicht: Wenn ich etwas Neues erfahre, denke ich jedoch noch einmal darüber nach.
    - moderat: Meistens sehe ich danach nur noch, was für meine Wahl spricht.
-   - stark: Selbst wenn man mir beweist, dass ich unrecht habe, bleibe ich dabei.
+   - stark: Selbst wenn mir jemand einen Fehler nachweist, bleibe ich dabei.
 5. Ich finde, dass bei den meisten Konflikten nur eine Seite recht hat.
    - leicht: Wenn sich Freunde streiten, verstehe ich trotzdem beide.
    - moderat: Oft entscheide ich schon nach den ersten Sätzen, wer das ist.
-   - stark: Es ist immer meine eigene, ganz gleich, worum es geht.
+   - stark: Auch wenn ich selbst beteiligt bin, suche ich keinen Fehler bei mir.
 6. Wenn ich über ein Problem nachdenke, genügt mir meine eigene Sicht.
    - leicht: Wenn es sehr schwierig ist, frage ich allerdings einen Freund.
    - moderat: Was andere dagegen einwenden, halte ich meistens für unwichtig.
-   - stark: Ich weiß, dass jeder unrecht hat, der etwas anderes denkt.
+   - stark: Auch wenn ich nicht weiterkomme, bitte ich niemanden um Rat.
 7. Ich bin am liebsten mit Leuten zusammen, die so denken wie ich.
    - leicht: Mit einigen anderen verstehe ich mich jedoch auch.
    - moderat: Wenn jemand das Gegenteil behauptet, wechsle ich normalerweise das Thema.
-   - stark: Wer mir nur ein einziges Mal widerspricht, den will ich nie wieder sehen.
-8. Ich glaube, dass es für jedes Problem genau eine richtige Lösung gibt.
+   - stark: Auch wenn ich jemanden lange kenne, meide ich ihn nach einem Streit.
+8. Ich glaube, dass es für ein Problem nur eine richtige Lösung gibt.
    - leicht: Manchmal muss ich trotzdem lange danach suchen.
    - moderat: Wenn mehrere Leute etwas vorschlagen, höre ich üblicherweise nur auf einen.
-   - stark: Ich kenne sie immer schon und lasse mich von niemandem umstimmen.
+   - stark: Auch wenn mich andere umstimmen wollen, bleibe ich bei meiner eigenen.
 
 **Negative Seite: offen, verständnisvoll, meinungshungrig**
 
 - Mittel, leicht: Hört sich gern andere Meinungen an, entscheidet am Ende aber selbst.
 - Mittel, moderat: Versteht meistens auch Meinungen, die der eigenen widersprechen.
-- Mittel, stark: Prüft jede andere Meinung ernsthaft, auch nach der eigenen Entscheidung.
+- Mittel, stark: Prüft andere Meinungen ernsthaft, auch nach der eigenen Entscheidung.
 
 1. Auch nachdem ich mich entschieden habe, höre ich mir gern eine andere Meinung an.
    - leicht: Bei meiner Wahl bleibe ich danach allerdings meistens.
    - moderat: Häufig verstehe ich dann, warum jemand etwas ganz anderes will.
-   - stark: Selbst die hundertste prüfe ich noch genauso ernsthaft wie die erste.
+   - stark: Selbst wenn sie mir sehr fremd ist, prüfe ich sie ernsthaft.
 2. Bei den meisten Konflikten verstehe ich, warum beide Seiten recht haben könnten.
    - leicht: Wenn jemand Gewalt anwendet, fällt mir das jedoch schwer.
    - moderat: Im Allgemeinen frage ich zuerst nach den Gründen, bevor ich jemanden beschuldige.
-   - stark: Selbst dem schlimmsten Gegner gestehe ich das jedes Mal zu.
+   - stark: Auch bei einem Gegner versuche ich, seine Sicht nachzuvollziehen.
 3. Wenn ich über ein Problem nachdenke, berücksichtige ich möglichst viele verschiedene Meinungen.
-   - leicht: Am Ende entscheide ich trotzdem selbst.
-   - moderat: Fast immer kann ich mich in jemanden hineinversetzen, der anders denkt.
-   - stark: Keine einzige lasse ich aus, auch nicht die verrückteste.
+   - leicht: Am Ende entscheide ich trotzdem gern selbst.
+   - moderat: Meistens kann ich mich in jemanden hineinversetzen, der anders denkt.
+   - stark: Auch die ungewöhnlichsten lasse ich dabei nicht aus.
 4. Ich bin lieber mit Leuten zusammen, deren Meinung ganz anders ist als meine.
    - leicht: Meine engsten Freunde denken allerdings ähnlich wie ich.
    - moderat: Für gewöhnlich lasse ich mir ihre Gründe genau erklären und kann sie nachvollziehen.
-   - stark: Wer mir in allem widerspricht, ist mir der Liebste von allen.
-5. Ich sehe für jedes Problem viele mögliche Lösungen.
+   - stark: Auch wenn mir jemand in vielem widerspricht, treffe ich ihn gern wieder.
+5. Ich sehe für ein Problem oft viele mögliche Lösungen.
    - leicht: Irgendwann entscheide ich mich jedoch für eine.
-   - moderat: Meistens finde ich an jedem Vorschlag etwas Gutes.
-   - stark: Selbst wenn ich schon hundert davon kenne, suche ich noch weiter.
+   - moderat: Meistens finde ich auch an einem schwachen Vorschlag etwas Gutes.
+   - stark: Selbst wenn ich schon zehn davon kenne, suche ich noch weiter.
 6. Ich finde Fragen am spannendsten, auf die es viele Antworten gibt.
-   - leicht: Beim Rechnen ist mir eine einzige trotzdem lieber.
+   - leicht: Beim Rechnen ist mir eine eindeutige trotzdem lieber.
    - moderat: Gewöhnlich kann ich verstehen, wie jemand zu seiner gekommen ist.
-   - stark: Bei keiner einzigen davon höre ich jemals auf, nach weiteren zu suchen.
-7. Ich finde, dass jede Gruppe jemanden braucht, der allen anderen widerspricht.
-   - leicht: Es sollte allerdings nicht immer dieselbe Person sein.
-   - moderat: In der Regel kann ich ihre Einwände gut nachvollziehen.
-   - stark: Selbst wenn alle gegen ihn sind, höre ich ihm bis zum letzten Wort zu.
+   - stark: Auch wenn ich schon mehrere kenne, suche ich nach weiteren.
+7. Ich finde, dass eine Gruppe jemanden braucht, der den anderen widerspricht.
+   - leicht: Die Rolle sollte allerdings ab und zu wechseln.
+   - moderat: In der Regel kann ich seine Einwände gut nachvollziehen.
+   - stark: Auch wenn sich viele über ihn ärgern, höre ich ihm bis zum Ende zu.
 8. Bevor ich mir eine Meinung bilde, frage ich viele andere nach ihrer.
    - leicht: Allzu lange warte ich damit jedoch nicht.
    - moderat: Oft höre ich zuerst denen zu, die ich noch nicht verstehe.
-   - stark: Am liebsten würde ich dafür mit jedem auf der ganzen Welt sprechen.
+   - stark: Auch wenn die Zeit knapp ist, spreche ich noch mit weiteren Leuten.
 
 ### KE4 Klarheit brauchen
 
 **Positive Seite: klarheitsliebend, eindeutigkeitsbedürftig, gewissheitsbesessen**
 
 - Mittel, leicht: Wird bei Unklarheit unruhig, erträgt sie aber eine Weile.
-- Mittel, moderat: Verlangt meistens sofort eine klare Antwort, wenn etwas unklar ist.
-- Mittel, stark: Erträgt keine einzige offene Frage, nicht einmal zum eigenen Tod.
+- Mittel, moderat: Verlangt meistens gleich eine klare Antwort, wenn etwas unklar ist.
+- Mittel, stark: Braucht auch bei kleinen Fragen eine eindeutige und sichere Antwort.
 
-1. Unsichere Situationen sind mir sehr unangenehm.
+1. Ich brauche Gewissheit, um mich in einer Situation wohlzufühlen.
    - leicht: Eine kleine Überraschung halte ich trotzdem aus.
-   - moderat: Wenn etwas unklar ist, frage ich meistens sofort nach.
-   - stark: Ich will alles wissen, was jemals geschehen wird, und zwar ganz genau.
-2. Es beunruhigt mich, wenn ich nicht verstehe, warum mir etwas passiert ist.
+   - moderat: Wenn etwas unklar ist, frage ich meistens gleich nach.
+   - stark: Auch was erst in vielen Jahren geschieht, möchte ich heute schon wissen.
+2. Ich brauche eine Erklärung, wenn mir etwas Unerwartetes passiert ist.
    - leicht: Nach einiger Zeit denke ich allerdings nicht mehr daran.
    - moderat: Normalerweise suche ich sehr lange nach dem Grund.
-   - stark: Ich esse und schlafe nicht, bis ich ihn beweisen kann.
-3. Es regt mich sehr auf, wenn mich eine wichtige Angelegenheit verwirrt.
-   - leicht: Eine klare Erklärung beruhigt mich jedoch.
-   - moderat: Fast immer frage ich dann jemanden, der sich damit auskennt.
-   - stark: Ich höre nicht auf zu forschen, bis jeder kleinste Zweifel verschwunden ist.
-4. Bei den meisten Streitigkeiten erkenne ich leicht, welche Seite recht hat und welche unrecht.
-   - leicht: Manchmal sind allerdings beide schuld.
-   - moderat: Häufig verlange ich, dass jeder mit Ja oder Nein antwortet.
-   - stark: Es gibt für mich nur vollkommen sicher oder vollkommen falsch, nichts dazwischen.
-5. Ich möchte immer wissen, was andere denken.
+   - stark: Auch im Bett überlege ich weiter, bis ich die Ursache kenne.
+3. Wenn mich eine wichtige Angelegenheit verwirrt, brauche ich schnell Klarheit.
+   - leicht: Ein Gespräch mit anderen beruhigt mich jedoch.
+   - moderat: Meistens frage ich jemanden, der sich damit auskennt.
+   - stark: Auch einen kleinen Zweifel kann ich nur schwer aushalten.
+4. Bei einem Streit brauche ich Klarheit darüber, welche Seite recht hat.
+   - leicht: Manchmal sind allerdings beide ein wenig schuld.
+   - moderat: Häufig verlange ich eine Antwort mit Ja oder Nein.
+   - stark: Auch wenn die Lage schwierig ist, will ich ein eindeutiges Urteil.
+5. Ich brauche das Gefühl, zu wissen, was andere denken.
    - leicht: Wenn mir jemand nicht antworten will, bedränge ich ihn trotzdem nicht.
    - moderat: Wenn jemand schweigt, werde ich üblicherweise unruhig.
-   - stark: Niemand darf ein Geheimnis vor mir haben, nicht einmal im Traum.
-6. Aussagen, die man auf verschiedene Arten verstehen kann, stören mich.
-   - leicht: In einem Lied gefallen sie mir jedoch.
-   - moderat: Im Allgemeinen bitte ich dann darum, es deutlicher zu sagen.
-   - stark: Ich lasse mir jeden Satz so oft erklären, bis er vollkommen sicher ist.
-7. Es stört mich, jemandem zuzuhören, der sich nicht entscheiden kann.
-   - leicht: Wenn die Frage sehr schwierig ist, verstehe ich ihn allerdings.
-   - moderat: Für gewöhnlich verlange ich dann eine klare Antwort.
-   - stark: Ich lasse ihn nicht gehen, bevor er sich endgültig festgelegt hat.
-8. Es ist mir unangenehm, wenn ich nicht weiß, was jemand vorhat.
-   - leicht: Wenn er es mir offen sagt, bin ich jedoch beruhigt.
-   - moderat: Meistens frage ich ihn direkt danach.
-   - stark: Jeder muss mir alle seine Pläne verraten und unter Eid beschwören.
+   - stark: Auch bei einem harmlosen Geheimnis frage ich weiter nach.
+6. Ich brauche Aussagen, die man nur auf eine Art verstehen kann.
+   - leicht: In einem Lied dürfen sie jedoch rätselhaft sein.
+   - moderat: Im Allgemeinen bitte ich sonst um deutlichere Worte.
+   - stark: Auch einen einfachen Satz lasse ich mir lieber noch einmal erklären.
+7. Ich brauche Leute um mich, die sich klar entscheiden können.
+   - leicht: Wenn die Frage sehr schwierig ist, dürfen sie allerdings überlegen.
+   - moderat: Für gewöhnlich verlange ich eine eindeutige Antwort.
+   - stark: Auch wenn jemand um Bedenkzeit bittet, werde ich schnell ungeduldig.
+8. Mir geht es besser, wenn ich weiß, was jemand vorhat.
+   - leicht: Eine kleine Heimlichkeit nehme ich jedoch niemandem übel.
+   - moderat: Meistens frage ich die Person direkt danach.
+   - stark: Selbst bei einem Freund möchte ich die Pläne genau kennen.
 9. Ich höre lieber eine schlechte Nachricht, als im Ungewissen zu bleiben.
    - leicht: Man darf sie mir trotzdem schonend mitteilen.
    - moderat: Wenn ich lange auf eine Antwort warten muss, werde ich gewöhnlich nervös.
-   - stark: Selbst den Tag und die Stunde meines Todes will ich genau wissen.
+   - stark: Auch wenn sie mein ganzes Leben verändert, will ich sie gleich erfahren.
 
 **Negative Seite: geheimnisliebend, rätselverliebt, unklarheitsfroh**
 
 - Mittel, leicht: Mag Ungewissheit und Rätsel, will Wichtiges aber genau wissen.
 - Mittel, moderat: Findet Unklares meistens spannender als eine eindeutige Antwort.
-- Mittel, stark: Fühlt sich auch bei vollkommener Ungewissheit immer wohl.
+- Mittel, stark: Fühlt sich auch dann wohl, wenn Wichtiges lange ungewiss bleibt.
 
 1. In ungewissen Situationen fühle ich mich wohl.
    - leicht: Wenn es um meine Gesundheit geht, möchte ich allerdings Bescheid wissen.
    - moderat: Geschichten ohne klares Ende gefallen mir meistens am besten.
-   - stark: Selbst wenn mein Leben davon abhängt, wie es ausgeht, bleibe ich heiter.
+   - stark: Selbst wenn viel davon abhängt, bleibe ich heiter und neugierig.
 2. Ich mag es, wenn ich den Grund für ein Ereignis in meinem Leben nur erraten kann.
-   - leicht: Einige Antworten hätte ich jedoch gern.
+   - leicht: Einige wichtige Antworten hätte ich jedoch gern.
    - moderat: In der Regel denke ich mir dafür mehrere geheimnisvolle Erklärungen aus.
-   - stark: Selbst wenn ich ihn niemals erfahre, fehlt mir überhaupt nichts.
+   - stark: Selbst wenn er mir lange verborgen bleibt, bin ich damit zufrieden.
 3. Auch wenn mich eine wichtige Angelegenheit verwirrt, bleibe ich ruhig.
    - leicht: Etwas mehr Klarheit hätte ich trotzdem gern.
    - moderat: Meistens macht es mir Freude, lange darüber zu rätseln.
-   - stark: Sie niemals zu verstehen, würde mich nicht im Geringsten stören.
+   - stark: Selbst wenn ich sie nach Jahren noch nicht verstehe, genieße ich das.
 4. Bei den meisten Streitigkeiten lasse ich gern offen, welche Seite recht hat.
    - leicht: Wenn jemand Gewalt anwendet, sage ich allerdings, was ich davon halte.
    - moderat: Oft finde ich es spannender, wenn die Wahrheit verborgen bleibt.
-   - stark: Selbst nach hundert Jahren müsste das von mir aus niemand klären.
-5. Andere dürfen ihre Gedanken gern vor mir geheim halten.
+   - stark: Auch wenn andere ein Urteil verlangen, möchte ich keines fällen.
+5. Mir gefällt es, wenn andere ihre Gedanken geheim halten.
    - leicht: Wenn es dabei um mich geht, frage ich jedoch nach.
    - moderat: Leute, die mir ein Rätsel sind, finde ich gewöhnlich besonders interessant.
-   - stark: Auch wenn sie mir nie etwas verraten, bin ich vollkommen zufrieden.
+   - stark: Auch wenn sie mir lange nichts verraten, bin ich zufrieden.
 6. Aussagen, die man auf verschiedene Arten verstehen kann, gefallen mir.
    - leicht: In einem Vertrag möchte ich sie allerdings nicht haben.
    - moderat: Normalerweise mag ich Andeutungen lieber als genaue Erklärungen.
-   - stark: Je mehr Bedeutungen es gibt, desto glücklicher bin ich, am besten unendlich viele.
+   - stark: Auch bei einer ernsten Frage freue ich mich über mehrere Bedeutungen.
 7. Ich höre geduldig zu, wenn sich jemand nicht entscheiden kann.
    - leicht: Wenn ich in Eile bin, fällt es mir jedoch schwerer.
    - moderat: Ein Vielleicht gefällt mir meistens besser als ein klares Ja.
-   - stark: Selbst wenn es Jahre dauert, stört mich das keinen einzigen Augenblick.
+   - stark: Selbst wenn es viele Stunden dauert, stört mich das nicht.
 8. Es gefällt mir, wenn ich nur raten kann, was jemand vorhat.
-   - leicht: Schaden darf er mir trotzdem nicht.
-   - moderat: Verschlossene Leute finde ich fast immer besonders anziehend.
-   - stark: Sogar bei einem Feind mit einer Waffe ist das für mich noch spannend.
+   - leicht: Schaden darf er mir dabei trotzdem nicht.
+   - moderat: Verschlossene Leute finde ich meistens besonders anziehend.
+   - stark: Selbst bei einem Feind ist das für mich noch spannend.
 9. Ich bleibe lieber im Ungewissen, als eine schlechte Nachricht zu hören.
    - leicht: Wenn es um einen Freund geht, möchte ich sie allerdings erfahren.
    - moderat: Fragen, die mir Gewissheit bringen könnten, stelle ich häufig nicht.
-   - stark: Selbst mein ganzes Leben lang könnte ich gut damit auskommen.
+   - stark: Auch nach vielen Jahren könnte ich gut damit leben.
 
 ### KE5 Schnell entscheiden
 
 **Positive Seite: zügig, hastig, überstürzt**
 
 - Mittel, leicht: Entscheidet gern schnell, nimmt sich bei Wichtigem aber mehr Zeit.
-- Mittel, moderat: Entscheidet meistens sofort, um nicht länger darüber nachdenken zu müssen.
-- Mittel, stark: Nimmt immer das Erstbeste, ohne auch nur einen Augenblick nachzudenken.
+- Mittel, moderat: Entscheidet meistens schnell, um nicht länger darüber nachdenken zu müssen.
+- Mittel, stark: Nimmt auch bei wichtigen Entscheidungen gleich das Erste.
 
 1. Wenn ich mich entschieden habe, bin ich erleichtert.
-   - leicht: Ein kleiner Zweifel bleibt allerdings manchmal.
+   - leicht: Ein kleiner Zweifel bleibt danach allerdings manchmal.
    - moderat: Für gewöhnlich beeile ich mich, damit ich es hinter mir habe.
-   - stark: Ich nehme immer sofort das Erste, ohne es auch nur anzusehen.
+   - stark: Auch bei einer wichtigen Wahl nehme ich deshalb das Erste.
 2. Wenn ich ein Problem habe, will ich es unbedingt sehr schnell lösen.
    - leicht: Bei etwas sehr Wichtigem nehme ich mir jedoch etwas mehr Zeit.
-   - moderat: Meistens beginne ich schon, bevor ich alles darüber weiß.
-   - stark: Ich tue auf der Stelle das Erste, was mir einfällt, egal was es ist.
-3. Wenn ich für ein Problem nicht sofort eine Lösung finde, werde ich schnell ungeduldig und gereizt.
+   - moderat: Meistens beginne ich schon, bevor ich genug darüber weiß.
+   - stark: Selbst in einer ernsten Lage tue ich das Erste, was mir einfällt.
+3. Wenn ich für ein Problem nicht gleich eine Lösung finde, werde ich schnell ungeduldig und gereizt.
    - leicht: Nach einer Pause bin ich trotzdem wieder ruhiger.
    - moderat: Lange über etwas nachzudenken, gelingt mir dann selten.
-   - stark: Ich schlage dann einfach mit einem Hammer darauf, ohne zu überlegen.
+   - stark: Auch auf die Gefahr eines Fehlers hin handle ich dann einfach.
 4. Ich entscheide mich lieber schnell, als bis zum nächsten Tag zu warten.
    - leicht: Wenn ich an einen anderen Ort ziehen müsste, wäre das allerdings anders.
    - moderat: Wenn mir jemand Bedenkzeit gibt, nutze ich sie selten.
-   - stark: Ich würde einen Fremden heiraten, den ich erst seit einer Minute kenne.
+   - stark: Auch bei der Frage, ob ich heirate, antworte ich ohne Zögern.
 5. Auch wenn ich viel Zeit für eine Entscheidung habe, möchte ich sie schnell treffen.
    - leicht: Wenn mich ein guter Freund darum bittet, warte ich jedoch noch etwas.
    - moderat: Gewöhnlich nehme ich das Erste, was mir gefällt.
-   - stark: Ich sage schon Ja, bevor ich überhaupt gehört habe, worum es geht.
-6. Wenn ich etwas entscheide, fühle ich mich fast immer unter Zeitdruck, auch ohne Grund.
+   - stark: Auch wenn ich nur die Hälfte verstanden habe, sage ich schon zu.
+6. Wenn ich etwas entscheide, fühle ich mich meistens unter Zeitdruck, auch ohne Grund.
    - leicht: An ruhigen Tagen ist das allerdings weniger schlimm.
    - moderat: In der Regel möchte ich nur schnell damit fertig werden.
-   - stark: Ich nehme sofort irgendetwas, ganz gleich, was danach geschieht.
+   - stark: Auch wenn die Folgen groß sind, wähle ich einfach irgendetwas.
 
 **Negative Seite: gemächlich, aufschiebend, verschleppend**
 
 - Mittel, leicht: Lässt sich mit Entscheidungen Zeit, zögert aber nicht endlos.
 - Mittel, moderat: Verschiebt Entscheidungen meistens auf einen späteren Tag.
-- Mittel, stark: Wartet mit jeder Entscheidung viele Jahre oder bis zum Tod.
+- Mittel, stark: Schiebt Entscheidungen auf, auch wenn es dadurch fast zu spät wird.
 
 1. Nachdem ich mich entschieden habe, denke ich noch lange an die anderen Möglichkeiten.
    - leicht: Nach einigen Tagen höre ich jedoch damit auf.
    - moderat: Oft zögere ich es hinaus, meine Wahl endgültig mitzuteilen.
-   - stark: Dann nehme ich alles zurück und überlege jahrelang von vorn.
+   - stark: Auch nach Monaten überlege ich noch einmal von vorn.
 2. Wenn ich ein Problem habe, lasse ich mir viel Zeit für die Lösung.
    - leicht: Wenn Gefahr droht, beeile ich mich trotzdem.
    - moderat: Meistens beginne ich erst nach einigen Tagen damit.
-   - stark: Selbst zehn Jahre sind mir dafür noch viel zu kurz.
+   - stark: Auch wenn es größer wird, schiebe ich den Anfang weiter auf.
 3. Auch wenn ich für ein Problem lange keine Lösung finde, bleibe ich geduldig.
    - leicht: Ab und zu bitte ich allerdings jemanden um einen Rat.
    - moderat: Normalerweise lege ich es erst einmal weg und kümmere mich später darum.
-   - stark: Es darf ruhig bis zu meinem Tod ungelöst liegen bleiben.
-4. Vor jeder Entscheidung warte ich mindestens bis zum nächsten Tag.
-   - leicht: Beim Einkaufen geht es jedoch schneller.
-   - moderat: Wenn mich jemand fragt, sage ich fast immer zuerst, dass ich noch überlegen muss.
-   - stark: Daraus werden jedes Mal viele Jahre.
+   - stark: Selbst nach Jahren stört es mich nicht, dass es noch da ist.
+4. Mit einer Entscheidung warte ich mindestens bis zum nächsten Tag.
+   - leicht: Beim Einkaufen geht es bei mir jedoch schneller.
+   - moderat: Wenn mich jemand fragt, sage ich meistens zuerst, dass ich noch überlegen muss.
+   - stark: Auch bei kleinen Dingen werden daraus oft mehrere Wochen.
 5. Wenn ich Zeit für eine Entscheidung habe, nutze ich sie ganz aus.
    - leicht: Ab und zu bin ich trotzdem schon etwas früher fertig.
    - moderat: Häufig bitte ich danach noch um einen weiteren Tag.
-   - stark: Ich verlange immer wieder Aufschub, bis es für alles zu spät ist.
+   - stark: Auch wenn es dafür fast zu spät ist, verlange ich noch Aufschub.
 6. Wenn ich etwas entscheiden soll, bleibe ich ruhig, auch wenn andere mich drängen.
    - leicht: Sie dürfen mich allerdings höflich an die Antwort erinnern.
    - moderat: Meistens sage ich ihnen, dass sie noch etwas warten müssen.
-   - stark: Selbst nach zwanzig Jahren erkläre ich noch, dass ich überlege.
+   - stark: Selbst nach mehreren Monaten erkläre ich, dass ich noch überlege.
 
 | **KE1** Vorhersehbarkeit | **1 5 2 2 1 1 3 2 1** | 18 | −3 stark negativ |
 
