@@ -28,95 +28,95 @@
 
 - Mittel, leicht: Denkt oft an schlechte Erlebnisse von früher, aber auch an gute.
 - Mittel, moderat: Wird durch frühere Fehler und Enttäuschungen meistens vorsichtig oder traurig.
-- Mittel, stark: Verzweifelt an der eigenen Vergangenheit und findet nie mehr Ruhe.
+- Mittel, stark: Leidet noch stark unter der eigenen Vergangenheit, auch an guten Tagen.
 
-1. Ich denke oft darüber nach, was ich in meinem Leben hätte anders machen sollen.
-   - leicht: Einiges habe ich trotzdem richtig gemacht.
+1. Ich sehe mich als jemanden, der im Leben manches hätte anders machen sollen.
+   - leicht: Einige Entscheidungen waren trotzdem richtig, wie ich finde.
    - moderat: Gelegenheiten, die ich verpasst habe, beschäftigen mich normalerweise lange.
-   - stark: Jede einzelne Entscheidung war falsch, und ich verzweifle daran.
-2. Meine Entscheidungen werden vor allem von dem beeinflusst, was ich mit anderen erlebt habe.
-   - leicht: Bei Kleinigkeiten ist das allerdings anders.
-   - moderat: Frühere Enttäuschungen machen mich fast immer vorsichtig.
-   - stark: Diese Leute haben mein ganzes Leben zerstört.
-3. An schmerzhafte Erfahrungen von früher muss ich immer wieder denken.
+   - stark: Auch wenn mir heute etwas gelingt, bereue ich noch alte Fehler.
+2. Ich bin jemand, dessen Entscheidungen von früheren Erlebnissen bestimmt werden.
+   - leicht: Bei Kleinigkeiten ist das allerdings meistens anders.
+   - moderat: Enttäuschungen von damals machen mich meistens vorsichtig.
+   - stark: Auch wenn mich andere gut behandeln, leide ich noch unter alten Kränkungen.
+3. Ich sehe mich als jemanden, den schmerzhafte Erfahrungen geprägt haben.
    - leicht: Wenn ich beschäftigt bin, vergesse ich sie jedoch für eine Weile.
    - moderat: Sie machen mich häufig misstrauisch gegen andere.
-   - stark: Sie quälen mich Tag und Nacht, und das wird niemals aufhören.
-4. Ich habe früher einiges an Ablehnung und schlechter Behandlung erlebt.
+   - stark: Auch nach vielen Jahren quälen sie mich noch täglich.
+4. Ich sehe mich als jemanden, der früher oft abgelehnt wurde.
    - leicht: Einige Leute waren trotzdem gut zu mir.
    - moderat: Wenn ich jemanden kennenlerne, rechne ich üblicherweise wieder damit.
-   - stark: Kein einziger schöner Tag ist mir aus dieser Zeit im Gedächtnis geblieben.
-5. Ich habe früher Fehler gemacht, die ich gern rückgängig machen würde.
-   - leicht: Aus manchen habe ich allerdings gelernt.
+   - stark: Auch wenn ich danach suche, fällt mir aus dieser Zeit kaum Schönes ein.
+5. Ich halte mich für jemanden, der früher große Fehler gemacht hat.
+   - leicht: Aus manchen davon habe ich allerdings etwas gelernt.
    - moderat: Wie ich mich dafür entschuldigen könnte, überlege ich oft.
-   - stark: Ich verzeihe sie mir niemals und finde deshalb keine ruhige Stunde mehr.
-6. Es kommt selten so, wie ich es erwartet habe.
+   - stark: Auch wenn andere mir verzeihen, kann ich es selbst nicht.
+6. Ich sehe mich als jemanden, dessen Erwartungen sich selten erfüllen.
    - leicht: Ab und zu erlebe ich jedoch eine gute Überraschung.
    - moderat: Weil ich so oft enttäuscht wurde, hoffe ich im Allgemeinen auf wenig.
-   - stark: In meinem ganzen Leben ist mir noch nie etwas gelungen.
-7. Unangenehme Erinnerungen an meine Jugend gehen mir nicht aus dem Kopf.
-   - leicht: Einige schöne habe ich trotzdem auch.
+   - stark: Auch wenn ich mir große Mühe gebe, rechne ich mit einem Misserfolg.
+7. Ich bin jemand, der unangenehme Erinnerungen an die Jugend hat.
+   - leicht: Einige schöne Tage habe ich trotzdem nicht vergessen.
    - moderat: Orte, an denen ich damals war, meide ich für gewöhnlich.
-   - stark: Vor lauter Verzweiflung darüber kann ich weder schlafen noch arbeiten.
-8. Selbst wenn ich den Augenblick genieße, vergleiche ich ihn mit ähnlichen Erlebnissen von früher.
-   - leicht: Manchmal ist jedoch der neue schöner.
-   - moderat: Dann denke ich meistens auch an früheres Unglück und werde traurig.
-   - stark: Am Ende weine ich jedes Mal und kann mich über nichts mehr freuen.
-9. Ich denke an das Schlechte, das mir früher passiert ist.
+   - stark: Selbst wenn ich müde bin, liege ich ihretwegen lange wach.
+8. Ich bin jemand, der das Heute mit früher vergleicht.
+   - leicht: Manchmal gefällt mir das Neue jedoch besser.
+   - moderat: Dann denke ich meistens auch an altes Unglück und werde traurig.
+   - stark: Auch auf einem fröhlichen Fest kann ich mich deshalb kaum freuen.
+9. Ich sehe mich als jemanden, dem früher viel Schlechtes passiert ist.
    - leicht: Das Gute vergesse ich darüber allerdings nicht.
-   - moderat: Nach einem Streit fällt mir gewöhnlich alles wieder ein.
-   - stark: Es hat mich völlig zerstört, und nichts kann das wieder ändern.
-10. Oft fällt mir ein, was für schöne Dinge ich im Leben verpasst habe.
-   - leicht: Neue Gelegenheiten bemerke ich trotzdem.
+   - moderat: Nach einem Streit fällt mir meistens vieles davon wieder ein.
+   - stark: Auch an ruhigen Tagen bedrückt mich das noch sehr.
+10. Ich finde, dass ich im Leben viel Schönes verpasst habe.
+   - leicht: Neue Gelegenheiten nutze ich trotzdem, wenn sie kommen.
    - moderat: Wenn ich glückliche Leute sehe, werde ich in der Regel still und traurig.
-   - stark: Alles ist verloren, und nichts davon kann ich jemals nachholen.
+   - stark: Auch wenn ich heute etwas davon nachholen könnte, tröstet mich das nicht.
 
 **Negative Seite: erholt, unbelastet, unversehrt**
 
 - Mittel, leicht: Denkt ohne großen Kummer an früher, würde Einzelnes aber ändern.
 - Mittel, moderat: Bedauert selten etwas und denkt kaum an alten Kummer.
-- Mittel, stark: Empfindet bei keiner Erinnerung Schmerz oder Reue.
+- Mittel, stark: Denkt ohne Schmerz und Reue an früher, auch an schlechte Zeiten.
 
-1. Ich bin zufrieden mit dem, was ich in meinem Leben getan habe.
+1. Ich sehe zufrieden auf das, was ich im Leben getan habe.
    - leicht: Eine Kleinigkeit würde ich heute allerdings anders machen.
-   - moderat: Ich bedaure selten etwas.
-   - stark: Ich bereue davon überhaupt nichts, keinen einzigen Augenblick.
-2. Meine Entscheidungen treffe ich unabhängig davon, was ich früher erlebt habe.
+   - moderat: Einzelne Fehler von damals bedaure ich nur selten.
+   - stark: Auch wenn mich jemand dafür tadelt, bereue ich nichts davon.
+2. Ich bin jemand, der unabhängig von früheren Erlebnissen entscheidet.
    - leicht: Den Rat eines erfahrenen Freundes höre ich mir jedoch an.
    - moderat: An alte Enttäuschungen denke ich dabei selten.
-   - stark: Davon wirkt überhaupt nichts mehr in mir nach, weder Kummer noch Reue.
-3. Mit schmerzhaften Erfahrungen von früher habe ich Frieden geschlossen.
+   - stark: Auch nach großem Kummer wirkt davon in mir nichts nach.
+3. Ich bin jemand, der mit schmerzhaften Erfahrungen Frieden geschlossen hat.
    - leicht: Manchmal erinnere ich mich trotzdem kurz daran.
-   - moderat: Alter Kummer macht mich selten traurig.
-   - stark: Keine einzige davon tut mir heute noch im Geringsten weh.
-4. Früher wurde ich fast immer gut behandelt.
-   - leicht: Ein paar Ausnahmen gab es allerdings.
+   - moderat: Alter Kummer macht mich deshalb nur selten traurig.
+   - stark: Auch wenn mich jemand danach fragt, tut mir davon nichts mehr weh.
+4. Ich sehe mich als jemanden, der früher gut behandelt wurde.
+   - leicht: Ein paar Ausnahmen gab es allerdings auch bei mir.
    - moderat: Leuten, die ich noch nicht kenne, vertraue ich deshalb oft schnell.
-   - stark: Selbst die wenigen schlimmen Tage lassen mich heute vollkommen kalt.
-5. Wenn ich auf mein Leben zurückblicke, würde ich alles wieder genauso machen.
+   - stark: Auch die wenigen schlimmen Tage machen mir heute nichts aus.
+5. Ich finde, dass ich mein Leben wieder so führen würde.
    - leicht: Einen oder zwei Fehler würde ich mir jedoch ersparen.
    - moderat: Ein schlechtes Gewissen habe ich in der Regel nicht.
-   - stark: Kein einziger Gedanke daran hat mir jemals wehgetan.
-6. Meine Erwartungen erfüllen sich meistens.
+   - stark: Auch an meine Niederlagen denke ich ohne Schmerz zurück.
+6. Ich sehe mich als jemanden, dessen Erwartungen sich meistens erfüllen.
    - leicht: Ab und zu werde ich trotzdem enttäuscht.
    - moderat: Ich mache mir normalerweise wenig Sorgen darüber, was kommt.
-   - stark: Einer verpassten Gelegenheit habe ich noch nie nachgetrauert, keiner einzigen.
-7. Ich habe nur angenehme Erinnerungen an meine Jugend.
-   - leicht: Manches habe ich allerdings vergessen.
+   - stark: Auch einer großen verpassten Gelegenheit trauere ich nicht nach.
+7. Ich bin jemand, der angenehme Erinnerungen an seine Jugend hat.
+   - leicht: Manches aus dieser Zeit habe ich allerdings vergessen.
    - moderat: Orte, an denen ich damals war, besuche ich meistens gern.
-   - stark: Kein Tag davon löst in mir jemals Trauer oder Wut aus.
-8. Wenn ich den Augenblick genieße, ist mir die Vergangenheit gleichgültig.
+   - stark: Auch die schwierigen Tage machen mich heute nicht traurig.
+8. Ich bin jemand, dem die Vergangenheit gleichgültig ist.
    - leicht: Wenn ich etwas Bekanntes rieche, erinnere ich mich jedoch manchmal.
-   - moderat: Frühere Erlebnisse beschäftigen mich dabei selten.
-   - stark: Kein altes Unglück kann mich dann noch erreichen, auch nicht das schlimmste.
-9. Was mir früher Schlechtes passiert ist, habe ich längst vergessen.
+   - moderat: Frühere Erlebnisse beschäftigen mich deshalb nur selten.
+   - stark: Auch ein großes Unglück von damals bedrückt mich nicht mehr.
+9. Ich sehe mich als jemanden, der Schlechtes von früher vergessen hat.
    - leicht: Was ich daraus gelernt habe, weiß ich trotzdem noch.
    - moderat: Wenn ich im Bett liege, denke ich selten an alte Sorgen.
-   - stark: Selbst wenn mich jemand daran erinnert, fühle ich keinerlei Schmerz.
-10. Ich habe im Leben fast alles Schöne erlebt, was möglich war.
+   - stark: Selbst wenn mich jemand daran erinnert, schmerzt es mich nicht.
+10. Ich finde, dass ich im Leben viel Schönes erlebt habe.
    - leicht: Einen oder zwei Wünsche habe ich allerdings noch.
    - moderat: Dass ich etwas verpasst habe, bedaure ich selten.
-   - stark: Bei keinem einzigen Gedanken an früher spüre ich jemals Bedauern.
+   - stark: Auch wenn andere mehr Glück hatten, hadere ich nicht damit.
 
 ### Z2 Schöne Vergangenheit
 
@@ -124,87 +124,87 @@
 
 - Mittel, leicht: Denkt gern an früher, lebt aber auch gern in der Gegenwart.
 - Mittel, moderat: Erinnert sich häufig voller Freude an früher und mag Altes.
-- Mittel, stark: Lebt nur noch in Erinnerungen und findet alles Heutige wertlos.
+- Mittel, stark: Findet die Vergangenheit schöner als die Gegenwart, auch an guten Tagen.
 
-1. Oft habe ich viele schöne Erinnerungen, wenn ich etwas sehe, höre oder rieche, das ich von früher kenne.
-   - leicht: Einige davon sind trotzdem auch traurig.
-   - moderat: Alte Lieder singe ich fast immer leise mit.
-   - stark: Ich lebe nur noch in ihnen und beachte die Gegenwart nicht mehr.
-2. Es macht mir Freude, an meine Vergangenheit zu denken.
+1. Ich bin jemand, der viele schöne Erinnerungen hat.
+   - leicht: Einige davon sind allerdings auch ein wenig traurig.
+   - moderat: Alte Lieder singe ich meistens leise mit.
+   - stark: Auch bei der Arbeit bin ich in Gedanken oft bei ihnen.
+2. Ich bin jemand, der mit Freude an seine Vergangenheit denkt.
    - leicht: Nach einer Weile kümmere ich mich jedoch wieder um das, was heute ist.
    - moderat: Dinge, die mich daran erinnern, bewahre ich häufig auf.
-   - stark: Wenn ich könnte, würde ich für immer dorthin zurückkehren.
-3. Insgesamt habe ich früher viel mehr Gutes als Schlechtes erlebt.
-   - leicht: Schwere Zeiten gab es allerdings auch.
-   - moderat: Wenn ich alte Freunde treffe, rede ich üblicherweise über gemeinsame Erlebnisse.
-   - stark: Jede Stunde damals war vollkommen, und alles, was heute geschieht, ist wertlos.
-4. Ich mag Geschichten darüber, wie gut es früher war.
+   - stark: Auch wenn es mir gerade gut geht, möchte ich dorthin zurückkehren.
+3. Ich sehe mich als jemanden, der früher viel Gutes erlebt hat.
+   - leicht: Schwere Zeiten gab es damals allerdings auch manchmal.
+   - moderat: Wenn ich alte Freunde treffe, rede ich meistens über unsere gemeinsame Jugend.
+   - stark: Auch an einem schönen Tag kommt mir die Gegenwart leer vor.
+4. Ich bin jemand, der Geschichten über gute alte Zeiten mag.
    - leicht: Ganz glauben muss ich sie trotzdem nicht.
-   - moderat: Alte Gegenstände gefallen mir im Allgemeinen besser als neue.
-   - stark: Was heute hergestellt wird, will ich weder sehen noch besitzen.
-5. An gute Zeiten erinnere ich mich schnell.
+   - moderat: Gegenstände von früher gefallen mir meistens besser als neue.
+   - stark: Auch wenn etwas Modernes praktischer ist, benutze ich es ungern.
+5. Ich bin jemand, der sich schnell an gute Zeiten erinnert.
    - leicht: Auf das, was ich noch erleben werde, freue ich mich allerdings genauso.
    - moderat: Von vergangenen Festen erzähle ich oft voller Begeisterung.
-   - stark: Schön ist für mich nur, was vorbei ist, und nichts anderes.
-6. Wenn ich an meine Kindheit denke, sehne ich mich nach ihr zurück.
-   - leicht: Gern erwachsen bin ich trotzdem.
+   - stark: Auch das Schönste von heute bedeutet mir weniger als damals.
+6. Ich sehe mich als jemanden, der sich nach seiner Kindheit sehnt.
+   - leicht: Erwachsen zu sein, gefällt mir trotzdem auch.
    - moderat: Über altes Spielzeug freue ich mich für gewöhnlich sehr.
-   - stark: Seitdem war ich an keinem einzigen Tag mehr glücklich.
-7. Ich mag Bräuche und Rituale, die sich regelmäßig wiederholen.
+   - stark: Auch an glücklichen Tagen wünsche ich mir diese Zeit zurück.
+7. Ich bin jemand, der regelmäßige Bräuche und Rituale mag.
    - leicht: Eine neue Idee dafür stört mich jedoch nicht.
-   - moderat: Einen Jahrestag feiere ich fast immer mit alten Liedern.
-   - stark: Alles muss für immer genauso bleiben, wie es zur Zeit unserer Vorfahren war.
-8. Ich denke gern an früher, weil die Erinnerungen so angenehm sind.
+   - moderat: Einen Jahrestag feiere ich meistens mit alten Liedern.
+   - stark: Auch wenn andere etwas ändern wollen, bleibe ich bei der gewohnten Form.
+8. Ich bin jemand, der sich gern an früher erinnert.
    - leicht: Mein jetziges Leben gefällt mir allerdings auch.
    - moderat: Wenn jemand alte Geschichten erzählt, höre ich meistens begeistert zu.
-   - stark: Nichts von heute wird jemals so schön sein, wie es damals war.
-9. Ich könnte stundenlang zuhören, wenn jemand von früher erzählt.
-   - leicht: Irgendwann werde ich trotzdem müde.
+   - stark: Auch wenn mir heute etwas gelingt, war es damals schöner.
+9. Ich bin jemand, der stundenlang Erzählungen von früher lauscht.
+   - leicht: Irgendwann werde ich dabei trotzdem ein wenig müde.
    - moderat: Alte Bilder sehe ich mir gewöhnlich lange an.
-   - stark: Über die Gegenwart soll in meiner Nähe kein einziges Wort gesagt werden.
+   - stark: Auch in fröhlicher Gesellschaft will ich ungern über die Gegenwart reden.
 
 **Negative Seite: gegenwartsbezogen, vergangenheitsfern, erinnerungsscheu**
 
 - Mittel, leicht: Denkt ungern an früher, hat aber auch einige gute Erinnerungen.
 - Mittel, moderat: Spricht selten über früher und beschäftigt sich meistens mit der Gegenwart.
-- Mittel, stark: Verbindet mit der eigenen Vergangenheit nichts Schönes.
+- Mittel, stark: Verbindet auch nach langem Nachdenken kaum etwas Schönes mit der eigenen Vergangenheit.
 
-1. Ich richte meine Gedanken auf die Gegenwart, weil ich an früher zu viele unangenehme Erinnerungen habe.
-   - leicht: Ein paar schöne Tage habe ich jedoch nicht vergessen.
+1. Ich sehe mich als jemanden, der in der Gegenwart lebt.
+   - leicht: Ein paar schöne Tage von früher habe ich jedoch nicht vergessen.
    - moderat: Ich beschäftige mich in der Regel nur mit dem, was gerade geschieht.
-   - stark: Schön war davon nichts, kein einziger Tag.
-2. Wenn jemand davon erzählt, wie es früher war, wechsle ich das Thema.
+   - stark: Auch wenn ich lange nachdenke, fällt mir von damals nichts Gutes ein.
+2. Ich bin jemand, den Geschichten von früher langweilen.
    - leicht: Bei einem guten Freund mache ich allerdings eine Ausnahme.
    - moderat: Was in letzter Zeit passiert ist, interessiert mich oft mehr.
-   - stark: Selbst die schönste Geschichte von damals will ich niemals hören.
-3. Was ich sehe, höre oder rieche, nehme ich nur so wahr, wie es jetzt ist.
+   - stark: Auch wenn jemand spannend davon erzählt, möchte ich es nicht hören.
+3. Ich bin jemand, der etwas nur so wahrnimmt, wie es jetzt ist.
    - leicht: Bei einem bestimmten Lied denke ich trotzdem an früher.
    - moderat: Alte Geschenke und Andenken werfe ich meistens weg.
-   - stark: An etwas Vergangenes erinnert es mich niemals, auch nicht an die Kindheit.
-4. Es bedrückt mich, an meine Vergangenheit zu denken.
-   - leicht: Einige Tage waren jedoch schön.
+   - stark: Auch Dinge aus meiner Kindheit wecken in mir keine Erinnerung.
+4. Ich sehe mich als jemanden, den seine Vergangenheit bedrückt.
+   - leicht: Einige Tage waren jedoch auch für mich schön.
    - moderat: Wenn mich jemand danach fragt, weiche ich normalerweise aus.
-   - stark: Kein einziges Erlebnis darin würde ich jemals zurückhaben wollen.
-5. Insgesamt war früher das meiste schlecht.
-   - leicht: Ein paar Dinge waren trotzdem gut.
-   - moderat: Die Gegenwart gefällt mir fast immer besser.
-   - stark: Etwas Gutes fällt mir selbst nach langem Nachdenken nicht ein.
-6. Wenn jemand sagt, dass früher alles besser war, halte ich das für Unsinn.
-   - leicht: Aus Höflichkeit widerspreche ich allerdings nicht.
+   - stark: Auch die besseren Erlebnisse würde ich nicht zurückhaben wollen.
+5. Ich finde, dass mein Leben früher schlecht war.
+   - leicht: Ein paar Dinge waren trotzdem gut für mich.
+   - moderat: Die Gegenwart gefällt mir deshalb meistens deutlich besser.
+   - stark: Auch nach langem Nachdenken fällt mir nichts Schönes ein.
+6. Ich bin jemand, der nicht an die gute alte Zeit glaubt.
+   - leicht: Wenn jemand davon schwärmt, widerspreche ich allerdings nicht.
    - moderat: Was jetzt geschieht, ist mir häufig wichtiger.
-   - stark: Kein einziger vergangener Tag war so viel wert wie der heutige.
-7. Wenn ich an früher denke, erinnere ich mich zuerst an die schlechten Zeiten.
-   - leicht: Nach einigem Nachdenken fallen mir trotzdem gute ein.
-   - moderat: Über Vergangenes spreche ich nur selten.
-   - stark: Andere hat es für mich überhaupt nie gegeben.
-8. Ich bin froh, dass meine Kindheit vorbei ist.
+   - stark: Auch der beste Tag von damals bedeutet mir wenig.
+7. Ich bin jemand, der zuerst an die schlechten Zeiten von früher denkt.
+   - leicht: Nach einigem Überlegen fallen mir trotzdem gute ein.
+   - moderat: Über Vergangenes rede ich deshalb nur selten.
+   - stark: Auch wenn mir andere von schönen Tagen erzählen, erinnere ich mich nicht daran.
+8. Ich bin jemand, der froh über das Ende seiner Kindheit ist.
    - leicht: Ein paar Freunde von damals fehlen mir jedoch.
-   - moderat: Ich erzähle selten davon.
-   - stark: Keinen einzigen Augenblick davon möchte ich noch einmal erleben.
-9. Bräuche und Rituale, die sich ständig wiederholen, langweilen mich.
+   - moderat: Von dieser Zeit erzähle ich nur selten etwas.
+   - stark: Auch den schönsten Augenblick davon möchte ich nicht noch einmal erleben.
+9. Ich bin jemand, den Bräuche und Rituale langweilen.
    - leicht: Zu einem guten Festessen komme ich trotzdem.
-   - moderat: Einen Jahrestag feiere ich üblicherweise nicht.
-   - stark: Kein einziges altes Fest hat mir jemals etwas bedeutet.
+   - moderat: Einen Jahrestag zu feiern, reizt mich nur selten.
+   - stark: Auch ein großes altes Fest bedeutet mir nichts.
 
 ### Z3 Leben im Augenblick
 
@@ -212,135 +212,135 @@
 
 - Mittel, leicht: Genießt gern den Augenblick, erfüllt wichtige Pflichten aber trotzdem.
 - Mittel, moderat: Entscheidet meistens spontan und lässt selten ein Vergnügen aus.
-- Mittel, stark: Folgt jeder Lust sofort, ohne Rücksicht auf Verbote oder Folgen.
+- Mittel, stark: Folgt der eigenen Lust, auch gegen Verbote, Pflichten oder Warnungen.
 
-1. Mit Freunden zu feiern, gehört für mich zu den großen Freuden des Lebens.
+1. Wenn Freunde ein Fest feiern, bin ich gern dabei.
    - leicht: Meine Arbeit erledige ich am nächsten Morgen trotzdem.
-   - moderat: Eine Einladung lehne ich selten ab.
-   - stark: Ich trinke und tobe, bis alle Tische und Stühle zerschlagen sind.
+   - moderat: Eine Einladung dazu lehne ich nur selten ab.
+   - stark: Auch wenn die anderen längst müde sind, mache ich weiter.
 2. Ich tue oft das, wozu ich gerade Lust habe.
    - leicht: Wenn es um etwas Ernstes geht, denke ich jedoch erst nach.
    - moderat: Mitten am Tag fange ich im Allgemeinen ein Spiel an oder singe laut.
-   - stark: Jedem Trieb gebe ich sofort nach, egal wo ich bin und wer zusieht.
+   - stark: Auch wenn mich andere dabei missbilligend ansehen, höre ich nicht auf.
 3. Wenn ich Musik höre, die ich liebe, vergesse ich oft die Zeit.
    - leicht: Eine wichtige Verabredung verpasse ich deswegen allerdings nicht.
    - moderat: Zum Tanzen muss mich selten jemand überreden.
-   - stark: Dann reiße ich mir die Kleider vom Leib und tobe nackt bis zum Morgen herum.
-4. Ich versuche, jeden Tag so viel wie möglich zu erleben.
-   - leicht: Einen kleinen Vorrat für später lege ich trotzdem an.
-   - moderat: Zum Lachen und Tanzen finde ich fast immer eine Gelegenheit.
-   - stark: Ich will jeden Genuss sofort, und genug habe ich nie.
-5. Am liebsten würde ich jeden Tag so leben, als wäre es mein letzter.
-   - leicht: Meine wichtigsten Pflichten erfülle ich jedoch.
+   - stark: Auch wenn ich früh aufstehen muss, bleibe ich dann bis zum Morgen wach.
+4. Ich versuche, an einem Tag so viel wie möglich zu erleben.
+   - leicht: Für später hebe ich mir trotzdem etwas Kraft auf.
+   - moderat: Zum Lachen und Tanzen finde ich meistens eine Gelegenheit.
+   - stark: Auch wenn ich erschöpft bin, suche ich noch das nächste Vergnügen.
+5. Ich genieße den heutigen Tag, ohne an morgen zu denken.
+   - leicht: Meine wichtigsten Pflichten erfülle ich dabei jedoch.
    - moderat: Ein Vergnügen verschiebe ich selten auf später.
-   - stark: Ich esse, trinke und liebe ohne Maß, bis ich alles verschwendet habe.
-6. Ich entscheide mich meistens spontan.
+   - stark: Auch wenn das Geld knapp wird, gebe ich es für Feste aus.
+6. Wenn ich etwas entscheiden muss, tue ich es spontan.
    - leicht: Wenn es um etwas Wichtiges geht, warte ich allerdings bis zum nächsten Tag.
    - moderat: Langes Planen macht mir für gewöhnlich keinen Spaß.
-   - stark: Für ein neues Vergnügen verlasse ich sofort alles und jeden.
-7. Es ist mir wichtig, dass in meinem Leben etwas Aufregendes passiert.
-   - leicht: Zwischendurch genieße ich trotzdem die Ruhe.
+   - stark: Auch wenn andere mit mir rechnen, folge ich einem plötzlichen Einfall.
+7. Wenn nichts Aufregendes passiert, suche ich mir etwas.
+   - leicht: Zwischendurch genieße ich trotzdem auch die Ruhe.
    - moderat: Wenn ein Abend langweilig wird, schlage ich meistens ein Spiel oder einen Tanz vor.
-   - stark: Je wilder und verbotener etwas ist, desto mehr will ich davon.
-8. Freude an dem zu haben, was man tut, finde ich wichtiger, als rechtzeitig fertig zu werden.
+   - stark: Auch Verbotenes probiere ich aus, wenn es mich reizt.
+8. Ich lasse mir bei der Arbeit Zeit, damit sie mir Freude macht.
    - leicht: Wenn andere auf das Ergebnis warten, beeile ich mich jedoch.
-   - moderat: Mitten in der Arbeit mache ich gewöhnlich Späße.
-   - stark: Pflichten sind mir vollkommen egal, für mich zählt nur die Lust.
+   - moderat: Mittendrin mache ich meistens Späße oder erzähle etwas Lustiges.
+   - stark: Auch wenn ich nicht rechtzeitig fertig werde, genieße ich den Tag.
 9. Ich gehe Wagnisse ein, damit mein Leben nicht langweilig wird.
    - leicht: Tödlich gefährlich dürfen sie allerdings nicht sein.
    - moderat: Wenn jemand einen verrückten Vorschlag hat, mache ich in der Regel mit.
-   - stark: Kein Verbot der Welt hält mich von einem Vergnügen ab.
-10. Mein Leben zu genießen, ist mir wichtiger, als etwas Bestimmtes zu erreichen.
-   - leicht: Ein kleines Ziel habe ich trotzdem ab und zu.
+   - stark: Auch ein Verbot hält mich dabei nicht auf.
+10. Ich genieße mein Leben, statt auf ein bestimmtes Ziel hinzuarbeiten.
+   - leicht: Etwas Kleines nehme ich mir trotzdem ab und zu vor.
    - moderat: Wo viel gelacht und getanzt wird, bleibe ich oft bis zum Schluss.
-   - stark: Für jede Lust gebe ich sofort alles aus, auch wenn ich danach hungern muss.
-11. Ich gehe Wagnisse ein, um mein Leben aufregend zu machen.
+   - stark: Auch wenn ich danach sparen muss, gebe ich mein Geld für Vergnügen aus.
+11. Ich lasse mich auf Wagnisse ein, um etwas Aufregendes zu erleben.
    - leicht: Andere bringe ich dadurch jedoch nicht in Gefahr.
    - moderat: Auch wenn mich jemand warnt, mache ich meistens weiter.
-   - stark: An einem einzigen Abend verspiele ich alles, was ich besitze.
-12. Ich folge oft eher meinen Gefühlen als meinem Verstand.
+   - stark: Auch wenn ich viel verlieren könnte, höre ich nicht auf.
+12. Ich folge bei Entscheidungen eher meinen Gefühlen als meinem Verstand.
    - leicht: Wenn es um Geld geht, ist es allerdings umgekehrt.
    - moderat: Wenn ich mich freue, lache und singe ich normalerweise laut.
-   - stark: Ich tue immer sofort, was mir Lust bereitet, egal wem es schadet.
+   - stark: Auch wenn es andere stört, tue ich, worauf ich Lust habe.
 13. Wenn etwas Aufregendes geschieht, lasse ich mich davon mitreißen.
    - leicht: Danach beruhige ich mich jedoch schnell wieder.
-   - moderat: Wenn andere Spaß haben, mache ich fast immer mit.
-   - stark: Dann tue ich alles, was verboten ist, und nichts und niemand kann mich aufhalten.
-14. Freunde, die spontan sind, mag ich lieber als berechenbare.
+   - moderat: Wenn andere Spaß haben, mache ich meistens mit.
+   - stark: Selbst wenn jemand mich zurückhalten will, höre ich nicht auf ihn.
+14. Ich suche mir Freunde, die spontan sind.
    - leicht: Auf ihr Wort möchte ich mich trotzdem verlassen können.
    - moderat: Was ich mit ihnen unternehme, entscheide ich üblicherweise erst im letzten Moment.
-   - stark: Mit ihnen betrinke ich mich jede Nacht und breche jede Regel.
-15. Ich mag es, wenn enge Beziehungen leidenschaftlich sind.
+   - stark: Auch wenn ich am nächsten Tag arbeiten muss, feiere ich mit ihnen die Nacht durch.
+15. Wenn ich jemandem nahe bin, zeige ich meine Leidenschaft.
    - leicht: Einen ruhigen Abend zu zweit genieße ich allerdings auch.
-   - moderat: Wenn ich verliebt bin, vergesse ich häufig alles andere.
-   - stark: Ich gebe jeder Begierde nach, ohne Scham und ohne Rücksicht.
+   - moderat: Wenn ich verliebt bin, vergesse ich meistens vieles andere.
+   - stark: Auch vor anderen Leuten küsse ich dann, ohne mich zu schämen.
 
 **Negative Seite: abwartend, beherrscht, unverführbar**
 
 - Mittel, leicht: Zieht Ruhe und Vernunft dem Vergnügen vor, gönnt sich aber manchmal etwas.
 - Mittel, moderat: Meidet meistens Aufregung und folgt selten plötzlichen Einfällen.
-- Mittel, stark: Lässt sich durch nichts zu einem Vergnügen verleiten.
+- Mittel, stark: Lässt sich auch durch Bitten und Verlockungen nicht zu einem Vergnügen verleiten.
 
-1. Einen stillen Abend ziehe ich jeder Feier mit Freunden vor.
-   - leicht: Für eine Stunde gehe ich trotzdem auf ein Fest.
+1. Wenn Freunde feiern, bleibe ich lieber in Ruhe zu Hause.
+   - leicht: Für eine Stunde gehe ich trotzdem manchmal hin.
    - moderat: Wenn es laut und wild wird, verabschiede ich mich in der Regel.
-   - stark: Nichts und niemand kann mich zu Rausch, Tanz oder Gesang verführen.
+   - stark: Auch wenn mich viele bitten, tanze und trinke ich nicht mit.
 2. Was ich tue, habe ich mir vorher überlegt.
-   - leicht: Eine harmlose Einladung nehme ich jedoch sofort an.
-   - moderat: Plötzlichen Einfällen folge ich selten.
-   - stark: Niemals lasse ich mich von einem Gefühl zu etwas verleiten.
-3. Auch bei schöner Musik weiß ich immer, wie spät es ist.
+   - leicht: Eine harmlose Einladung nehme ich jedoch auch spontan an.
+   - moderat: Plötzlichen Einfällen folge ich dabei nur selten.
+   - stark: Auch wenn mich etwas stark reizt, bleibe ich bei meinem Plan.
+3. Auch bei schöner Musik achte ich auf die Zeit.
    - leicht: Ein Lied, das mir gefällt, höre ich trotzdem zu Ende.
    - moderat: Zum Tanzen kann mich selten jemand überreden.
-   - stark: Keine Verlockung der Welt bringt mich dazu, meine Pflichten zu vergessen.
-4. Ich gehe sparsam mit meinen Kräften um, statt jeden Tag so viel wie möglich zu erleben.
+   - stark: Auch auf einem großen Fest vergesse ich meine Pflichten nicht.
+4. Ich gehe sparsam mit meinen Kräften um, statt viel zu erleben.
    - leicht: An einem Festtag strenge ich mich allerdings mehr an.
    - moderat: Vergnügen gönne ich mir im Allgemeinen nur in kleinen Mengen.
-   - stark: Ich begehre überhaupt nichts und niemanden.
-5. Bei allem, was ich heute tue, denke ich an morgen.
+   - stark: Auch eine seltene Gelegenheit lasse ich deshalb ungenutzt.
+5. Wenn ich heute etwas tue, denke ich schon an morgen.
    - leicht: Eine kleine Freude erlaube ich mir jedoch.
    - moderat: Auf ein Vergnügen kann ich für gewöhnlich gut warten.
-   - stark: Niemand kann mich verführen, egal was er mir anbietet.
+   - stark: Auch ein verlockendes Angebot lehne ich deshalb ab.
 6. Bevor ich etwas entscheide, denke ich lange nach.
    - leicht: Bei unwichtigen Dingen wähle ich trotzdem schnell.
    - moderat: Wenn mich jemand drängt, bleibe ich meistens ruhig.
-   - stark: Weder Schmeichelei noch Bitten noch Schönheit haben mich jemals umgestimmt.
-7. Ich möchte, dass mein Leben ruhig und gleichmäßig verläuft.
+   - stark: Auch Schmeichelei und Bitten bringen mich nicht davon ab.
+7. Ich achte darauf, dass mein Tag ruhig und gleichmäßig verläuft.
    - leicht: Ein kleines Fest stört mich allerdings nicht.
-   - moderat: Überraschungen vermeide ich in der Regel.
-   - stark: Selbst wenn alle um mich herum feiern und sich lieben, lockt mich das nicht im Geringsten.
-8. Rechtzeitig fertig zu werden, finde ich wichtiger als Freude an der Arbeit.
-   - leicht: Wenn beides möglich ist, bin ich trotzdem froh.
-   - moderat: Ausruhen will ich mich gewöhnlich erst, wenn alles erledigt ist.
-   - stark: Spaß brauche ich nicht, und niemand kann mich dazu überreden.
+   - moderat: Überraschungen gehe ich dabei meistens aus dem Weg.
+   - stark: Auch wenn um mich herum gefeiert wird, bleibe ich für mich.
+8. Ich arbeite so, dass ich rechtzeitig fertig werde, auch ohne Freude.
+   - leicht: Wenn mir etwas davon Spaß macht, bin ich trotzdem froh.
+   - moderat: Ich ruhe mich meistens erst aus, wenn ich es geschafft habe.
+   - stark: Auch wenn andere schon feiern, höre ich nicht früher auf.
 9. Ich langweile mich lieber, als etwas zu wagen.
    - leicht: Ein Spiel, bei dem ich nur etwas Wertloses verlieren kann, mache ich jedoch mit.
    - moderat: Gefährliche Vorschläge lehne ich in der Regel ab.
-   - stark: Weder mit einem Schatz noch mit einem Kuss könnte man mich dazu verführen.
-10. Ein Ziel zu erreichen, ist mir wichtiger, als den Weg dorthin zu genießen.
+   - stark: Auch wenn mir jemand viel Geld bietet, lasse ich mich nicht dazu überreden.
+10. Ich arbeite auf ein Ziel hin, statt den Weg dorthin zu genießen.
    - leicht: Eine schöne Aussicht sehe ich mir trotzdem an.
-   - moderat: Auch wenn mich etwas ablenkt, arbeite ich oft einfach weiter.
-   - stark: Nichts auf der Welt kann mich verlocken, auch nur einmal davon abzuweichen.
-11. Wenn ich die Wahl habe, nehme ich immer das Sichere.
+   - moderat: Auch wenn mich etwas ablenkt, mache ich meistens einfach weiter.
+   - stark: Auch ein großes Vergnügen bringt mich nicht davon ab.
+11. Wenn ich die Wahl habe, nehme ich das Sichere.
    - leicht: Wenn ein Freund in Not ist, mache ich allerdings eine Ausnahme.
    - moderat: Wenn es aufregend wird, ziehe ich mich meistens zurück.
-   - stark: Keine Versuchung hat mich in meinem ganzen Leben jemals gereizt.
-12. Meine Entscheidungen treffe ich allein mit dem Verstand.
+   - stark: Auch wenn das andere viel verlockender ist, bleibe ich dabei.
+12. Ich treffe meine Entscheidungen mit dem Verstand statt mit dem Gefühl.
    - leicht: Was ich mir wünsche, beachte ich jedoch auch.
    - moderat: Wenn ich wütend bin oder mich freue, zeige ich es normalerweise nicht.
-   - stark: Verlieben kann ich mich nicht, und verführen lasse ich mich nie.
-13. Auch in aufregenden Augenblicken bleibe ich ruhig und besonnen.
-   - leicht: Ein wenig freue ich mich trotzdem.
+   - stark: Auch wenn ich verliebt bin, handle ich nicht unüberlegt.
+13. Wenn etwas Aufregendes geschieht, bleibe ich ruhig und besonnen.
+   - leicht: Ein wenig freue ich mich trotzdem, wenn es etwas Schönes ist.
    - moderat: Wenn andere jubeln, mache ich selten mit.
-   - stark: Man könnte mir jede Lust der Welt versprechen, und ich würde nicht einmal hinsehen.
-14. Ich mag Freunde am liebsten, wenn sie berechenbar sind.
+   - stark: Auch wenn mich jemand mitziehen will, sehe ich nur zu.
+14. Ich suche mir Freunde, die berechenbar sind.
    - leicht: Über eine nette Überraschung ärgere ich mich allerdings nicht.
-   - moderat: Plötzliche Einladungen lehne ich fast immer ab.
-   - stark: Zu etwas Unvernünftigem konnte mich noch keiner von ihnen verleiten.
-15. In engen Beziehungen ist mir Ruhe lieber als Leidenschaft.
+   - moderat: Plötzliche Einladungen lehne ich meistens höflich ab.
+   - stark: Auch wenn sie mich lange drängen, mache ich nichts Unvernünftiges.
+15. Wenn ich jemandem nahe bin, halte ich mich mit Leidenschaft zurück.
    - leicht: Ganz auf Zärtlichkeit verzichten möchte ich jedoch nicht.
-   - moderat: Starke Gefühle zeige ich selten.
-   - stark: Kein Kuss der Welt weckt in mir auch nur das geringste Verlangen.
+   - moderat: Starke Gefühle zeige ich dabei nur selten.
+   - stark: Auch ein langer Kuss verführt mich nicht zu mehr.
 
 ### Z4 Ausgeliefertsein
 
@@ -348,87 +348,87 @@
 
 - Mittel, leicht: Glaubt an das Schicksal, entscheidet manches aber selbst.
 - Mittel, moderat: Wartet meistens ab, was geschieht, statt es zu beeinflussen.
-- Mittel, stark: Glaubt, überhaupt nichts am eigenen Leben ändern zu können.
+- Mittel, stark: Nimmt Ereignisse hin, auch wenn sie dem eigenen Leben schaden.
 
-1. Vieles in meinem Leben ist vom Schicksal vorherbestimmt.
-   - leicht: Über Kleinigkeiten entscheide ich trotzdem selbst.
-   - moderat: Dagegen zu kämpfen, versuche ich selten.
-   - stark: Ich kann überhaupt nichts tun, was es nicht gewollt hat.
-2. Alles kommt, wie es kommen muss, deshalb ist es eigentlich egal, was ich tue.
-   - leicht: Völlig sorglos handle ich trotzdem nicht.
+1. Ich nehme mein Leben so hin, wie es das Schicksal bestimmt.
+   - leicht: Über Kleinigkeiten entscheide ich trotzdem gern selbst.
+   - moderat: Dagegen zu kämpfen, versuche ich nur selten.
+   - stark: Auch wenn mir etwas Schlimmes bevorsteht, unternehme ich nichts.
+2. Ich lasse Dinge kommen, wie sie kommen müssen.
+   - leicht: Ganz sorglos handle ich trotzdem in der Regel nicht.
    - moderat: Bevor ich etwas unternehme, warte ich häufig, ob es sich von allein erledigt.
-   - stark: Es gibt nichts, was ich jemals ändern könnte.
-3. Es nimmt mir die Freude an einer Tätigkeit, wenn ich an Ziele und Ergebnisse denken muss.
-   - leicht: Ungefähr wissen möchte ich trotzdem, wohin sie führt.
+   - stark: Auch wenn viel davon abhängt, greife ich nicht ein.
+3. Ich fange etwas an, ohne an Ziele und Ergebnisse zu denken.
+   - leicht: Ungefähr wissen möchte ich trotzdem, wohin es führt.
    - moderat: Was dabei herauskommt, überlasse ich üblicherweise dem Zufall.
-   - stark: Beeinflussen kann ich ohnehin nichts davon, egal wie sehr ich mich bemühe.
-4. Man kann nicht wirklich für die Zukunft planen, weil sich so vieles ändert.
+   - stark: Auch wenn es schlecht läuft, versuche ich nichts daran zu ändern.
+4. Ich mache keine Pläne für die Zukunft, weil sich so vieles ändert.
    - leicht: Für die nächsten Tage geht es allerdings.
    - moderat: Was in einem Jahr sein soll, überlege ich mir selten.
-   - stark: Jeder Versuch ist sinnlos, denn wir haben keinerlei Macht darüber.
-5. Mein Lebensweg wird von Kräften gelenkt, auf die ich keinen Einfluss habe.
-   - leicht: Meinen Alltag gestalte ich jedoch selbst.
+   - stark: Auch wenn mich jemand dazu drängt, lasse ich es bleiben.
+5. Ich füge mich Kräften, auf die ich keinen Einfluss habe.
+   - leicht: Meinen Alltag gestalte ich jedoch meistens selbst.
    - moderat: Ich nehme im Allgemeinen einfach an, was sie mit mir vorhaben.
-   - stark: Gegen sie bin ich vollkommen machtlos.
-6. Es bringt nichts, sich um die Zukunft zu sorgen, weil ich sie ohnehin nicht ändern kann.
-   - leicht: Das Dringendste bereite ich trotzdem vor.
+   - stark: Auch wenn sie mir schaden, wehre ich mich nicht.
+6. Ich kümmere mich nicht um die Zukunft, weil ich sie nicht ändern kann.
+   - leicht: Das Dringendste bereite ich trotzdem rechtzeitig vor.
    - moderat: Für gewöhnlich warte ich einfach ab, was geschieht.
-   - stark: Selbst wenn ich wüsste, dass morgen ein Unglück kommt, könnte ich nur dasitzen.
-7. Das Leben heute ist zu kompliziert. Mir wäre das einfachere Leben von früher lieber.
-   - leicht: Einige Vorteile hat es allerdings auch.
+   - stark: Auch wenn ich ein Unglück kommen sehe, bleibe ich untätig.
+7. Wenn mir das heutige Leben zu kompliziert wird, wünsche ich mir das frühere.
+   - leicht: Einige Vorteile der Gegenwart nutze ich allerdings auch.
    - moderat: Wenn etwas Neues eingeführt wird, nehme ich es meistens hin, ohne mich zu wehren.
-   - stark: Ich habe nicht den geringsten Einfluss darauf, was aus der Welt wird.
-8. Was ich verdiene, gebe ich lieber heute für Vergnügen aus, als es zu sparen.
+   - stark: Auch wenn es mir schadet, versuche ich nichts dagegen.
+8. Was ich verdiene, gebe ich gleich für Vergnügen aus, statt es zu sparen.
    - leicht: Einen kleinen Rest behalte ich jedoch für den Notfall.
-   - moderat: Für später vorzusorgen, versuche ich selten.
-   - stark: Was mit mir geschieht, liegt nämlich überhaupt nicht in meiner Hand.
-9. Mit Glück erreicht man oft mehr als mit harter Arbeit.
+   - moderat: Für später vorzusorgen, versuche ich nur selten.
+   - stark: Auch wenn schlechte Zeiten kommen, verlasse ich mich auf das Schicksal.
+9. Wenn ich etwas erreichen will, hoffe ich mehr auf Glück als auf Arbeit.
    - leicht: Ein wenig strenge ich mich trotzdem an.
-   - moderat: Wenn mir etwas gelingt, war es meiner Meinung nach gewöhnlich Zufall.
-   - stark: Alle Mühe ist vergeblich, denn alles ist längst entschieden.
+   - moderat: Wenn mir etwas gelingt, halte ich es meistens für Zufall.
+   - stark: Auch wenn ich es mit Mühe schaffen könnte, warte ich nur ab.
 
 **Negative Seite: gestaltend, selbstverantwortlich, schicksalslenkend**
 
 - Mittel, leicht: Bestimmt das eigene Leben gern selbst, rechnet aber auch mit Zufällen.
-- Mittel, moderat: Sucht die Ursache für Erfolg und Misserfolg fast immer bei sich.
-- Mittel, stark: Glaubt, das eigene Leben vollständig selbst zu bestimmen.
+- Mittel, moderat: Sucht die Ursache für Erfolg und Misserfolg meistens bei sich.
+- Mittel, stark: Bestimmt das eigene Leben selbst, auch nach Rückschlägen und gegen Widerstand.
 
 1. Ich bestimme selbst, was aus meinem Leben wird.
    - leicht: Manchmal geschieht jedoch etwas, womit ich nicht gerechnet habe.
    - moderat: Wenn etwas misslingt, suche ich den Grund in der Regel bei mir.
-   - stark: Kein Gott, kein Herrscher und kein Zufall hat darauf den geringsten Einfluss.
-2. Was ich heute tue, entscheidet darüber, was morgen kommt.
-   - leicht: Ein wenig Glück gehört allerdings auch dazu.
+   - stark: Auch nach einem schweren Unglück richte ich es neu ein.
+2. Ich sorge heute dafür, dass es morgen gut wird.
+   - leicht: Ein wenig verlasse ich mich allerdings auch auf das Glück.
    - moderat: Die Folgen meines Handelns trage ich oft allein, ohne anderen die Schuld zu geben.
-   - stark: Alles, was mir geschieht, habe ich selbst bewirkt, ohne eine einzige Ausnahme.
-3. Jede Tätigkeit macht mir mehr Freude, wenn ich ein klares Ziel habe.
+   - stark: Auch wenn die Lage aussichtslos scheint, suche ich nach einem Weg.
+3. Wenn ich eine Tätigkeit beginne, setze ich mir ein klares Ziel.
    - leicht: Ein Spaziergang ohne festen Weg gefällt mir trotzdem.
-   - moderat: Ob ich es erreiche, hängt meiner Meinung nach meistens von mir ab.
-   - stark: Ich schaffe jedes, das ich mir setze, denn ich habe alles selbst in der Hand.
-4. Es lohnt sich, für die Zukunft zu planen.
+   - moderat: Wenn ich es verfehle, suche ich den Grund meistens bei mir.
+   - stark: Auch wenn mir viele davon abraten, arbeite ich darauf hin.
+4. Ich plane meine Zukunft selbst, statt auf den Zufall zu warten.
    - leicht: Überraschungen lassen sich dadurch jedoch nicht vermeiden.
-   - moderat: Was aus mir wird, ist meiner Ansicht nach fast immer meine eigene Sache.
-   - stark: Alles wird genau so kommen, wie ich es festlege.
+   - moderat: Über wichtige Fragen entscheide ich meistens allein.
+   - stark: Auch wenn etwas dazwischenkommt, halte ich an meinem Weg fest.
 5. Ich entscheide selbst, wie mein Leben verläuft.
    - leicht: Über unerwartete Ereignisse freue ich mich trotzdem.
    - moderat: Die Schuld an meinen Fehlern gebe ich selten anderen.
-   - stark: Niemals hat dabei etwas anderes als mein eigener Wille gezählt.
-6. Es lohnt sich, sich um die Zukunft zu kümmern, weil ich sie verändern kann.
+   - stark: Auch wenn mir andere etwas vorschreiben, setze ich meinen Willen durch.
+6. Ich kümmere mich um die Zukunft, weil ich sie verändern kann.
    - leicht: Den ganzen Tag darüber nachdenken muss ich allerdings nicht.
    - moderat: Für Schwierigkeiten, die kommen könnten, sorge ich normalerweise selbst vor.
-   - stark: Kein einziger Tag darin wird jemals vom Zufall bestimmt.
-7. Ich lebe gern in der heutigen Zeit.
+   - stark: Auch für unwahrscheinliche Fälle bereite ich mich vor.
+7. Ich nutze die Möglichkeiten der heutigen Zeit.
    - leicht: Einiges von früher hätte ich jedoch gern zurück.
-   - moderat: Welche Möglichkeiten sie mir bietet, prüfe ich fast immer selbst.
-   - stark: Was darin aus mir wird, liegt ganz allein in meiner Hand.
-8. Ich spare lieber etwas, als heute alles für Vergnügen auszugeben.
+   - moderat: Welche davon sich für mich lohnen, prüfe ich meistens selbst.
+   - stark: Auch wenn sich vieles ändert, richte ich mein Leben danach ein.
+8. Ich spare etwas, statt mein Geld für Vergnügen auszugeben.
    - leicht: Einen kleinen Wunsch erfülle ich mir trotzdem ab und zu.
    - moderat: Für Notzeiten sorge ich in der Regel selbst vor, statt auf Hilfe zu hoffen.
-   - stark: Was ich in zehn Jahren habe, bestimme ganz allein ich.
-9. Mit harter Arbeit kommt man weiter als mit Glück.
-   - leicht: Ganz ohne geht es allerdings selten.
+   - stark: Auch wenn ich wenig verdiene, lege ich einen Teil zurück.
+9. Wenn ich etwas erreichen will, arbeite ich hart dafür.
+   - leicht: Ganz ohne Glück geht es allerdings selten.
    - moderat: Dass sich etwas von allein ergibt, erwarte ich in der Regel nicht.
-   - stark: Es gibt überhaupt nichts, was ich damit nicht selbst erreichen könnte.
+   - stark: Auch nach mehreren Misserfolgen strenge ich mich weiter an.
 
 ### Z5 Zukunft
 
@@ -436,119 +436,119 @@
 
 - Mittel, leicht: Plant voraus und erledigt Aufgaben rechtzeitig, erlaubt sich aber Ausnahmen.
 - Mittel, moderat: Legt Ziele, Schritte und Zeiten meistens vorher genau fest.
-- Mittel, stark: Denkt niemals an das Heute und plant jeden Tag bis zum Tod.
+- Mittel, stark: Plant weit voraus und denkt auch in freien Stunden an später.
 
-1. Man sollte jeden Tag schon am Morgen genau planen.
+1. Ich plane schon am Morgen, was ich tagsüber tun werde.
    - leicht: Für Unerwartetes lasse ich jedoch etwas Zeit frei.
-   - moderat: Schon am Abend vorher lege ich mir häufig alles bereit.
-   - stark: Die nächsten zwanzig Jahre habe ich schon bis zur letzten Minute eingeteilt.
-2. Wenn ich etwas erreichen will, setze ich mir Ziele und überlege genau, wie ich dorthin komme.
+   - moderat: Schon am Abend vorher lege ich mir meistens das Nötige bereit.
+   - stark: Auch für die nächsten Jahre habe ich einen genauen Plan.
+2. Wenn ich etwas erreichen will, setze ich mir Ziele und überlege mir den Weg dorthin.
    - leicht: Wenn etwas nicht klappt, versuche ich es trotzdem auf andere Weise.
-   - moderat: Jeden einzelnen Schritt schreibe ich mir üblicherweise auf.
-   - stark: Mein ganzes Leben ist bis zum letzten Atemzug berechnet, und nur daran denke ich.
-3. Erst kommt die Arbeit, die bis morgen fertig sein muss, dann das Vergnügen am Abend.
+   - moderat: Die einzelnen Schritte schreibe ich mir meistens auf.
+   - stark: Auch im Bett und beim Essen denke ich noch darüber nach.
+3. Ich erledige erst die Arbeit für morgen und vergnüge mich dann.
    - leicht: Wenn ich seltenen Besuch bekomme, mache ich allerdings eine Ausnahme.
-   - moderat: In welcher Reihenfolge ich etwas erledige, lege ich im Allgemeinen vorher fest.
-   - stark: Was heute geschieht, bedeutet mir nichts, denn für mich zählt allein die Zukunft.
-4. Es ärgert mich, wenn ich zu einer Verabredung zu spät komme.
-   - leicht: Auf andere warte ich jedoch geduldig.
+   - moderat: In welcher Reihenfolge ich vorgehe, lege ich meistens vorher fest.
+   - stark: Auch wenn noch viel Zeit bleibt, fange ich schon mit dem Nächsten an.
+4. Wenn ich eine Verabredung habe, achte ich darauf, pünktlich zu sein.
+   - leicht: Auf andere warte ich jedoch auch einmal geduldig.
    - moderat: Für gewöhnlich gehe ich früh genug los und rechne Verzögerungen ein.
-   - stark: Wo ich in zehn Jahren an jedem einzelnen Tag sein werde, steht schon genau fest.
+   - stark: Auch Treffen im nächsten Jahr bereite ich jetzt schon vor.
 5. Was ich Freunden und Vorgesetzten versprochen habe, erledige ich rechtzeitig.
    - leicht: In Ausnahmefällen bitte ich trotzdem um etwas mehr Zeit.
-   - moderat: Bis wann etwas fertig sein muss, schreibe ich mir meistens sofort auf.
-   - stark: Schon heute arbeite ich an dem, was sie in vielen Jahren von mir verlangen könnten.
-6. Bevor ich mich entscheide, überlege ich, ob der Nutzen größer ist als der Aufwand.
+   - moderat: Bis wann etwas fertig sein muss, schreibe ich mir meistens auf.
+   - stark: Auch was sie erst in einigen Jahren brauchen, beginne ich schon heute.
+6. Bevor ich mich entscheide, vergleiche ich den Nutzen mit dem Aufwand.
    - leicht: Bei kleinen Dingen höre ich allerdings auf mein Gefühl.
    - moderat: Mögliche Folgen denke ich gewöhnlich gründlich durch.
-   - stark: Selbst für jeden Bissen rechne ich aus, was er mir in vierzig Jahren bringt.
-7. Ich werde rechtzeitig mit einem Vorhaben fertig, weil ich stetig daran arbeite.
+   - stark: Auch bei einer Mahlzeit überlege ich, was sie mir später bringt.
+7. Ich arbeite stetig an einem Vorhaben, damit ich rechtzeitig fertig werde.
    - leicht: Am Ende muss ich mich trotzdem manchmal beeilen.
    - moderat: Große Aufgaben teile ich oft in mehrere kleine ein.
-   - stark: Schon heute beginne ich, was erst in zwanzig Jahren nötig ist.
-8. Ich schreibe mir eine Liste mit allem, was zu tun ist.
-   - leicht: Ganz schaffe ich sie jedoch nicht jeden Tag.
+   - stark: Auch was noch Jahre Zeit hat, fange ich bald an.
+8. Ich schreibe mir eine Liste mit dem, was zu tun ist.
+   - leicht: Ganz schaffe ich sie jedoch an manchen Tagen nicht.
    - moderat: In welcher Reihenfolge ich vorgehe, lege ich in der Regel genau fest.
-   - stark: Sie enthält bereits jeden einzelnen Tag bis zu meinem Tod.
-9. Ich kann einer Versuchung widerstehen, wenn ich weiß, dass Arbeit auf mich wartet.
-   - leicht: Leicht fällt mir das allerdings nicht.
+   - stark: Auch Aufgaben für das nächste Jahr stehen schon darauf.
+9. Wenn Arbeit auf mich wartet, widerstehe ich einer Versuchung.
+   - leicht: Leicht fällt mir das allerdings an manchen Tagen nicht.
    - moderat: Wann ich mich ausruhen darf, lege ich meistens vorher fest.
-   - stark: Ich gönne mir überhaupt keine Freude mehr, weil ich nur an später denke.
-10. Schwierige und langweilige Aufgaben bringe ich zu Ende, wenn sie mir später nützen.
-   - leicht: Kurze Pausen mache ich trotzdem.
+   - stark: Auch auf einem Fest denke ich an das, was noch kommt.
+10. Ich bringe langweilige Aufgaben zu Ende, wenn sie mir später nützen.
+   - leicht: Kurze Pausen mache ich dabei trotzdem ab und zu.
    - moderat: Was ich damit erreichen will, habe ich mir normalerweise vorher genau überlegt.
-   - stark: Mein ganzes Leben ist nur eine Vorbereitung auf das, was noch kommt.
-11. Es macht mich unruhig, wenn etwas zu spät fertig wird.
+   - stark: Auch auf schöne Stunden verzichte ich für einen fernen Vorteil.
+11. Wenn etwas zu spät fertig wird, werde ich unruhig.
    - leicht: Bei anderen bin ich jedoch weniger streng.
-   - moderat: Für den Fall, dass etwas länger dauert, plane ich fast immer mehr Zeit ein.
-   - stark: Jede Stunde meines restlichen Lebens habe ich schon genau eingeteilt.
-12. Jeden meiner Tage plane ich gründlich.
+   - moderat: Für den Fall, dass etwas länger dauert, plane ich meistens mehr Zeit ein.
+   - stark: Auch meine Aufgaben für die nächsten Jahre habe ich schon eingeteilt.
+12. Ich plane meine Tage gründlich, bevor sie beginnen.
    - leicht: Eine freie Stunde ist allerdings meistens dabei.
    - moderat: Wenn etwas Unvorhergesehenes geschieht, stört mich das ziemlich oft.
-   - stark: Sogar was ich in fünfzig Jahren esse und anziehe, weiß ich schon.
-13. Arbeit, die ich nicht geschafft habe, hole ich sofort nach.
+   - stark: Auch was ich in zehn Jahren tun will, weiß ich schon genau.
+13. Arbeit, die ich nicht geschafft habe, hole ich schnell nach.
    - leicht: Nach einer Krankheit lasse ich mir trotzdem etwas Zeit.
    - moderat: In welcher Reihenfolge ich dabei vorgehe, lege ich gewöhnlich vorher fest.
-   - stark: Ich gönne mir keinen Schlaf, solange für die nächsten Jahre noch etwas zu tun ist.
+   - stark: Auch wenn ich müde bin, bereite ich danach noch die nächsten Wochen vor.
 
 **Negative Seite: dahinlebend, planlos, zukunftsvergessen**
 
 - Mittel, leicht: Plant wenig voraus, denkt an wichtige Aufgaben aber meist noch.
 - Mittel, moderat: Entscheidet meistens erst im letzten Augenblick und verpasst häufig Termine.
-- Mittel, stark: Denkt niemals an morgen und vergisst sofort jede Aufgabe.
+- Mittel, stark: Denkt nicht an morgen, auch wenn etwas Wichtiges bevorsteht.
 
 1. Wenn etwas zu spät fertig wird, bleibe ich gelassen.
    - leicht: Wenn jemand darauf wartet, beeile ich mich trotzdem.
    - moderat: Einen Termin halte ich üblicherweise nur ungefähr ein.
-   - stark: Ich weiß nicht einmal, welches Jahr wir haben.
-2. Jeden Tag warte ich einfach ab, was geschieht.
-   - leicht: Feste Verabredungen merke ich mir jedoch.
+   - stark: Auch wenn es Ärger geben könnte, denke ich nicht daran.
+2. Ich warte morgens ab, was an diesem Tag geschieht.
+   - leicht: Feste Verabredungen merke ich mir jedoch in der Regel.
    - moderat: Häufig entscheide ich erst nach dem Aufstehen, was ich mache.
-   - stark: Dass es ein Morgen gibt, kommt mir nie in den Sinn.
-3. Arbeit, die ich nicht geschafft habe, kann ich auch später noch nachholen.
-   - leicht: Etwas Dringendes schiebe ich allerdings nicht auf.
+   - stark: Auch wenn am nächsten etwas Wichtiges ansteht, denke ich nicht daran.
+3. Arbeit, die ich nicht geschafft habe, verschiebe ich auf später.
+   - leicht: Etwas Dringendes erledige ich allerdings noch am selben Tag.
    - moderat: Wann ich das tun werde, weiß ich im Allgemeinen nicht.
-   - stark: Schon einen Augenblick danach habe ich sie vollständig vergessen.
-4. Mein Tag ergibt sich erst nach und nach.
+   - stark: Auch wenn mich jemand daran erinnert, vergesse ich sie wieder.
+4. Ich fange einen Tag ohne Plan an und sehe, was sich ergibt.
    - leicht: Eine ungefähre Vorstellung habe ich trotzdem manchmal.
-   - moderat: Pläne mache ich selten.
-   - stark: Dass danach noch weitere kommen, bedenke ich niemals.
-5. Wenn ich etwas erreichen will, fange ich einfach an und warte ab, was passiert.
+   - moderat: Über den nächsten Morgen denke ich dabei nur selten nach.
+   - stark: Auch für wichtige Aufgaben lege ich keine Zeit fest.
+5. Wenn ich etwas erreichen will, fange ich einfach an und warte ab.
    - leicht: Bei einem großen Vorhaben frage ich jedoch vorher jemanden um Rat.
    - moderat: Welche Schritte nötig sind, überlege ich mir für gewöhnlich nicht.
-   - stark: Welche Folgen das in der Zukunft hat, ist mir vollkommen egal.
-6. Das Vergnügen am Abend ist mir wichtiger als Arbeit, die bis morgen fertig sein muss.
+   - stark: Auch wenn es schlimme Folgen haben könnte, denke ich nicht darüber nach.
+6. Ich vergnüge mich am Abend, auch wenn noch Arbeit auf mich wartet.
    - leicht: Ein schlechtes Gewissen habe ich allerdings manchmal.
    - moderat: Mit einer Pflicht beginne ich meistens erst im letzten Augenblick.
-   - stark: Ich feiere, als gäbe es keinen nächsten Tag.
+   - stark: Auch vor einem wichtigen Tag feiere ich bis zum Morgen.
 7. Zu Verabredungen komme ich, wann es mir passt.
    - leicht: Bei einem wichtigen Anlass bin ich trotzdem pünktlich.
    - moderat: Wie spät es ist, weiß ich selten.
-   - stark: Ob ich heute oder erst in einem Jahr erscheine, ist mir völlig gleich.
+   - stark: Auch wenn andere lange warten müssen, beeile ich mich nicht.
 8. Was ich anderen versprochen habe, erledige ich irgendwann.
    - leicht: Wenn mich jemand daran erinnert, beeile ich mich jedoch.
    - moderat: Den vereinbarten Termin verpasse ich ziemlich oft.
-   - stark: Was in der nächsten Woche sein soll, kümmert mich nicht im Geringsten.
-9. Ich entscheide mich schnell und schaue erst später, ob sich der Aufwand gelohnt hat.
+   - stark: Auch wenn sie schon lange darauf warten, denke ich kaum daran.
+9. Ich entscheide mich schnell und prüfe den Aufwand erst später.
    - leicht: Bei teuren Dingen überlege ich allerdings kurz.
    - moderat: Ob ich mir etwas leisten kann, rechne ich gewöhnlich nicht aus.
-   - stark: Für einen einzigen Genuss gebe ich alles her, was ich besitze, und denke nicht an morgen.
-10. Ich arbeite nur ab und zu und lasse mir dabei sehr viel Zeit.
-   - leicht: Kurz vor dem Ende hole ich trotzdem viel nach.
+   - stark: Auch mein letztes Geld gebe ich aus, ohne an morgen zu denken.
+10. Ich arbeite nur ab und zu und lasse mir dabei viel Zeit.
+   - leicht: Kurz vor dem Ende hole ich trotzdem einiges nach.
    - moderat: Wann ich weitermache, weiß ich in der Regel selbst nicht.
-   - stark: Dass jemand auf das Ergebnis wartet, habe ich längst vergessen.
+   - stark: Auch wenn jemand auf das Ergebnis wartet, denke ich nicht daran.
 11. Was zu tun ist, behalte ich im Kopf oder vergesse es.
    - leicht: Etwas sehr Wichtiges fällt mir jedoch meistens wieder ein.
    - moderat: Wenn ich mir etwas aufschreibe, finde ich es später oft nicht wieder.
-   - stark: Schon mittags weiß ich nicht mehr, was ich am Morgen vorhatte.
+   - stark: Auch was ich mir am Morgen vorgenommen habe, weiß ich mittags nicht mehr.
 12. Wenn mich etwas in Versuchung führt, höre ich auf zu arbeiten.
    - leicht: Nach einer Weile mache ich allerdings weiter.
    - moderat: Wie lange ich für etwas brauche, kann ich deshalb selten sagen.
-   - stark: An meine Aufgabe denke ich dann nie wieder.
-13. Schwierige und langweilige Aufgaben breche ich ab, auch wenn sie mir später nützen würden.
+   - stark: Auch eine dringende Aufgabe lasse ich dann unfertig liegen.
+13. Schwierige Aufgaben breche ich ab, auch wenn sie mir später nützen würden.
    - leicht: Wenn mir jemand dabei hilft, halte ich trotzdem durch.
    - moderat: Was ich stattdessen tue, entscheide ich meistens nach Lust und Laune.
-   - stark: Was in Zukunft aus mir wird, ist mir vollkommen gleichgültig.
+   - stark: Auch wenn mir dadurch viel entgeht, denke ich nicht weiter darüber nach.
 
 | **Z1** Schmerzliche Vergangenheit | **5 5 5 6 1 3 5 3 1** | 34 | +1 leicht positiv |
 

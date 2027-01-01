@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.18.10', date: '01.01.2027', points: [
+    'Auch die Beschreibungen bei der Zeitperspektive sind neu formuliert: 286 von 448 Kernsätzen und Zusätzen und 11 der 30 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.18.9', date: '01.01.2027', points: [
     'Auch die Beschreibungen bei Berufsinteressen und Lebenssinn sind neu formuliert: 321 von 464 Kernsätzen und Zusätzen und 21 der 48 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
     'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
