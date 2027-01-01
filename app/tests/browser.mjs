@@ -44,6 +44,8 @@ export async function open(t, { path = '', init, expectErrors = false, ...option
   const context = await browser.newContext({ viewport: { width: 1280, height: 800 }, locale: 'de', ...options });
   const problems = [];
   context.on('request', r => { if (!r.url().startsWith(base)) problems.push(`fremde Anfrage ${r.url()}`); });
+  // Firefox meldet Fehlerobjekte sonst nur als „JSHandle@object“
+  await context.addInitScript(() => { const log = console.error; console.error = (...args) => log(args.map(a => a instanceof Error || a instanceof DOMException ? `${a}\n${a.stack}` : a).join(' ')); });
   if (init) await context.addInitScript(init);
   context.setDefaultTimeout(8000);
   const page = await context.newPage();
