@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.18.27', date: '01.01.2027', points: [
+    'Auch die Beschreibungen bei Zweck und Mittel und bei der Haltung zum Tod sind neu formuliert: 122 von 208 Kernsätzen und Zusätzen und 18 der 30 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.18.26', date: '01.01.2027', points: [
     'Auch die Beschreibungen beim Gerechtigkeitsempfinden sind neu formuliert: 86 von 160 Kernsätzen und Zusätzen und 5 der 12 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
     'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
