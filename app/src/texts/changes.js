@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.18.5', date: '01.01.2027', points: [
+    'Auch die Beschreibungen bei der religiösen Orientierung sind neu formuliert: 65 von 112 Kernsätzen und Zusätzen und 8 der 18 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.18.4', date: '01.01.2027', points: [
     'Auch die Beschreibungen bei der Moral sind neu formuliert: 163 von 288 Kernsätzen und Zusätzen und 17 der 36 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
     'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort. Ältere Figuren, die noch die frühere Fassung der Moral haben, behalten deren Texte.',
