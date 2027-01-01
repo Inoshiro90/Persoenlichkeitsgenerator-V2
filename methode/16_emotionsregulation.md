@@ -17,113 +17,113 @@
 
 **Positive Seite: wendig, umdeutend, schönredend**
 
-- Mittel, leicht: Beurteilt Belastendes absichtlich anders, was aber nicht immer sofort hilft.
+- Mittel, leicht: Beurteilt Belastendes absichtlich anders, was aber manchmal etwas dauert.
 - Mittel, moderat: Findet an unangenehmen Dingen meistens etwas Gutes und beruhigt sich dadurch.
-- Mittel, stark: Nennt jedes Unglück und jeden Schmerz ein Geschenk.
+- Mittel, stark: Findet auch in großem Unglück noch etwas Gutes.
 
-1. Wenn ich mich freuen oder heiter sein möchte, denke ich absichtlich an etwas anderes.
-   - leicht: Es gelingt mir jedoch nicht immer sofort.
+1. Wenn ich bedrückt bin und mich freuen möchte, denke ich absichtlich an etwas anderes.
+   - leicht: Das gelingt mir jedoch an manchen Tagen erst spät.
    - moderat: In einem Ärgernis entdecke ich dann meistens auch etwas Gutes.
-   - stark: Selbst im Gefängnis würde ich mir einreden, dass es dort wunderschön ist.
+   - stark: Selbst in sehr schweren Zeiten finde ich so einen Anlass zum Lachen.
 2. Wenn ich weniger traurig oder wütend sein möchte, denke ich absichtlich an etwas anderes.
-   - leicht: Nach dem Tod eines Freundes gelingt mir das allerdings kaum.
+   - leicht: Bei großem Kummer gelingt mir das allerdings nur langsam.
    - moderat: Ich überlege mir normalerweise, was an der Sache auch gut sein könnte.
-   - stark: Selbst das größte Unglück ist für mich in Wahrheit ein Segen.
+   - stark: Selbst an einem Unglück finde ich noch eine nützliche Seite.
 3. Wenn mich etwas stark belastet, denke ich so darüber nach, dass ich ruhig bleibe.
    - leicht: In den ersten Minuten bin ich trotzdem aufgeregt.
-   - moderat: Eine schwierige Aufgabe sehe ich fast immer als gute Übung.
-   - stark: Selbst die schlimmsten Schmerzen nenne ich angenehm und erholsam.
-4. Damit es mir besser geht, versuche ich, eine Situation anders zu betrachten.
+   - moderat: Eine schwierige Aufgabe sehe ich meistens als gute Übung.
+   - stark: Auch Schmerzen und Niederlagen erkläre ich mir als etwas Nützliches.
+4. Damit es mir in einer schwierigen Lage besser geht, versuche ich, sie anders zu betrachten.
    - leicht: Wenn ich mich sehr ärgere, brauche ich dafür jedoch etwas Zeit.
-   - moderat: Etwas Angenehmes finde ich an den meisten Dingen.
-   - stark: Es gibt keine Katastrophe, über die ich nicht sage, dass sie ein Geschenk ist.
-5. Ich beherrsche meine Gefühle, indem ich anders über meine Lage nachdenke.
+   - moderat: Etwas Angenehmes finde ich dann meistens auch daran.
+   - stark: Auch wenn die Leute von einer Katastrophe sprechen, erkenne ich darin einen Gewinn.
+5. Wenn mich etwas aufregt, beherrsche ich meine Gefühle, indem ich anders darüber nachdenke.
    - leicht: Im ersten Zorn gelingt mir das allerdings nicht.
    - moderat: Häufig frage ich mich, wozu ein Ereignis gut sein könnte.
-   - stark: Nichts ist wirklich schlimm, und wer etwas anderes behauptet, irrt sich.
-6. Schlechte Gefühle werden schwächer, sobald ich eine Situation anders beurteile.
-   - leicht: Ganz verschwinden sie trotzdem nicht immer.
+   - stark: Auch wenn mir jemand widerspricht, nenne ich ein Unglück einen Vorteil.
+6. Schlechte Gefühle werden schwächer, sobald ich eine schwierige Lage anders beurteile.
+   - leicht: Ganz verschwinden sie trotzdem nur an guten Tagen.
    - moderat: Nach einem Fehlschlag sage ich mir üblicherweise, dass ich etwas Nützliches gelernt habe.
-   - stark: Wenn alles, was ich besitze, verbrennt, freue ich mich über die Wärme.
+   - stark: Selbst nach einem großen Verlust spreche ich von einer neuen Gelegenheit.
 
 **Negative Seite: schwerfällig, festgefahren, unverrückbar**
 
 - Mittel, leicht: Ändert den Blick auf Belastendes kaum, beruhigt sich aber irgendwann.
 - Mittel, moderat: Bleibt meistens bei der ersten Bewertung, auch wenn sie Kummer macht.
-- Mittel, stark: Ändert niemals ein Urteil oder Gefühl, auch nicht nach Jahrzehnten.
+- Mittel, stark: Bleibt beim ersten Urteil über ein Unglück, auch nach langer Zeit.
 
-1. Ob ich mich freue oder heiter bin, bestimmt allein der Zufall.
-   - leicht: Gute Musik hilft mir jedoch ein wenig.
-   - moderat: Aufmunternde Ratschläge nützen mir im Allgemeinen nichts.
-   - stark: Daran wird sich niemals etwas ändern, egal was geschieht.
-2. Wenn ich traurig oder wütend bin, warte ich, bis es von selbst vergeht.
+1. Wenn ich bedrückt bin, warte ich, bis mich etwas zufällig aufheitert.
+   - leicht: Gute Musik hilft mir dabei jedoch ein wenig.
+   - moderat: Aufmunternde Ratschläge nützen mir dann im Allgemeinen wenig.
+   - stark: Auch wenn das lange dauert, suche ich nicht nach anderen Gedanken.
+2. Ich warte, bis meine Trauer oder Wut von selbst nachlässt.
    - leicht: Ein langer Spaziergang verkürzt diese Zeit allerdings.
    - moderat: Wenn mir jemand rät, die Sache anders zu sehen, überzeugt mich das selten.
-   - stark: Noch nach Jahrzehnten denke ich über den Anlass genau dasselbe.
-3. Wenn mich etwas stark belastet, denke ich immer wieder dasselbe, und dadurch wird es schlimmer.
+   - stark: Auch nach vielen Jahren denke ich über den Anlass noch dasselbe.
+3. Wenn mich etwas stark belastet, denke ich lange über dasselbe nach.
    - leicht: Wenn mir jemand gut zuredet, beruhige ich mich trotzdem.
-   - moderat: Auf einen neuen Gedanken komme ich für gewöhnlich nicht.
-   - stark: Nichts und niemand kann mich davon abbringen.
-4. Ich beurteile eine Situation immer gleich, auch wenn es mir dadurch schlechter geht.
+   - moderat: Auf eine neue Sicht komme ich dabei für gewöhnlich nicht.
+   - stark: Auch wenn mich andere ablenken, kehre ich bald zu der Sorge zurück.
+4. Ich bleibe bei meinem Urteil über eine Lage, auch wenn es mir dadurch schlechter geht.
    - leicht: Wenn ich etwas Neues erfahre, überlege ich es mir allerdings noch einmal.
-   - moderat: Von einer Meinung, die ich mir gebildet habe, komme ich meistens nicht mehr los.
-   - stark: Kein Beweis und kein Wunder könnte daran etwas ändern.
-5. Meine Gefühle kommen und gehen, wie sie wollen.
-   - leicht: Ein wenig ablenken kann ich mich jedoch.
+   - moderat: Eine andere Sicht auf das Problem fällt mir selten ein.
+   - stark: Selbst wenn gute Gründe dagegen sprechen, ändere ich meine Meinung nicht.
+5. Wenn ich Kummer habe, kommen und gehen meine Gefühle, wie sie wollen.
+   - leicht: Ein wenig ablenken kann ich mich jedoch dabei.
    - moderat: Anders über eine Sache nachzudenken, gelingt mir selten.
-   - stark: So war es immer, und so wird es bis zu meinem Tod bleiben.
-6. Etwas Schlechtes bleibt für mich schlecht, auch wenn ich lange darüber nachdenke.
-   - leicht: Nach einiger Zeit gewöhne ich mich trotzdem daran.
+   - stark: Auch wenn ich lange leide, versuche ich nicht, sie zu beeinflussen.
+6. Ein Unglück bleibt für mich schlecht, auch wenn ich lange darüber nachdenke.
+   - leicht: Nach einiger Zeit finde ich mich trotzdem damit ab.
    - moderat: Wenn mir jemand das Gegenteil einreden will, beharre ich gewöhnlich auf meiner Meinung.
-   - stark: Mein Urteil steht für immer fest, und nichts auf der Welt kann es ändern.
+   - stark: Selbst wenn man mir gute Seiten daran zeigt, ändere ich mein Urteil nicht.
 
 ### G2 Gefühle verbergen
 
 **Positive Seite: kontrolliert, undurchschaubar, versteinert**
 
-- Mittel, leicht: Verbirgt eigene Gefühle gern, aber nicht immer und nicht vor jedem.
+- Mittel, leicht: Verbirgt eigene Gefühle oft, lässt sie aber in manchen Lagen erkennen.
 - Mittel, moderat: Lässt andere selten erkennen, wie es gerade im Inneren aussieht.
-- Mittel, stark: Zeigt niemals ein Gefühl, auch nicht bei Folter.
+- Mittel, stark: Verbirgt Gefühle auch vor guten Freunden und in schweren Stunden.
 
-1. Ich behalte meine Gefühle für mich.
-   - leicht: Einem engen Freund erzähle ich allerdings manches.
-   - moderat: Andere erraten selten, wie es mir geht.
-   - stark: Mein Gesicht ist zu jeder Zeit völlig regungslos.
+1. Wenn mich etwas bedrückt, behalte ich meine Gefühle für mich.
+   - leicht: Einem engen Freund erzähle ich allerdings manches davon.
+   - moderat: Andere erraten dann selten, wie es mir geht.
+   - stark: Auch wenn mich jemand direkt danach fragt, bleibt mein Gesicht unbewegt.
 2. Wenn ich mich freue, bemühe ich mich, es nicht zu zeigen.
-   - leicht: Ein kleines Lächeln kann ich trotzdem nicht immer verhindern.
+   - leicht: Ein kleines Lächeln kann ich trotzdem nur schwer verhindern.
    - moderat: Ob mir etwas gefällt, kann man mir selten ansehen.
-   - stark: Auch am glücklichsten Tag meines Lebens bewegt sich kein einziger Muskel in meinem Gesicht.
-3. Ich beherrsche meine Gefühle, indem ich sie niemandem zeige.
+   - stark: Auch nach einem großen Erfolg wirke ich auf andere gleichgültig.
+3. Im Streit beherrsche ich meine Gefühle, indem ich sie nicht zeige.
    - leicht: Wenn ich allein bin, weine oder lache ich jedoch.
    - moderat: Auf die Frage, was ich denke, antworte ich in der Regel ausweichend.
-   - stark: Noch nie hat jemand auch nur die kleinste Regung an mir gesehen.
+   - stark: Auch wenn mich jemand beleidigt, rede ich mit ruhiger Stimme weiter.
 4. Wenn es mir schlecht geht, sorge ich dafür, dass es niemand bemerkt.
    - leicht: Bei starken Schmerzen gelingt mir das allerdings nicht.
-   - moderat: Oft behaupte ich dann, alles sei in Ordnung.
-   - stark: Man könnte mich foltern, und mein Gesicht würde sich nicht verändern.
+   - moderat: Oft behaupte ich dann, dass ich nur müde bin.
+   - stark: Auch vor guten Freunden verberge ich meine Tränen.
 
 **Negative Seite: ausdrucksvoll, offenherzig, überschäumend**
 
 - Mittel, leicht: Zeigt Gefühle offen, nimmt dabei aber Rücksicht auf andere.
 - Mittel, moderat: Spricht meistens offen über Freude und Kummer, auch mit wenig Bekannten.
-- Mittel, stark: Schreit und weint jedes Gefühl laut heraus, vor allen Leuten.
+- Mittel, stark: Zeigt Gefühle laut und deutlich, auch vor fremden Leuten.
 
-1. Wie es mir geht, erzähle ich jedem.
-   - leicht: Einzelheiten erfahren jedoch nur Freunde von mir.
+1. Wenn mich etwas bedrückt, erzähle ich anderen davon.
+   - leicht: Einzelheiten erfahren jedoch nur Leute, denen ich vertraue.
    - moderat: Auch was mich tief bewegt, spreche ich meistens offen aus.
-   - stark: Jeden Fremden halte ich an, um ihm lachend oder weinend mein Herz auszuschütten.
-2. Meine Freude zeige ich offen.
-   - leicht: Wenn andere trauern, halte ich mich trotzdem zurück.
-   - moderat: Leute, die ich mag, umarme ich normalerweise oft und sage ihnen, was ich fühle.
-   - stark: Ich schreie, springe und küsse jeden, der gerade da ist.
-3. Ich zeige sofort, was ich fühle.
+   - stark: Auch Fremden, die nicht danach gefragt haben, sage ich, was ich fühle.
+2. Meine Freude zeige ich offen, auch wenn andere ernst bleiben.
+   - leicht: Wenn jemand trauert, halte ich mich trotzdem zurück.
+   - moderat: Leute, die ich mag, umarme ich dann normalerweise.
+   - stark: Ich juble laut, selbst wenn sich einige davon gestört fühlen.
+3. Wenn mich etwas bewegt, zeige ich schnell, was ich fühle.
    - leicht: Während der Arbeit beherrsche ich mich allerdings ein wenig.
    - moderat: Warum ich lache oder weine, erzähle ich oft auch Leuten, die ich kaum kenne.
-   - stark: Sie sind so stark, dass ich überall und jederzeit schreie, tanze oder schluchze.
-4. Auch wenn es mir schlecht geht, darf mir das jeder ansehen.
+   - stark: Auch in einer großen Menge schimpfe, tanze oder schluchze ich.
+4. Wenn es mir schlecht geht, dürfen andere mir das ansehen.
    - leicht: Wenn Kinder dabei sind, verberge ich es jedoch.
    - moderat: Meine Tränen halte ich selten zurück, und den Grund dafür nenne ich offen.
-   - stark: Ich heule, tobe und schreie dann so laut, dass es die ganze Stadt hört.
+   - stark: Auch in der Öffentlichkeit weine und klage ich dann laut.
 
 | **G1** Umdenken | **6 2 5 4 5 5 4 5 6** | 42 | +3 stark positiv |
 
