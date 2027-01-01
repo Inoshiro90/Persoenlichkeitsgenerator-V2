@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.18.14', date: '01.01.2027', points: [
+    'Auch die Beschreibungen bei der Stressbewältigung sind neu formuliert: 156 von 288 Kernsätzen und Zusätzen und 16 der 36 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.18.13', date: '01.01.2027', points: [
     'Auch die Beschreibungen bei Scham und Schuld und beim Ekel sind neu formuliert: 331 von 520 Kernsätzen und Zusätzen und 18 der 42 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
     'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
