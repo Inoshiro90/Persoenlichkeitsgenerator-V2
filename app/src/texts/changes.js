@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.18.2', date: '01.01.2027', points: [
+    'Auch die Beschreibungen bei den Werten sind neu formuliert: 358 von 528 Kernsätzen und Zusätzen und 53 der 120 mittleren Beschreibungen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.18.1', date: '01.01.2027', points: [
     'Die langen Beschreibungen beim Temperament sind neu formuliert: 558 von 800 Kernsätzen und Zusätzen, weniger übertrieben und näher am Ton eines Fragebogens. Die übrigen Bereiche folgen.',
     'Auch 59 der 150 mittleren Beschreibungen beim Temperament sind neu, vor allem bei den starken Stufen.',
