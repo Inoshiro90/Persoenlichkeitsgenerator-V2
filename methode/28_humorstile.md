@@ -27,159 +27,159 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Lacht und scherzt gern mit anderen, kann aber auch ernst sein.
 - Mittel, moderat: Bringt andere meistens schnell und mit Leichtigkeit zum Lachen.
-- Mittel, stark: Tut alles, um andere zum Lachen zu bringen, sogar Peinliches und Gefährliches.
+- Mittel, stark: Albert herum und macht Unsinn, auch wenn es peinlich wird.
 
 1. Ich bringe andere leicht zum Lachen, weil ich von Natur aus witzig bin.
    - leicht: Bei einigen gelingt es mir trotzdem nicht.
    - moderat: Häufig fällt mir mitten im Gespräch etwas Komisches ein.
-   - stark: Ich verkleide mich dafür, tanze auf dem Tisch und lasse mich hinfallen.
+   - stark: Auch wenn ich mich dabei blamiere, schneide ich Grimassen.
 2. Mit Freunden lache und scherze ich viel.
    - leicht: Über ernste Dinge reden wir allerdings auch.
-   - moderat: Üblicherweise fällt mir zu allem, was sie sagen, ein Witz ein.
-   - stark: Ich hüpfe herum und gackere wie ein Huhn, bis alle am Boden liegen.
+   - moderat: Üblicherweise fällt mir zu dem, was sie sagen, ein Witz ein.
+   - stark: Auch wenn wir schon müde sind, mache ich weiter Unsinn.
 3. Es macht mir Freude, andere zum Lachen zu bringen.
    - leicht: Wenn jemand seine Ruhe haben will, lasse ich es jedoch.
-   - moderat: Im Allgemeinen genügt mir dafür ein einziger witziger Satz.
-   - stark: Ich springe dafür in voller Kleidung in jeden Fluss.
-4. Wenn ich mit anderen zusammen bin, lache und scherze ich ständig.
+   - moderat: Im Allgemeinen genügt mir dafür ein witziger Satz.
+   - stark: Auch wenn es peinlich für mich wird, verkleide ich mich dafür.
+4. Wenn ich mit anderen zusammen bin, lache und scherze ich viel.
    - leicht: Bei einer Bestattung lasse ich es allerdings.
    - moderat: Für gewöhnlich mache ich eine langweilige Runde schnell lustig.
-   - stark: Ich betrete jeden Raum mit rot bemalter Nase, Trommel und lautem Geschrei.
+   - stark: Auch wenn die anderen ernst bleiben, höre ich nicht damit auf.
 5. Ich unterhalte viele Leute gleichzeitig mit lustigen Geschichten über mich.
-   - leicht: Nicht jede davon ist jedoch ganz wahr.
+   - leicht: Einige davon sind jedoch nicht ganz wahr.
    - moderat: Meistens fallen mir dabei noch witzige Einzelheiten ein.
-   - stark: Ich spiele alles auf dem Tisch vor, mit Purzelbäumen und Grimassen.
-6. Ich erzähle leidenschaftlich gern Witze.
-   - leicht: Den Schluss vergesse ich trotzdem manchmal.
-   - moderat: Sobald ich einen neuen kenne, bekommt ihn gewöhnlich jeder von mir zu hören.
-   - stark: Ich führe hundert davon hintereinander auf, mit Tanz und verrückten Kostümen.
-7. Wenn ich mit Freunden zusammen bin, mache ich ständig Unsinn.
+   - stark: Auch vor Fremden spiele ich sie mit Händen und Füßen vor.
+6. Ich erzähle anderen Leuten leidenschaftlich gern Witze.
+   - leicht: Den Schluss vergesse ich dabei trotzdem manchmal.
+   - moderat: Sobald ich einen neuen kenne, hören ihn gewöhnlich viele von mir.
+   - stark: Auch wenn keiner mehr lachen mag, bringe ich noch einen.
+7. Wenn ich mit Freunden zusammen bin, mache ich viel Unsinn.
    - leicht: Sobald jemand Kummer hat, werde ich jedoch ernst.
    - moderat: In der Regel denke ich mir gern harmlose Streiche aus.
-   - stark: Ich springe halb nackt in einen Brunnen und quake wie ein Frosch.
-8. Wenn ich mit anderen zusammen bin, fällt mir immer etwas Witziges ein.
-   - leicht: Nicht jedes Mal passt es allerdings.
-   - moderat: Oft antworte ich so schnell und lustig, dass alle lachen.
-   - stark: Danach falle ich jedes Mal absichtlich vom Stuhl.
+   - stark: Auch wenn uns Fremde zusehen, tanze ich albern herum.
+8. Wenn ich mit anderen zusammen bin, fällt mir schnell etwas Witziges ein.
+   - leicht: Manchmal passt es allerdings nicht zur Stimmung.
+   - moderat: Oft antworte ich so lustig, dass die anderen lachen.
+   - stark: Auch wenn es gerade sehr ernst zugeht, spreche ich es aus.
 
 **Negative Seite: spröde, witzlos, todernst**
 
 - Mittel, leicht: Scherzt wenig mit anderen, lächelt aber manchmal über einen guten Witz.
 - Mittel, moderat: Bleibt in Gesellschaft meistens ernst und erzählt kaum Witze.
-- Mittel, stark: Lacht und scherzt niemals mit anderen.
+- Mittel, stark: Bleibt ernst und scherzt nicht, auch wenn andere laut lachen.
 
 1. Wenn ich mit anderen zusammen bin, bleibe ich meistens ernst.
    - leicht: Über einen richtig guten Witz lächle ich trotzdem.
-   - moderat: Sobald alle Unsinn machen, gehe ich normalerweise nach Hause.
-   - stark: Ich habe in meinem ganzen Leben noch nie gelacht.
+   - moderat: Sobald die anderen Unsinn machen, gehe ich normalerweise nach Hause.
+   - stark: Auch wenn die ganze Runde lacht, verziehe ich keine Miene.
 2. Wenn ich etwas über mich erzähle, bleibe ich meistens sachlich.
    - leicht: Eine lustige Geschichte habe ich jedoch erlebt.
    - moderat: Dass jemand dabei lacht, kommt selten vor.
-   - stark: Noch niemals hat jemand über eine meiner Erzählungen gelacht.
+   - stark: Auch wenn mir etwas Komisches passiert ist, berichte ich es nüchtern.
 3. Witze zu erzählen und Leute zu belustigen, ist mir meistens lästig.
    - leicht: Ich höre allerdings gern zu, wenn andere es tun.
-   - moderat: Wenn ich etwas Lustiges sagen soll, fällt mir fast immer nichts ein.
-   - stark: In meinem ganzen Leben habe ich das noch kein einziges Mal getan.
+   - moderat: Wenn ich etwas Lustiges sagen soll, fällt mir in der Regel nichts ein.
+   - stark: Auch wenn mich jemand darum bittet, lasse ich es sein.
 4. Mit Freunden rede ich meistens über ernste Dinge.
    - leicht: Ihre Witze bringen mich trotzdem ab und zu zum Lächeln.
    - moderat: Häufig verstehe ich nicht, worüber sie lachen.
-   - stark: Noch nie haben wir miteinander gelacht, kein einziges Mal.
+   - stark: Auch in fröhlicher Stimmung albern wir nicht miteinander herum.
 5. Wenn ich mit anderen zusammen bin, suche ich meistens vergeblich nach einem witzigen Satz.
    - leicht: Später, wenn ich allein bin, fällt mir jedoch einer ein.
-   - moderat: Auf Scherze antworte ich üblicherweise sachlich.
-   - stark: Gefunden habe ich in meinem ganzen Leben noch keinen.
+   - moderat: Auf ihre Scherze antworte ich üblicherweise sachlich.
+   - stark: Auch wenn die Stimmung gut ist, bleibe ich ernst.
 6. Ich muss mich sehr anstrengen, um andere zum Lachen zu bringen.
    - leicht: Wenn es mir gelingt, freue ich mich allerdings.
-   - moderat: Im Allgemeinen findet niemand meine Witze komisch.
-   - stark: Gelungen ist es mir noch nie, und ich versuche es auch nie wieder.
+   - moderat: Im Allgemeinen finden andere meine Witze nicht komisch.
+   - stark: Auch wenn ich lange übe, bleiben sie ernst.
 7. Wenn ich mit Freunden zusammen bin, bin ich meistens ernst.
    - leicht: An besonders schönen Abenden lächle ich jedoch auch.
    - moderat: Wenn sie mich necken, fällt mir für gewöhnlich keine lustige Antwort ein.
-   - stark: Selbst beim lustigsten Fest der Welt verziehe ich keine Miene.
+   - stark: Auch wenn sie laut lachen, bleibt mein Gesicht unbewegt.
 8. Wenn andere lachen wollen, beginne ich lieber ein ernstes Gespräch.
    - leicht: Ab und zu mache ich trotzdem einen kleinen Scherz.
    - moderat: Auf Festen sage ich meistens nichts Witziges.
-   - stark: Mitgelacht habe ich noch nie, egal wie komisch alle etwas fanden.
+   - stark: Auch wenn sie mich zum Mitmachen auffordern, bleibe ich sachlich.
 
 ### KH2 Sich aufheitern
 
 **Positive Seite: wohlgemut, unverwüstlich, galgenhumorig**
 
-- Mittel, leicht: Heitert sich bei Kummer mit Humor auf, was aber nicht immer gelingt.
+- Mittel, leicht: Heitert sich bei Kummer mit Humor auf, was aber manchmal nicht gelingt.
 - Mittel, moderat: Findet auch an Ärger und Pech meistens etwas Lustiges.
-- Mittel, stark: Macht über alles Witze, sogar über den eigenen Tod.
+- Mittel, stark: Macht Witze über die eigene Not, auch wenn die Lage sehr ernst ist.
 
 1. Wenn ich niedergeschlagen bin, kann ich mich meistens mit Humor aufheitern.
-   - leicht: Bei sehr großer Trauer gelingt mir das allerdings nicht.
+   - leicht: Bei tiefer Trauer gelingt mir das allerdings nicht.
    - moderat: Gewöhnlich denke ich dann an etwas Lustiges, das ich erlebt habe.
-   - stark: Selbst kurz vor meiner Hinrichtung würde ich noch einen Witz machen.
+   - stark: Auch in großer Not mache ich noch Witze.
 2. Oft lache ich ganz allein darüber, wie verrückt das Leben ist.
    - leicht: Wenn ich sehr müde bin, gelingt mir das jedoch nicht.
    - moderat: Auch nach einem schlechten Tag finde ich in der Regel etwas Komisches daran.
-   - stark: Am lustigsten finde ich, dass ich eines Tages sterben werde.
+   - stark: Auch über meine eigene Not kann ich schmunzeln.
 3. Wenn ich unglücklich bin, versuche ich meistens, etwas Lustiges an der Lage zu finden.
    - leicht: Kurz nach einem schweren Verlust gelingt es mir allerdings nicht.
    - moderat: Wenn mir etwas misslingt, lache ich oft schon am selben Tag darüber.
-   - stark: Wenn ich beide Beine verlöre, würde ich sagen, dass ich nun Stiefel spare.
-4. Weil ich das Leben mit Humor nehme, rege ich mich fast nie stark auf.
+   - stark: Auch wenn es mir sehr schlecht geht, scherze ich darüber.
+4. Weil ich das Leben mit Humor nehme, rege ich mich selten stark auf.
    - leicht: Wenn jemand ungerecht behandelt wird, ärgere ich mich jedoch sehr.
    - moderat: Aus einem Missgeschick mache ich meistens eine lustige Geschichte.
-   - stark: Selbst über Krieg, Hunger und meinen eigenen Tod mache ich Witze.
+   - stark: Auch über große Not und Gefahr mache ich Witze.
 5. Wenn ich allein und unglücklich bin, denke ich an etwas Lustiges.
-   - leicht: Manchmal muss ich trotzdem weinen.
+   - leicht: Manchmal muss ich dann trotzdem ein wenig weinen.
    - moderat: Normalerweise habe ich danach schnell wieder gute Laune.
-   - stark: Selbst wenn ich im Sterben läge, würde ich noch über das Totsein scherzen.
+   - stark: Auch wenn der Kummer groß ist, scherze ich mit mir selbst.
 6. Wenn ich Probleme habe, hilft es mir oft sehr, an ihre komische Seite zu denken.
-   - leicht: Lösen muss ich sie allerdings.
-   - moderat: Danach bin ich gewöhnlich wieder zuversichtlich.
-   - stark: Selbst mein Todesurteil würde ich als lustiges Gedicht vortragen.
+   - leicht: Lösen muss ich sie allerdings trotzdem noch selbst.
+   - moderat: Danach bin ich gewöhnlich schnell wieder zuversichtlich.
+   - stark: Auch wenn die Lage fast aussichtslos ist, scherze ich darüber.
 7. Auch wenn ich allein bin, finde ich meistens etwas zum Lachen.
    - leicht: Mit Freunden macht es jedoch noch mehr Spaß.
-   - moderat: Schlechte Laune vertreibe ich mir fast immer mit einem lustigen Gedanken.
-   - stark: Selbst im Gefängnis würde ich über meine eigene Hinrichtung Witze machen.
+   - moderat: Schlechte Laune vertreibe ich mir gewöhnlich mit einem lustigen Gedanken.
+   - stark: Auch in einer Gefängniszelle würde ich noch Witze machen.
 8. Auch wenn ich traurig oder wütend bin, finde ich noch etwas, worüber ich lächeln kann.
    - leicht: In den ersten Minuten gelingt mir das allerdings nicht.
    - moderat: Häufig bin ich dadurch bald wieder gut gelaunt.
-   - stark: Selbst über meinen eigenen Untergang lache ich laut.
+   - stark: Selbst in großer Gefahr bringt mich ein komischer Gedanke zum Schmunzeln.
 
 **Negative Seite: niedergeschlagen, trübsinnig, aufheiterungsresistent**
 
 - Mittel, leicht: Verliert bei Kummer den Humor, findet ihn später aber wieder.
 - Mittel, moderat: Lässt sich bei Kummer selten durch etwas Lustiges aufheitern.
-- Mittel, stark: Findet in keiner schweren Lage etwas Komisches.
+- Mittel, stark: Bleibt bei Kummer ernst, auch wenn andere für gute Laune sorgen.
 
 1. Wenn ich traurig oder wütend bin, verliere ich meinen Humor.
    - leicht: Nach einer Weile kehrt er jedoch zurück.
    - moderat: Üblicherweise muntert mich dann auch ein Scherz von Freunden nicht auf.
-   - stark: Kein einziger Witz fällt mir dann noch ein, auch nicht der kleinste.
+   - stark: Auch nach vielen Tagen fällt mir kein Witz ein.
 2. Wenn ich niedergeschlagen bin, bleibe ich es auch beim besten Witz.
    - leicht: Wenn sich ein Freund viel Zeit für mich nimmt, geht es mir trotzdem etwas besser.
    - moderat: Im Allgemeinen grüble ich dann den ganzen Tag.
-   - stark: Selbst die lustigste Geschichte der Welt ändert daran niemals etwas.
+   - stark: Auch wenn mich viele aufmuntern wollen, bleibt meine Stimmung schlecht.
 3. Wenn ich allein bin, bin ich meistens ernst.
    - leicht: Manchmal erinnere ich mich allerdings an etwas Lustiges.
-   - moderat: Freude empfinde ich dabei selten.
-   - stark: Über mich selbst gelacht habe ich dabei noch nie.
+   - moderat: Freude empfinde ich dabei nur sehr selten.
+   - stark: Auch über ein komisches Missgeschick kann ich dann nicht lachen.
 4. Wenn ich unglücklich bin, sehe ich an meiner Lage nur das Traurige.
    - leicht: Viel später lächle ich jedoch vielleicht darüber.
-   - moderat: Dass mich jemand aufheitert, gelingt selten.
-   - stark: Selbst wenn mir etwas völlig Absurdes passiert, finde ich daran nichts lustig.
+   - moderat: Dass mich jemand dann aufheitert, gelingt selten.
+   - stark: Auch wenn andere sie komisch finden, bleibe ich ernst.
 5. Ich nehme das Leben sehr ernst und rege mich deshalb oft auf.
-   - leicht: Schöne Tage genieße ich trotzdem.
+   - leicht: Schöne Tage genieße ich trotzdem sehr gern.
    - moderat: Für gewöhnlich bin ich auch wegen kleiner Sorgen lange traurig.
-   - stark: Darüber zu schmunzeln, gelingt mir niemals, auch nicht nach Jahren.
+   - stark: Auch nach Jahren kann ich nicht darüber schmunzeln.
 6. Wenn ich allein und unglücklich bin, denke ich nur an meine Sorgen.
    - leicht: Nach einem guten Essen geht es mir allerdings etwas besser.
    - moderat: Etwas Lustiges fällt mir dann selten ein.
-   - stark: Zum Lachen finde ich dabei niemals etwas, egal wie lange ich suche.
-7. Wenn ich Probleme habe, machen Witze darüber alles nur noch schlimmer.
-   - leicht: Sobald alles gelöst ist, kann ich jedoch darüber lachen.
+   - stark: Auch ein komisches Erlebnis lenkt mich davon nicht ab.
+7. Wenn ich Probleme habe, machen Witze darüber es nur noch schlimmer.
+   - leicht: Sobald sie gelöst sind, kann ich jedoch darüber lachen.
    - moderat: Wenn mich jemand aufheitern will, macht mich das meistens noch trauriger.
-   - stark: Kein einziger hat mir jemals auch nur ein wenig geholfen.
+   - stark: Auch ein gut gemeinter Scherz hilft mir dann nicht.
 8. Ich kann nur lachen, wenn andere bei mir sind.
    - leicht: Ab und zu bringt mich trotzdem eine lustige Erinnerung dazu.
    - moderat: Wenn ich allein bin, werde ich gewöhnlich traurig.
-   - stark: Ohne Gesellschaft habe ich noch nie auch nur geschmunzelt, egal was geschah.
+   - stark: Auch ein sehr komischer Einfall lässt mich sonst ernst bleiben.
 
 ### KH3 Spotten
 
@@ -187,79 +187,79 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Macht Witze auf Kosten anderer, hört aber auf, wenn es zu weit geht.
 - Mittel, moderat: Verspottet andere häufig mit Absicht und findet harmlose Witze langweilig.
-- Mittel, stark: Verspottet andere bis zur Verzweiflung und freut sich darüber.
+- Mittel, stark: Verspottet andere gern, auch wenn sie gekränkt oder traurig sind.
 
 1. Wenn jemand einen Fehler macht, necke ich ihn oft damit.
-   - leicht: Bei Anfängern lasse ich es jedoch.
-   - moderat: In der Regel sage ich etwas Gemeines darüber, damit alle lachen.
-   - stark: Selbst nach seinem Tod werde ich noch darüber spotten.
+   - leicht: Bei einem Anfänger lasse ich es jedoch sein.
+   - moderat: In der Regel sage ich etwas Gemeines darüber, damit die anderen lachen.
+   - stark: Auch wenn er sich schämt, spotte ich weiter.
 2. Wenn ich einen Witz mache, ist es mir meistens egal, ob er jemanden stört.
    - leicht: Sobald jemand weint, höre ich allerdings auf.
    - moderat: Oft ziele ich dabei absichtlich auf eine Schwäche.
-   - stark: Am besten gefällt es mir, wenn einer daran verzweifelt.
+   - stark: Auch wenn sich jemand gekränkt zurückzieht, mache ich noch einen.
 3. Manchmal finde ich etwas so lustig, dass ich es sagen muss, auch wenn es gerade nicht passt.
-   - leicht: Danach entschuldige ich mich trotzdem.
+   - leicht: Danach entschuldige ich mich trotzdem ab und zu.
    - moderat: Meistens ist es eine spitze Bemerkung über jemanden, der dabeisteht.
-   - stark: Am liebsten verspotte ich Trauernde und Sterbende.
+   - stark: Auch vor Trauernden halte ich mich nicht zurück.
 4. Wenn ich jemanden nicht mag, mache ich mich oft über ihn lustig.
    - leicht: Seine Familie lasse ich dabei jedoch in Ruhe.
    - moderat: Normalerweise weiß ich genau, welche Worte ihn am meisten ärgern.
-   - stark: Ich höre erst auf, wenn er sich nicht mehr aus dem Haus traut.
+   - stark: Auch wenn er deswegen nicht mehr ausgeht, spotte ich weiter.
 5. Mit meinen Witzen habe ich schon einige Leute sehr verletzt.
    - leicht: Bei manchen davon tut es mir allerdings leid.
-   - moderat: Harmlose Scherze finde ich gewöhnlich langweilig.
-   - stark: Ich habe mich über jede einzelne Träne gefreut.
+   - moderat: Ganz harmlose Scherze finde ich gewöhnlich langweilig.
+   - stark: Auch wenn sich jemand dadurch zurückzieht, bereue ich es nicht.
 6. Es gefällt mir, wenn sich jemand über andere lustig macht.
    - leicht: Bei Leuten, die sich nicht wehren können, finde ich es jedoch falsch.
-   - moderat: Gemeine Witze merke ich mir fast immer, um sie weiterzuerzählen.
-   - stark: Je mehr das Opfer leidet, desto lauter klatsche ich.
-7. Wenn alle über jemanden lachen, lache ich am lautesten mit.
-   - leicht: Einen Freund verteidige ich trotzdem.
+   - moderat: Gemeine Witze merke ich mir meistens, um sie weiterzuerzählen.
+   - stark: Auch wenn jemand darunter leidet, klatsche ich laut Beifall.
+7. Wenn andere über jemanden lachen, lache ich am lautesten mit.
+   - leicht: Einen guten Freund verteidige ich trotzdem manchmal.
    - moderat: Häufig sage ich dann noch etwas Spitzes dazu.
-   - stark: Wenn er weinend wegläuft, folge ich ihm und verspotte ihn weiter.
+   - stark: Auch wenn er weinend wegläuft, verspotte ich ihn weiter.
 8. Für einen guten Witz darf ich meiner Meinung nach auch jemanden kränken.
-   - leicht: Danach versuche ich allerdings, es wiedergutzumachen.
+   - leicht: Danach versuche ich allerdings manchmal, es wiedergutzumachen.
    - moderat: Üblicherweise wähle ich absichtlich eine Bemerkung, die ein bisschen wehtut.
-   - stark: Ich habe damit schon Leben zerstört und lache noch heute darüber.
+   - stark: Auch wenn eine Freundschaft daran zerbricht, bereue ich ihn nicht.
 
 **Negative Seite: schonend, zartfühlend, spottfrei**
 
 - Mittel, leicht: Will mit Witzen niemanden kränken, ist aber manchmal etwas frech.
-- Mittel, moderat: Achtet beim Scherzen fast immer auf die Gefühle anderer.
-- Mittel, stark: Macht niemals einen Witz, der jemanden verletzen könnte.
+- Mittel, moderat: Achtet beim Scherzen meistens auf die Gefühle anderer.
+- Mittel, stark: Macht keine Witze auf Kosten anderer, auch wenn Freunde es tun.
 
-1. Mein Humor ist immer freundlich, sodass sich alle dabei wohlfühlen.
+1. Mein Humor ist freundlich, sodass sich andere dabei wohlfühlen.
    - leicht: Ein wenig frech bin ich trotzdem manchmal.
    - moderat: Bevor ich einen Witz erzähle, denke ich meistens an die Gefühle der anderen.
-   - stark: Verletzt hat er noch nie jemanden, kein einziges Mal.
+   - stark: Auch im Streit mache ich niemanden damit lächerlich.
 2. Es ärgert mich, wenn sich jemand über andere lustig macht.
    - leicht: Bei sehr mächtigen Leuten finde ich es allerdings erlaubt.
    - moderat: Im Allgemeinen tröste ich danach denjenigen, den es getroffen hat.
-   - stark: Ich selbst habe das in meinem ganzen Leben noch nie getan.
-3. Wenn alle Freunde über jemanden lachen, bleibe ich ernst.
+   - stark: Auch wenn jemand es verdient hat, verspotte ich ihn nicht.
+3. Wenn Freunde über jemanden lachen, bleibe ich ernst.
    - leicht: Einen harmlosen Scherz mache ich jedoch gern.
    - moderat: Für gewöhnlich wechsle ich das Thema, damit er sich nicht schämen muss.
-   - stark: Selbst wenn sie mich dafür verstoßen, lache ich niemals mit.
+   - stark: Auch wenn sie mich deswegen verspotten, stimme ich nicht mit ein.
 4. Auch wenn ich etwas sehr lustig finde, schweige ich, falls es jemanden kränken könnte.
    - leicht: Einem engen Freund erzähle ich es allerdings heimlich.
    - moderat: Meistens merke ich schnell, bei welchem Thema jemand empfindlich ist.
-   - stark: Selbst den besten Einfall meines Lebens würde ich dann für mich behalten.
+   - stark: Selbst wenn mir ein glänzender Witz einfällt, behalte ich ihn für mich.
 5. Wenn jemand einen Fehler macht, sage ich etwas, das ihm Mut macht.
-   - leicht: Er sollte ihn jedoch verbessern.
+   - leicht: Er sollte ihn jedoch danach auch verbessern.
    - moderat: Gewöhnlich erzähle ich dazu, was mir selbst schon misslungen ist.
-   - stark: Darüber gelacht habe ich noch nie, egal wie komisch es aussah.
+   - stark: Auch wenn es komisch aussah, mache ich mich nicht darüber lustig.
 6. Bevor ich einen Witz mache, überlege ich, ob er jemanden verletzen könnte.
-   - leicht: Bei guten Freunden tue ich das allerdings nicht immer.
+   - leicht: Bei guten Freunden tue ich das allerdings manchmal nicht.
    - moderat: In der Regel frage ich mich, wie ich mich an ihrer Stelle fühlen würde.
-   - stark: Beim kleinsten Zweifel verzichte ich jedes Mal darauf.
+   - stark: Auch bei einem kleinen Zweifel verzichte ich darauf.
 7. Wenn ein lustiger Gedanke gerade unpassend wäre, behalte ich ihn für mich.
-   - leicht: Später erzähle ich ihn trotzdem.
+   - leicht: Später erzähle ich ihn einem Freund trotzdem.
    - moderat: Oft spüre ich, dass jemand jetzt Trost braucht und keinen Scherz.
-   - stark: Selbst wenn ich fast platze, kommt kein Wort davon über meine Lippen.
+   - stark: Auch wenn er mir sehr gefällt, spreche ich ihn nicht aus.
 8. Auch mit Leuten, die ich nicht mag, rede ich höflich und ernsthaft.
    - leicht: Ich verbringe jedoch möglichst wenig Zeit mit ihnen.
    - moderat: Wenn ich sie kritisieren muss, wähle ich meistens sanfte Worte.
-   - stark: Selbst über den schlimmsten Feind mache ich niemals einen Scherz.
+   - stark: Selbst wenn sie mich beleidigen, scherze ich nicht über sie.
 
 ### KH4 Witze über sich selbst
 
@@ -267,79 +267,79 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 - Mittel, leicht: Macht sich oft lächerlich, um gemocht zu werden, setzt aber Grenzen.
 - Mittel, moderat: Stellt sich meistens dumm an, damit andere lachen.
-- Mittel, stark: Lässt sich demütigen und treten, nur damit andere lachen.
+- Mittel, stark: Lässt sich auslachen und verspotten, auch wenn es demütigend ist.
 
 1. Ich lasse andere öfter über mich lachen, als gut für mich ist.
    - leicht: Bei manchen Themen erlaube ich es allerdings nicht.
    - moderat: Normalerweise stelle ich mich dafür absichtlich dumm an.
-   - stark: Ich lasse mich als Schwein verkleidet an einer Leine herumführen.
+   - stark: Auch wenn sie mich dabei beleidigen, mache ich weiter mit.
 2. Ich mache mich oft übertrieben schlecht, um andere zum Lachen zu bringen.
    - leicht: Ein wenig stimmt jedoch, was ich dabei sage.
-   - moderat: Fast immer spiele ich vor, wie ungeschickt ich mich angestellt habe.
-   - stark: Ich krieche auf allen vieren und belle, wenn es jemand verlangt.
+   - moderat: Meistens spiele ich vor, wie ungeschickt ich mich angestellt habe.
+   - stark: Auch wenn es demütigend wird, höre ich nicht damit auf.
 3. Ich erzähle oft Witziges über meine Schwächen und Fehler, damit andere mich mögen.
    - leicht: Einige davon behalte ich trotzdem für mich.
    - moderat: Häufig schneide ich dabei Grimassen und verstelle meine Stimme.
-   - stark: Ich lasse mich sogar anspucken, solange nur jemand kichert.
+   - stark: Auch wenn mich jemand dafür verachtet, mache ich weiter.
 4. Wenn ich witzig sein will, verspotte ich mich selbst oft zu sehr.
    - leicht: Am nächsten Tag ärgere ich mich allerdings ein wenig darüber.
-   - moderat: Dass mich dann alle für albern halten, stört mich üblicherweise nicht.
-   - stark: Ich wälze mich dafür im Schlamm und lasse mich treten.
-5. Wenn ich mit Freunden zusammen bin, machen sich oft alle über mich lustig.
+   - moderat: Dass mich dann andere für albern halten, stört mich üblicherweise nicht.
+   - stark: Auch wenn mich jemand dabei schubst, spiele ich weiter den Narren.
+5. Wenn ich mit Freunden zusammen bin, machen sie sich oft über mich lustig.
    - leicht: Manchmal scherze ich jedoch auch über sie.
    - moderat: Meistens spiele ich mit und benehme mich noch alberner.
-   - stark: Ich lasse mich dabei treten und bedanke mich auch noch dafür.
+   - stark: Auch wenn sie mich beleidigen, lache ich mit.
 6. Wenn ich Sorgen habe, mache ich oft Witze, damit selbst enge Freunde nichts merken.
    - leicht: Einem von ihnen erzähle ich später trotzdem davon.
    - moderat: Auf ernste Fragen antworte ich im Allgemeinen mit einem Scherz über mich.
-   - stark: Ich krieche vor ihnen herum und lasse mich auslachen, während ich weine.
+   - stark: Auch wenn ich fast weinen muss, albere ich weiter herum.
 7. Ich lasse andere über mich lachen, damit sie gute Laune haben.
    - leicht: Ausnutzen lasse ich mich dabei allerdings nicht.
    - moderat: Für gewöhnlich stolpere ich dafür absichtlich über meine eigenen Füße.
-   - stark: Ich laufe nackt durch die Straßen, wenn es ihnen gefällt.
+   - stark: Auch wenn es mich demütigt, mache ich mich für sie zum Narren.
 8. Wenn ich Witze mache, handeln sie meistens von mir selbst.
    - leicht: Über andere mache ich jedoch auch manchmal welche.
    - moderat: In der Regel spiele ich dabei einen Dummkopf.
-   - stark: Ich lasse mich mit faulem Obst bewerfen, damit alle etwas zu lachen haben.
+   - stark: Auch wenn mich die anderen mit Obst bewerfen, höre ich nicht auf.
 
 **Negative Seite: seriös, würdevoll, gravitätisch**
 
 - Mittel, leicht: Macht sich ungern lächerlich, erträgt aber einen kleinen Scherz über sich.
 - Mittel, moderat: Verhindert meistens, dass andere über die eigene Person lachen.
-- Mittel, stark: Macht niemals einen Witz auf eigene Kosten.
+- Mittel, stark: Scherzt nicht über die eigene Person, auch wenn andere darauf warten.
 
-1. Ich spreche ernsthaft über mich, damit andere mich achten.
+1. Über mich selbst spreche ich ernsthaft, damit andere mich achten.
    - leicht: Von einem kleinen Missgeschick erzähle ich trotzdem manchmal.
    - moderat: Gewöhnlich benehme ich mich so, dass niemand über mich lacht.
-   - stark: Einen Scherz über meine Fehler hat noch nie jemand von mir gehört.
-2. Wenn andere über mich lachen, beende ich das sofort.
-   - leicht: Engen Freunden erlaube ich es allerdings.
+   - stark: Auch wenn mir etwas Komisches passiert, scherze ich nicht darüber.
+2. Wenn andere über mich lachen, beende ich das schnell.
+   - leicht: Einem engen Freund erlaube ich es allerdings.
    - moderat: In der Regel genügt es, wenn ich sie ruhig und ernst ansehe.
-   - stark: Mitgelacht habe ich dabei noch nie, kein einziges Mal.
+   - stark: Auch wenn es gut gemeint ist, bleibe ich streng.
 3. Meine Würde ist mir wichtiger, als andere zum Lachen zu bringen.
    - leicht: Für Kinder schneide ich jedoch manchmal eine Grimasse.
    - moderat: Auch wenn mir etwas misslingt, bleibe ich oft ruhig und aufrecht.
-   - stark: Selbst für den größten Beifall würde ich mich niemals lächerlich machen.
+   - stark: Auch für großen Beifall mache ich mich nicht lächerlich.
 4. Damit andere mich mögen, zeige ich lieber meine Stärken als meine Schwächen.
    - leicht: Eine kleine davon gebe ich allerdings zu.
    - moderat: Geschichten, die mir peinlich sind, erzähle ich meistens nicht.
-   - stark: Über meine Fehler würde ich niemals scherzen, auch wenn alle darauf warten.
-5. Wenn ich einen Witz über mich erzähle, mache ich darin immer einen guten Eindruck.
-   - leicht: Übertreiben möchte ich das trotzdem nicht.
-   - moderat: Lächerlich mache ich mich selten.
-   - stark: Dumm oder ungeschickt komme ich darin niemals vor.
-6. Wenn ich mit Freunden zusammen bin, behandeln mich alle mit Achtung.
+   - stark: Auch in fröhlicher Runde scherze ich nicht über meine Fehler.
+5. Wenn ich einen Witz über mich erzähle, mache ich darin einen guten Eindruck.
+   - leicht: Übertreiben möchte ich das trotzdem nicht zu sehr.
+   - moderat: Lächerlich mache ich mich dabei nur selten.
+   - stark: Auch wenn es lustiger wäre, stelle ich mich nicht dumm dar.
+6. Wenn ich mit Freunden zusammen bin, behandeln sie mich mit Achtung.
    - leicht: Einen kleinen Witz über mich lasse ich mir jedoch gefallen.
    - moderat: Normalerweise benehme ich mich auch beim Feiern ernst und anständig.
-   - stark: Zum Narren mache ich mich für sie niemals, auch nicht zum Spaß.
+   - stark: Auch wenn sie mich darum bitten, spiele ich nicht den Narren.
 7. Ich spreche ernsthaft mit engen Freunden über meine Sorgen.
    - leicht: Manchmal beginne ich allerdings mit einem kleinen Scherz.
    - moderat: Üblicherweise bleibe ich dabei gefasst und rede ruhig.
-   - stark: Ins Lächerliche ziehe ich sie dabei niemals, keine einzige.
+   - stark: Auch wenn sie klein sind, ziehe ich sie nicht ins Lächerliche.
 8. Ich sorge für gute Laune und bewahre dabei meine Würde.
    - leicht: Ein kleiner Scherz über mich ist trotzdem erlaubt.
-   - moderat: Fast immer genügt dafür ein freundliches Gespräch.
-   - stark: Auf meine Kosten lacht dabei niemals jemand.
+   - moderat: Meistens genügt dafür schon ein freundliches Gespräch.
+   - stark: Auch in ausgelassener Stimmung mache ich mich nicht lächerlich.
 
 | **KH1** Gemeinsam lachen | **2 5 5 4 5 5 5** 1 6 | 38 | +2 moderat positiv |
 
