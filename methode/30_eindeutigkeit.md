@@ -270,7 +270,7 @@
    - moderat: Gewöhnlich kann ich verstehen, wie jemand zu seiner gekommen ist.
    - stark: Auch wenn ich schon mehrere kenne, suche ich nach weiteren.
 7. Ich finde, dass eine Gruppe jemanden braucht, der den anderen widerspricht.
-   - leicht: Die Rolle sollte allerdings ab und zu wechseln.
+   - leicht: Diese Rolle sollte allerdings ab und zu wechseln.
    - moderat: In der Regel kann ich seine Einwände gut nachvollziehen.
    - stark: Auch wenn sich viele über ihn ärgern, höre ich ihm bis zum Ende zu.
 8. Bevor ich mir eine Meinung bilde, frage ich viele andere nach ihrer.

@@ -741,7 +741,7 @@
    - moderat: Normalerweise antworte ich darauf nur kurz und sachlich.
    - stark: Auch wenn er mich zu Unrecht beschuldigt, rege ich mich nicht auf.
 16. Abfällige Bemerkungen über mich vergesse ich schnell.
-   - leicht: Ab und zu ärgert mich allerdings doch eine davon.
+   - leicht: Ab und zu ärgert mich allerdings eine davon.
    - moderat: Meistens fällt mir dazu eine trockene Antwort ein.
    - stark: Auch wenn sie sich häufen, rede ich unbeirrt weiter.
 

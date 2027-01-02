@@ -105,7 +105,7 @@
    - moderat: Hinter kleinen Bemerkungen vermute ich gewöhnlich eine böse Absicht.
    - stark: Auch wenn mir jemand Frieden anbietet, halte ich das für eine List.
 9. Ich finde an den meisten Leuten etwas Schlechtes.
-   - leicht: Wenn sich jemand Mühe gibt, sage ich es ihm jedoch nicht.
+   - leicht: Wenn sich jemand Mühe gibt, sehe ich jedoch darüber hinweg.
    - moderat: Dass es jemand gut mit mir meint, bezweifle ich häufig.
    - stark: Auch wenn jemand anderen hilft, halte ich ihn für eigennützig.
 10. Ich trete lieber gegen andere an, als mit ihnen zusammenzuarbeiten.
@@ -161,7 +161,7 @@
    - leicht: Manches davon dauert allerdings länger als geplant.
    - moderat: Was ich anderen versprochen habe, halte ich meistens ein.
    - stark: Auch wenn es mir Nachteile bringt, weiche ich nicht davon ab.
-10. Was ich anfange, bringe ich auch zu Ende.
+10. Ich bringe zu Ende, was ich begonnen habe.
    - leicht: Zwischendurch mache ich trotzdem ein paar Pausen.
    - moderat: Eine Aufgabe, die ich übernommen habe, gebe ich selten an andere weiter.
    - stark: Auch wenn es länger dauert als gedacht, höre ich nicht vorher auf.

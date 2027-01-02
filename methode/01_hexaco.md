@@ -237,7 +237,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 - Mittel, stark: Hält sich nicht für etwas Besseres, auch nicht nach großen Erfolgen.
 
 1. Ich finde mich ganz normal und nicht besser als andere Leute.
-   - leicht: Über ein gelungenes Werk freue ich mich trotzdem mit ein wenig Stolz.
+   - leicht: Auf ein gelungenes Werk bin ich trotzdem ein wenig stolz.
    - moderat: Bietet man mir einen bevorzugten Platz an, finde ich das meistens unpassend.
    - stark: Auch ein hoher Rang oder großer Reichtum würde daran nichts ändern.
 2. Ich sehe mich als jemanden, der anderen gleichgestellt ist und keinen Vorrang verdient.
@@ -343,7 +343,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 3. Wenn etwas schwierig wird, sorge ich mich mehr als andere.
    - leicht: An ruhigen Tagen denke ich jedoch auch an angenehme Dinge.
    - moderat: Vor einem neuen Vorhaben rechne ich normalerweise damit, dass etwas misslingt.
-   - stark: Auch wenn die Gefahr vorüber ist, grüble ich weiter und finde kaum Kraft.
+   - stark: Auch wenn die Gefahr vorüber ist, grüble ich weiter, bis mir die Kraft ausgeht.
 4. Steht etwas Schwieriges bevor, liege ich nachts lange wach.
    - leicht: Nach einem Gespräch darüber schlafe ich aber leichter ein.
    - moderat: Meistens denke ich dann an das, was am nächsten Morgen schiefgehen könnte.
@@ -415,7 +415,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - leicht: Nach ein paar Tagen tut mir ein Gespräch darüber trotzdem gut.
    - moderat: Will mich jemand umarmen, ist mir das meistens zu viel Nähe.
    - stark: Auch den Besuch guter Freunde empfinde ich dann nur als Störung.
-4. Bei Sorgen brauche ich meine eigenen Gedanken, um Klarheit zu finden.
+4. Bei Sorgen brauche ich Zeit zum Nachdenken, um Klarheit zu finden.
    - leicht: Werden sie zu groß, hilft mir aber auch ein guter Rat.
    - moderat: Fremdes Mitgefühl macht es mir dann selten leichter.
    - stark: Auch wenn ich sehr leide, beruhigt mich nur der Abstand zu anderen.
@@ -986,7 +986,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 2. Sobald ich mit einer Arbeit fertig bin, wende ich mich etwas anderem zu.
    - leicht: Weist mich jemand auf einen Fehler hin, schaue ich jedoch nach.
    - moderat: Ich nehme meistens einfach an, dass das Ergebnis richtig ist.
-   - stark: Auch wenn sie gleich wieder auseinanderfällt, lasse ich sie so.
+   - stark: Auch wenn das Werkstück gleich wieder auseinanderfällt, lasse ich es so.
 3. Ich arbeite schnell, auch wenn sich dabei ein paar Fehler einschleichen.
    - leicht: Sind sie schlimm, bessere ich sie allerdings aus.
    - moderat: Genaues Messen und Zählen lasse ich üblicherweise weg.
@@ -1028,7 +1028,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 - Mittel, stark: Folgt plötzlichen Einfällen, auch wenn es gefährlich oder schädlich ist.
 
 1. Ich entscheide eher nach meinem Gefühl, als lange nachzudenken.
-   - leicht: Bei einer wichtigen Wahl warte ich trotzdem bis zum Morgen.
+   - leicht: Bei einer wichtigen Wahl warte ich trotzdem bis zum nächsten Tag.
    - moderat: Muss ich mehrere Möglichkeiten vergleichen, nehme ich meistens die erste.
    - stark: Will ich etwas haben, greife ich zu, auch wenn ich mir damit schade.
 2. Ich handle schnell und mache dabei viele Fehler.
@@ -1063,7 +1063,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 3. Ich brauche Bilder und Kunstwerke, die ich lange betrachten kann.
    - leicht: Gefällt mir eines nicht, genügt mir aber ein kurzer Blick.
    - moderat: Bin ich von schönen Dingen umgeben, geht es mir meistens besser.
-   - stark: Vor einem davon vergesse ich, wo ich bin und wer neben mir steht.
+   - stark: Bin ich in eines versunken, vergesse ich, wo ich bin und wer neben mir steht.
 4. Ich brauche Gedichte, in die ich mich vertiefen kann.
    - leicht: Verstehe ich eines nicht, lege ich es allerdings weg.
    - moderat: Einige schöne Zeilen genügen meistens, damit ich mich besser fühle.
@@ -1176,7 +1176,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Meistens mache ich etwas so, wie man es mir gezeigt hat.
    - stark: Auch bei Kleinigkeiten frage ich nach, wie es richtig geht.
 2. Ich baue lieber etwas nach, als mir selbst etwas auszudenken.
-   - leicht: Ein kleines Bild male ich jedoch manchmal auch.
+   - leicht: Ab und zu male ich jedoch ein kleines Bild frei aus dem Kopf.
    - moderat: Dabei halte ich mich meistens genau an die Vorlage.
    - stark: Auch wenn mich jemand um einen eigenen Vorschlag bittet, nenne ich einen fremden.
 3. Ich stelle lieber nützliche Dinge her als Kunstwerke.

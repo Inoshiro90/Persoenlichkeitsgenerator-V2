@@ -248,7 +248,7 @@
    - moderat: Das Urteil eines Lehrers ist mir deshalb selten wichtig.
    - stark: Auch wenn mich viele für unfähig halten, soll das so bleiben.
 5. Ich will mich mit schwachen Leistungen genauso wohlfühlen wie mit starken.
-   - leicht: Absichtlich schlecht arbeiten möchte ich jedoch trotzdem nicht.
+   - leicht: Absichtlich schlecht arbeiten möchte ich trotzdem nicht.
    - moderat: Einen Misserfolg möchte ich meistens ruhig hinnehmen können.
    - stark: Auch wenn mir lange nichts gelingt, will ich zufrieden mit mir sein.
 
@@ -416,7 +416,7 @@
    - moderat: Mit einem Gott hat mein Stolz selten etwas zu tun.
    - stark: Auch wenn Gläubige das bestreiten, danke ich dafür nur mir selbst.
 5. Ein ruhiges Gewissen hängt nicht von göttlichen Geboten ab.
-   - leicht: Die Gefühle von Gläubigen möchte ich jedoch trotzdem nicht verletzen.
+   - leicht: Die Gefühle von Gläubigen möchte ich trotzdem nicht verletzen.
    - moderat: Vor einer Strafe des Himmels fürchte ich mich selten.
    - stark: Auch wenn ich viele davon breche, bin ich mir genauso viel wert.
 

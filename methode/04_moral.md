@@ -42,7 +42,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 2. Mitgefühl mit Leidenden gehört zu den wichtigsten Tugenden.
    - leicht: Hat jemand ein Verbrechen begangen, muss er trotzdem bestraft werden.
    - moderat: Behandelt jemand einen Hilflosen hartherzig, macht mich das üblicherweise wütend.
-   - stark: Selbst wenn ich ihre Schmerzen auf mich nehmen müsste, würde ich es tun.
+   - stark: Auch ihre Schmerzen würde ich auf mich nehmen, wenn das möglich wäre.
 3. Wer seelische Schmerzen hat, verdient Zuwendung.
    - leicht: Will jemand nicht darüber sprechen, sollte man ihn jedoch nicht drängen.
    - moderat: Ist jemand niedergeschlagen, höre ich ihm im Allgemeinen lange zu.
@@ -75,7 +75,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Weint jemand vor mir, ändere ich meine Meinung deswegen gewöhnlich nicht.
    - stark: Selbst für ein schwer krankes Kind mache ich keine Ausnahme.
 3. Seelische Schmerzen muss man allein überwinden.
-   - leicht: Mit einem Freund darüber sprechen darf er jedoch.
+   - leicht: Mit einem Freund darüber sprechen darf man jedoch.
    - moderat: Ist jemand traurig, tröste ich ihn nur selten.
    - stark: Auch wenn mich jemand weinend um Trost bittet, lehne ich das ab.
 4. Auch wenn andere leiden, sollte man gelassen bleiben.
@@ -244,7 +244,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Geben sie mir einen Rat, befolge ich ihn in der Regel.
    - stark: Selbst wenn ich etwas besser weiß, schweige ich und gehorche ihnen.
 5. Kinder sollten früh Respekt vor Autorität lernen.
-   - leicht: Fragen stellen und nachhaken dürfen sie jedoch trotzdem.
+   - leicht: Fragen stellen und nachhaken dürfen sie jedoch.
    - moderat: Gibt mir ein Vorgesetzter eine Anweisung, führe ich sie im Allgemeinen gleich aus.
    - stark: Auch vor einem strengen Herrscher knie ich nieder und warte auf seine Erlaubnis zu sprechen.
 6. Eine starke Führung ist gut für die Gemeinschaft.
@@ -292,7 +292,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 - Mittel, stark: Verurteilt auch unkeusche Blicke und einzelne derbe Worte.
 
 1. Der eigene Körper ist heilig, und man sollte ihn rein halten.
-   - leicht: Gutes Essen und etwas Alkohol darf man allerdings trotzdem genießen.
+   - leicht: Gutes Essen und etwas Alkohol darf man trotzdem genießen.
    - moderat: Auf wilden Festen trinke ich in der Regel nichts und gehe früh wieder.
    - stark: Auch wer jemanden nur voller Begehren ansieht, macht sich in meinen Augen schmutzig.
 2. Keuschheit ist eine wichtige Tugend.

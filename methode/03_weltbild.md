@@ -123,7 +123,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Wirklich wohl fühle ich mich unterwegs nur selten.
    - stark: Auch dort, wo andere gern leben, sehe ich hauptsächlich Elend.
 3. Im Leben gibt es mehr Schmerz als Freude.
-   - leicht: Gelingt mir etwas, bin ich allerdings trotzdem froh.
+   - leicht: Gelingt mir etwas, bin ich allerdings froh.
    - moderat: Bevor ich etwas Neues beginne, rechne ich für gewöhnlich mit einer Enttäuschung.
    - stark: Selbst in einem glücklichen Augenblick glaube ich, dass er mich nur täuscht.
 4. Auf eine Freude folgt im Leben meistens noch viel mehr Schmerz.
@@ -183,7 +183,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Fremde behalte ich meistens im Blick, bis sie wieder gegangen sind.
    - stark: Auch am hellen Tag verlasse ich aus Furcht kaum noch meine Unterkunft.
 3. Mit Bedrohungen muss man auf dieser Welt stets rechnen.
-   - leicht: Gute Laune habe ich allerdings trotzdem oft.
+   - leicht: Gute Laune habe ich trotzdem recht oft.
    - moderat: Höre ich ein ungewohntes Geräusch, sehe ich meistens nach, woher es kommt.
    - stark: Auch hinter verriegelten Türen schlafe ich aus Angst vor einem Überfall schlecht.
 4. Fast alles kann einem unter Umständen schaden.
@@ -204,7 +204,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 - Mittel, stark: Glaubt auch bei Feinden und Räubern an den Willen zur Zusammenarbeit.
 
 1. In der Welt gibt es viel mehr Vertrauen und Zusammenarbeit als Misstrauen und Wettstreit.
-   - leicht: An einem Wettbewerb nehme ich allerdings trotzdem gern teil.
+   - leicht: An einem Wettbewerb nehme ich trotzdem gern teil.
    - moderat: Will ich etwas erreichen, bitte ich gewöhnlich andere, dabei mitzumachen.
    - stark: Auch in einem Feind sehe ich jemanden, der mir eigentlich beistehen will.
 2. Um zu überleben, braucht man andere, die einem helfen.
@@ -327,7 +327,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 - Mittel, stark: Glaubt nicht an Gerechtigkeit, auch wenn sich jemand anständig verhält.
 
 1. Meistens bekommt man etwas anderes, als man verdient hat.
-   - leicht: Manchmal wird jemand für seine Mühe allerdings doch belohnt.
+   - leicht: Manchmal wird jemand für seine Mühe allerdings belohnt.
    - moderat: Dass man mich gerecht behandelt, erwarte ich gewöhnlich nicht.
    - stark: Auch wenn sich jemand sehr anstrengt, glaube ich nicht, dass es ihm etwas nützt.
 2. Wer wie viel bekommt, wird auf dieser Welt durch Zufall entschieden.
@@ -460,7 +460,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Erzählt mir jemand etwas, stelle ich ihm meistens viele Fragen dazu.
    - stark: Auch nach tausend Jahren hätte ich noch nicht genug gesehen.
 3. Fast alles wird spannend, wenn man genauer hinsieht.
-   - leicht: Bei einigen Themen langweile ich mich jedoch trotzdem.
+   - leicht: Bei einigen Themen langweile ich mich trotzdem.
    - moderat: Auch über alltägliche Dinge staune ich oft.
    - stark: Selbst ein Sandkorn könnte ich tagelang mit großer Freude untersuchen.
 4. Auf der Welt kann man viele Dinge entdecken, die das Interesse wecken.
@@ -539,7 +539,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Eine schöne Aussicht betrachte ich gewöhnlich nur kurz, dann gehe ich weiter.
    - stark: Auch was viele bewundern, finde ich bei näherem Hinsehen abstoßend.
 2. Die Welt ist grau und hässlich.
-   - leicht: Ein paar Dinge gefallen mir allerdings trotzdem.
+   - leicht: Ein paar Dinge gefallen mir trotzdem recht gut.
    - moderat: Ist etwas kunstvoll verziert, bemerke ich es meistens gar nicht.
    - stark: Auch bei hellem Sonnenschein sehe ich kaum etwas anderes.
 3. Die Welt ist ein trostloser Anblick.
@@ -589,7 +589,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 1. Die Welt ist ein armer Ort mit wenigen Möglichkeiten.
    - leicht: Ein paar gute Gelegenheiten hatte ich trotzdem schon.
    - moderat: Bleibt von einer Mahlzeit etwas übrig, hebe ich es in der Regel auf.
-   - stark: Auch wenn andere mir eine zeigen, glaube ich nicht, dass sie für mich reicht.
+   - stark: Auch wenn mir jemand eine zeigt, erwarte ich davon kaum etwas für mich.
 2. Auf dieser Welt sind die meisten Dinge knapp.
    - leicht: Was man unbedingt zum Leben braucht, bekommt man jedoch meistens.
    - moderat: Bevor ich etwas kaufe, überlege ich meistens lange, ob es nötig ist.
@@ -639,7 +639,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Gewöhnlich bleibe ich lieber in meiner Unterkunft, als auszugehen.
    - stark: Auch der schönste fremde Ort gibt mir weniger als mein eigenes Zimmer.
 2. Man sollte mit dem zufrieden sein, was man schon kennt.
-   - leicht: Erzählen andere von fernen Orten, werde ich allerdings manchmal doch neugierig.
+   - leicht: Erzählen andere von fernen Orten, werde ich allerdings manchmal neugierig.
    - moderat: In der Regel sitze ich am liebsten an meinem gewohnten Platz.
    - stark: Auch wenn es kaum Mühe kostet, sehe ich mir nichts anderes an.
 3. An vielen Dingen sollte man einfach vorbeigehen.
@@ -799,7 +799,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Was andere witzig finden, verstehe ich meistens nicht.
    - stark: Auch beim größten Unsinn verziehe ich keine Miene.
 4. Im Leben gibt es nur wenige Gründe zu lachen.
-   - leicht: Leute, die lustig sind, mag ich allerdings trotzdem.
+   - leicht: Leute, die lustig sind, mag ich trotzdem.
    - moderat: Erzählt jemand einen Witz, bleibe ich meistens ernst.
    - stark: Auch auf einem fröhlichen Fest finde ich keinen davon.
 
@@ -995,7 +995,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 - Mittel, stark: Sieht auch zwischen sehr ähnlichen Dingen keine Verbindung.
 
 1. Die meisten Dinge stehen einzeln für sich.
-   - leicht: Einige davon beeinflussen sich allerdings doch gegenseitig.
+   - leicht: Einige davon beeinflussen sich allerdings ein wenig gegenseitig.
    - moderat: Was andere betrifft, hat meiner Meinung nach meistens keine Bedeutung für mich.
    - stark: Auch wenn zwei davon gleichzeitig geschehen, sehe ich darin keine Verbindung.
 2. Was es auf der Welt gibt, ist voneinander unabhängig.
@@ -1051,7 +1051,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Nennt mir jemand seinen Titel, beeindruckt mich das selten.
    - stark: Auch zwischen einem Kunstwerk und einem Stein sehe ich keinen Unterschied im Wert.
 2. Eine Person hat den gleichen Wert wie ein Tier oder eine Pflanze.
-   - leicht: Fleisch und Früchte esse ich jedoch trotzdem.
+   - leicht: Fleisch und Früchte esse ich trotzdem gern.
    - moderat: Einen Bettler grüße ich meistens so höflich wie einen Reichen.
    - stark: Auch eine Laus zählt für mich so viel wie ein Herrscher.
 3. Auf der Welt ist das eine so wichtig wie das andere.
@@ -1144,7 +1144,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Fordert jemand einen großen Umbruch, bleibe ich gewöhnlich gelassen und stimme nicht zu.
    - stark: Auch wenn mir jemand einen Fehler zeigt, würde ich ihn nicht beseitigen.
 4. Man lebt besser, wenn man die Ereignisse der Welt hinnimmt.
-   - leicht: Einige Wünsche will ich mir allerdings trotzdem erfüllen.
+   - leicht: Einige Wünsche will ich mir trotzdem erfüllen.
    - moderat: Regen sich andere über Missstände auf, bleibe ich meistens ruhig.
    - stark: Auch zu einem großen Unglück sage ich Ja.
 

@@ -300,7 +300,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: distanziert, vernachlässigend, lieblos**
 
-- Mittel, leicht: Überlässt nahestehende Leute meist sich selbst, hilft auf Bitten oder in Not aber.
+- Mittel, leicht: Überlässt nahestehende Leute meist sich selbst, hilft auf Bitten oder in Not aber doch.
 - Mittel, moderat: Kümmert sich selten um das Befinden nahestehender Leute.
 - Mittel, stark: Bleibt auch bei Kummer und Schmerz nahestehender Leute ungerührt.
 
@@ -340,7 +340,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Negative Seite: unverbindlich, wortbrüchig, treulos**
 
-- Mittel, leicht: Ist wenig verlässlich, bemüht sich bei ernsten Dingen aber.
+- Mittel, leicht: Ist wenig verlässlich, gibt sich bei ernsten Dingen aber Mühe.
 - Mittel, moderat: Bricht Versprechen häufig, wenn etwas anderes bequemer oder nützlicher ist.
 - Mittel, stark: Bricht auch feierliche Zusagen und lässt Freunde selbst in Not warten.
 
@@ -368,7 +368,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 1. Ich finde, dass mir genauso viel zusteht wie anderen und nicht mehr.
    - leicht: Bekomme ich weniger als sie, beschwere ich mich allerdings.
    - moderat: Öffentliche Ehrungen halte ich meistens für übertrieben, wenn sie mir gelten.
-   - stark: Auch meinen gerechten Anteil halte ich für etwas, das ich besser verschenke.
+   - stark: Auch meinen gerechten Anteil sollte ich in meinen Augen besser verschenken.
 2. Ich halte mich für eine gewöhnliche Person.
    - leicht: Über ein Lob freue ich mich trotzdem ein wenig.
    - moderat: Erfolge halte ich meistens für Glück und rede nicht darüber.
@@ -574,7 +574,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: In fremden Räumen bin ich meistens unruhig, bis ich den Ausgang kenne.
    - stark: Auch bei Tag halte ich die Tür verriegelt und lasse kaum jemanden herein.
 3. Ein Leben ohne Gefahren tut mir gut.
-   - leicht: Muss es unbedingt sein, wage ich jedoch etwas mit guter Vorbereitung.
+   - leicht: Ist es unbedingt nötig, gehe ich jedoch gut vorbereitet ein Wagnis ein.
    - moderat: Schlägt mir jemand ein Abenteuer vor, wird mir meistens unwohl.
    - stark: Auch für einen kurzen Spaziergang verlasse ich meine Unterkunft nur ungern.
 
@@ -852,7 +852,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 2. Ich brauche Raum für meine eigenen Pläne.
    - leicht: Betreffen sie auch Freunde, spreche ich mich allerdings mit ihnen ab.
    - moderat: Muss ich andere um Erlaubnis bitten, werde ich meistens unruhig.
-   - stark: Auch in einem bequemen Gefängnis hätte ich nur die Flucht im Kopf.
+   - stark: Auch in einem bequemen Gefängnis würde ich nur an die Flucht denken.
 3. Ich brauche bei dem, was ich tue, eine freie Wahl.
    - leicht: An gegebene Zusagen halte ich mich jedoch.
    - moderat: Aufgaben, die mich für lange Zeit binden, bedrücken mich meistens.

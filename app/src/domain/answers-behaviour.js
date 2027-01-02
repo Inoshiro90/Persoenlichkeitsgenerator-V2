@@ -169,7 +169,7 @@ K1: [[
   'Ich übernehme auch Arbeiten, bei denen es schmutzig ist oder schlecht riecht. Handschuhe oder ein Tuch benutze ich dabei nur selten.',
   'Ich fasse auch Kot, Schimmel oder Maden mit bloßen Händen an, wenn sie im Weg sind. Bevor ich danach etwas esse, wische ich mir höchstens kurz die Finger ab.',
 ], [
-  'Ich halte Abstand, wenn etwas schmutzig ist oder jemand krank aussieht. Wenn meine Hilfe gebraucht wird, packe ich jedoch trotzdem mit an.',
+  'Ich halte Abstand, wenn etwas schmutzig ist oder jemand krank aussieht. Wenn meine Hilfe gebraucht wird, packe ich trotzdem mit an.',
   'Ich fasse Dinge, die viele Leute benutzen, nur ungern an. Wenn mir eine fremde Person die Hand geben will, grüße ich meistens lieber aus der Entfernung.',
   'Ich weiche zurück, wenn ich einen Fleck, Schimmel oder einen schlechten Geruch bemerke. Nach einer Berührung mit etwas Schmutzigem wasche ich mich, bevor ich irgendetwas anderes tue.',
 ]],
@@ -192,7 +192,7 @@ KD2: [[
   'Ich denke auch beim Essen und beim Gehen über schwierige Fragen nach. Dabei bin ich so vertieft, dass ich es kaum bemerke, wenn mich jemand anspricht.',
 ]],
 KD3: [[
-  'Wenn ich nur nach Gefühl urteile, liege ich öfter falsch. Bei Leuten, die ich lange kenne, schätze ich die Lage jedoch richtig ein.',
+  'Wenn ich nur nach Gefühl urteile, liege ich öfter falsch. Leute, die ich lange kenne, schätze ich jedoch richtig ein.',
   'Ich vertraue Leuten oft nach dem ersten Eindruck. Meistens stellt sich später heraus, dass ich sie falsch eingeschätzt habe.',
   'Ich bemerke Gefahren und Lügen erst, wenn mich jemand darauf hinweist. Auch bei Leuten, vor denen mich andere warnen, habe ich zuerst ein gutes Gefühl.',
 ], [

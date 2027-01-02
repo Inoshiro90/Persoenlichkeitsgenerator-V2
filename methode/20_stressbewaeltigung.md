@@ -143,7 +143,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: ratsuchend, mitteilsam, hilfsbedürftig**
 
-- Mittel, leicht: Sucht bei Problemen Rat und Trost, belästigt andere aber nicht damit.
+- Mittel, leicht: Sucht bei Problemen Rat und Trost, will andere damit aber nicht belästigen.
 - Mittel, moderat: Erzählt anderen meistens von eigenen Sorgen und fragt sie um Rat.
 - Mittel, stark: Sucht bei Sorgen Hilfe und Trost, auch in kleinen Dingen.
 
@@ -236,7 +236,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Ich füge mich normalerweise, ohne lange zu klagen.
    - stark: Auch wenn ich viel verloren habe, hadere ich nicht damit.
 3. Ich akzeptiere, dass etwas Schlimmes wirklich passiert ist.
-   - leicht: Gefallen muss es mir jedoch trotzdem nicht.
+   - leicht: Gefallen muss es mir trotzdem nicht unbedingt.
    - moderat: In der Regel tue ich, was die neue Lage von mir verlangt.
    - stark: Auch wenn andere noch widersprechen, zweifle ich nicht daran.
 4. Nach einem Unglück lerne ich, mit dem zu leben, was geschehen ist.

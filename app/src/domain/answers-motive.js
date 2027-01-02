@@ -7,7 +7,7 @@ H3: [[
   'Ich möchte in Luxus leben und angesehen sein. Das ist mir meistens wichtiger als ein ruhiges, einfaches Leben.',
   'Ich will so reich und angesehen werden wie möglich. Auch wenn ich schon sehr viel hätte, würde ich mir noch mehr wünschen.',
 ], [
-  'Ich möchte zufrieden sein, ohne reich zu werden. Etwas Bequemlichkeit wünsche ich mir allerdings trotzdem.',
+  'Ich möchte zufrieden sein, ohne reich zu werden. Etwas Bequemlichkeit im Alltag wünsche ich mir trotzdem.',
   'Ich strebe nach einem schlichten Leben. Teure Dinge reizen mich selten, weil ich mich mit wenig wohler fühle.',
   'Ich will mit so wenig Besitz leben wie möglich. Auch wenn mir jemand etwas Wertvolles schenken will, reizt es mich nicht.',
 ]],
@@ -160,7 +160,7 @@ N1: [[
   'Ich will sicher und gesund durchs Leben kommen. Gefährliche Abenteuer reizen mich deshalb nur selten.',
   'Ich will Gefahren vermeiden, auch wenn sie anderen klein erscheinen. Selbst ein großes Erlebnis wäre mir das Risiko einer Verletzung nicht wert.',
 ], [
-  'Ich möchte manchmal ein wenig Gefahr spüren. Gut gesichert will ich dabei allerdings trotzdem sein.',
+  'Ich möchte manchmal ein wenig Gefahr spüren. Gut gesichert will ich dabei trotzdem sein.',
   'Ich suche den Nervenkitzel in großer Höhe oder bei hohem Tempo. Ohne etwas Gefahr fehlt mir meistens der Reiz.',
   'Ich will gefährliche Dinge erleben, vor denen andere zurückschrecken. Auch wenn ich mich dabei schwer verletzen kann, ist mir das Gefühl dieses Risiko wert.',
 ]],

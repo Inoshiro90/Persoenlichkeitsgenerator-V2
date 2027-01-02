@@ -60,7 +60,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 8. Wenn mich etwas ärgert oder kränkt, bestimmt mein Gefühl, was ich tue.
    - leicht: Wenn Fremde dabei sind, warte ich trotzdem einen Augenblick.
    - moderat: Dann denke ich gewöhnlich nur wenig über mein Handeln nach.
-   - stark: Auch wenn mir ein Nachteil droht, folge ich ihm ohne Zögern.
+   - stark: Auch wenn es mir Nachteile bringt, folge ich ihm ohne Zögern.
 9. Wenn ich mich ärgere, handle ich unüberlegt und mache es dadurch oft schlimmer.
    - leicht: Danach bringe ich es allerdings wieder in Ordnung.
    - moderat: Ziemlich häufig renne ich mitten in einem Streit einfach hinaus.
@@ -121,7 +121,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Voreilig bin ich selten, weil ich mich an feste Regeln halte.
    - stark: Auch wenn mich der Schmerz drängt, lasse ich mir Zeit.
 10. Im Ärger bleibe ich besonnen und verhindere, dass es schlimmer wird.
-   - leicht: In mir bin ich trotzdem noch einige Zeit wütend.
+   - leicht: Innerlich bin ich trotzdem noch einige Zeit wütend.
    - moderat: Üblicherweise suche ich nach einer Lösung, die den Beteiligten nützt.
    - stark: Auch wenn mich andere anschreien, werde ich selbst nicht laut.
 11. Auch in einem heftigen Streit überlege ich mir meine Worte genau.

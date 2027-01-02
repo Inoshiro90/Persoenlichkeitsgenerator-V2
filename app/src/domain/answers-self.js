@@ -129,7 +129,7 @@ L1: [[
   'Ich sehe mich als eine Person, deren Leben einen tiefen Sinn hat. Auch in schweren Zeiten spüre ich deutlich, wofür ich auf der Welt bin.',
 ]],
 Z1: [[
-  'Ich sehe mich als jemanden, der mit seiner Vergangenheit Frieden geschlossen hat. Das eine oder andere würde ich heute aber anders machen.',
+  'Ich sehe mich als jemanden, der mit seiner Vergangenheit zufrieden ist. Das eine oder andere würde ich heute aber anders machen.',
   'Ich sehe mich als eine Person, die von früher kaum belastet ist. An alten Kummer denke ich nur selten.',
   'Ich halte mich für eine Person, der die Vergangenheit nichts anhaben kann. Auch wenn ich an schlechte Zeiten zurückdenke, bleibe ich dabei ruhig.',
 ], [

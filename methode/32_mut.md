@@ -163,7 +163,7 @@
    - stark: Selbst wenn man mich dafür aus der Gruppe ausschließt, rede ich weiter davon.
 8. Wer die Gruppe stört, den stelle ich zur Rede, auch wenn unser Verhältnis darunter leidet.
    - leicht: Zuerst spreche ich trotzdem mit ihm allein.
-   - moderat: Selten deute ich nur an, was ich meine, sondern sage es offen.
+   - moderat: Selten deute ich nur an, was ich meine, denn ich sage es lieber offen.
    - stark: Auch wenn er mir droht, lasse ich nicht davon ab.
 9. Einen Fehler gebe ich zu, auch wenn ich dann unfähig wirke.
    - leicht: Manchmal warte ich damit allerdings bis zum nächsten Tag.

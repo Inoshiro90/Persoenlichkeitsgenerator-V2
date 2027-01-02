@@ -66,7 +66,7 @@
 - Mittel, stark: Findet an sich kaum etwas Gutes, auch wenn andere widersprechen.
 
 1. Ich sehe mich manchmal als eine Last für andere.
-   - leicht: Wenn mir etwas gelingt, vergeht das jedoch wieder.
+   - leicht: Wenn mir etwas gelingt, denke ich jedoch besser über mich.
    - moderat: An mir selbst fallen mir meistens zuerst die Fehler auf.
    - stark: Auch wenn sie mir widersprechen, halte ich mich für überflüssig.
 2. Ich finde vieles an mir peinlich.

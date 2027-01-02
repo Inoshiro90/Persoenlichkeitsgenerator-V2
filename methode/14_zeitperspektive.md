@@ -85,7 +85,7 @@
    - leicht: Den Rat eines erfahrenen Freundes höre ich mir jedoch an.
    - moderat: An alte Enttäuschungen denke ich dabei selten.
    - stark: Auch nach großem Kummer wirkt davon in mir nichts nach.
-3. Ich bin jemand, der mit schmerzhaften Erfahrungen Frieden geschlossen hat.
+3. Ich bin jemand, der schmerzhafte Erfahrungen verarbeitet hat.
    - leicht: Manchmal erinnere ich mich trotzdem kurz daran.
    - moderat: Alter Kummer macht mich deshalb nur selten traurig.
    - stark: Auch wenn mich jemand danach fragt, tut mir davon nichts mehr weh.
@@ -194,7 +194,7 @@
    - moderat: Was jetzt geschieht, ist mir häufig wichtiger.
    - stark: Auch der beste Tag von damals bedeutet mir wenig.
 7. Ich bin jemand, der zuerst an die schlechten Zeiten von früher denkt.
-   - leicht: Nach einigem Überlegen fallen mir trotzdem gute ein.
+   - leicht: Nach einigem Überlegen fällt mir trotzdem auch Gutes ein.
    - moderat: Über Vergangenes rede ich deshalb nur selten.
    - stark: Auch wenn mir andere von schönen Tagen erzählen, erinnere ich mich nicht daran.
 8. Ich bin jemand, der froh über das Ende seiner Kindheit ist.
@@ -355,7 +355,7 @@
    - moderat: Dagegen zu kämpfen, versuche ich nur selten.
    - stark: Auch wenn mir etwas Schlimmes bevorsteht, unternehme ich nichts.
 2. Ich lasse Dinge kommen, wie sie kommen müssen.
-   - leicht: Ganz sorglos handle ich trotzdem in der Regel nicht.
+   - leicht: Ganz sorglos bin ich dabei trotzdem nicht.
    - moderat: Bevor ich etwas unternehme, warte ich häufig, ob es sich von allein erledigt.
    - stark: Auch wenn viel davon abhängt, greife ich nicht ein.
 3. Ich fange etwas an, ohne an Ziele und Ergebnisse zu denken.
@@ -500,7 +500,7 @@
 1. Wenn etwas zu spät fertig wird, bleibe ich gelassen.
    - leicht: Wenn jemand darauf wartet, beeile ich mich trotzdem.
    - moderat: Einen Termin halte ich üblicherweise nur ungefähr ein.
-   - stark: Auch wenn es Ärger geben könnte, denke ich nicht daran.
+   - stark: Auch wenn es deshalb Ärger geben könnte, rege ich mich nicht auf.
 2. Ich warte morgens ab, was an diesem Tag geschieht.
    - leicht: Feste Verabredungen merke ich mir jedoch in der Regel.
    - moderat: Häufig entscheide ich erst nach dem Aufstehen, was ich mache.
@@ -536,7 +536,7 @@
 10. Ich arbeite nur ab und zu und lasse mir dabei viel Zeit.
    - leicht: Kurz vor dem Ende hole ich trotzdem einiges nach.
    - moderat: Wann ich weitermache, weiß ich in der Regel selbst nicht.
-   - stark: Auch wenn jemand auf das Ergebnis wartet, denke ich nicht daran.
+   - stark: Auch wenn jemand auf das Ergebnis wartet, bleibe ich bei meinem Tempo.
 11. Was zu tun ist, behalte ich im Kopf oder vergesse es.
    - leicht: Etwas sehr Wichtiges fällt mir jedoch meistens wieder ein.
    - moderat: Wenn ich mir etwas aufschreibe, finde ich es später oft nicht wieder.

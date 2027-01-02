@@ -59,7 +59,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: In der Regel bin ich mit meinen Leistungen zufrieden.
    - stark: Auch wenn mir jemand seine Hilfe anbietet, strenge ich mich nicht an.
 3. Wenn ich andere beneide, möchte ich mich lieber ausruhen.
-   - leicht: Nach einigen Tagen fange ich allerdings wieder an.
+   - leicht: Nach einigen Tagen fange ich allerdings wieder mit dem Üben an.
    - moderat: In der Regel verliere ich dann die Lust, mich anzustrengen.
    - stark: Auch wenn mich jemand antreibt, lasse ich die Arbeit liegen.
 4. Wenn andere Überragendes leisten, möchte ich ihnen in Ruhe dabei zusehen.

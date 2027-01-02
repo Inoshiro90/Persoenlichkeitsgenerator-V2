@@ -32,7 +32,7 @@
    - leicht: Meine Pflichten erledige ich allerdings auch dann.
    - moderat: Arbeiten, die mich überanstrengen, lehne ich dann in der Regel ab.
    - stark: Auch wenn sonst niemand zu mir hält, spare ich nicht damit.
-3. Ich halte mich für freundlich zu mir selbst, auch wenn ich leide.
+3. Ich sehe mich als jemanden, der auch im Leid freundlich zu sich ist.
    - leicht: Zu lange bedauern möchte ich mich allerdings nicht.
    - moderat: Meistens sage ich mir dann etwas Tröstendes.
    - stark: Auch in einer sehr schlimmen Stunde spreche ich sanft mit mir.
@@ -79,7 +79,7 @@
    - leicht: Eine Pause erlaube ich mir trotzdem ab und zu.
    - moderat: Dass ich Milde verdiene, finde ich üblicherweise nicht.
    - stark: Auch eine kleine Freude verbiete ich mir dann zur Strafe.
-3. Ich halte mich für ungeduldig mit den Seiten an mir, die ich nicht mag.
+3. Ich bin jemand, der mit seinen unangenehmen Seiten ungeduldig ist.
    - leicht: Bei anderen Leuten stören mich dieselben Eigenschaften allerdings kaum.
    - moderat: Ich schäme mich im Allgemeinen für sie.
    - stark: Auch wenn sie sonst keiner bemerkt, beschimpfe ich mich ihretwegen.
@@ -87,7 +87,7 @@
    - leicht: Wenn ich es ändern kann, bin ich jedoch milder.
    - moderat: Für gewöhnlich halte ich mich dann insgesamt für eine schlechte Person.
    - stark: Auch wenn mich andere dafür loben, quäle ich mich damit.
-5. Ich halte mich für kaltherzig zu mir selbst, wenn ich leide.
+5. Ich sehe mich als jemanden, der kaltherzig zu sich ist, wenn er leidet.
    - leicht: Wenn ich weinen muss, erlaube ich es mir trotzdem.
    - moderat: Dass ich Trost verdient habe, denke ich selten.
    - stark: Auch wenn es mir sehr schlecht geht, sage ich mir noch grausame Dinge.
@@ -120,7 +120,7 @@
 - Mittel, moderat: Fühlt sich bei Kummer meistens mit anderen verbunden, denen es genauso geht.
 - Mittel, stark: Fühlt sich im Leid auch mit Fremden und Verstorbenen verbunden.
 
-1. Ich bin jemand mit schweren Zeiten, wie andere sie auch erleben.
+1. Ich halte mich für jemanden, der schwere Zeiten erlebt wie andere auch.
    - leicht: Traurig bin ich dann trotzdem eine Weile lang.
    - moderat: Mein Unglück halte ich selten für etwas Besonderes.
    - stark: Auch einen sehr großen Kummer sehe ich als etwas, das ich mit anderen teile.
@@ -132,7 +132,7 @@
    - leicht: Unter sehr klugen und geschickten Leuten fällt mir das jedoch schwer.
    - moderat: In einer Gruppe komme ich mir gewöhnlich trotz meiner Mängel willkommen vor.
    - stark: Auch wenn ich viele Fehler mache, sehe ich darin etwas, das uns vereint.
-4. Ich bin jemand, zu dessen Leben das Scheitern gehört wie bei den anderen auch.
+4. Ich sehe mich als jemanden, der manchmal scheitert wie andere auch.
    - leicht: Eine Zeit lang ärgere ich mich trotzdem darüber.
    - moderat: Wenn andere von ihren Missgeschicken erzählen, sind sie mir meistens sympathisch.
    - stark: Auch nach einer schlimmen Niederlage fühle ich mich mit vielen Generationen verbunden.
@@ -148,7 +148,7 @@
    - leicht: Manchmal beklage ich mich jedoch darüber, wie schwer ich es habe.
    - moderat: Wenn ich mit jemandem darüber rede, fühle ich mich häufig verstanden.
    - stark: Auch Leute in fernen Ländern sind mir dann nahe.
-8. Ich sehe mich nach einem Misserfolg in guter Gesellschaft.
+8. Ich sehe mich nach einem Misserfolg als einen von vielen.
    - leicht: Im ersten Augenblick vergesse ich das allerdings.
    - moderat: Dass nur ich Pech habe, glaube ich selten.
    - stark: Auch längst Verstorbenen, denen es so ging, fühle ich mich dann nahe.
@@ -220,7 +220,7 @@
    - leicht: Lachen kann ich dann trotzdem nur selten.
    - moderat: Für eine kleine Freude nehme ich mir in der Regel Zeit.
    - stark: Selbst ein großes Unglück bringt mich nicht aus der Fassung.
-6. Ich bin auch nach einem wichtigen Misserfolg mit mir im Reinen.
+6. Ich bin jemand, der auch einen wichtigen Misserfolg in Ruhe betrachtet.
    - leicht: Für das nächste Mal möchte ich trotzdem etwas daraus lernen.
    - moderat: Was schiefgegangen ist, schaue ich mir häufig ganz sachlich an.
    - stark: Auch wenn mir viel genommen wird, kann ich noch lächeln.
@@ -267,7 +267,7 @@
    - leicht: Einige Tage später versuche ich es trotzdem noch einmal.
    - moderat: In Gedanken gehe ich ihn gewöhnlich wieder und wieder durch.
    - stark: Auch wenn es längst vorbei ist, kann ich mich davon kaum erholen.
-8. Ich sehe mich als jemanden im Kampf gegen seine eigene Traurigkeit.
+8. Ich bin jemand, der gegen seine eigene Traurigkeit ankämpft.
    - leicht: Manchmal lasse ich das Gefühl allerdings einfach zu.
    - moderat: Dabei denke ich in der Regel nur noch mehr darüber nach.
    - stark: Auch wenn ich mich sehr anstrenge, beherrscht sie mich am Ende doch.

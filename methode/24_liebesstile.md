@@ -85,7 +85,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 4. Bin ich mit jemandem zusammen, denke ich, dass ein anderer genauso gut zu mir passen würde.
    - leicht: Nach vielen gemeinsamen Jahren sehe ich das jedoch anders.
    - moderat: Aufgeregt oder nervös bin ich in seiner Nähe selten.
-   - stark: Auch wenn er mich verlassen würde, sehnte ich mich nicht nach ihm.
+   - stark: Auch wenn er mich verließe, würde ich mich nicht nach ihm sehnen.
 5. Meine Gefühle für jemanden werden nur sehr langsam stärker.
    - leicht: Wenn sie einmal stark sind, bleiben sie es allerdings auch.
    - moderat: Ein Liebesgeständnis mache ich meistens erst nach langer Zeit.
@@ -261,7 +261,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch wenn ich jemanden anziehend finde, halte ich mich bis dahin zurück.
 3. Ich finde es am besten, jemanden zu lieben, der ähnlich aufgewachsen ist wie ich.
    - leicht: Unterschiede können jedoch für mich auch spannend sein.
-   - moderat: Mit gleichen Gewohnheiten spart man sich gewöhnlich viel Streit und Geld.
+   - moderat: Mit gleichen Gewohnheiten spart man sich meistens viel Streit und Geld.
    - stark: Auch wenn ich jemanden sehr mag, schreckt mich eine fremde Herkunft ab.
 4. Wenn ich einen Partner wähle, ist mir wichtig, ob er das Ansehen meiner Familie verbessern würde.
    - leicht: Das allein entscheidet für mich allerdings noch nicht.

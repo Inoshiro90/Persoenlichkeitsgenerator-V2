@@ -58,7 +58,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 9. Es belastet mich, wenn ich für etwas getadelt werde, das andere ungestraft tun dürfen.
    - leicht: Wenn es mir jemand freundlich sagt, stört es mich allerdings weniger.
    - moderat: Oft zähle ich dann auf, wer dasselbe getan hat.
-   - stark: Auch einzelne solche Worte trage ich der Person lange nach.
+   - stark: Auch wenn es nur ein Satz war, trage ich ihn der Person lange nach.
 10. Schlechter behandelt zu werden als andere, macht mich wütend.
    - leicht: Wenn jemand krank ist und mehr Hilfe braucht, verstehe ich das trotzdem.
    - moderat: Meist beschwere ich mich gleich bei der Person darüber.
@@ -199,7 +199,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Häufig langweilt es mich, wenn sich jemand darüber beschwert.
    - stark: Auch wenn viele darunter leiden, ändere ich meine Meinung nicht.
 9. Ungerechter Tadel trifft viele, und das ist nicht schlimm.
-   - leicht: Danach nicke ich ihnen allerdings aufmunternd zu.
+   - leicht: Einem Betroffenen nicke ich danach allerdings aufmunternd zu.
    - moderat: Meistens bin ich einfach erleichtert, dass ich selbst verschont wurde.
    - stark: Auch wenn jemand unschuldig bestraft wird, bedaure ich ihn nicht.
 10. Wenn andere schlecht behandelt werden, ist das ihre eigene Angelegenheit.

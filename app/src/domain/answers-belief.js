@@ -57,7 +57,7 @@ W1: [[
 ]],
 W2: [[
   'Gefährliche Dinge können an vielen Orten geschehen. In einer vertrauten Umgebung werde ich jedoch ruhiger.',
-  'Eine Gefahr erkennt man meistens nur, wenn man auf sie achtet. In einem fremden Raum suche ich deshalb meistens zuerst den Ausgang.',
+  'Eine Gefahr erkennt man meistens nur, wenn man auf sie achtet. In einem fremden Raum suche ich deshalb gewöhnlich zuerst den Ausgang.',
   'Die Welt ist ein gefährlicher Ort, auch dort, wo es friedlich aussieht. Selbst in einer vertrauten Umgebung rechne ich damit, dass mir etwas zustößt.',
 ], [
   'Die Welt ist sicherer, als viele Leute glauben. Nachts in einer fremden Gegend passe ich allerdings besser auf mich auf.',
@@ -282,7 +282,7 @@ M4: [[
 ]],
 M5: [[
   'Für den eigenen Körper muss man sich nicht schämen. Wenn es andere stört, nehme ich aber Rücksicht.',
-  'Was viele für unanständig halten, ist meistens harmlos. Ich rede darüber meistens genauso offen wie über das Wetter.',
+  'Was viele für unanständig halten, ist meistens harmlos. Ich rede darüber in der Regel genauso offen wie über das Wetter.',
   'Was man mit dem eigenen Körper tut, darf man frei entscheiden. Auch was andere anstößig finden, probiere ich ohne Scham aus.',
 ], [
   'Man sollte den eigenen Körper und die Gedanken rein halten. Wie andere damit umgehen, ist jedoch ihre Sache.',
@@ -326,7 +326,7 @@ R3: [[
   'Ein Gottesdienst ist vor allem dazu da, dass Leute zusammenkommen. Was dort gepredigt wird, nehme ich vor lauter Gesprächen kaum wahr.',
 ]],
 S14: [[
-  'Auch wer etwas Falsches getan hat, darf sich selbst mögen. Schweren Schaden möchte ich allerdings trotzdem nicht anrichten.',
+  'Auch wer etwas Falsches getan hat, darf sich selbst mögen. Schweren Schaden möchte ich bei anderen trotzdem nicht anrichten.',
   'Moral und Selbstachtung haben wenig miteinander zu tun. Auch nach einer schlechten Tat bin ich meistens zufrieden mit mir.',
   'Ob man moralisch handelt, hat nichts mit dem eigenen Wert zu tun. Auch wenn ich jemandem schwer geschadet hätte, würde ich mich genauso achten wie vorher.',
 ], [
@@ -411,7 +411,7 @@ KL1: [[
   'Auf Glück sollte man sich nicht verlassen. Ich baue meistens lieber auf das, was ich selbst kann.',
   'Wer vom Glück spricht, meint in Wahrheit nur den Zufall. Auch wenn jemand viele Male hintereinander gewinnt, sehe ich darin nichts Besonderes.',
 ], [
-  'Zu einem Erfolg gehört auch etwas Glück. Gut vorbereiten sollte man sich jedoch trotzdem.',
+  'Zu einem Erfolg gehört auch etwas Glück. Gut vorbereiten sollte man sich trotzdem auf wichtige Aufgaben.',
   'Das Glück ist meistens auf meiner Seite. Deshalb wage ich auch dann etwas, wenn die Aussichten schlecht sind.',
   'Ich habe von Natur aus mehr Glück als andere. Auch wenn vieles gegen mich spricht, verlasse ich mich darauf, dass es gut ausgeht.',
 ]],

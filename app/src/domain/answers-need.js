@@ -43,7 +43,7 @@ AN: [[
   'Ich brauche die Freiheit, mich auch einmal zu blamieren. Was andere dabei über mich denken, kümmert mich selten.',
   'Ich brauche die Freiheit, mich vor anderen so zu zeigen, wie ich bin. Auch wenn viele Leute über mich lachen, fühle ich mich dabei wohl.',
 ], [
-  'Ich brauche das Gefühl, einen guten Eindruck zu machen. Eine kleine Blamage verkrafte ich allerdings trotzdem.',
+  'Ich brauche das Gefühl, einen guten Eindruck zu machen. Eine kleine Blamage verkrafte ich trotzdem ganz gut.',
   'Ich brauche den Respekt anderer Leute. Wenn mich jemand bloßstellt, leide ich meistens lange darunter.',
   'Ich brauche die Achtung der Leute mehr als Ruhe oder Vergnügen. Auch wenn mich nur eine fremde Person bloßstellt, denke ich noch lange daran.',
 ]],
@@ -84,7 +84,7 @@ U3: [[
   'Ich brauche Freunde, mit denen ich fast den ganzen Tag zusammen sein kann. Auch nach einem kurzen Abschied vermisse ich ihre Gesellschaft schon wieder.',
 ]],
 U6: [[
-  'Nach einer Ablehnung brauche ich nur einen Augenblick Ruhe. Enttäuscht bin ich in diesem Augenblick aber schon.',
+  'Nach einer Ablehnung brauche ich nur einen Augenblick Ruhe. Ein wenig enttäuscht bin ich am Anfang aber schon.',
   'Ich brauche offene Begegnungen mit neuen Leuten. Wenn mich jemand ablehnt, stört mich das dabei nur selten.',
   'Ich brauche nur meine eigene gute Meinung, wenn ich auf Fremde zugehe. Auch nach mehreren Ablehnungen spreche ich die nächste Person genauso offen an.',
 ], [
@@ -108,7 +108,7 @@ U9: [[
 ], [
   'Ich brauche einen guten Ruf, um mich wohlzufühlen. Um ihn zu schützen, würde ich aber trotzdem nicht lügen.',
   'Ich brauche die Sicherheit, dass man gut über mich redet. Schon ein kleines Gerücht beunruhigt mich meistens.',
-  'Ich brauche einen tadellosen Ruf, auch bei Leuten, die ich kaum kenne. Schon wenn jemand etwas Schlechtes über mich sagen könnte, finde ich schwer in den Schlaf.',
+  'Ich brauche einen tadellosen Ruf, auch bei Leuten, die ich kaum kenne. Schon wenn jemand etwas Schlechtes über mich sagen könnte, kann ich kaum einschlafen.',
 ]],
 N2: [[
   'Ich brauche vertraute Orte und vertrautes Essen. Eine kleine Abweichung davon ist mir aber recht.',

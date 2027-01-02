@@ -84,7 +84,7 @@ Q4: [[
   'Ich wähle einen Partner danach aus, ob er meiner Stellung und meinen Plänen nützt. Auch wenn ich mich verliebt habe, lehne ich ihn ab, falls etwas Wichtiges fehlt.',
 ]],
 Q5: [[
-  'Wenn eine Liebe endet, bin ich traurig, gehe aber weiter meiner Arbeit nach. Nach kurzer Zeit denke ich wieder an andere Dinge.',
+  'Wenn eine Liebe endet, bin ich traurig, gehe aber weiter meiner Arbeit nach. Nach kurzer Zeit denke ich aber wieder an andere Dinge.',
   'Auch wenn sich ein Partner längere Zeit wenig um mich kümmert, bleibe ich meistens gelassen. Wo er war und mit wem, frage ich ihn nur selten.',
   'Wenn sich ein Partner in jemand anderen verliebt, bleibe ich ruhig. Auch nach einer Trennung esse und schlafe ich so gut wie vorher.',
 ], [

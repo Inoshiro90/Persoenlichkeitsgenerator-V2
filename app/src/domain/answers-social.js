@@ -88,7 +88,7 @@ KZ: [[
   'Wenn ich etwas vorhabe, frage ich andere selten, ob es sie stört. Beschwert sich jemand, mache ich meistens trotzdem damit weiter.',
   'Ich rede und lache so laut, wie ich gerade will, auch wenn andere schlafen. Selbst wenn mich jemand um Ruhe bittet, ändere ich mein Verhalten nicht.',
 ], [
-  'Ich entschuldige mich, wenn ich jemanden störe oder ihm im Weg stehe. Wenn mir etwas wichtig ist, unterbreche ich ihn allerdings trotzdem.',
+  'Ich entschuldige mich, wenn ich jemanden störe oder ihm im Weg stehe. Wenn mir etwas wichtig ist, unterbreche ich ihn trotzdem.',
   'Bevor ich etwas tue, überlege ich, ob es andere stören könnte. Wenn ich mir unsicher bin, frage ich meistens vorher nach.',
   'Ich bewege mich leise und behalte Bitten für mich, um andere zu schonen. Auch wenn mich selbst etwas stark stört, schweige ich dazu.',
 ]],
@@ -165,7 +165,7 @@ KS2: [[
   'Ich lege mir meine Sätze zurecht, bevor ich sie ausspreche. Auch in einem hitzigen Gespräch rede ich klar, geordnet und ohne überflüssige Wörter.',
 ]],
 KS3: [[
-  'Ich spreche ruhig mit anderen und lasse sie ausreden. Wenn mich etwas an ihnen stört, sage ich es jedoch trotzdem.',
+  'Ich spreche ruhig mit anderen und lasse sie ausreden. Wenn mich etwas an ihnen stört, sage ich es trotzdem.',
   'Wenn ich jemandem etwas Unangenehmes sagen muss, warte ich meistens, bis wir allein sind. Laut werde ich dabei nur selten, auch wenn er mir widerspricht.',
   'Ich bitte andere leise und freundlich um etwas, statt es ihnen zu befehlen. Auch wenn mich jemand anschreit oder beleidigt, bleibt meine Stimme sanft.',
 ], [

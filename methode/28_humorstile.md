@@ -130,7 +130,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Normalerweise habe ich danach schnell wieder gute Laune.
    - stark: Auch wenn der Kummer groß ist, scherze ich mit mir selbst.
 6. Wenn ich Probleme habe, hilft es mir oft sehr, an ihre komische Seite zu denken.
-   - leicht: Lösen muss ich sie allerdings trotzdem noch selbst.
+   - leicht: Lösen muss ich sie trotzdem noch selbst.
    - moderat: Danach bin ich gewöhnlich schnell wieder zuversichtlich.
    - stark: Auch wenn die Lage fast aussichtslos ist, scherze ich darüber.
 7. Auch wenn ich allein bin, finde ich meistens etwas zum Lachen.

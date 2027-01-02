@@ -143,7 +143,7 @@ KV1: [[
   'Bei einem Streit warte ich ab und überlasse dem anderen den Sieg. Auch wenn ich recht habe und viel verliere, lasse ich es geschehen.',
 ], [
   'Bei einem Streit sage ich klar, was ich will, und trete dafür ein. Wenn es dem anderen ernsthaft schaden würde, höre ich allerdings auf.',
-  'Bei einem Streit rede ich so lange auf den anderen ein, bis er meistens nachgibt. Auf meinen Vorteil achte ich dabei oft besonders.',
+  'Bei einem Streit rede ich meistens so lange auf den anderen ein, bis er nachgibt. Auf meinen Vorteil achte ich dabei oft besonders.',
   'Einen Streit beende ich erst, wenn ich bekommen habe, was ich will. Auch wenn der andere mich um Nachsicht bittet, verlange ich weiter das Ganze.',
 ]],
 KV2: [[

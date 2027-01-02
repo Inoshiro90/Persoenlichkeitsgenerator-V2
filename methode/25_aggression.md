@@ -176,7 +176,7 @@
 
 **Negative Seite: friedlich, harmlos, gewaltlos**
 
-- Mittel, leicht: Lehnt Gewalt für eigene Ziele ab, vertritt sie aber mit Worten.
+- Mittel, leicht: Verfolgt eigene Ziele ohne Gewalt, aber mit deutlichen Worten.
 - Mittel, moderat: Bittet meistens höflich, statt zu drohen, und versöhnt Streitende.
 - Mittel, stark: Verzichtet auf Gewalt, auch wenn jemand droht oder angreift.
 

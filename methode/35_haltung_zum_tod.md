@@ -49,7 +49,7 @@
    - moderat: Ziemlich oft denke ich vor dem Einschlafen daran.
    - stark: Auch am hellen Tag erschreckt mich dieser Gedanke noch.
 7. Niemand weiß, was danach kommt, und das macht den Tod beunruhigend.
-   - leicht: Wenn ich etwas zu tun habe, denke ich allerdings selten daran.
+   - leicht: Wenn ich etwas zu tun habe, vergesse ich das allerdings.
    - moderat: Selten beruhigt es mich, wenn mich jemand trösten will.
    - stark: Auch wenn ich sehr müde bin, hält mich das wach.
 

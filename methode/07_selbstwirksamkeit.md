@@ -26,7 +26,7 @@
    - leicht: Auf Gewalt möchte ich dabei jedoch gern verzichten.
    - moderat: Wenn jemand mir droht, ändere ich meine Pläne selten.
    - stark: Auch einen viel stärkeren Gegner kann ich in meinen Augen besiegen.
-3. Ich bin jemand, der leicht an seinen Zielen festhält und sie erreicht.
+3. Ich bin jemand, dem es leichtfällt, an seinen Zielen festzuhalten und sie zu erreichen.
    - leicht: Manchmal muss ich eines davon trotzdem aufgeben.
    - moderat: Auch nach einem Rückschlag mache ich in der Regel gleich weiter.
    - stark: Auch nach mehreren Niederlagen rechne ich fest mit dem Sieg.

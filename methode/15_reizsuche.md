@@ -62,7 +62,7 @@
 9. Ich möchte mit einem kleinen, aber brauchbaren Boot weit aufs Meer hinausfahren.
    - leicht: Wenn ein Sturm käme, würde ich jedoch umkehren.
    - moderat: Wenn es heftig schaukelt, macht mir das meistens Spaß.
-   - stark: Auch wenn ich das Land nicht mehr sehe, zieht es mich voran.
+   - stark: Auch wenn ich das Land nicht mehr sehe, will ich noch weiter.
 10. Ich möchte mit hohem Tempo einen steilen Hang hinunterfahren.
    - leicht: Im Notfall will ich trotzdem bremsen können.
    - moderat: Vor einer scharfen Kurve werde ich gewöhnlich nicht langsamer.

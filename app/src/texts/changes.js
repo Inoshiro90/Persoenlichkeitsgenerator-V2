@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.19.1', date: '02.01.2027', points: [
+    'Alle Beschreibungen und Erzähltexte sind noch einmal gegengelesen. 64 Kernsätze und Zusätze, 7 mittlere Beschreibungen und 16 Erzähltexte klingen jetzt natürlicher oder eindeutiger.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.19.0', date: '02.01.2027', points: [
     'Die Erzähltexte wählen genauer aus: 24 Paare von Eigenschaften, die fast dasselbe sagen, erscheinen nicht mehr zusammen, zum Beispiel Hedonismus und Leben im Augenblick.',
     '171 Paare, die Verschiedenes sagen, dürfen jetzt zusammen erscheinen, zum Beispiel Handwerk und Technik und Verwaltung. Auffällige Eigenschaften fehlen dadurch seltener.',

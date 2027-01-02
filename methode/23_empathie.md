@@ -212,7 +212,7 @@
 
 **Positive Seite: mitschwingend, zartbesaitet, dünnhäutig**
 
-- Mittel, leicht: Spürt die Gefühle anderer im eigenen Körper, aber manchmal auch nicht.
+- Mittel, leicht: Spürt die Gefühle anderer im eigenen Körper, aber nur bei manchen Anlässen.
 - Mittel, moderat: Lacht, weint oder zuckt meistens mit, wenn es andere tun.
 - Mittel, stark: Reagiert körperlich stark auf andere, auch wenn der Anlass klein ist.
 

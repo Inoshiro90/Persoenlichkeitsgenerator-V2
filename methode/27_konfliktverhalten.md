@@ -28,7 +28,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 **Positive Seite: bestimmt, durchsetzungsstark, unerbittlich**
 
-- Mittel, leicht: Will sich bei einem Streit durchsetzen, aber nicht um jeden Preis.
+- Mittel, leicht: Will sich bei einem Streit durchsetzen, bleibt dabei aber fair.
 - Mittel, moderat: Bringt andere bei einem Streit meistens dazu, nachzugeben.
 - Mittel, stark: Kämpft bei einem Streit um den Sieg, auch wenn es anderen schadet.
 
@@ -214,7 +214,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 4. Ich halte an meinen eigenen Zielen fest, auch wenn sie andere stören.
    - leicht: Ich versuche allerdings, dabei Rücksicht zu nehmen.
    - moderat: Wenn mich jemand davon abbringen will, bleibe ich meistens standhaft.
-   - stark: Selbst wenn sie mich inständig bitten, ändere ich daran nichts.
+   - stark: Selbst wenn man mich inständig bittet, ändere ich daran nichts.
 
 ### KV5 Ausweichen
 

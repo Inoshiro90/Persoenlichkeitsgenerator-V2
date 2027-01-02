@@ -245,7 +245,7 @@
 3. Es tut mir gut, oft Freunde zu besuchen.
    - leicht: Bevor ich komme, frage ich allerdings, ob es ihnen passt.
    - moderat: Ein kleines Geschenk habe ich meistens dabei.
-   - stark: Auch wenn ich spät nach Hause gehe, freue ich mich schon auf den nächsten.
+   - stark: Auch wenn ich spät nach Hause gehe, freue ich mich schon auf das nächste Mal.
 4. Es tut mir gut, mit anderen zusammen zu sein.
    - leicht: Sehr viele auf einmal müssen es jedoch nicht sein.
    - moderat: Wenn ich Gäste bewirten kann, bin ich meistens besonders zufrieden.
@@ -298,7 +298,7 @@
    - moderat: Einladungen lehne ich deshalb ziemlich oft ab.
    - stark: Auch wenn sie mich lange bitten, bleibe ich lieber allein.
 5. Nach einem Treffen mit anderen brauche ich Ruhe.
-   - leicht: Gefallen hat es mir allerdings manchmal trotzdem.
+   - leicht: Gefallen hat es mir allerdings manchmal schon.
    - moderat: Mehr als eine Verabredung am Tag ist mir meistens zu viel.
    - stark: Auch ein kurzes Gespräch erschöpft mich schon sehr.
 6. Ich brauche nur Leute um mich, die ich schon kenne.
@@ -530,7 +530,7 @@
    - moderat: Wenn etwas durcheinandergeht, stört mich das selten.
    - stark: Auch wenn mir vieles auf einmal misslingt, bleibe ich ruhig.
 2. Es tut mir gut, gelassen zu bleiben, wenn ich nichts beeinflussen kann.
-   - leicht: Vorher versuche ich allerdings, doch noch etwas zu ändern.
+   - leicht: Vorher versuche ich allerdings, noch etwas daran zu ändern.
    - moderat: Ob andere einen Fehler machen, prüfe ich selten nach.
    - stark: Auch wenn mir etwas Schlimmes droht, habe ich dabei keine Angst.
 3. Ich brauche nur wenig Macht über mein Leben.

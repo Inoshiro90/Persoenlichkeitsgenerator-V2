@@ -14,7 +14,7 @@
 
 **Positive Seite: schicksalsverwöhnt, glücksgläubig, pechbefreit**
 
-- Mittel, leicht: Glaubt an Glück und das eigene Glück, verlässt sich aber nicht nur darauf.
+- Mittel, leicht: Glaubt an Glück und hat oft welches, verlässt sich aber nicht nur darauf.
 - Mittel, moderat: Rechnet meistens damit, dass Glück beim Erfolg hilft.
 - Mittel, stark: Vertraut auf das eigene Glück, auch wenn vieles dagegen spricht.
 
@@ -106,7 +106,7 @@
    - moderat: Wenn mir doch etwas zufällt, nenne ich das normalerweise Zufall.
    - stark: Auch bei großen Erfolgen hat Glück keine Rolle gespielt.
 9. Auf das eigene Können sollte man sich mehr verlassen als auf das Glück.
-   - leicht: Ein wenig gehofft habe ich allerdings schon darauf.
+   - leicht: Ein wenig hoffe ich darauf allerdings manchmal auch.
    - moderat: Was ich damit nicht erreiche, entscheidet meistens der Zufall.
    - stark: Auch in einer schwierigen Lage rechne ich nicht damit.
 10. Man sollte so genau planen, dass möglichst wenig vom Zufall abhängt.
