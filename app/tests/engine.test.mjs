@@ -78,7 +78,7 @@ test('Figuren ohne gemerkte Kernsätze bekommen genau die, die sie bisher zeigte
   for (const version of [1, 2]) for (const [n, { dice, results }] of (await reference(version)).entries()) {
     const old = { id: 'alt', name: 'Alt', createdAt: 1, methodVersion: version, instruments: full, dice, results: Object.fromEntries(Object.entries(results).map(([id, [, sum, level]]) => [id, { sum, level }])) };
     for (const formatVersion of [1, 2]) {
-      const [raw] = parseFile(JSON.stringify({ ...JSON.parse(exportText([old])), formatVersion }));
+      const [raw] = parseFile(JSON.stringify({ ...JSON.parse(exportText([old])), formatVersion })).characters;
       for (const checked of [checkCharacter(raw), withMoreSentences(() => checkCharacter(raw))]) assert.deepEqual(Object.values(checked.sentences), before[version][n]);
     }
   }
@@ -91,7 +91,7 @@ test('Ein zusätzlicher Kernsatz ändert keine Figur, Sicherungen im Format 3 be
   assert.equal(after.filter((text, i) => text !== before[i]).length, 1);
   withMoreSentences(() => {
     assert.deepEqual(shown(figure), after);
-    assert.deepEqual(checkCharacter(parseFile(exportText([figure]))[0]), JSON.parse(JSON.stringify(figure)));
+    assert.deepEqual(checkCharacter(parseFile(exportText([figure])).characters[0]), JSON.parse(JSON.stringify(figure)));
   });
 });
 
@@ -213,10 +213,10 @@ test('Fremde Figuren werden vollständig geprüft', () => {
   assert.throws(() => checkCharacter({ ...good, methodVersion: 3 }), { key: 'error.character.method' });
   assert.throws(() => checkCharacter({ ...good, sentences: { ...good.sentences, H1: 99 } }), { key: 'error.character.method' });   // Satz aus einer neueren App
   const file = change => JSON.stringify({ format: 'persoenlichkeitsgenerator', formatVersion: 1, characters: [], ...change });
-  assert.deepEqual(parseFile(file()), []);
+  assert.deepEqual(parseFile(file()), { characters: [], presets: [] });
   assert.throws(() => parseFile(file().slice(5)), { key: 'error.import.json' });
   for (const bad of ['null', '[]', file({ format: 'x' }), file({ characters: {} }), file({ formatVersion: '1' })]) assert.throws(() => parseFile(bad), { key: 'error.import.format' });
-  assert.throws(() => parseFile(file({ formatVersion: 6 })), { key: 'error.import.newer' });
+  assert.throws(() => parseFile(file({ formatVersion: 7 })), { key: 'error.import.newer' });
 });
 
 for (const version of [1, 2]) test(`Methode ${version}: jede Eigenschaft hat auf jeder Stufe eigene Texte`, () => {

@@ -43,6 +43,7 @@ const MIGRATIONS = [
     const [keys, states] = await Promise.all([result(backups.getAllKeys()), result(backups.getAll())]);
     keys.forEach((key, i) => backups.put({ ...states[i], character: withSentences(states[i].character) }, key));
   },
+  db => { db.createObjectStore('presets', { keyPath: 'id' }); },   // gespeicherte Vorgabenlisten
 ];
 
 /** Fehler mit dem Schlüssel einer verständlichen Meldung. */

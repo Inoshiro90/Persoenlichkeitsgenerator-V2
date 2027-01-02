@@ -1,5 +1,11 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.20.0', date: '02.01.2027', points: [
+    'Bereiche hinzufügen: Eine vorhandene Figur bekommt weitere Bereiche, zum Beispiel wird aus einer schnellen eine vollständige. Alles, was sie schon hat, bleibt gleich.',
+    'Stufe anpassen: Neben jeder Eigenschaft öffnet der Knopf mit den Reglern alle sechs Stufen. Die App ändert möglichst wenige Würfel und zeigt vorher, was sich sonst noch ändert. Der Wurf bleibt gespeichert und lässt sich zurückholen.',
+    'Vorgabenlisten speichern: Deine Vorgaben aus „Figur gezielt formen“ lassen sich benennen, speichern und für weitere Figuren laden. „Alle Figuren sichern“ nimmt sie mit.',
+    'Ältere Figuren lassen sich auf die neueste Methode mit sechs moralischen Grundlagen umstellen, mit Vorschau.',
+  ] },
   { version: '0.19.0', date: '02.01.2027', points: [
     'Die Erzähltexte wählen genauer aus: 24 Paare von Eigenschaften, die fast dasselbe sagen, erscheinen nicht mehr zusammen, zum Beispiel Hedonismus und Leben im Augenblick.',
     '171 Paare, die Verschiedenes sagen, dürfen jetzt zusammen erscheinen, zum Beispiel Handwerk und Technik und Verwaltung. Auffällige Eigenschaften fehlen dadurch seltener.',

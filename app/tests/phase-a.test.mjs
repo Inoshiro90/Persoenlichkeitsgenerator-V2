@@ -36,7 +36,7 @@ test('Eine gelöschte Figur übersteht 100-maliges Neuwürfeln einer anderen, je
   }), [['Gelöscht'], 20, 20, 40, true, 0]);
 });
 
-for (const from of [1, 2, 3, 4]) test(`Migration von Version ${from} auf 5 hält die gezeigten Sätze fest, auch in früheren Ständen`, async t => {
+for (const from of [1, 2, 3, 4]) test(`Migration von Version ${from} auf 6 hält die gezeigten Sätze fest, auch in früheren Ständen`, async t => {
   const version = from < 4 ? 1 : 2, read = async name => JSON.parse(await readFile(new URL(name, import.meta.url), 'utf8'));
   const figures = await read(`reference-${version}.json`), expected = (await read('sentences-before.json'))[version];
   const { page } = await open(t, { expectErrors: true });
@@ -67,7 +67,7 @@ for (const from of [1, 2, 3, 4]) test(`Migration von Version ${from} auf 5 hält
       damaged: await c.loadCharacter('kaputt').catch(e => e.key),
     };
   }, { from, version, figures });
-  assert.deepEqual(out, { version: 5, figures: expected, broken: null, states: from > 1 ? expected : null, same: true, checked: true, damaged: 'error.character.damaged' });
+  assert.deepEqual(out, { version: 6, figures: expected, broken: null, states: from > 1 ? expected : null, same: true, checked: true, damaged: 'error.character.damaged' });
 });
 
 test('Vor Migrationen bleiben die letzten drei Kopien', async t => {

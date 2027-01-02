@@ -1,5 +1,5 @@
 // Reiter „Eigenschaften“: Adjektive, Bereiche mit Beschreibungen, Neuwürfeln und Sperren.
-import { applyReroll, rerollCharacter, setLocks, setSentence } from '../../application/characters.js';
+import { applyReroll, rerollCharacter, resetCharacter, setLocks, setSentence } from '../../application/characters.js';
 import { adjectiveList } from '../../application/document.js';
 import { emit } from '../../core/events.js';
 import { capitalize, count, t } from '../../core/text.js';
@@ -11,6 +11,7 @@ import { areaCharts } from '../charts.js';
 import { h } from '../dom.js';
 import { icon } from '../icons.js';
 import { act, areaGrid, ask, button, card, choice, combine, disclosure, dropdown, levelButton, switchFor } from '../parts.js';
+import { addAreas, adjust, levelChanges } from './adjust.js';
 
 export function traitsTab(figure) {
   const { method, names, signal, save } = figure, { instruments } = figure.current.character;
@@ -27,18 +28,23 @@ export function traitsTab(figure) {
   async function roll(wanted) {
     const base = figure.current.character, result = rerollCharacter(base, wanted);
     if (!result.rolled.length) return emit('notice', { key: 'figure.allLocked' });
-    const levels = result.changes.filter(c => c.before.level !== c.after.level), sums = result.changes.length - levels.length;
     const ok = await ask({
       title: t('preview.title'), confirm: t('preview.apply'), cancel: t('preview.discard'), signal,
       body: [
         h('p', {}, t('preview.rolled', { rolled: count('size.dice', result.rolled.length), locked: result.locked })),
-        h('p', {}, levels.length ? count('preview.changes', levels.length) : t('preview.none')),
-        levels.length > 0 && h('ul', { tabindex: '0' }, levels.map(c => h('li', {},
-          t('preview.change', { name: c.name, before: adjective(c.id, c.before.level), after: adjective(c.id, c.after.level) })))),
-        sums > 0 && h('p', {}, count('preview.sums', sums)),
+        ...levelChanges(result.changes, adjective),
       ],
     });
     if (ok) await save(() => applyReroll(base, result));
+  }
+
+  /** Stellt die angepassten Würfel einer Eigenschaft auf den Wurf zurück. */
+  async function reset(name, traitId) {
+    const base = figure.current.character, result = resetCharacter(base, traitId);
+    if (!result.fields.length) return emit('notice', { key: 'figure.allLocked' });
+    const ok = await ask({ title: t('adjust.resetTitle', { name }), confirm: t('adjust.reset'), cancel: t('import.cancel'), signal,
+      body: [h('p', {}, count('adjust.resetDice', result.fields.length)), ...levelChanges(result.changes, adjective)] });
+    if (ok) await save(() => applyReroll(base, result, 'adjust'));
   }
 
   /** Zeigt alle Kernsätze derselben Seite mit ihrem Zusatz zur Auswahl. */
@@ -66,7 +72,7 @@ export function traitsTab(figure) {
         // Hält eine gesperrte Eigenschaft den Würfel fest, lässt er sich nur dort lösen
         lockButton(name, [field], { selected: locks.includes(field) || holders.length > 0, disabled: holders.length > 0, key: `lock ${traitId} ${field}` }),
         diceButton(name, [field], `roll ${traitId} ${field}`));
-    }))];
+    })), parts.some(({ field }) => field in origin) && button(t('adjust.reset'), () => reset(names.get(traitId), traitId))].filter(Boolean);
   }
 
   function traitView(trait) {
@@ -74,6 +80,7 @@ export function traitsTab(figure) {
     const text = describe(method.version, trait.id, result.level, figure.current.character.sentences[trait.id]);
     return h('section', { class: 'trait' },
       h('div', { class: 'row title' }, h('h3', {}, trait.name),
+        h('m3e-icon-button', { 'data-key': `adjust ${trait.id}`, 'aria-label': t('adjust.open', { name: trait.name }), onclick: act(() => adjust(figure, trait, adjective)) }, icon('sliders-vertical')),
         diceButton(trait.name, ownFields(trait), `roll ${trait.id}`),
         lockButton(trait.name, [trait.id], { selected: figure.current.character.locks.includes(trait.id), key: `lock ${trait.id}` })),
       levelButton(t('figure.level', { level: t(`level.${result.level}`), sum: result.sum }), signal),
@@ -112,7 +119,7 @@ export function traitsTab(figure) {
 
 
   const overview = h('p'), shown = h('p', { class: 'meta', role: 'status' }), adjectives = h('p', { class: 'adjectives' });
-  const texts = [card(t('figure.adjectives'), combine('adjectives', '123'), switchFor('traitNames'), shown, adjectives), button(t('figure.rollAll'), () => roll(fields), 'filled'), choice('textLength')];   // fehlen in der Ansicht der Diagramme
+  const texts = [card(t('figure.adjectives'), combine('adjectives', '123'), switchFor('traitNames'), shown, adjectives), h('div', { class: 'actions' }, button(t('figure.rollAll'), () => roll(fields), 'filled'), areas.length < method.instruments.length && button(t('extend.open'), () => addAreas(figure))), choice('textLength')];   // fehlen in der Ansicht der Diagramme
   const charts = [switchFor('levelColors'), h('p', { class: 'meta' }, t('chart.hint'))];
   const paint = () => {
     const { view } = getSettings();

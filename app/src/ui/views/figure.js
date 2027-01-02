@@ -5,12 +5,13 @@ import { newerRules } from '../../application/narrative.js';
 import { saveFile } from '../../application/transfer.js';
 import { emit, on } from '../../core/events.js';
 import { report } from '../../core/log.js';
-import { count, t } from '../../core/text.js';
-import { getMethod } from '../../domain/methods.js';
+import { t } from '../../core/text.js';
+import { currentMethod, getMethod } from '../../domain/methods.js';
 import { download } from '../../infrastructure/files.js';
 import { getSettings } from '../../infrastructure/settings.js';
 import { h } from '../dom.js';
-import { act, ask, button, disclosure, formatDate, keepFocus } from '../parts.js';
+import { act, ask, button, formatDate, keepFocus } from '../parts.js';
+import { textLists, upgrade } from './adjust.js';
 import { notesTab } from './notes.js';
 import { portraitTab } from './portrait.js';
 import { textsTab } from './texts.js';
@@ -49,7 +50,9 @@ export async function renderFigure(main, signal, { param: id, tab, setTitle }) {
     const next = await load();
     if (signal.aborted) return;
     if (!next) { location.hash = '#/manage'; return; }   // gelöscht, hier oder in einem anderen Tab
+    const { methodVersion, instruments } = current.character;
     current = next;
+    if (next.character.methodVersion !== methodVersion || next.character.instruments.length !== instruments.length) return dispatchEvent(new HashChangeEvent('hashchange'));   // andere Bereiche oder Eigenschaften: die Seite neu aufbauen
     paint();
   };
   const figure = {
@@ -68,11 +71,10 @@ export async function renderFigure(main, signal, { param: id, tab, setTitle }) {
 
   /** Neue Regelwerke gelten für vorhandene Figuren nur auf Wunsch und nach einer Vorschau. */
   async function updateRules() {
-    const base = current.character, { narrative, removed, added } = newerRules(base), open = new Set();
-    const list = (key, texts) => texts.length > 0 && disclosure(open, key, count(`rules.${key}`, texts.length), () => [h('ul', {}, texts.map(text => h('li', {}, text)))]);
+    const base = current.character, { narrative, removed, added } = newerRules(base);
     const ok = await ask({ title: t('rules.title'), confirm: t('rules.apply'), cancel: t('import.cancel'), signal, body: [
       h('p', {}, t(removed.length || added.length ? 'rules.hint' : 'rules.same')),
-      list('added', added), list('removed', removed),
+      ...textLists({ added, removed }),
     ] });
     if (ok) await figure.save(() => applyRules(base, narrative));
   }
@@ -86,7 +88,7 @@ export async function renderFigure(main, signal, { param: id, tab, setTitle }) {
   const menu = (name, items) => [h('m3e-button', { variant: 'outlined' }, h('m3e-menu-trigger', { for: name }, t(`figure.${name}`))),
     h('m3e-menu', { id: name }, items.map(([key, run]) => h('m3e-menu-item', { onclick: act(run) }, t(`figure.${key}`))))];
 
-  const changed = h('p', { class: 'meta' }), notice = h('div', { class: 'stack' });
+  const changed = h('p', { class: 'meta' }), notice = h('div', { class: 'stack' }), older = h('div', { class: 'stack', hidden: method === currentMethod });
   const views = Object.fromEntries(Object.entries(TABS).map(([name, view]) => [name, view(figure)]));
   let open = Object.hasOwn(TABS, tab) ? tab : 'portrait';
   const paint = () => keepFocus(main, () => {
@@ -95,6 +97,7 @@ export async function renderFigure(main, signal, { param: id, tab, setTitle }) {
     notice.hidden = !newerRules(current.character);
     views[open].paint();
   });
+  older.append(h('p', {}, t('method.available')), button(t('method.show'), () => upgrade(figure), 'tonal'));
   notice.append(h('p', {}, t('rules.available')), button(t('rules.show'), updateRules, 'tonal'));
 
   const names = Object.keys(TABS);
@@ -115,7 +118,7 @@ export async function renderFigure(main, signal, { param: id, tab, setTitle }) {
       ['json', () => saveFile([current.character], fileName(current.character.name))],
     ]),
     ...menu('more', [['rename', rename], ['delete', () => figure.save(() => remove(current.character))]]))),
-  notice, tabs);
+  older, notice, tabs);
   paint();
 
   const stop = [on('settings', paint), on('db:characters', act(refresh))];

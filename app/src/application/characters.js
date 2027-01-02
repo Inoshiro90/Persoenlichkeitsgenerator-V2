@@ -1,11 +1,12 @@
 // Figuren erzeugen, ändern, speichern und laden.
-import { calculate, dependents, fieldsOf, lockedFields, rollDice, rollDie, traitsOf } from '../domain/engine.js';
+import { calculate, dependents, fieldsOf, lockedFields, ownFields, rollDice, rollDie, traitsOf } from '../domain/engine.js';
 import { autoName } from '../core/text.js';
 import { fail } from '../domain/errors.js';
 import { chooseSentences, currentMethod, getMethod, oldSentences, sentenceCount } from '../domain/methods.js';
 import { getRules } from '../domain/narrative.js';
 import { PORTRAIT_TEXTS, PORTRAIT_TRAITS } from '../domain/portrait.js';
-import { checkNarrative, emptyNarrative } from './narrative.js';
+import { shiftLevel } from '../domain/shape.js';
+import { checkNarrative, emptyNarrative, withRules } from './narrative.js';
 import { db, prune, result } from '../infrastructure/db.js';
 
 export const NAME_MAX = 80;
@@ -140,21 +141,73 @@ export const saveNotes = (id, changes) => db.write('characters', async tx => {
 /** Wählt für eine Eigenschaft einen anderen Kernsatz derselben Seite. */
 export const setSentence = (base, traitId, number) => update(base, { sentences: { ...base.sentences, [traitId]: number } });
 
-/** Würfelt die ungesperrten unter den Feldern neu, ohne zu speichern. `changes` nennt jede Eigenschaft mit neuen Augenzahlen. Einen neuen Kernsatz bekommt sie nur, wenn sie die Seite wechselt. */
+/** Rechnet mit neuen Würfeln, Bereichen oder neuer Methode. Einen neuen Kernsatz bekommt eine Eigenschaft nur, wenn sie neu ist, in `renewed` steht oder die Seite wechselt. */
+function recalculate(base, method, instruments, dice, renewed = []) {
+  const calculated = calculate(method, instruments, dice), results = summary(calculated), sentences = chooseSentences(method.version, calculated);
+  for (const { id, level } of calculated) if (level * base.results[id]?.level > 0 && !renewed.includes(id)) sentences[id] = base.sentences[id];
+  return { dice, results, sentences };
+}
+
+/** Jede Eigenschaft, die eines der Felder abliest, mit Stufe und Summe vorher und nachher. */
+const changesOf = (base, method, fields, results) => dependents(method, base.instruments, fields).map(({ id, name }) => ({ id, name, before: base.results[id], after: results[id] }));
+
+/** Würfelt die ungesperrten unter den Feldern neu, ohne zu speichern. `changes` nennt jede Eigenschaft mit neuen Augenzahlen. */
 export function rerollCharacter(base, fields, die = rollDie) {
   const method = getMethod(base.methodVersion), locked = lockedFields(method, base.locks);
   const rolled = fields.filter(f => !locked.has(f));
   const dice = { ...base.dice, ...Object.fromEntries(rolled.map(f => [f, die()])) };
-  const calculated = calculate(method, base.instruments, dice), results = summary(calculated), sentences = chooseSentences(method.version, calculated);
-  for (const { id, level } of calculated) if (level * base.results[id].level > 0) sentences[id] = base.sentences[id];
-  const changes = dependents(method, base.instruments, rolled.filter(f => dice[f] !== base.dice[f]))
-    .map(({ id, name }) => ({ id, name, before: base.results[id], after: results[id] }));
+  const next = recalculate(base, method, base.instruments, dice), changes = changesOf(base, method, rolled.filter(f => dice[f] !== base.dice[f]), next.results);
   const origin = Object.fromEntries(Object.entries(base.origin ?? {}).filter(([field]) => !rolled.includes(field)));   // neu gewürfelt ist nicht mehr angepasst
-  return { dice, results, sentences, origin, rolled, locked: fields.length - rolled.length, changes };
+  return { ...next, origin, rolled, locked: fields.length - rolled.length, changes };
 }
 
-/** Übernimmt neu gewürfelte Augenzahlen. Der bisherige Stand bleibt als früherer Stand erhalten. */
-export const applyReroll = (base, { dice, results, sentences, origin }) => update(base, { dice, results, sentences, origin }, 'reroll');
+/** Setzt einzelne Würfel gezielt, ohne zu speichern. `origin` behält die zuerst gewürfelte Augenzahl, bis der Würfel sie wieder zeigt. */
+function setDice(base, dice) {
+  const method = getMethod(base.methodVersion), fields = Object.keys(dice).filter(f => dice[f] !== base.dice[f]), next = recalculate(base, method, base.instruments, dice);
+  const first = { ...Object.fromEntries(fields.map(f => [f, base.dice[f]])), ...base.origin };
+  return { ...next, origin: Object.fromEntries(Object.entries(first).filter(([f, value]) => dice[f] !== value)), fields, changes: changesOf(base, method, fields, next.results) };
+}
+
+/** Bringt eine Eigenschaft mit möglichst wenigen geänderten Würfeln auf eine Stufe, ohne zu speichern. `null`, wenn gesperrte Würfel das verhindern. */
+export function adjustCharacter(base, traitId, level) {
+  const dice = shiftLevel(base, traitId, level);
+  return dice && setDice(base, dice);
+}
+
+/** Stellt die gezielt geänderten und nicht gesperrten Würfel einer Eigenschaft auf den Wurf zurück, ohne zu speichern. */
+export function resetCharacter(base, traitId) {
+  const method = getMethod(base.methodVersion), locked = lockedFields(method, base.locks), own = ownFields(traitsOf(method, base.instruments).find(t => t.id === traitId));
+  return setDice(base, { ...base.dice, ...Object.fromEntries(Object.entries(base.origin).filter(([f]) => own.includes(f) && !locked.has(f))) });
+}
+
+/** Fügt Bereiche hinzu, ohne zu speichern. Nur fehlende Felder werden gewürfelt (`rolled`), alle vorhandenen Würfel und Ergebnisse bleiben. */
+export function extendCharacter(base, added, die = rollDie) {
+  const method = getMethod(base.methodVersion), instruments = method.instruments.map(i => i.id).filter(id => base.instruments.includes(id) || added.includes(id));
+  const fields = fieldsOf(method, instruments), dice = Object.fromEntries(fields.map(f => [f, base.dice[f] ?? die()]));
+  return { next: { ...base, instruments, ...recalculate(base, method, instruments, dice) }, rolled: fields.filter(f => !(f in base.dice)) };
+}
+
+/** Stellt auf die neueste Methode und ihre Erzählregeln um, ohne zu speichern. `undefined`, wenn die Figur sie schon hat. `renewed` nennt die Eigenschaften, die anders berechnet werden, neu sind oder entfallen. */
+export function upgradeCharacter(base, die = rollDie) {
+  if (base.methodVersion === currentMethod.version) return;
+  const [before, after] = [getMethod(base.methodVersion), currentMethod].map(m => new Map(traitsOf(m, base.instruments).map(t => [t.id, t.fields.join()])));
+  const renewed = [...new Set([...before.keys(), ...after.keys()])].filter(id => before.get(id) !== after.get(id));
+  const fields = fieldsOf(currentMethod, base.instruments), dice = Object.fromEntries(fields.map(f => [f, base.dice[f] ?? die()]));
+  const next = {
+    ...base, methodVersion: currentMethod.version, ...recalculate(base, currentMethod, base.instruments, dice, renewed),
+    narrative: withRules(base.narrative, emptyNarrative(currentMethod.version).version, renewed),
+    locks: base.locks.filter(l => fields.includes(l) || after.has(l)),
+    pins: Object.fromEntries(Object.entries(base.pins).filter(([, pin]) => !renewed.some(id => pin === id || /^T-(\w+)-/.exec(pin)?.[1] === id))),
+    origin: Object.fromEntries(Object.entries(base.origin).filter(([f]) => fields.includes(f))),
+  };
+  return { next, rolled: fields.filter(f => !(f in base.dice)), renewed };
+}
+
+/** Übernimmt neue Augenzahlen. Der bisherige Stand bleibt als früherer Stand erhalten, `reason` nennt den Anlass: reroll oder adjust. */
+export const applyReroll = (base, { dice, results, sentences, origin }, reason = 'reroll') => update(base, { dice, results, sentences, origin }, reason);
+
+/** Übernimmt eine erweiterte oder umgestellte Figur, `reason` ist extend oder method. Der bisherige Stand bleibt als früherer Stand erhalten. */
+export const applyNext = (base, { next }, reason) => update(base, next, reason);
 
 export async function deleteCharacter(base) {
   await db.write(['characters', 'backups'], async tx => {

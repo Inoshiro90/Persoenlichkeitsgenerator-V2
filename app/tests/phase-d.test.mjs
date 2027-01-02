@@ -64,7 +64,7 @@ test('Der Ursprung geänderter Würfel übersteht Sicherung und Einlesen und ver
   const character = shapeCharacter('Mira', toDice(rolled), toDice(dice)), changed = Object.keys(character.origin);
   assert.ok(changed.length > 0 && changed.every(f => character.origin[f] !== character.dice[f]));
   assert.deepEqual({ ...character.dice, ...character.origin }, toDice(rolled));
-  assert.deepEqual(checkCharacter(parseFile(exportText([character]))[0]).origin, character.origin);
+  assert.deepEqual(checkCharacter(parseFile(exportText([character])).characters[0]).origin, character.origin);
   assert.deepEqual(Object.keys(rerollCharacter(character, [changed[0]]).origin), changed.slice(1));
   const { origin, ...old } = generateCharacter('Alt', [1]);
   assert.deepEqual([origin, checkCharacter(old).origin], [{}, {}]);

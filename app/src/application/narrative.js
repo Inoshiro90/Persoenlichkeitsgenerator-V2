@@ -31,17 +31,28 @@ export function narrativeEntries(character) {
 export const visibleEntries = (entries, evidence) =>
   entries.filter(e => !e.status && (e.origin !== 'auto' || EVIDENCE.indexOf(e.evidence) >= EVIDENCE.indexOf(evidence)));
 
+/** Redaktionelle Daten für ein anderes Regelwerk. Ein bearbeiteter Text, dessen Regel es nicht mehr gibt oder dessen Eigenschaft in `renewed` steht, bleibt als eigener. */
+export function withRules(narrative, version, renewed = []) {
+  const { edits, own } = narrative, rules = getRules(version), old = getRules(narrative.version);
+  const kept = id => rules.rules.some(r => r.id === id) || Boolean(answerCategory(rules, id)) && !renewed.some(trait => id.startsWith(`T-${trait}-`));
+  const places = [...old.rules, ...Object.keys(edits).filter(id => answerCategory(old, id)).map(id => ({ id, category: answerCategory(old, id) }))];
+  return { ...narrative, version,
+    edits: Object.fromEntries(Object.entries(edits).filter(([id]) => kept(id))),
+    own: [...own, ...places.filter(({ id }) => !kept(id) && edits[id]?.text != null && !edits[id].status).map(({ id, category }) => ({ id: `alt-${id}`, category, text: edits[id].text }))] };
+}
+
+/** Welche Erzähltexte durch eine Änderung an der Figur entfallen oder dazukommen. */
+export function textChanges(from, to) {
+  const [before, after] = [from, to].map(c => narrativeEntries(c).filter(e => !e.stale && !e.status).map(e => e.text));
+  return { removed: before.filter(x => !after.includes(x)), added: after.filter(x => !before.includes(x)) };
+}
+
 /** Das neuere Regelwerk für eine Figur und welche Texte damit entfallen oder dazukommen, `undefined` wenn sie das neueste schon hat. */
 export function newerRules(character) {
   const { version } = rulesFor(character.methodVersion);
   if (version === character.narrative.version) return;
-  const { edits, own } = character.narrative, rules = getRules(version), old = getRules(character.narrative.version).rules, kept = id => rules.rules.some(r => r.id === id) || Boolean(answerCategory(rules, id));
-  const narrative = { ...character.narrative, version,
-    edits: Object.fromEntries(Object.entries(edits).filter(([id]) => kept(id))),
-    own: [...own, ...old.filter(({ id }) => !kept(id) && edits[id]?.text != null && !edits[id].status).map(({ id, category }) => ({ id: `alt-${id}`, category, text: edits[id].text }))] };   // die Regel gibt es nicht mehr, der bearbeitete Text bleibt
-  const texts = c => narrativeEntries(c).filter(e => !e.stale && !e.status).map(e => e.text);
-  const before = texts(character), after = texts({ ...character, narrative });
-  return { narrative, removed: before.filter(x => !after.includes(x)), added: after.filter(x => !before.includes(x)) };
+  const narrative = withRules(character.narrative, version);
+  return { narrative, ...textChanges(character, { ...character, narrative }) };
 }
 
 /** Wendet eine redaktionelle Änderung an und protokolliert sie. Gibt den neuen Stand zurück, der alte bleibt unberührt. */

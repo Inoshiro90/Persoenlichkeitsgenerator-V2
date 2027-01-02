@@ -1,6 +1,7 @@
 // Neue Figur gezielt formen: Auswahl und drei Wege, die sich dieselben Vorgaben teilen.
 import { NAME_MAX, saveNewCharacter, shapeCharacter } from '../../application/characters.js';
-import { emit } from '../../core/events.js';
+import { deletePreset, listPresets, putPresets, savePreset } from '../../application/presets.js';
+import { emit, on } from '../../core/events.js';
 import { capitalize, count, t } from '../../core/text.js';
 import { rollDice } from '../../domain/engine.js';
 import { currentMethod as method } from '../../domain/methods.js';
@@ -9,7 +10,7 @@ import { keepStorage } from '../../infrastructure/files.js';
 import { steps } from '../charts.js';
 import { h } from '../dom.js';
 import { icon } from '../icons.js';
-import { act, ask, button, card, switchFor } from '../parts.js';
+import { act, ask, button, card, formatDate, switchFor } from '../parts.js';
 
 const WAYS = { quiz: 'split', kit: 'blocks', mixer: 'sliders-vertical' };
 const COUNTS = [10, 20, 40];
@@ -254,15 +255,55 @@ function quiz(paint) {
   return { update, views: [h('p', { class: 'wide' }, t('shape.quiz.lead')), h('div', { class: 'double column' }, view)] };
 }
 
-const choose = () => [h('p', {}, t('shape.lead')), h('div', { class: 'ways' }, Object.entries(WAYS).map(([way, symbol]) => h('a', { class: 'way', href: `#/shape/${way}` }, icon(symbol),
-  h('span', {}, h('strong', {}, t(`shape.${way}`)), h('span', {}, t(`shape.${way}.text`)), h('small', {}, t(`shape.${way}.good`)))))), h('p', { class: 'meta' }, t('shape.switch'))];
+/** Gespeicherte Vorgabenlisten. `loaded` zeigt danach die übernommenen Vorgaben. */
+function presetsCard(signal, loaded) {
+  const box = h('div', { class: 'stack' });
+  async function load(preset) {
+    if (state.wishes.size && !await ask({ title: t('preset.loadTitle'), body: h('p', {}, t('preset.loadBody')), confirm: t('preset.load'), cancel: t('import.cancel'), signal })) return;
+    const wishes = new Map(preset.wishes), { archetype, shadows, letters } = preset;
+    const dice = solve(state.rolled, wishes) ?? solve(state.rolled, wishes, { tries: 1, start: preset.dice }) ?? preset.dice;   // viele genaue Vorgaben gelingen vom Wurf aus nicht immer
+    state = { ...state, dice, wishes, archetype, shadows, letters, quiz: [], step: 0 };
+    emit('notice', { key: 'preset.loaded' });
+    loaded();
+  }
+  async function remove(preset) {
+    await deletePreset(preset.id);
+    emit('notice', { key: 'preset.deleted', action: 'figure.undo', run: act(() => putPresets([preset])) });
+  }
+  const paint = act(async () => {
+    const presets = await listPresets();
+    if (signal.aborted) return;
+    box.replaceChildren(h('p', { class: 'meta' }, t('preset.hint')), presets.length ? h('ul', { class: 'plain' }, presets.map(p => h('li', { class: 'row' },
+      h('span', {}, p.name, h('small', {}, `${count('preset.size', p.wishes.length)} · ${formatDate(p.createdAt)}`)),
+      h('m3e-button', { variant: 'outlined', 'aria-label': t('preset.loadFor', { name: p.name }), onclick: act(() => load(p)) }, t('preset.load')),
+      h('m3e-icon-button', { 'aria-label': t('preset.deleteFor', { name: p.name }), onclick: act(() => remove(p)) }, icon('x'))))) : h('p', {}, t('preset.none')));
+  });
+  paint();
+  signal.addEventListener('abort', on('db:presets', paint), { once: true });
+  return card(t('preset.title'), box);
+}
+
+async function storePreset(signal) {
+  const input = h('input', { id: 'preset', maxlength: NAME_MAX, autocomplete: 'off', autofocus: true, value: state.archetype ?? '' });
+  const ok = await ask({ title: t('preset.save'), confirm: t('figure.save'), cancel: t('import.cancel'), signal,
+    body: h('m3e-form-field', {}, h('label', { slot: 'label', for: 'preset' }, t('preset.name')), input) });
+  if (!ok || !input.value.trim()) return;
+  await savePreset(input.value.trim(), state);
+  keepStorage();
+  emit('notice', { key: 'preset.saved' });
+}
+
+const choose = signal => [h('p', {}, t('shape.lead')), h('div', { class: 'ways' }, Object.entries(WAYS).map(([way, symbol]) => h('a', { class: 'way', href: `#/shape/${way}` }, icon(symbol),
+  h('span', {}, h('strong', {}, t(`shape.${way}`)), h('span', {}, t(`shape.${way}.text`)), h('small', {}, t(`shape.${way}.good`)))))), h('p', { class: 'meta' }, t('shape.switch')), presetsCard(signal, () => { location.hash = '#/shape/kit'; })];
 
 export function renderShape(main, signal, { param, setTitle }) {
   if (!state) reset();
-  if (!Object.hasOwn(WAYS, param)) return main.append(...choose());
+  if (!Object.hasOwn(WAYS, param)) return main.append(...choose(signal));
   setTitle(t(`shape.${param}`));
   const result = effectsCard(), way = { kit, mixer, quiz }[param](() => paint(), signal);
-  const paint = () => { way.update(); result.update(); };
+  const keep = button(t('preset.save'), () => storePreset(signal));
+  const paint = () => { way.update(); result.update(); keep.disabled = !state.wishes.size; };
+  const rebuild = () => { main.replaceChildren(); renderShape(main, signal, { param, setTitle }); };
 
   const name = h('input', { id: 'name', maxlength: NAME_MAX, autocomplete: 'off', value: state.name, oninput: () => { state.name = name.value; } });
   const save = h('m3e-button', { variant: 'filled', type: 'submit' }, t('shape.save'));
@@ -283,14 +324,14 @@ export function renderShape(main, signal, { param, setTitle }) {
     const { rolled, name: kept, area } = state;
     reset();
     state = { ...state, rolled, dice: rolled, name: kept, area };
-    main.replaceChildren();
-    renderShape(main, signal, { param, setTitle });
+    rebuild();
   };
   const form = h('form', { onsubmit: e => { e.preventDefault(); submit(); } }, card(t('shape.finish'),
       h('m3e-form-field', {}, h('label', { slot: 'label', for: 'name' }, t('create.name')), name),
-      h('div', { class: 'actions' }, save, button(t('shape.reroll'), reroll), button(t('shape.clear'), clear, 'text'))));
+      h('div', { class: 'actions' }, save, button(t('shape.reroll'), reroll), keep, button(t('shape.clear'), clear, 'text'))));
+  const presets = presetsCard(signal, rebuild);
   // Unter den Fragen ist Platz. Die Reglerlisten der anderen Wege sind lang, dort steht das Speichern oben neben ihnen
   if (param === 'quiz') way.views.at(-1).append(form);
-  main.append(h('a', { href: '#/shape' }, t('shape.back')), h('div', { class: 'shape' }, way.views, param === 'quiz' ? result.view : h('div', { class: 'column' }, form, result.view)));
+  main.append(h('a', { href: '#/shape' }, t('shape.back')), h('div', { class: 'shape' }, way.views, h('div', { class: 'column' }, param !== 'quiz' && form, result.view, presets)));
   paint();
 }
