@@ -8,7 +8,7 @@ import { act, card } from '../parts.js';
 
 const size = ids => [count('size.instruments', ids.length), count('size.traits', traitsOf(method, ids).length), count('size.dice', fieldsOf(method, ids).length)].join(' · ');
 
-function option(control, label, hint) {
+export function option(control, label, hint) {
   control.setAttribute('aria-label', `${label}, ${hint}`);   // das umschließende label reicht bei eigenen Elementen nicht überall
   return h('label', { class: 'option' }, control, h('span', {}, label, h('small', {}, hint)));
 }

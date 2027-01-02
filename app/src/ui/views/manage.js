@@ -1,4 +1,5 @@
 // Gespeicherte Figuren, Sicherung als Datei, Papierkorb und frühere Stände.
+import { listPresets } from '../../application/presets.js';
 import { emptyTrash, listBackups, listCharacters, restoreBackup } from '../../application/characters.js';
 import { applyImport, backupState, FILE_MAX, parseFile, planImport, saveFile } from '../../application/transfer.js';
 import { emit, on } from '../../core/events.js';
@@ -14,17 +15,18 @@ import { fileName } from './figure.js';
 const PAGE = 50;   // so viele Figuren oder Stände auf einmal
 
 /** Zeigt, was übernommen würde, und schreibt erst nach der Bestätigung. */
-async function importList(list, signal) {
-  const plan = await planImport(list), names = characters => characters.map(c => c.name).join(', ');
+async function importList(list, signal, presets) {
+  const plan = await planImport(list, presets), names = characters => characters.map(c => c.name).join(', ');
   const compare = c => t('import.compare', { name: c.name, here: formatDate(plan.stored.get(c.id).changedAt), file: formatDate(c.changedAt) });
   if (signal.aborted) return;
-  const replace = h('m3e-checkbox'), usable = plan.added.length + plan.different.length > 0;
+  const replace = h('m3e-checkbox'), usable = plan.added.length + plan.different.length + plan.lists.length > 0;
   const ok = await ask({
     title: t(usable ? 'import.title' : 'import.nothing'), confirm: usable && t('import.apply'), cancel: t(usable ? 'import.cancel' : 'app.close'), signal,
     body: [
       plan.added.length > 0 && h('p', {}, t('import.added', { names: names(plan.added) })),
       plan.different.length > 0 && h('p', {}, t('import.different')), plan.different.length > 0 && h('ul', {}, plan.different.map(c => h('li', {}, compare(c)))),
       plan.same.length > 0 && h('p', {}, t('import.same', { names: names(plan.same) })),
+      plan.lists.length > 0 && h('p', {}, t('import.lists', { names: names(plan.lists) })),
       ...plan.skipped.map(s => h('p', {}, t('import.skipped', { name: s.name || t('import.unnamed'), reason: t(s.key) }))),
       plan.different.length > 0 && h('label', { class: 'option' }, replace, h('span', {}, t('import.replace'))),
     ],
@@ -38,7 +40,7 @@ async function importList(list, signal) {
 export async function renderManage(main, signal) {
   const figures = h('div', { class: 'stack' }), saved = h('p', { role: 'status' }), storage = h('p', { class: 'meta' }), bin = h('div', { class: 'stack' }), history = h('div', { class: 'stack' });
   const open = new Set();
-  let characters = [], shown = PAGE, listed = PAGE;
+  let characters = [], presets = [], shown = PAGE, listed = PAGE;
   const query = h('input', { slot: 'input', type: 'search', placeholder: t('manage.search'), 'aria-label': t('manage.search'), autocomplete: 'off' });
   const search = h('m3e-search-bar', { clearable: true, 'clear-label': t('manage.searchClear') }, h('span', { slot: 'leading' }, icon('search')), query), found = h('p', { class: 'meta', role: 'status' });
   const paintFigures = () => {
@@ -73,13 +75,12 @@ export async function renderManage(main, signal) {
   }
 
   async function paint() {
-    const [list, { trash, states, total }, migrations, { persisted, usage }] = await Promise.all([listCharacters(), listBackups(shown), readMigrationBackups(), storageState()]);
+    const [list, lists, { trash, states, total }, migrations, { persisted, usage }] = await Promise.all([listCharacters(), listPresets(), listBackups(shown), readMigrationBackups(), storageState()]);
     if (signal.aborted) return;
-    characters = list;
-    exportAll.disabled = !list.length;
-    const { at, open: unsaved } = backupState(list);
-    saved.hidden = !list.length;
-    saved.textContent = `${at ? t('manage.savedAt', { date: formatDate(at) }) : t('manage.savedNever')} ${unsaved ? count('manage.unsaved', unsaved) : t('manage.allSaved')}`;
+    [characters, presets] = [list, lists];
+    exportAll.disabled = saved.hidden = !list.length && !lists.length;
+    const { at, open: unsaved, lists: unsavedLists } = backupState(list, lists);
+    saved.textContent = `${at ? t('manage.savedAt', { date: formatDate(at) }) : t('manage.savedNever')} ${[unsaved && count('manage.unsaved', unsaved), unsavedLists && count('manage.unsavedLists', unsavedLists)].filter(Boolean).join(' ') || t('manage.allSaved')}`;
     storage.textContent = [t(`manage.storage.${persisted ?? 'unknown'}`), usage > 0 && t('manage.usage', { n: (usage / 1e6).toLocaleString('de', { maximumFractionDigits: 1 }) })].filter(Boolean).join(' ');
     const copies = migrations.filter(m => m.data.characters?.length).map(m => ({
       at: m.at, name: t('manage.migration'), text: count('size.characters', m.data.characters.length), run: () => importList(m.data.characters.map(([, c]) => c), signal),
@@ -94,12 +95,13 @@ export async function renderManage(main, signal) {
     });
   }
 
-  const exportAll = button(t('manage.exportAll'), () => { saveFile(characters, fileName('alle-figuren')); return paint(); }, 'tonal');
+  const exportAll = button(t('manage.exportAll'), () => { saveFile(characters, fileName('alle-figuren'), presets); return paint(); }, 'tonal');
   const readFile = async () => {
     const file = await pickFile('.json,application/json');
     if (!file) return;
     if (file.size > FILE_MAX) fail('error.import.size', file.size);
-    await importList(parseFile(await file.text()), signal);
+    const data = parseFile(await file.text());
+    await importList(data.characters, signal, data.presets);
   };
   await paint();
   if (signal.aborted) return;
@@ -108,5 +110,6 @@ export async function renderManage(main, signal) {
     card(t('manage.backup'), h('p', {}, t('manage.backupHint')), h('div', { class: 'actions' }, exportAll, button(t('manage.import'), readFile)), storage),
     card(t('manage.trash'), bin),
     card(t('manage.history'), history)));
-  signal.addEventListener('abort', on('db:characters', act(paint)));
+  const stop = ['characters', 'presets'].map(name => on(`db:${name}`, act(paint)));
+  signal.addEventListener('abort', () => stop.forEach(fn => fn()));
 }
