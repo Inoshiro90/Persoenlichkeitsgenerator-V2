@@ -1,4 +1,4 @@
-import { generateCharacter, NAME_MAX, saveNewCharacter } from '../../application/characters.js';
+import { generateCharacter, NAME_MAX, saveNewCharacter, settleCharacter } from '../../application/characters.js';
 import { capitalize, count, t } from '../../core/text.js';
 import { fieldsOf, traitsOf } from '../../domain/engine.js';
 import { currentMethod as method } from '../../domain/methods.js';
@@ -38,7 +38,7 @@ export function renderCreate(main) {
     if (roll.disabled) return;
     roll.disabled = true;   // ein Doppelklick würfelt nur eine Figur
     try {
-      const character = generateCharacter(name.value.trim(), chosen());
+      const character = settleCharacter(generateCharacter(name.value.trim(), chosen()));
       await saveNewCharacter(character);
       keepStorage();
       location.hash = `#/figure/${character.id}`;
@@ -46,6 +46,6 @@ export function renderCreate(main) {
   });
   main.append(h('form', { onsubmit: e => { e.preventDefault(); submit(); } }, card(t('create.title'),
     h('m3e-form-field', {}, h('label', { slot: 'label', for: 'name' }, t('create.name')), name),
-    h('h3', {}, t('create.scope')), scopes, custom, roll, h('p', { class: 'meta' }, t('create.hint'), ' ', h('a', { href: '#/about' }, t('about.link'))))),
+    h('h3', {}, t('create.scope')), scopes, custom, roll, h('p', { class: 'meta' }, t('create.settle')), h('p', { class: 'meta' }, t('create.hint'), ' ', h('a', { href: '#/about' }, t('about.link'))))),
     card(t('shape.open'), h('p', {}, t('shape.intro')), h('m3e-button', { variant: 'tonal', href: '#/shape' }, t('shape.open'))));
 }

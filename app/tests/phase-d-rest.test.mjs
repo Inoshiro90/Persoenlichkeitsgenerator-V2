@@ -2,10 +2,11 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
-import { adjustCharacter, calculateCharacter, checkCharacter, extendCharacter, generateCharacter, resetCharacter, upgradeCharacter } from '../src/application/characters.js';
+import { adjustCharacter, calculateCharacter, checkCharacter, extendCharacter, generateCharacter, resetCharacter, settleCharacter, upgradeCharacter } from '../src/application/characters.js';
 import { changeNarrative, narrativeEntries } from '../src/application/narrative.js';
 import { checkPreset } from '../src/application/presets.js';
 import { calculate, fieldsOf, lockedFields, ownFields, rollDice } from '../src/domain/engine.js';
+import { clash } from '../src/domain/clashes.js';
 import { chooseSentences, currentMethod as method, getMethod } from '../src/domain/methods.js';
 import { LEVELS } from '../src/domain/shape.js';
 import { audit, base, dialog, open, press, stored, tab, unfold } from './browser.mjs';
@@ -26,6 +27,20 @@ test('Bereiche hinzufügen: alles Vorhandene bleibt, nur fehlende Würfel sind n
     assert.deepEqual(new Set([...rolled, ...Object.keys(figure.dice)]), new Set(fieldsOf(method, full)));
     assert.equal(rolled.length + Object.keys(figure.dice).length, method.fields.length);
   }
+});
+
+test('Ausgleichen: deutlich weniger Widersprüche mit wenigen Würfeln, der Wurf bleibt erhalten, Sperren gelten', () => {
+  const clashes = ({ results }) => { const all = Object.entries(results); return all.flatMap(([a, x], n) => all.slice(n + 1).filter(([b, y]) => clash(a, x.level, b, y.level))).length; };
+  let before = 0, after = 0, dice = 0;
+  for (let n = 0; n < 20; n++) {
+    const figure = { ...generateCharacter('Mira', full), locks: ['H1', 'KU1'] }, next = settleCharacter(figure), locked = lockedFields(method, figure.locks);
+    assert.deepEqual(checkCharacter(next), next);
+    assert.deepEqual({ ...next.dice, ...next.origin }, figure.dice);
+    assert.ok(Object.keys(next.origin).every(f => !locked.has(f)));
+    assert.deepEqual(settleCharacter(figure).dice, next.dice, 'gleicher Wurf, gleiche Figur');
+    before += clashes(figure); after += clashes(next); dice += Object.keys(next.origin).length;
+  }
+  assert.ok(after < before / 2 && dice < 20 * 20, `${before} ${after} ${dice}`);
 });
 
 test('Stufe anpassen: trifft jede Stufe, hält Sperren ein, Zurückstellen ergibt genau den Wurf', () => {
@@ -53,7 +68,7 @@ test('Umstellen auf Methode 2: nur die Moral ändert sich, bearbeitete Texte und
     const answer = narrativeEntries(figure).find(e => /^T-M\d/.test(e.id));
     if (answer) figure = { ...figure, narrative: changeNarrative(figure.narrative, 'edit', { ...answer, text: 'Mein Text' }), pins: { belief: answer.id }, locks: [answer.trait] };
     const { next, rolled, renewed } = upgradeCharacter(figure), checked = checkCharacter(next);
-    assert.deepEqual([checked.methodVersion, checked.narrative.version], [2, 26]);
+    assert.deepEqual([checked.methodVersion, checked.narrative.version], [2, 28]);
     assert.deepEqual(renewed, instruments.includes(4) ? ['M1', 'M2', 'M3', 'M4', 'M5', 'M6'] : []);
     for (const [id, result] of Object.entries(figure.results)) if (!/^M\d$/.test(id)) assert.deepEqual([checked.results[id], checked.sentences[id]], [result, figure.sentences[id]]);
     for (const [field, value] of Object.entries(checked.dice)) assert.ok(rolled.includes(field) || figure.dice[field] === value);

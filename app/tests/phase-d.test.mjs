@@ -163,7 +163,7 @@ for (const [device, width, height, colorScheme] of [['smartphone', 360, 740, 'da
     assert.deepEqual([character.name, character.results.H1.level, Object.keys(character.results).length], ['Mira', -3, 191]);
     assert.ok(character.results.KM1.level >= 2, 'Archetyp blieb beim Wechsel erhalten');
     await tab(page, 'Eigenschaften');
-    await page.getByText(`${Object.keys(character.origin).length} gezielt geändert`).waitFor();
+    await page.getByText(`${Object.keys(character.origin).length} nach dem Wurf geändert`).waitFor();
 
     await page.goto(`${base}#/shape/kit`);
     await page.getByText('Noch keine. Wähle').waitFor();
@@ -186,5 +186,5 @@ test('Bei den Würfeln einer Eigenschaft steht, was zuerst gewürfelt war', asyn
   await page.goto(`${base}#/figure/${id}/traits`);
   await unfold(page, 'Das Temperament');
   await page.getByText('Würfel zu Aufrichtigkeit').click();
-  await page.getByText('Augenzahl 5, gezielt geändert, gewürfelt war 2').waitFor();
+  await page.getByText('Augenzahl 5, nach dem Wurf geändert, gewürfelt war 2').waitFor();
 });

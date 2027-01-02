@@ -1,5 +1,10 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.21.0', date: '02.01.2027', points: [
+    'Neue Figuren sind stimmiger: Nach dem Wurf ändert die App einige Würfel, bei einer vollständigen Figur etwa 8 von 164. Im Durchschnitt bleiben dadurch ungefähr 5 statt 24 Widersprüche. Was gewürfelt war, steht weiter bei jedem Würfel.',
+    'Erzähltexte, die sich widersprechen, erscheinen nicht mehr zusammen. Vorhandene Figuren behalten ihre Auswahl, bis du die neuen Erzählregeln übernimmst.',
+    'Vorhandene Figuren behalten alle Würfel. Auch gezielt geformte Figuren und später hinzugefügte Bereiche werden nicht ausgeglichen.',
+  ] },
   { version: '0.20.1', date: '02.01.2027', points: [
     '65 Sätze sagen nur noch etwas über ihre eigene Eigenschaft und greifen keiner anderen vor. Das Weltbild behauptet zum Beispiel nicht mehr, dass die Figur schnell aufgibt oder sich öffentlich beschwert.',
     'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
