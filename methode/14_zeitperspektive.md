@@ -40,7 +40,7 @@
    - stark: Auch wenn mich andere gut behandeln, leide ich noch unter alten Kränkungen.
 3. Ich sehe mich als jemanden, den schmerzhafte Erfahrungen geprägt haben.
    - leicht: Wenn ich beschäftigt bin, vergesse ich sie jedoch für eine Weile.
-   - moderat: Sie machen mich häufig misstrauisch gegen andere.
+   - moderat: Häufig überlege ich, was ich damals hätte anders machen sollen.
    - stark: Auch nach vielen Jahren quälen sie mich noch täglich.
 4. Ich sehe mich als jemanden, der früher oft abgelehnt wurde.
    - leicht: Einige Leute waren trotzdem gut zu mir.
@@ -52,7 +52,7 @@
    - stark: Auch wenn andere mir verzeihen, kann ich es selbst nicht.
 6. Ich sehe mich als jemanden, dessen Erwartungen sich selten erfüllen.
    - leicht: Ab und zu erlebe ich jedoch eine gute Überraschung.
-   - moderat: Weil ich so oft enttäuscht wurde, hoffe ich im Allgemeinen auf wenig.
+   - moderat: Meistens denke ich dann an frühere Enttäuschungen zurück.
    - stark: Auch wenn ich mir große Mühe gebe, rechne ich mit einem Misserfolg.
 7. Ich bin jemand, der unangenehme Erinnerungen an die Jugend hat.
    - leicht: Einige schöne Tage habe ich trotzdem nicht vergessen.

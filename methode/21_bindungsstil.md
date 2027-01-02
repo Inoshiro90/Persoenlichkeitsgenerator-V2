@@ -323,7 +323,7 @@
 16. Ich verlasse mich gern und ohne Sorge auf einen Partner.
    - leicht: Dass auch er Fehler macht, weiß ich allerdings.
    - moderat: Ob er die Wahrheit sagt, prüfe ich selten nach.
-   - stark: Auch wenn er mich einmal enttäuscht hat, zweifle ich nicht an ihm.
+   - stark: Auch in schweren Zeiten suche ich Hilfe zuerst bei ihm.
 17. Wenn ich ganz nah bei jemandem bin, den ich liebe, fühle ich mich geborgen.
    - leicht: Nach einer Weile wird mir das jedoch manchmal zu warm.
    - moderat: Gewöhnlich denke ich dann, dass mir wenig Schlimmes passieren kann.

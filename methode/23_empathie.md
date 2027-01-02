@@ -277,7 +277,7 @@
    - stark: Auch wenn ich hungrig bin, läuft mir dabei kein Wasser im Mund zusammen.
 4. Wenn ich fröhliche Leute sehe, bleibt mein Gesicht ernst.
    - leicht: Bei guten Freunden lächle ich trotzdem ein wenig.
-   - moderat: Ich stehe meistens ruhig da, während andere tanzen und lachen.
+   - moderat: Von ihrem Lachen lasse ich mich nur selten anstecken.
    - stark: Auch wenn sie mich umarmen, verziehe ich keine Miene.
 5. Wenn mich Kinder anlächeln, bleibe ich ernst.
    - leicht: Wenn eines direkt vor mir steht, grinse ich jedoch kurz.

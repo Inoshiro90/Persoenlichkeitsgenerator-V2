@@ -1,5 +1,9 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.20.1', date: '02.01.2027', points: [
+    '65 Sätze sagen nur noch etwas über ihre eigene Eigenschaft und greifen keiner anderen vor. Das Weltbild behauptet zum Beispiel nicht mehr, dass die Figur schnell aufgibt oder sich öffentlich beschwert.',
+    'Die Adjektive bleiben gleich. Vorhandene Figuren behalten ihre Würfel und zeigen die neuen Texte sofort.',
+  ] },
   { version: '0.20.0', date: '02.01.2027', points: [
     'Bereiche hinzufügen: Eine vorhandene Figur bekommt weitere Bereiche, zum Beispiel wird aus einer schnellen eine vollständige. Alles, was sie schon hat, bleibt gleich.',
     'Stufe anpassen: Neben jeder Eigenschaft öffnet der Knopf mit den Reglern alle sechs Stufen. Die App ändert möglichst wenige Würfel und zeigt vorher, was sich sonst noch ändert. Der Wurf bleibt gespeichert und lässt sich zurückholen.',

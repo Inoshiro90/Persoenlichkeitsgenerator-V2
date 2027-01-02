@@ -128,7 +128,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch wenn die Zeit knapp wird, mache ich damit weiter.
 10. Ich erledige zuerst andere Dinge und kümmere mich erst danach um ein Problem.
    - leicht: Wenn es gefährlich wird, ändert sich das jedoch.
-   - moderat: Unfertige Aufgaben stören mich dabei nur selten.
+   - moderat: Meistens hoffe ich, dass es von selbst verschwindet.
    - stark: Auch wenn schon ein Schaden entstanden ist, beeile ich mich nicht.
 11. Wenn ich ein Problem lösen sollte, lasse ich mich gern ablenken.
    - leicht: Sobald ich fast fertig bin, mache ich allerdings weiter.
@@ -150,7 +150,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 1. Ich frage jemanden um Rat, wenn ich bei Schwierigkeiten nicht weiterweiß.
    - leicht: Entscheiden möchte ich am Ende jedoch selbst.
    - moderat: Zwei Meinungen sind mir im Allgemeinen lieber als eine.
-   - stark: Auch in kleinen Dingen traue ich mir allein wenig zu.
+   - stark: Auch bei kleinen Problemen möchte ich zuerst hören, was andere dazu sagen.
 2. Bei Schwierigkeiten rede ich mit jemandem, um mehr über die Lage herauszufinden.
    - leicht: Auf bloße Gerüchte gebe ich dabei allerdings wenig.
    - moderat: Für gewöhnlich erzähle ich dann, was ich selbst schon weiß.
@@ -260,7 +260,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch wenn es sinnlos erscheint, kämpfe ich weiter dagegen.
 3. Nach einem Unglück ärgere ich mich noch lange über das, was passiert ist.
    - leicht: Wenn es niemandem geschadet hat, vergesse ich es allerdings schneller.
-   - moderat: Normalerweise suche ich nach dem Schuldigen und stelle ihn zur Rede.
+   - moderat: Normalerweise frage ich mich, warum es dazu kommen musste.
    - stark: Auch Jahre später fordere ich, dass es wiedergutgemacht wird.
 4. Gegen etwas Schlimmes kämpfe ich an, auch wenn es längst geschehen ist.
    - leicht: Kleine Ärgernisse nehme ich nach kurzer Zeit jedoch hin.
@@ -384,7 +384,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Wenn ich eine schlechte Nachricht bekomme, greife ich für gewöhnlich gleich zum Becher.
    - stark: Auch wenn mir schon schwindlig ist, mache ich damit weiter.
 4. Alkohol oder andere Rauschmittel helfen mir, schwere Zeiten zu überstehen.
-   - leicht: Mit Freunden zu reden, hilft mir allerdings auch.
+   - leicht: Wenn ich arbeiten muss, trinke ich allerdings weniger.
    - moderat: Für solche Tage habe ich meistens einen Vorrat.
    - stark: Selbst wenn ich davon müde und benommen werde, verzichte ich nicht darauf.
 

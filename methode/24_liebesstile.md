@@ -53,7 +53,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch wenn uns vieles trennt, bin ich davon überzeugt.
 5. Meine Liebe zu jemandem wird ziemlich schnell sehr stark.
    - leicht: Einen Heiratsantrag mache ich jedoch erst nach einiger Zeit.
-   - moderat: In der Regel gestehe ich ihm meine Gefühle schon nach wenigen Tagen.
+   - moderat: In der Regel vermisse ich ihn schon nach wenigen Tagen.
    - stark: Auch wenn ich ihn kaum kenne, würde ich für ihn weit wegziehen.
 6. Jemand, den ich liebe, und ich verstehen einander wirklich.
    - leicht: Manchmal sind wir trotzdem nicht der gleichen Meinung.

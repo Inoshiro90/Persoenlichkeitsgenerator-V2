@@ -49,7 +49,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch wenn ich selbst unglücklich bin, sorge ich zuerst für ihn.
 4. Leute mit einem schweren Schicksal haben Mitgefühl verdient.
    - leicht: Tun sie anderen etwas Böses an, sind sie dafür trotzdem verantwortlich.
-   - moderat: Höre ich eine traurige Geschichte, kommen mir gewöhnlich die Tränen.
+   - moderat: Höre ich eine traurige Geschichte, denke ich gewöhnlich noch lange daran.
    - stark: Selbst einen grausamen Mörder würde ich trösten, wenn er weint.
 5. Man sollte Leute trösten, denen es gerade schlecht geht.
    - leicht: Möchte jemand lieber allein sein, sollte man das allerdings respektieren.
@@ -177,11 +177,11 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch meine eigenen Kinder kommen für mich erst danach.
 4. Wird man dazu aufgefordert, sollte man seine Heimat verteidigen.
    - leicht: Bei einem Überfall auf ein friedliches Land muss jedoch niemand mitmachen.
-   - moderat: Wird sie angegriffen, melde ich mich für gewöhnlich freiwillig zum Kampf.
+   - moderat: Wer dazu bereit ist, den bewundere ich für gewöhnlich.
    - stark: Auch wenn ich dabei mein Leben verlieren könnte, gehe ich mit Freude.
 5. Besiegt jemand aus der eigenen Gemeinschaft einen Fremden in einem Wettkampf, darf man darauf stolz sein.
    - leicht: Dem Verlierer sollte man trotzdem die Hand reichen.
-   - moderat: Gewinnt einer von uns, feiere ich meistens bis spät in die Nacht.
+   - moderat: Gewinnt einer von uns, erzähle ich meistens auch anderen davon.
    - stark: Auch wenn es nur um ein kleines Spiel geht, juble ich tagelang.
 6. Eine Mannschaft ist stark, wenn ihre Mitglieder einander treu sind.
    - leicht: Ihre Aufgaben müssen sie allerdings auch beherrschen.
@@ -234,7 +234,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 2. Traditionen sind wertvoll, weil sie in einer Gemeinschaft für Ordnung sorgen.
    - leicht: Einige davon passen allerdings nicht mehr in unsere Zeit.
    - moderat: Bei einem Fest halte ich mich meistens genau an den vorgeschriebenen Ablauf.
-   - stark: Auch wenn es demütigend aussieht, werfe ich mich dafür auf den Boden.
+   - stark: Auch wenn ein Brauch mühsam ist, lasse ich ihn nicht weg.
 3. Kinder sollten ihren Eltern gehorchen.
    - leicht: Verlangen diese etwas Schlimmes, gilt das jedoch nicht.
    - moderat: Widerspricht jemand seinem Vater oder seiner Mutter, halte ich das üblicherweise für falsch.
@@ -340,7 +340,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch was andere beschämend finden, probiere ich aus, wenn es den Beteiligten gefällt.
 5. Bei einem Heilmittel zählt nur die Wirkung, egal ob es künstlich oder natürlich ist.
    - leicht: Kenne ich eines nicht, frage ich trotzdem zuerst, woraus es besteht.
-   - moderat: Ist eine Speise auf den Boden gefallen, esse ich sie meistens trotzdem.
+   - moderat: Meistens will ich nur wissen, wie schnell es hilft.
    - stark: Auch etwas, wovor sich andere ekeln, würde ich dafür schlucken.
 6. Es ist Zeitverschwendung, bis zur Ehe mit der körperlichen Liebe zu warten.
    - leicht: Ein wenig kennenlernen sollte man sich vorher allerdings.

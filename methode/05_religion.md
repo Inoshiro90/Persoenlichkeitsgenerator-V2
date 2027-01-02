@@ -151,7 +151,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Wenn er vorbei ist, bleibe ich normalerweise noch lange und rede mit den Leuten.
    - stark: Auch wenn die anderen etwas ganz anderes glauben, gehe ich wegen der Gesellschaft hin.
 2. Ein Gottesdienst ist hauptsächlich dazu da, Zeit mit Freunden zu verbringen.
-   - leicht: An hohen Feiertagen ist mir trotzdem auch die Andacht wichtig.
+   - leicht: Bei der Predigt höre ich trotzdem höflich zu.
    - moderat: Am besten gefällt mir dabei meistens das gemeinsame Singen.
    - stark: Selbst an einem heiligen Tag bleibe ich zu Hause, wenn sie nicht da sind.
 3. Bekannte zu sehen, ist der wichtigste Grund, zum Gottesdienst zu gehen.

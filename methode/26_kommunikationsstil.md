@@ -286,7 +286,7 @@
    - stark: Auch wenn die Frage einfach ist, passt meine Erwiderung nicht dazu.
 10. Es ist mir gleichgültig, welche Worte ich benutze.
    - leicht: Beleidigungen vermeide ich trotzdem, so gut ich kann.
-   - moderat: Meistens rede ich viel länger, als nötig wäre.
+   - moderat: Meistens sage ich einfach das Erste, was mir einfällt.
    - stark: Auch wenn mich andere nicht verstehen, suche ich nach keinen besseren.
 11. Wenn ich mich unterhalte, geht es oft um unwichtige Dinge.
    - leicht: Mit guten Freunden rede ich jedoch auch über ernste Themen.

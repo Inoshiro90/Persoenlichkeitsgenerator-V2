@@ -23,7 +23,7 @@
 
 1. Ich komme mit den meisten Leuten aus.
    - leicht: Einigen wenigen gehe ich trotzdem aus dem Weg.
-   - moderat: Ich streite selten, weil ich anderen gute Absichten zutraue.
+   - moderat: Über andere sage ich meistens etwas Gutes.
    - stark: Auch wenn jemand unfreundlich zu mir ist, halte ich ihn für gutmütig.
 2. Ich sage gern etwas Freundliches über andere Leute.
    - leicht: Bei einer grausamen Person fällt es mir allerdings schwer.

@@ -1,6 +1,6 @@
 // Die Liste zwischen den Markierungen schreibt tests/make-precache.mjs. Nach jeder Änderung an App-Dateien ausführen.
 // <precache>
-const VERSION = '340101109c88';
+const VERSION = '4a5c2879dfcd';
 const FILES = [
   "./",
   "icons/apple-touch-icon.png",

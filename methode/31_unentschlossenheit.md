@@ -92,7 +92,7 @@
 2. Es fällt mir leicht, Entscheidungen zu treffen.
    - leicht: Wenn viel davon abhängt, lasse ich mir jedoch mehr Zeit.
    - moderat: Auch wenn andere noch zögern, lege ich mich meistens schon fest.
-   - stark: Selbst in einer gefährlichen Lage bestimme ich ohne langes Überlegen, was zu tun ist.
+   - stark: Selbst bei einer schweren Wahl bestimme ich ohne langes Überlegen, was zu tun ist.
 3. Es gefällt mir, wenn ich etwas entscheiden darf.
    - leicht: Nach der Meinung anderer frage ich allerdings vorher.
    - moderat: Wenn eine Gruppe ratlos ist, sage ich gewöhnlich, was wir tun sollen.

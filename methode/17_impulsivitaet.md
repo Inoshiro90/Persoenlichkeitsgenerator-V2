@@ -280,7 +280,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 3. Im Gespräch sage ich oft etwas, ohne darüber nachzudenken.
    - leicht: Ein Geheimnis kann ich jedoch für mich behalten.
    - moderat: Meine Antwort gebe ich meistens, bevor die Frage zu Ende gestellt ist.
-   - stark: Auch vor mächtigen Leuten spreche ich aus, was mir einfällt.
+   - stark: Auch wenn viel davon abhängt, spreche ich aus, was mir einfällt.
 4. Ich handle schnell und überlege erst hinterher.
    - leicht: Bei wertvollen Dingen ist es allerdings umgekehrt.
    - moderat: Eine Anleitung lese ich für gewöhnlich erst, wenn etwas misslungen ist.

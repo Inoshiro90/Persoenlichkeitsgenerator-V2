@@ -52,7 +52,7 @@
    - stark: Auch wenn ich schon viel bestimme, reicht mir das nicht aus.
 3. Ich will bestimmen, was gemacht wird.
    - leicht: Vernünftigen Vorschlägen anderer stimme ich allerdings zu.
-   - moderat: Bei gemeinsamen Beratungen möchte ich meistens am längsten reden.
+   - moderat: Bei gemeinsamen Beratungen möchte ich meistens am Ende selbst entscheiden.
    - stark: Auch wenn mir jemand widerspricht, soll es nach mir gehen.
 4. Ich strebe nach Stellungen, in denen andere auf mich hören.
    - leicht: Jemanden zu betrügen, wäre mir das trotzdem nicht wert.
@@ -587,7 +587,7 @@
 - Mittel, stark: Sorgt sich auch bei kleinem Gerede sehr um den eigenen Ruf.
 
 1. Ich brauche ein Ansehen, das keinen Schaden nimmt.
-   - leicht: Andere anzulügen, wäre mir das jedoch nicht wert.
+   - leicht: Ein harmloses Gerücht stört mich jedoch nicht besonders.
    - moderat: Leute, über die viel Schlechtes geredet wird, meide ich im Allgemeinen.
    - stark: Auch nachts denke ich daran, was andere über mich sagen könnten.
 2. Ich brauche die Gewissheit, dass niemand schlecht über mich redet.

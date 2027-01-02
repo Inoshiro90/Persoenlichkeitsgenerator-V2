@@ -182,7 +182,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Selbst bei wichtigen Entscheidungen ist mir das zu anstrengend.
 3. Wenn ich Spaß haben will, tue ich etwas, wobei mein Kopf ausruhen kann.
    - leicht: Ein kleines Rätsel gefällt mir zwischendurch trotzdem.
-   - moderat: Meistens fange ich einfach mit etwas an, ohne an die Folgen zu denken.
+   - moderat: Anspruchsvolle Gespräche und Aufgaben sind mir dann meistens zu viel.
    - stark: Auch wenn ich stundenlang nur dasitze, langweile ich mich nicht.
 4. Lange und angestrengt nachzudenken, macht mich unzufrieden.
    - leicht: Wenn ich dadurch etwas Nützliches herausfinde, freue ich mich allerdings.

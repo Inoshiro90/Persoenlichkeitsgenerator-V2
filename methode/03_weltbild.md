@@ -132,7 +132,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch nach vielen glücklichen Jahren rechne ich nur noch mit Leid.
 5. An den meisten Orten findet man etwas Schlechtes.
    - leicht: Sucht man lange genug, entdeckt man jedoch auch Gutes.
-   - moderat: Ist jemand freundlich zu mir, vermute ich meistens, dass er etwas von mir will.
+   - moderat: Komme ich irgendwo neu an, fällt mir meistens zuerst auf, was mich stört.
    - stark: Auch wenn mir jemand etwas Schönes zeigen will, bemerke ich nur die Mängel.
 6. Eine andere Welt wäre besser als diese.
    - leicht: Einige Orte und Leute würde ich hier allerdings vermissen.
@@ -229,7 +229,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 1. Das Leben ist ein brutaler Kampf, in dem man viel tun muss, um zu überleben.
    - leicht: Einigen wenigen Leuten vertraue ich trotzdem ein wenig.
    - moderat: Treffe ich jemanden, frage ich mich in der Regel, ob er mich besiegen könnte.
-   - stark: Selbst wenn ich kaum noch stehen kann, gebe ich nicht nach.
+   - stark: Auch von einem Freund erwarte ich, dass er zuerst an sich denkt.
 2. Lebewesen kämpfen gnadenlos gegeneinander, vom kleinsten bis zum größten.
    - leicht: Manchmal lohnt es sich allerdings, sich mit jemandem zu verbünden.
    - moderat: Bin ich verletzt oder müde, lasse ich es mir meistens nicht anmerken.
@@ -522,7 +522,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 4. Schönheit gibt es überall, egal wohin man sieht.
    - leicht: An manchen Tagen muss ich jedoch etwas länger danach suchen.
    - moderat: Fällt mir etwas Hübsches auf, zeige ich es meistens auch anderen.
-   - stark: Auch an einem trüben Tag macht sie mich so glücklich, dass ich singe.
+   - stark: Auch in einer öden Gegend entdecke ich sie nach kurzer Zeit.
 5. Fast jeder Ort auf der Welt hat etwas Schönes.
    - leicht: Was ich schon oft betrachtet habe, begeistert mich allerdings etwas weniger.
    - moderat: Im Allgemeinen bleibe ich unterwegs kurz stehen, um es zu bewundern.
@@ -600,7 +600,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch vor einem gedeckten Tisch denke ich an den nächsten Hunger.
 4. Das meiste in dieser armen Welt ist unbrauchbar.
    - leicht: Ist man geschickt, entdeckt man trotzdem manchmal etwas Nützliches.
-   - moderat: Von Dingen, die ich besitze, gebe ich nur selten etwas her.
+   - moderat: Auf einem Markt finde ich meistens kaum etwas, das ich haben möchte.
    - stark: Auch wenn etwas wertvoll aussieht, rechne ich damit, dass es bald weg ist.
 
 #### W11 Entdeckenswert
@@ -697,7 +697,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 4. Das meiste, was in der Welt geschieht, wird zu Recht bald vergessen.
    - leicht: Einzelne Ereignisse bewegen mich trotzdem für lange Zeit.
    - moderat: Feiern oder betrauern andere etwas Großes, verstehe ich meistens nicht, warum.
-   - stark: Auch in meinem eigenen Leben sehe ich keinen höheren Sinn.
+   - stark: Auch berühmte Taten und Entdeckungen halte ich für bedeutungslos.
 
 #### W13 Verbesserbar
 
@@ -721,7 +721,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch aus einem großen Unglück kann noch etwas Großartiges werden.
 4. Man kann im Leben fast alles deutlich verbessern.
    - leicht: Perfekt muss es für mich danach trotzdem nicht sein.
-   - moderat: Finde ich etwas in schlechtem Zustand, repariere ich es meistens.
+   - moderat: Bei einem Problem glaube ich meistens, dass es eine Lösung gibt.
    - stark: Auch das Altern könnte man mit genug Anstrengung besiegen.
 5. Fast jede Situation kann man auf irgendeine Weise verbessern.
    - leicht: Ich brauche allerdings manchmal lange, bis ich eine Lösung finde.
@@ -736,7 +736,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 1. Die meisten Situationen bleiben so schlecht, wie sie sind.
    - leicht: Einen Versuch ist es mir manchmal trotzdem wert.
-   - moderat: Gewöhnlich gebe ich nach dem ersten Misserfolg auf.
+   - moderat: Von neuen Vorschlägen erwarte ich gewöhnlich nur wenig.
    - stark: Auch wenn andere einen Erfolg melden, glaube ich nicht, dass sich etwas verbessert hat.
 2. Auch wenn man sich sehr bemüht, bleibt die Welt um einen herum gleich.
    - leicht: Bei kleinen Dingen erreicht man jedoch ab und zu etwas.
@@ -748,11 +748,11 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch einem mächtigen Herrscher traue ich nicht zu, daran etwas zu ändern.
 4. In den meisten Situationen ist die Mühe vergeblich.
    - leicht: Ein wenig versuche ich trotzdem zu tun.
-   - moderat: Meistens höre ich früh auf, um mir unnötige Arbeit zu ersparen.
+   - moderat: Pläne, etwas zu verändern, halte ich meistens für Zeitverschwendung.
    - stark: Auch wenn es um mich selbst geht, rühre ich deshalb keinen Finger.
 5. Im Leben muss man das meiste so lassen, wie es ist.
    - leicht: Über einige Dinge entscheide ich jedoch selbst.
-   - moderat: Stellt sich mir jemand entgegen, gebe ich meistens schnell auf.
+   - moderat: Wenn sich jemand beklagt, rate ich ihm meistens, sich damit abzufinden.
    - stark: Auch wenn mir etwas sehr schadet, versuche ich nicht, es zu ändern.
 
 #### W14 Lustig
@@ -765,7 +765,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 1. An fast allem gibt es etwas Komisches.
    - leicht: Leidet jemand sehr, mache ich darüber allerdings keine Scherze.
-   - moderat: Meistens fällt mir schnell ein Witz ein, egal worum es geht.
+   - moderat: Meistens muss ich schon bei kleinen Missgeschicken schmunzeln.
    - stark: Auch bei einer Beerdigung kichere ich und schneide Grimassen.
 2. Die Welt ist sehr lustig. Wer nicht lacht, sieht nicht genau hin.
    - leicht: Bin ich traurig, finde ich trotzdem nichts komisch.
@@ -812,7 +812,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 - Mittel, stark: Sieht auch in Kleinigkeiten und großem Leid den Willen höherer Mächte.
 
 1. Was in der Welt geschieht, soll genau so geschehen.
-   - leicht: Was ich als Nächstes tue, entscheide ich trotzdem selbst.
+   - leicht: Bei manchen Ereignissen erkenne ich den Grund allerdings nicht.
    - moderat: Passiert ein Unglück, frage ich mich im Allgemeinen, wozu es gut ist.
    - stark: Auch meine kleinsten Schritte hat eine höhere Macht schon vorher festgelegt.
 2. Die Ereignisse auf der Welt haben einen Grund und geschehen mit Absicht.
@@ -948,7 +948,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch wenn direkt vor meinen Füßen etwas passiert, beziehe ich es nicht auf mich.
 2. Was um mich herum geschieht, würde auch ohne mich geschehen.
    - leicht: Ab und zu greife ich jedoch selbst ein.
-   - moderat: Gewöhnlich sehe ich anderen nur zu, statt mitzumachen.
+   - moderat: Passiert etwas Seltsames, denke ich meistens nicht, dass es mit mir zu tun hat.
    - stark: Auch mitten in einem Ereignis fühle ich mich davon nicht gemeint.
 3. Geschieht etwas Unerklärliches, liegt es wahrscheinlich an anderen.
    - leicht: Weist mich jemand auf meinen Anteil hin, denke ich allerdings darüber nach.
@@ -973,7 +973,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 1. Auf der Welt ist das eine mit dem anderen verbunden.
    - leicht: Manches ist mir trotzdem näher als anderes.
-   - moderat: Geht es jemandem schlecht, spüre ich das meistens auch selbst.
+   - moderat: Selbst bei kleinen Ereignissen frage ich meistens, was damit zusammenhängt.
    - stark: Auch zwischen mir und einem fremden Volk sehe ich keine Grenze.
 2. Die Dinge wirken getrennt und unabhängig, aber in Wahrheit gehören sie zusammen.
    - leicht: Bin ich beschäftigt, denke ich jedoch nur selten daran.
@@ -996,11 +996,11 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 1. Die meisten Dinge stehen einzeln für sich.
    - leicht: Einige davon beeinflussen sich allerdings ein wenig gegenseitig.
-   - moderat: Was andere betrifft, hat meiner Meinung nach meistens keine Bedeutung für mich.
+   - moderat: Was weit entfernt passiert, hat meiner Meinung nach meistens wenig mit mir zu tun.
    - stark: Auch wenn zwei davon gleichzeitig geschehen, sehe ich darin keine Verbindung.
 2. Was es auf der Welt gibt, ist voneinander unabhängig.
    - leicht: Manche Dinge und Leute passen trotzdem gut zueinander.
-   - moderat: Was mich beschäftigt, erzähle ich in der Regel niemandem.
+   - moderat: Folgt ein Ereignis auf ein anderes, halte ich das in der Regel für Zufall.
    - stark: Auch wenn etwas davon untergeht, erwarte ich am Übrigen keine Veränderung.
 3. Die Dinge wirken, als gehörten sie zusammen, aber in Wahrheit sind sie getrennt.
    - leicht: Gemeinsam mit anderen zu feiern, gefällt mir jedoch.
@@ -1108,7 +1108,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch nach vielen Jahren erkenne ich keinen Unterschied zu früher.
 2. Im Grunde steht die Welt still.
    - leicht: In aufregenden Zeiten glaube ich das allerdings nicht.
-   - moderat: Meine Tage verlaufen meistens nach dem gleichen Muster.
+   - moderat: Neuigkeiten kommen mir meistens wie eine Wiederholung vor.
    - stark: Auch in tausend Jahren sieht es hier noch so aus wie heute.
 3. Auf das meiste in der Welt kann man sich verlassen, weil es so bleibt, wie es ist.
    - leicht: Manchmal werde ich trotzdem von etwas überrascht.
@@ -1156,11 +1156,11 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 
 1. Die meisten Situationen im Leben muss man verbessern, statt sie hinzunehmen.
    - leicht: Kleine Mängel lasse ich trotzdem manchmal so, wie sie sind.
-   - moderat: Behandelt jemand andere schlecht, beschwere ich mich meistens öffentlich über ihn.
+   - moderat: Läuft etwas schlecht, schlage ich meistens eine andere Lösung vor.
    - stark: Auch wenn andere eine davon gut finden, fordere ich eine Änderung.
 2. Man muss die Welt verbessern, statt die Dinge so hinzunehmen, wie sie sind.
    - leicht: Bin ich erschöpft, ruhe ich mich allerdings erst einmal aus.
-   - moderat: Geschieht ein Unrecht, sage ich gewöhnlich öffentlich, wer daran schuld ist.
+   - moderat: Geschieht ein Unrecht, überlege ich gewöhnlich, was man ändern kann.
    - stark: Auch wegen eines kleinen Fehlers fange ich wieder von vorn an.
 3. Man muss täglich daran arbeiten, die Welt zu verbessern.
    - leicht: Gelingt mir etwas, freue ich mich jedoch darüber.

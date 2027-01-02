@@ -153,7 +153,7 @@ KS1: [[
 ], [
   'Ich unterhalte mich gern und erzähle anderen, was ich erlebt habe. Danach lasse ich allerdings auch sie ausführlich zu Wort kommen.',
   'Wenn es in einer Runde still wird, fällt mir meistens gleich etwas zu erzählen ein. Aus einer kurzen Begrüßung wird bei mir oft ein langes Gespräch.',
-  'Sobald ich jemanden treffe, rede ich los und erzähle eine Geschichte nach der anderen. Auch wenn er schon gehen will, spreche ich weiter mit ihm.',
+  'Sobald ich jemanden treffe, rede ich los und erzähle eine Geschichte nach der anderen. Auch wenn er selbst kaum etwas sagt, spreche ich weiter mit ihm.',
 ]],
 KS2: [[
   'Wenn ich anderen etwas erkläre, komme ich leicht vom Thema ab. Fragt jemand nach dem Wichtigsten, kann ich es ihm aber kurz sagen.',

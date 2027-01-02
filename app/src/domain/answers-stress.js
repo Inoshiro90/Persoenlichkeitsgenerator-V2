@@ -194,7 +194,7 @@ KH2: [[
 KM1: [[
   'Wenn mir etwas Angst macht, gehe ich ihm lieber aus dem Weg. Redet mir jemand gut zu, versuche ich es aber manchmal trotzdem.',
   'Wenn ich Angst bekomme, suche ich meistens eine Ausrede und gehe weg. Dass ich eine Angst überwinde, kommt nur selten vor.',
-  'Ich laufe weg, sobald ich mich vor etwas fürchte. Auch wenn andere meine Hilfe brauchen oder es mir selbst schadet, kehre ich nicht um.',
+  'Ich laufe weg, sobald ich mich vor etwas fürchte. Auch wenn ich mir damit selbst schade, kehre ich nicht um.',
 ], [
   'Wenn ich mich vor etwas fürchte, stelle ich mich dieser Angst. Vorher überlege ich allerdings, wie ich mich schützen kann.',
   'Wenn etwas getan werden muss, tue ich es meistens auch mit Angst. Dass etwas gefährlich aussieht, hält mich nur selten davon ab.',

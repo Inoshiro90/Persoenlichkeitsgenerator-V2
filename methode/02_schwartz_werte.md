@@ -80,14 +80,14 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 1. Wer schwach ist, sollte von den Stärkeren beschützt werden.
    - leicht: Was jemand allein schafft, erledige ich allerdings nicht für ihn.
    - moderat: Wird in meiner Nähe einer unterdrückt, stehe ich ihm meistens bei.
-   - stark: Auch gegen einen grausamen Herrscher leiste ich dafür Widerstand.
+   - stark: Auch wenn es mich viel Geld kostet, setze ich mich dafür ein.
 2. Arme und Reiche sollten im Leben die gleichen Chancen haben.
    - leicht: Ob jemand seine Möglichkeiten nutzt, muss er allerdings selbst entscheiden.
    - moderat: Wird jemand wegen seiner Herkunft abgewiesen, setze ich mich meistens für ihn ein.
    - stark: Gegen eine Bevorzugung wehre ich mich auch dann, wenn sie mir selbst nützen würde.
 3. Auch Fremde haben ein Recht darauf, gerecht behandelt zu werden.
    - leicht: In einen Streit unter ihnen mische ich mich trotzdem nur ungern ein.
-   - moderat: Bekommt jemand weniger, als ihm zusteht, beschwere ich mich in der Regel für ihn.
+   - moderat: Bekommt jemand weniger, als ihm zusteht, finde ich das in der Regel empörend.
    - stark: Selbst wenn ich mir mächtige Feinde mache, kämpfe ich für einen Unschuldigen.
 
 **Negative Seite: unbeteiligt, gleichgültig, gerechtigkeitsvergessen**
@@ -118,7 +118,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 - Mittel, stark: Nimmt auch Feinde und Leute mit schlimmer Vergangenheit freundlich auf.
 
 1. Auch ungewöhnliche Lebensweisen verdienen Achtung.
-   - leicht: Wendet jemand Gewalt an, dulde ich das allerdings nicht.
+   - leicht: Einige davon wären für mich selbst allerdings nichts.
    - moderat: Fremde Bräuche stören mich in der Regel nicht.
    - stark: Selbst wer viel Schlimmes getan hat, ist mir als Gast willkommen.
 2. Man sollte denen zuhören, die anders sind, und sie verstehen wollen.
@@ -326,7 +326,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 - Mittel, stark: Steht zu Freunden und Versprechen, auch wenn es gefährlich oder teuer wird.
 
 1. Was mir Freunde anvertrauen, behandle ich mit großer Sorgfalt.
-   - leicht: Meine eigenen Geheimnisse erzähle ich ihnen trotzdem nicht.
+   - leicht: Bei harmlosen Dingen bin ich jedoch manchmal etwas weniger vorsichtig.
    - moderat: Auch wenn mich andere danach fragen, schweige ich meistens darüber.
    - stark: Selbst wenn mir jemand droht, verrate ich kein Wort davon.
 2. In einer Freundschaft halte ich, was ich verspreche.
@@ -473,7 +473,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Über Leute, die auch dann noch die Regeln befolgen, lache ich meistens.
    - stark: Selbst vor den Augen der Wachen nehme ich mir, was mir gefällt.
 3. Ob ich ein Gesetz befolge, entscheide ich von Fall zu Fall selbst.
-   - leicht: Andere zu bestehlen oder zu verletzen, lehne ich trotzdem ab.
+   - leicht: Wenn es mir sinnvoll erscheint, halte ich mich jedoch daran.
    - moderat: Was die Obrigkeit vorschreibt, beachte ich nur selten.
    - stark: Auch wenn man mich dafür einsperren will, richte ich mich nicht danach.
 
@@ -536,7 +536,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 3. Die Heimat muss sich gegen Bedrohungen schützen können.
    - leicht: Fremde, die sich an die Gesetze halten, sollten jedoch willkommen sein.
    - moderat: Kontrolliert man mich deswegen, finde ich das meistens richtig.
-   - stark: Auch unter Einsatz meines Lebens würde ich sie verteidigen.
+   - stark: Auch hohe Steuern würde ich dafür gern bezahlen.
 
 **Negative Seite: unpolitisch, obrigkeitsfern, vaterlandslos**
 
@@ -610,7 +610,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - moderat: Ist mir etwas Peinliches passiert, geht es mir meistens lange schlecht.
    - stark: Auch viel Geld würde ich zahlen, damit ein Fehler von mir geheim bleibt.
 2. Es tut mir gut, wenn ich auf andere einen guten Eindruck mache.
-   - leicht: Verstellen möchte ich mich dafür jedoch nicht.
+   - leicht: Bei Fremden auf der Durchreise ist mir das jedoch weniger wichtig.
    - moderat: Redet jemand schlecht über mich, finde ich meistens lange keine Ruhe.
    - stark: Auch vor einem kurzen Treffen übe ich meine Worte und Bewegungen genau ein.
 3. Ich brauche Achtung und würde eine Demütigung kaum ertragen.
@@ -646,7 +646,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 - Mittel, stark: Strebt auch auf Kosten von Freunden und Armen nach mehr Geld.
 
 1. Ich möchte reich sein, weil man mit viel Geld Macht über andere hat.
-   - leicht: Betrug und Diebstahl kommen für mich allerdings nicht infrage.
+   - leicht: Auf meine Gesundheit möchte ich dafür allerdings nicht verzichten.
    - moderat: Dass andere meinen Einfluss bemerken, freut mich meistens mehr als Bequemlichkeit.
    - stark: Auch eine gute Freundschaft würde ich für einen großen Gewinn aufgeben.
 2. Ich wünsche mir ein Leben in Wohlstand.
@@ -691,8 +691,8 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch mit harten Strafen möchte ich Gehorsam erreichen.
 2. Ich will andere dazu bringen können, meinen Willen zu erfüllen.
    - leicht: Gewalt oder Drohungen möchte ich dabei jedoch vermeiden.
-   - moderat: In einem Streit zu gewinnen, bedeutet mir meistens mehr als eine Einigung.
-   - stark: Selbst wenn sie vor mir zittern, sollen sie mir weiter dienen.
+   - moderat: Meistens gefällt es mir, anderen Aufgaben zu geben.
+   - stark: Auch wenn sie anderer Meinung sind, sollen sie tun, was ich sage.
 3. Ich möchte selbst die Anweisungen geben.
    - leicht: Einem fähigen Anführer folge ich allerdings auch.
    - moderat: Entscheidungen überlasse ich anderen nur selten, weil ich gern die Kontrolle habe.
@@ -769,14 +769,14 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - leicht: Meine Aufgaben will ich allerdings auch erledigen.
    - moderat: Ein Fest ziehe ich meistens dem Schlaf oder der Arbeit vor.
    - stark: Auch wenn ich mir damit schade, will ich mir keinen Genuss entgehen lassen.
-2. Ich will gutes Essen, Musik und andere Freuden ausgiebig genießen.
+2. Ich will gutes Essen, Spiele und andere Freuden ausgiebig genießen.
    - leicht: Habe ich genug davon, reicht mir jedoch auch ein stiller Abend.
    - moderat: Sparsam oder vernünftig zu sein, reizt mich meistens weniger.
    - stark: Auch wenn andere längst schlafen, möchte ich weiter tanzen und feiern.
 3. Ich möchte die Gelegenheiten zum Vergnügen nutzen, die sich mir bieten.
    - leicht: Habe ich etwas Dringendes zu erledigen, verzichte ich allerdings darauf.
    - moderat: Ein langweiliger Tag kommt mir meistens verschwendet vor.
-   - stark: Selbst ein Versprechen ist mir dann weniger wichtig.
+   - stark: Auch mitten in der Nacht stehe ich dafür wieder auf.
 
 **Negative Seite: maßvoll, enthaltsam, genusslos**
 
@@ -795,7 +795,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 3. Ich will meine Zeit für Nützliches verwenden statt für Vergnügen.
    - leicht: Lädt mich ein Freund ein, komme ich jedoch mit.
    - moderat: Ein stiller Abend bei einem Glas Wasser ist mir meistens genug.
-   - stark: Auch an freien Tagen locken mich weder Spiele noch Musik.
+   - stark: Auch an freien Tagen locken mich weder Spiele noch Feste.
 
 ### ST Stimulation
 

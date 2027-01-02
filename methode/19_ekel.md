@@ -178,7 +178,7 @@
    - stark: Auch wenn sie freundlich zu mir sind, ekle ich mich vor ihnen.
 3. Betrug bei einer Prüfung ist widerlich.
    - leicht: Ein kurzer Blick zum Nachbarn stört mich trotzdem kaum.
-   - moderat: Üblicherweise verlange ich laut eine harte Strafe.
+   - moderat: Üblicherweise rücke ich von so einer Person ein Stück weg.
    - stark: Auch wenn nur wenig abgeschrieben wurde, ekelt mich das.
 4. Leute, die ihre Freunde täuschen, sind abscheulich.
    - leicht: Eine kleine Lüge aus Rücksicht stört mich allerdings nicht.

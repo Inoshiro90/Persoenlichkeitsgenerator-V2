@@ -102,7 +102,7 @@
    - moderat: Selten achte ich auf Zeichen, die andere für günstig halten.
    - stark: Auch wenn man mich vor einem Unglück warnt, lebe ich wie gewohnt.
 8. Was man hat, muss man sich erarbeiten.
-   - leicht: Einmal habe ich jedoch eine Münze gefunden.
+   - leicht: Ab und zu hilft einem allerdings auch ein günstiger Umstand.
    - moderat: Wenn mir doch etwas zufällt, nenne ich das normalerweise Zufall.
    - stark: Auch bei großen Erfolgen hat Glück keine Rolle gespielt.
 9. Auf das eigene Können sollte man sich mehr verlassen als auf das Glück.

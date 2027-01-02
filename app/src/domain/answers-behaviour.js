@@ -108,7 +108,7 @@ Z3: [[
 ], [
   'Wenn sich etwas Schönes ergibt, mache ich gern spontan mit. Wichtige Pflichten erledige ich aber vorher oder gleich danach.',
   'Ich lasse meine Arbeit oft liegen, wenn irgendwo gefeiert wird. Meistens bleibe ich dort länger, als ich mir vorgenommen hatte.',
-  'Ich tue, worauf ich gerade Lust habe, auch wenn ich etwas anderes versprochen habe. An die Folgen denke ich erst, wenn das Vergnügen vorbei ist.',
+  'Ich tue, worauf ich gerade Lust habe, auch wenn ich etwas anderes vorhatte. An die Folgen denke ich erst, wenn das Vergnügen vorbei ist.',
 ]],
 Z4: [[
   'Ich kümmere mich selbst darum, dass meine Pläne gelingen. Dabei rechne ich jedoch auch mit Zufällen, die ich nicht beeinflussen kann.',

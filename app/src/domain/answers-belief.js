@@ -8,7 +8,7 @@ SG: [[
 ], [
   'Ein Land muss seine Bewohner vor Gefahren schützen können. Ihre Freiheit sollte es dafür aber nur wenig einschränken.',
   'Ein Land bleibt nur sicher, wenn seine Regeln streng überwacht werden. Kontrollen finde ich deshalb meistens richtig, auch wenn sie mich selbst betreffen.',
-  'Die Sicherheit des Landes ist wichtiger als die Wünsche einzelner Leute. Um es zu verteidigen, würde ich auch mein eigenes Leben riskieren.',
+  'Die Sicherheit des Landes ist wichtiger als die Wünsche einzelner Leute. Auch strenge Gesetze und viele Wachen halte ich deshalb für richtig.',
 ]],
 NA: [[
   'Wälder und Tiere kommen auch ohne unsere Fürsorge zurecht. Mutwillig zerstören sollte man die Natur trotzdem nicht.',
@@ -395,7 +395,7 @@ KT2: [[
 ], [
   'Über den Tod denkt man besser nicht nach. In stillen Nächten kommt er mir aber doch manchmal in den Sinn.',
   'Vom Sterben sollte man lieber nicht reden. Wenn jemand damit anfängt, wechsle ich meistens das Thema.',
-  'Es ist falsch, sich mit dem Tod zu beschäftigen. Auch wenn ein Gespräch nur kurz davon handelt, verlasse ich den Raum.',
+  'Es ist falsch, sich mit dem Tod zu beschäftigen. Auch wenn ein Gespräch nur kurz davon handelt, wechsle ich das Thema.',
 ]],
 KT3: [[
   'Mit dem Tod sollte man sich nicht einfach abfinden. Nach einem langen Leben fällt es mir allerdings leichter.',

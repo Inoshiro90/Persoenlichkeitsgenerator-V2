@@ -73,7 +73,7 @@
    - leicht: Einige peinliche Einzelheiten lasse ich allerdings weg.
    - moderat: Selten ist es mir unangenehm, wenn sie mich etwas Persönliches fragen.
    - stark: Auch schlechte Gedanken teile ich ihnen offen mit.
-3. Andere können mir leicht ansehen, was ich denke und fühle.
+3. Ich erzähle anderen gern, was ich denke und fühle.
    - leicht: Einiges behalte ich jedoch lieber für mich.
    - moderat: Oft sage ich es ihnen, bevor sie danach fragen.
    - stark: Auch wenn es niemand hören will, spreche ich es laut aus.

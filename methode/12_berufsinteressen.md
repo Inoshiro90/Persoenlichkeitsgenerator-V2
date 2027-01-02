@@ -282,7 +282,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
 2. Ich möchte für einen guten Zweck arbeiten, auch ohne Lohn.
    - leicht: Genug zum Leben hätte ich trotzdem gern.
    - moderat: Wenn irgendwo Hilfe fehlt, melde ich mich meistens.
-   - stark: Auch wenn ich erschöpft bin, will ich damit weitermachen.
+   - stark: Auch wenn sich niemand bei mir bedankt, will ich damit weitermachen.
 3. Ich möchte Leuten helfen, die zu viel trinken.
    - leicht: Den Willen dazu müssen sie allerdings selbst haben.
    - moderat: Kranke und Schwache versorge ich häufig, ohne ungeduldig zu werden.
@@ -408,7 +408,7 @@ Fett sind die Felder, die in der oberen Tabelle „neu“ heißen.
    - stark: Auch wenn man mir eine schenkt, will ich sie nicht behalten.
 4. Ich möchte Leute so sehen, wie sie von Natur aus sind.
    - leicht: Einem Freund schneide ich trotzdem ab und zu die Haare.
-   - moderat: Kunden etwas anzubieten, traue ich mich selten.
+   - moderat: Kunden etwas anzubieten, reizt mich nur selten.
    - stark: Auch für viel Geld will ich niemandem Schminke verkaufen.
 5. Ich möchte in einem Betrieb einfacher Arbeiter sein, statt Verantwortung zu tragen.
    - leicht: Für einen kleinen Bereich würde ich sie jedoch übernehmen.

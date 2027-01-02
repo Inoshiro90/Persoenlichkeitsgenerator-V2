@@ -78,7 +78,7 @@
    - moderat: Was ich zu einer Arbeit beitrage, halte ich normalerweise für unwichtig.
    - stark: Auch wenn sich jemand bei mir bedankt, glaube ich nicht, dass er mich braucht.
 4. Ich finde, dass ich zu wenig Achtung vor mir habe.
-   - leicht: Für meinen Fleiß lobe ich mich jedoch gelegentlich.
+   - leicht: Wenn mir etwas gut gelingt, lobe ich mich jedoch gelegentlich.
    - moderat: Wegen kleiner Fehler beschimpfe ich mich häufig.
    - stark: Auch von anderen habe ich in meinen Augen kaum welche verdient.
 5. Insgesamt halte ich mich für einen Versager.
@@ -99,7 +99,7 @@
    - stark: Auch bei einer einfachen Arbeit erwarte ich, dass sie mir misslingt.
 9. Ich halte andere Leute für wertvoller als mich.
    - leicht: Schlecht behandeln lasse ich mich trotzdem nicht von ihnen.
-   - moderat: Wenn etwas knapp ist, verzichte ich für gewöhnlich zu ihren Gunsten.
+   - moderat: Ihre Meinung ist mir für gewöhnlich wichtiger als meine eigene.
    - stark: Auch wenn mich jemand auslacht, finde ich, dass ich es verdient habe.
 10. Ich bin jemand, der meistens schlecht über sich denkt.
    - leicht: Mit meiner Arbeit bin ich jedoch manchmal zufrieden.
