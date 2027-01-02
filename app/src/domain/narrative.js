@@ -1,5 +1,6 @@
 // Leitet aus den Stufen einer Figur Erzähltexte ab. Liest die Ergebnisse nur, jede Ableitung nennt Regel und Gründe.
 import { related } from './analysis.js';
+import { clash } from './clashes.js';
 import { MIDDLE, traitsOf } from './engine.js';
 import { fail } from './errors.js';
 import { describe } from './methods.js';
@@ -29,6 +30,8 @@ import rules23 from './rules-23.js';
 import rules24 from './rules-24.js';
 import rules25 from './rules-25.js';
 import rules26 from './rules-26.js';
+import rules27 from './rules-27.js';
+import rules28 from './rules-28.js';
 import similar from './similar.js';
 
 /** Von schwach nach stark gestützt. */
@@ -36,7 +39,7 @@ export const EVIDENCE = Object.freeze(['possible', 'plausible', 'strong']);
 
 const refs = text => text.split(' ').map(ref => ({ id: ref.replace('-', ''), side: ref.startsWith('-') ? -1 : 1 }));
 /** Jedes Regelwerk gehört zu einer Version der Methode, weil es deren Eigenschaften nennt. */
-const RULESETS = [[1, rules1], [2, rules2], [1, rules3], [2, rules4], [1, rules5], [2, rules6], [1, rules7], [2, rules8], [1, rules9], [2, rules10], [1, rules11], [2, rules12], [1, rules13], [2, rules14], [1, rules15], [2, rules16], [1, rules17], [2, rules18], [1, rules19], [2, rules20], [1, rules21], [2, rules22], [1, rules23], [2, rules24], [1, rules25], [2, rules26]].map(([method, set]) => ({ ...set, method, rules: set.rules.map(([id, category, when, support, text]) => ({ id, category, when: refs(when), support: refs(support), text })) }));
+const RULESETS = [[1, rules1], [2, rules2], [1, rules3], [2, rules4], [1, rules5], [2, rules6], [1, rules7], [2, rules8], [1, rules9], [2, rules10], [1, rules11], [2, rules12], [1, rules13], [2, rules14], [1, rules15], [2, rules16], [1, rules17], [2, rules18], [1, rules19], [2, rules20], [1, rules21], [2, rules22], [1, rules23], [2, rules24], [1, rules25], [2, rules26], [1, rules27], [2, rules28]].map(([method, set]) => ({ ...set, method, rules: set.rules.map(([id, category, when, support, text]) => ({ id, category, when: refs(when), support: refs(support), text })) }));
 
 /** Das neueste Regelwerk zu einer Version der Methode. */
 export const rulesFor = methodVersion => RULESETS.findLast(r => r.method === methodVersion);
@@ -83,7 +86,7 @@ export const answerCategory = (rules, id) => {
 
 /**
  * Je Abschnitt antworten die auffälligsten Eigenschaften mit dem Text ihrer Stufe aus `rules.texts` oder sonst mit ihrem Kernsatz, die auffälligste zuerst.
- * Zuerst bekommt jeder Abschnitt eine Antwort, danach bis zu zwei weitere. Übersprungen wird, was fast dasselbe sagt wie eine schon gewählte: ab Regelwerk 25 nach `rules.similar`, davor bei vielen gemeinsamen Würfeln oder nach similar.js.
+ * Zuerst bekommt jeder Abschnitt eine Antwort, danach bis zu zwei weitere. Übersprungen wird, was fast dasselbe sagt wie eine schon gewählte: ab Regelwerk 25 nach `rules.similar`, davor bei vielen gemeinsamen Würfeln oder nach similar.js. Ab Regelwerk 27 auch, was ihr widerspricht.
  * Was der Nutzer aussortiert hat (`dismissed`), steht am Ende und nimmt keinem anderen den Platz.
  */
 export function answers(method, rules, { instruments, results, sentences }, dismissed = new Set()) {
@@ -92,7 +95,8 @@ export function answers(method, rules, { instruments, results, sentences }, dism
   const distance = ({ id }) => Math.abs(results[id].sum - MIDDLE), all = traitsOf(method, instruments).toSorted((a, b) => distance(b) - distance(a));
   const free = all.filter(trait => !dismissed.has(idOf(trait))), chosen = Object.fromEntries(Object.keys(rules.sections).map(category => [category, []]));
   const listed = (pairs, a, b) => pairs.some(pair => pair.includes(a.id) && pair.includes(b.id));
-  const same = (a, b) => a === b || (rules.similar ? listed(rules.similar, a, b) : related(a, b) || listed(similar, a, b));
+  const clashes = (a, b) => rules.apart && clash(a.id, results[a.id].level, b.id, results[b.id].level);
+  const same = (a, b) => a === b || clashes(a, b) || (rules.similar ? listed(rules.similar, a, b) : related(a, b) || listed(similar, a, b));
   const fill = max => {
     for (const trait of free) {
       const own = chosen[sectionOf.get(trait.id)];

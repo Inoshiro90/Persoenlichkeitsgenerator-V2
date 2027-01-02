@@ -5,7 +5,7 @@ import { fail } from '../domain/errors.js';
 import { chooseSentences, currentMethod, getMethod, oldSentences, sentenceCount } from '../domain/methods.js';
 import { getRules } from '../domain/narrative.js';
 import { PORTRAIT_TEXTS, PORTRAIT_TRAITS } from '../domain/portrait.js';
-import { shiftLevel } from '../domain/shape.js';
+import { settle, shiftLevel } from '../domain/shape.js';
 import { checkNarrative, emptyNarrative, withRules } from './narrative.js';
 import { db, prune, result } from '../infrastructure/db.js';
 
@@ -172,6 +172,12 @@ function setDice(base, dice) {
 export function adjustCharacter(base, traitId, level) {
   const dice = shiftLevel(base, traitId, level);
   return dice && setDice(base, dice);
+}
+
+/** Nimmt einer frisch gewürfelten Figur die meisten Widersprüche, ohne zu speichern. Der Wurf bleibt in `origin`. */
+export function settleCharacter(base) {
+  const { dice, results, sentences, origin } = setDice(base, settle(base));
+  return { ...base, dice, results, sentences, origin };
 }
 
 /** Stellt die gezielt geänderten und nicht gesperrten Würfel einer Eigenschaft auf den Wurf zurück, ohne zu speichern. */

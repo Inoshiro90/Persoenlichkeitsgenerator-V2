@@ -10,6 +10,7 @@ import { calculate, rollDice, traitsOf } from '../src/domain/engine.js';
 import { currentMethod as method, getMethod } from '../src/domain/methods.js';
 import { answers, derive, getRules, rulesFor } from '../src/domain/narrative.js';
 import { portrait } from '../src/domain/portrait.js';
+import CLASHES, { clash } from '../src/domain/clashes.js';
 import similar from '../src/domain/similar-2.js';
 
 const { quick, balanced, full } = method.scopes, start = () => ({ ...emptyNarrative(method.version), version: 4 });   // Regeltexte aller Rubriken gibt es bis Version 4
@@ -18,7 +19,7 @@ const rule = (support = '') => ({ speculative: ['growth'], rules: [{ id: 'T1', c
   support: support ? support.split(' ').map(id => ({ id, side: 1 })) : [], text: 'x' }] });
 const evidence = (values, support) => derive(rule(support), levels(values))[0]?.evidence;
 
-for (const [version, number] of [[1, 3], [2, 4], [1, 5], [2, 6], [1, 7], [2, 8], [1, 9], [2, 10], [1, 11], [2, 12], [1, 13], [2, 14], [1, 15], [2, 16], [1, 17], [2, 18], [1, 19], [2, 20], [1, 21], [2, 22], [1, 23], [2, 24], [1, 25], [2, 26]]) test(`Regelwerk ${number}: nur vorhandene Eigenschaften, eindeutige Kennungen, Sprachregeln`, () => {
+for (const [version, number] of [[1, 3], [2, 4], [1, 5], [2, 6], [1, 7], [2, 8], [1, 9], [2, 10], [1, 11], [2, 12], [1, 13], [2, 14], [1, 15], [2, 16], [1, 17], [2, 18], [1, 19], [2, 20], [1, 21], [2, 22], [1, 23], [2, 24], [1, 25], [2, 26], [1, 27], [2, 28]]) test(`Regelwerk ${number}: nur vorhandene Eigenschaften, eindeutige Kennungen, Sprachregeln`, () => {
   const method = getMethod(version), rules = getRules(number);
   const ids = new Set(traitsOf(method, full).map(trait => trait.id)), all = rules.rules;
   assert.equal(new Set(all.map(r => r.id)).size, all.length);
@@ -194,6 +195,7 @@ test('Antworten: die auffälligste Eigenschaft kommt immer vor, höchstens drei 
       assert.ok(own.every((e, n) => !n || distance(own[n - 1].trait) >= distance(e.trait)), 'die auffälligste zuerst');
       assert.ok(own.every((a, n) => own.slice(n + 1).every(b => !similar.some(p => p.includes(a.trait) && p.includes(b.trait)))));
     }
+    assert.ok(found.every((a, n) => found.slice(n + 1).every(b => !clash(a.trait, c.results[a.trait].level, b.trait, c.results[b.trait].level))), 'keine zwei, die sich widersprechen');
     assert.deepEqual(checkCharacter(structuredClone(c)), c);
     const { traits, texts } = show(c), [first] = heads;
     assert.deepEqual([traits, texts.map(x => x.entry.id)], [[], Object.keys(rules.sections).flatMap(s => found.filter(e => e.category === s).slice(0, 2)).map(e => e.id)]);
@@ -224,7 +226,7 @@ test('Umstellung auf neue Regeln: bearbeitete Texte entfallener Regeln werden ei
   old = changeNarrative(changeNarrative(old, 'hide', { id: 'S01' }), 'edit', { id: 'E01', text: 'Meine Entwicklung' });
   old = changeNarrative(changeNarrative(old, 'edit', { id: 'K01', text: 'Mein Konflikt' }), 'add', { id: 'eigen', category: 'conflict', text: 'Selbst' });
   const news = newerRules({ ...c, narrative: old }), { version, edits, own } = checkNarrative(news.narrative);
-  assert.deepEqual({ version, edits, own }, { version: 26, edits: {},
+  assert.deepEqual({ version, edits, own }, { version: 28, edits: {},
     own: [{ id: 'eigen', category: 'conflict', text: 'Selbst' }, { id: 'alt-M01', category: 'motive', text: 'Mein Motiv' }, { id: 'alt-K01', category: 'conflict', text: 'Mein Konflikt' }, { id: 'alt-E01', category: 'growth', text: 'Meine Entwicklung' }] });
   assert.ok(news.added.length > 0 && news.removed.length > 0);
   assert.equal(newerRules({ ...c, narrative: news.narrative }), undefined);
@@ -257,6 +259,14 @@ test('Ähnliche Eigenschaften: jedes Paar einmal und nur vorhandene, gemeinsame 
   };
   assert.ok(related(byId.get('H2'), byId.get('K2')));
   assert.deepEqual([shown(24, 'H2', 'K2'), shown(26, 'H2', 'K2'), shown(24, 'HE', 'Z3'), shown(26, 'HE', 'Z3')], [1, 2, 2, 1]);
+});
+
+test('Widersprüche: jede Verbindung einmal und nur vorhandene Eigenschaften, leichte Ausprägungen vertragen sich', () => {
+  const known = new Set(traitsOf(method, full).map(trait => trait.id));
+  for (const [a, , b] of CLASHES) assert.ok(a !== b && known.has(a) && known.has(b), `${a} ${b}`);
+  assert.equal(new Set(CLASHES.map(([a, x, b, y]) => [a + x, b + y].sort().join())).size, CLASHES.length);
+  // Geduld (A4) und Körperliche Aggression (Y1), dazu Hartnäckigkeit und Abwarten (P4, V1) nur in einer Richtung
+  assert.deepEqual([clash('A4', 2, 'Y1', 3), clash('Y1', -3, 'A4', -2), clash('A4', 2, 'Y1', -2), clash('A4', 1, 'Y1', 3), clash('P4', -2, 'V1', -2), clash('P4', 2, 'V1', 2)], [true, true, false, false, true, false]);
 });
 
 test('Überzeugungen, Motive, Bedürfnisse, Selbstbild, Verhaltensmuster, Umgang, Liebe und Druck: je Eigenschaft und Stufe ein eigener Text, die alte Moral behält ihre Kernsätze', () => {

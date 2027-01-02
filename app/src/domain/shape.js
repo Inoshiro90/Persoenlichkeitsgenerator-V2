@@ -1,7 +1,8 @@
 // Figuren gezielt formen: Vorgaben erfüllen, ohne Oberfläche. Eine Vorgabe ist die erlaubte Spanne einer Eigenschaft von Stufe `lo` bis `hi`.
 // Neue Figuren rechnen mit der neuesten Methode, vorhandene mit ihrer eigenen (`modelOf`). `dice` ist hier eine Liste in der Reihenfolge der Felder.
 import ARCHETYPES from './archetypes.js';
-import { fieldsOf, lockedFields, parse, traitsOf } from './engine.js';
+import CLASHES from './clashes.js';
+import { fieldsOf, lockedFields, MIDDLE, parse, traitsOf } from './engine.js';
 import { currentMethod as method, describe, getMethod } from './methods.js';
 
 export { ARCHETYPES };
@@ -58,6 +59,39 @@ export function shiftLevel({ methodVersion, instruments, dice, locks }, id, leve
   const own = getMethod(methodVersion), model = modelOf(own, instruments);
   const list = solve(model.fields.map(f => dice[f]), new Map([[id, { lo: level, hi: level }]]), { model, locked: lockedFields(own, locks), price: 0.14 });   // schont geteilte Würfel stärker als beim Formen: andere Stufen ändern sich um ein Siebtel seltener. Ab 0,145 wäre der meistgeteilte Würfel teurer als sein Nutzen
   return list && Object.fromEntries(model.fields.map((f, i) => [f, list[i]]));
+}
+
+/**
+ * Neue Würfel einer Figur, mit denen sich nur noch wenige ihrer Eigenschaften widersprechen (clashes.js). Gesperrte bleiben.
+ * Jeder Schritt muss mehr Widerspruch beseitigen, als er kostet: je geändertem Würfel, je anderer Stufe und je gewechselter Seite einen Punkt. Etwas Reibung bleibt deshalb übrig.
+ */
+export function settle({ methodVersion, instruments, dice, locks }) {
+  const own = getMethod(methodVersion), { fields, partsOf, usersOf } = modelOf(own, instruments), locked = lockedFields(own, locks);
+  const rolled = fields.map(f => dice[f]), now = [...rolled], sums = new Map([...partsOf.keys()].map(id => [id, sumOf(rolled, id, { partsOf })])), first = new Map(sums);
+  const pairs = CLASHES.filter(([a, , b]) => sums.has(a) && sums.has(b)), pairsOf = usersOf.map(users => pairs.filter(([a, , b]) => users.some(([id]) => id === a || id === b)));
+  const mild = levelOf.get(1).max - MIDDLE, level = sum => own.levels.findIndex(l => sum <= l.max);
+  const clashing = ([a, x, b, y], sumOfId) => Math.min(x * (sumOfId(a) - MIDDLE), y * (sumOfId(b) - MIDDLE)) - mild;   // Punkte, bis eine der beiden nur noch leicht ist
+  const moved = (sum, id) => (level(sum) !== level(first.get(id))) + ((sum - MIDDLE) * (first.get(id) - MIDDLE) < 0);
+  const cost = (place, value) => {
+    const shifted = new Map(usersOf[place].map(([id, sign]) => [id, sums.get(id) + sign * (value - now[place])])), sumOfId = id => shifted.get(id) ?? sums.get(id);
+    let total = (value !== rolled[place]) + 0.1 * Math.abs(value - rolled[place]);
+    for (const [id, sum] of shifted) total += moved(sum, id);
+    for (const pair of pairsOf[place]) { const points = clashing(pair, sumOfId); if (points > 0) total += 2 + points; }   // zwei Punkte für den Widerspruch selbst
+    return total;
+  };
+  for (;;) {
+    const active = new Set(pairs.filter(pair => clashing(pair, id => sums.get(id)) > 0).flatMap(([a, , b]) => [a, b]));
+    let best = -0.5, move = null;
+    fields.forEach((field, place) => {
+      if (locked.has(field) || !usersOf[place].some(([id]) => active.has(id))) return;
+      const before = cost(place, now[place]);
+      for (let value = 1; value <= 6; value++) { const gain = cost(place, value) - before; if (gain < best) { best = gain; move = [place, value]; } }
+    });
+    if (!move) return Object.fromEntries(fields.map((f, i) => [f, now[i]]));
+    const [place, value] = move;
+    for (const [id, sign] of usersOf[place]) sums.set(id, sums.get(id) + sign * (value - now[place]));
+    now[place] = value;
+  }
 }
 
 /** Ab dieser Stufe aufwärts oder abwärts, bis zum Ende der Seite. */
