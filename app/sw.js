@@ -1,6 +1,6 @@
 // Die Liste zwischen den Markierungen schreibt tests/make-precache.mjs. Nach jeder Änderung an App-Dateien ausführen.
 // <precache>
-const VERSION = 'b43d8b12e141';
+const VERSION = '545ff6737ab5';
 const FILES = [
   "./",
   "icons/apple-touch-icon.png",
@@ -10,6 +10,7 @@ const FILES = [
   "index.html",
   "manifest.webmanifest",
   "src/application/characters.js",
+  "src/application/collections.js",
   "src/application/document.js",
   "src/application/narrative.js",
   "src/application/presets.js",
@@ -72,6 +73,7 @@ const FILES = [
   "src/domain/similar.js",
   "src/domain/texts-1.js",
   "src/domain/texts-2.js",
+  "src/domain/timeline.js",
   "src/infrastructure/db.js",
   "src/infrastructure/error-log.js",
   "src/infrastructure/files.js",
@@ -87,6 +89,8 @@ const FILES = [
   "src/ui/shell.js",
   "src/ui/views/about.js",
   "src/ui/views/adjust.js",
+  "src/ui/views/collections.js",
+  "src/ui/views/compare.js",
   "src/ui/views/configure.js",
   "src/ui/views/create.js",
   "src/ui/views/figure.js",
@@ -95,6 +99,7 @@ const FILES = [
   "src/ui/views/portrait.js",
   "src/ui/views/shape.js",
   "src/ui/views/texts.js",
+  "src/ui/views/timeline.js",
   "src/ui/views/traits.js",
   "styles/app.css",
   "vendor/fonts/fonts.css",

@@ -44,6 +44,7 @@ const MIGRATIONS = [
     keys.forEach((key, i) => backups.put({ ...states[i], character: withSentences(states[i].character) }, key));
   },
   db => { db.createObjectStore('presets', { keyPath: 'id' }); },   // gespeicherte Vorgabenlisten
+  db => { db.createObjectStore('collections', { keyPath: 'id' }); },   // Sammlungen von Figuren
 ];
 
 /** Fehler mit dem Schlüssel einer verständlichen Meldung. */

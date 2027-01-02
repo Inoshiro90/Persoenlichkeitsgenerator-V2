@@ -1,5 +1,12 @@
 // Versionen der App, neueste zuerst. Der erste Eintrag ist die laufende Version. Vor jeder Veröffentlichung ergänzen.
 export const CHANGES = [
+  { version: '0.22.0', date: '02.01.2027', points: [
+    'Sammlungen: Ordne Figuren unter „Verwalten“ einer Kampagne, Gruppe oder Fraktion zu, auch mehreren zugleich. Jede Sammlung hat eine Notiz und lässt sich einzeln sichern.',
+    'Mehrere auswählen: Figuren gemeinsam zuordnen, sichern, löschen, vergleichen oder mit demselben Ereignis versehen.',
+    'Verlauf: Im Reiter „Notizen“ hältst du fest, was eine Figur erlebt. Ein Ereignis kann auch Stufen ändern, das Ausgangsprofil bleibt immer erhalten.',
+    'Vergleichen: Zwei Figuren oder zwei Stände derselben Figur nebeneinander, auch in den Diagrammen. Gezeigt wird nur, was verschieden ist.',
+    'Duplizieren: Eine Kopie ist unabhängig und nennt ihr Original.',
+  ] },
   { version: '0.21.0', date: '02.01.2027', points: [
     'Neue Figuren sind stimmiger: Nach dem Wurf ändert die App einige Würfel, bei einer vollständigen Figur etwa 8 von 164. Im Durchschnitt bleiben dadurch ungefähr 5 statt 24 Widersprüche. Was gewürfelt war, steht weiter bei jedem Würfel.',
     'Erzähltexte, die sich widersprechen, erscheinen nicht mehr zusammen. Vorhandene Figuren behalten ihre Auswahl, bis du die neuen Erzählregeln übernimmst.',

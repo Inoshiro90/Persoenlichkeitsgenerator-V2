@@ -287,7 +287,7 @@ test('Datei: Hin- und Rückweg ohne Verlust, Vorschau, Kopie, Ersetzen, unbrauch
   }
   await page.locator('summary').getByText(/^Stände anzeigen/).click();
   await page.locator('main').getByText('vor dem Einlesen einer Datei').waitFor();
-  for (const [body, message] of [['{', 'beschädigt oder keine Sicherung'], ['{}', 'nicht aus dieser App'], [JSON.stringify({ ...data, formatVersion: 7 }), 'neuere Version der App']]) {
+  for (const [body, message] of [['{', 'beschädigt oder keine Sicherung'], ['{}', 'nicht aus dieser App'], [JSON.stringify({ ...data, formatVersion: 8 }), 'neuere Version der App']]) {
     await choose(body);
     await page.locator('m3e-snackbar').getByText(message).waitFor();
   }

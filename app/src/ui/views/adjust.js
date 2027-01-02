@@ -48,8 +48,8 @@ export async function addAreas({ current: { character: base }, method, signal, s
   if (apply) await save(() => applyNext(base, result, 'extend'));
 }
 
-/** Alle sechs Stufen zur Wahl, mit den Folgen für andere Eigenschaften. */
-export async function adjust({ current: { character: base }, signal, save }, trait, adjective) {
+/** Alle sechs Stufen zur Wahl, mit den Folgen für andere Eigenschaften. `apply` übernimmt das Ergebnis, im Verlauf anders als hier. */
+export async function adjust({ current: { character: base }, signal, save }, trait, adjective, apply = result => applyReroll(base, result, 'adjust')) {
   const now = base.results[trait.id].level, results = new Map(LEVELS.map(level => [level, adjustCharacter(base, trait.id, level)]));
   const others = level => results.get(level).changes.filter(c => c.id !== trait.id && c.before.level !== c.after.level).length;
   let chosen = now;
@@ -61,7 +61,7 @@ export async function adjust({ current: { character: base }, signal, save }, tra
   const paint = () => effects.replaceChildren(...(chosen === now ? [] : [h('p', {}, count('adjust.dice', results.get(chosen).fields.length)), ...levelChanges(results.get(chosen).changes, adjective)]));
   group.addEventListener('change', e => { chosen = Number(e.target.value); paint(); });
   const ok = await ask({ title: t('adjust.title', { name: trait.name }), confirm: t('preview.apply'), cancel: t('import.cancel'), signal, body: [h('p', {}, t('adjust.hint')), group, effects] });
-  if (ok && chosen !== now) await save(() => applyReroll(base, results.get(chosen), 'adjust'));
+  if (ok && chosen !== now) await save(() => apply(results.get(chosen)));
 }
 
 /** Stellt auf die neueste Methode um. Anders wird nur, was sich in ihr geändert hat. */

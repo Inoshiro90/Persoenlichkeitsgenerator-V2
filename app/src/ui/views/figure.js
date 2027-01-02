@@ -1,5 +1,6 @@
 // Eine Figur auf einer Seite mit vier Reitern. Jeder Reiter liefert `{ content, paint }` und liest den Stand aus `figure.current`.
-import { applyRules, deleteCharacter, loadCharacter, NAME_MAX, readStored, renameCharacter, restoreBackup } from '../../application/characters.js';
+import { applyRules, deleteCharacter, duplicateCharacter, loadCharacter, NAME_MAX, readStored, renameCharacter, restoreBackup } from '../../application/characters.js';
+import { listCollections } from '../../application/collections.js';
 import { documentText } from '../../application/document.js';
 import { newerRules } from '../../application/narrative.js';
 import { saveFile } from '../../application/transfer.js';
@@ -12,6 +13,7 @@ import { getSettings } from '../../infrastructure/settings.js';
 import { h } from '../dom.js';
 import { act, ask, button, formatDate, keepFocus } from '../parts.js';
 import { textLists, upgrade } from './adjust.js';
+import { chooseCollections } from './collections.js';
 import { notesTab } from './notes.js';
 import { portraitTab } from './portrait.js';
 import { textsTab } from './texts.js';
@@ -79,6 +81,12 @@ export async function renderFigure(main, signal, { param: id, tab, setTitle }) {
     if (ok) await figure.save(() => applyRules(base, narrative));
   }
 
+  async function duplicate() {
+    const copy = await duplicateCharacter(current.character, t('import.copy'));
+    location.hash = `#/figure/${copy.id}`;
+    emit('notice', { key: 'figure.duplicated' });
+  }
+
   const asText = markdown => documentText(current, getSettings(), markdown);
   const copy = async () => {
     try { await navigator.clipboard.writeText(asText(false)); } catch (error) { throw Object.assign(error, { key: 'error.copy' }); }
@@ -87,6 +95,17 @@ export async function renderFigure(main, signal, { param: id, tab, setTitle }) {
   const saveAs = (extension, type, text) => () => download(fileName(current.character.name, extension), text(), type);
   const menu = (name, items) => [h('m3e-button', { variant: 'outlined' }, h('m3e-menu-trigger', { for: name }, t(`figure.${name}`))),
     h('m3e-menu', { id: name }, items.map(([key, run]) => h('m3e-menu-item', { onclick: act(run) }, t(`figure.${key}`))))];
+
+  /** Woher eine Kopie stammt und in welchen Sammlungen die Figur steht. */
+  const relations = h('p', { class: 'meta', hidden: true });
+  async function paintRelations() {
+    const { copyOf } = current.character, [original, collections] = await Promise.all([copyOf && readStored(copyOf.id), listCollections()]);
+    const names = collections.filter(c => c.members.includes(id)).map(c => c.name), parts = [
+      copyOf && h('span', {}, t('figure.copyOf'), ' ', original ? h('a', { href: `#/figure/${copyOf.id}` }, original.name) : copyOf.name),
+      names.length > 0 && h('span', {}, t('figure.inCollections', { names: names.join(', ') }))].filter(Boolean);
+    relations.replaceChildren(...parts.flatMap((part, i) => (i ? [' · ', part] : [part])));
+    relations.hidden = !parts.length;
+  }
 
   const changed = h('p', { class: 'meta' }), notice = h('div', { class: 'stack' }), older = h('div', { class: 'stack', hidden: method === currentMethod });
   const views = Object.fromEntries(Object.entries(TABS).map(([name, view]) => [name, view(figure)]));
@@ -117,10 +136,11 @@ export async function renderFigure(main, signal, { param: id, tab, setTitle }) {
       ['md', saveAs('md', 'text/markdown', () => asText(true))],
       ['json', () => saveFile([current.character], fileName(current.character.name))],
     ]),
-    ...menu('more', [['rename', rename], ['delete', () => figure.save(() => remove(current.character))]]))),
-  older, notice, tabs);
+    ...menu('more', [['rename', rename], ['duplicate', duplicate], ['collections', () => chooseCollections([id], signal)], ['compare', () => { location.hash = `#/compare/${id}`; }], ['delete', () => figure.save(() => remove(current.character))]]))),
+  relations, older, notice, tabs);
   paint();
+  act(paintRelations)();
 
-  const stop = [on('settings', paint), on('db:characters', act(refresh))];
+  const stop = [on('settings', paint), on('db:characters', act(refresh)), ...['characters', 'collections'].map(name => on(`db:${name}`, act(paintRelations)))];
   signal.addEventListener('abort', () => stop.forEach(fn => fn()));
 }

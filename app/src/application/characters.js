@@ -6,6 +6,7 @@ import { chooseSentences, currentMethod, getMethod, oldSentences, sentenceCount 
 import { getRules } from '../domain/narrative.js';
 import { PORTRAIT_TEXTS, PORTRAIT_TRAITS } from '../domain/portrait.js';
 import { settle, shiftLevel } from '../domain/shape.js';
+import { book, replay, statesOf, stepsOf } from '../domain/timeline.js';
 import { checkNarrative, emptyNarrative, withRules } from './narrative.js';
 import { db, prune, result } from '../infrastructure/db.js';
 
@@ -13,6 +14,8 @@ export const NAME_MAX = 80;
 const BACKUPS_MAX = 20;   // je Figur
 /** Grunddaten und Notizen einer Figur mit ihrer größten Länge. */
 export const NOTES = Object.freeze({ role: 100, look: 500, secret: 1000, text: 10_000 });
+/** Textfelder eines Ereignisses im Verlauf mit ihrer größten Länge. */
+export const EVENT = Object.freeze({ when: 100, title: 100, text: 5000 });
 const summary = results => Object.fromEntries(results.map(({ id, sum, level }) => [id, { sum, level }]));
 
 function newCharacter(name, instruments, dice, origin = {}) {
@@ -20,7 +23,7 @@ function newCharacter(name, instruments, dice, origin = {}) {
   return {
     id: crypto.randomUUID(), name, createdAt, changedAt: createdAt,
     methodVersion: currentMethod.version, instruments: [...instruments], locks: [], dice,
-    results: summary(calculated), sentences: chooseSentences(currentMethod.version, calculated), narrative: emptyNarrative(currentMethod.version), notes: {}, pins: {}, origin,
+    results: summary(calculated), sentences: chooseSentences(currentMethod.version, calculated), narrative: emptyNarrative(currentMethod.version), notes: {}, pins: {}, origin, timeline: [],
   };
 }
 
@@ -46,9 +49,11 @@ export function checkCharacter(raw) {
   const need = (ok, what) => ok || fail('error.character.damaged', what);
   const isTime = n => Number.isSafeInteger(n) && n >= 0 && n <= 8.64e15;
   need(raw && typeof raw === 'object', 'keine Figur');
-  const { id, name, createdAt, changedAt = createdAt, methodVersion, instruments, locks = [], dice, results, notes = {}, pins = {}, origin = {} } = raw;   // Notizen und Austausch im Kurzporträt gibt es ab JSON-Format 4, den Ursprung geänderter Würfel ab 5
-  need(typeof id === 'string' && /^[\w-]{1,64}$/.test(id), 'Kennung');
-  need(typeof name === 'string' && name.trim() && name.length <= NAME_MAX, 'Name');
+  const { id, name, createdAt, changedAt = createdAt, methodVersion, instruments, locks = [], dice, results, notes = {}, pins = {}, origin = {}, timeline = [], copyOf } = raw;   // Notizen und Austausch im Kurzporträt gibt es ab JSON-Format 4, den Ursprung geänderter Würfel ab 5, Verlauf und Herkunft einer Kopie ab 7
+  const isId = id => typeof id === 'string' && /^[\w-]{1,64}$/.test(id), isName = name => typeof name === 'string' && name.trim() && name.length <= NAME_MAX;
+  need(isId(id), 'Kennung');
+  need(isName(name), 'Name');
+  need(copyOf === undefined || (copyOf && isId(copyOf.id) && isName(copyOf.name)), 'Herkunft');
   need(isTime(createdAt) && isTime(changedAt), 'Zeitpunkt');
   need(Number.isInteger(methodVersion) && methodVersion > 0, 'Methodenversion');
   const method = getMethod(methodVersion), narrative = checkNarrative(raw.narrative === undefined ? { ...emptyNarrative(methodVersion), version: methodVersion } : raw.narrative);   // JSON-Format 1: das erste Regelwerk der Methode
@@ -59,6 +64,9 @@ export function checkCharacter(raw) {
   const fields = fieldsOf(method, instruments), traits = traitsOf(method, instruments);
   need(Object.keys(dice).length === fields.length, 'Würfel');
   need(Object.entries(origin).every(([field, value]) => fields.includes(field) && Number.isInteger(value) && value >= 1 && value <= 6 && value !== dice[field]), 'Ursprung der Würfel');
+  need(Array.isArray(timeline) && timeline.every(e => e && isId(e.id) && Object.entries(EVENT).every(([key, max]) => typeof e[key] === 'string' && e[key].length <= max) && e.title), 'Verlauf');
+  need(new Set(timeline.map(e => e.id)).size === timeline.length, 'Ereignis doppelt');
+  need(timeline.every(({ dice }) => dice === undefined || (dice && typeof dice === 'object' && Object.keys(dice).length && Object.entries(dice).every(([f, value]) => fields.includes(f) && Number.isInteger(value) && value >= 1 && value <= 6))), 'Würfel im Verlauf');
   need(locks.every(l => fields.includes(l) || traits.some(t => t.id === l)), 'Sperren');
   need(Object.entries(pins).every(([place, pin]) => (PORTRAIT_TRAITS.includes(Number(place)) ? traits.some(t => t.id === pin) : PORTRAIT_TEXTS.includes(place) && typeof pin === 'string' && /^[\w-]{1,64}$/.test(pin))), 'Kurzporträt');
   const sentences = raw.sentences === undefined ? oldSentences(methodVersion, calculate(method, instruments, dice)) : raw.sentences;   // bis JSON-Format 2
@@ -67,6 +75,7 @@ export function checkCharacter(raw) {
     dice: Object.fromEntries(fields.map(f => [f, dice[f]])),
     results: summary(calculateCharacter({ ...raw, sentences })), sentences: Object.fromEntries(traits.map(({ id }) => [id, sentences[id]])), narrative,
     notes: { ...notes }, pins: { ...pins }, origin: { ...origin },
+    timeline: timeline.map(({ id, when, title, text, dice }) => ({ id, when, title, text, ...(dice && { dice: { ...dice } }) })), ...(copyOf && { copyOf: { id: copyOf.id, name: copyOf.name } }),
   };
 }
 
@@ -82,7 +91,7 @@ export async function saveNewCharacter(character) {
 
 /** Figur mit nachgerechneten Ergebnissen, `undefined` wenn es sie nicht gibt. */
 export async function loadCharacter(id) {
-  const stored = await db.get('characters', id), character = stored && { notes: {}, pins: {}, origin: {}, ...stored };   // fehlt bei Figuren vor Version 0.7 und 0.8
+  const stored = await db.get('characters', id), character = stored && { notes: {}, pins: {}, origin: {}, timeline: [], ...stored };   // fehlt bei Figuren vor Version 0.7, 0.8 und 0.22
   return character && { character, calculated: calculateCharacter(character) };
 }
 
@@ -106,8 +115,9 @@ async function unchanged(tx, base) {
   return stored;
 }
 
+/** Ändert etwas außerhalb des Verlaufs die Würfel, bleiben alle früheren Stände trotzdem erhalten (`book`). */
 async function update(base, changes, reason) {
-  const next = { ...base, ...changes, changedAt: Math.max(Date.now(), base.changedAt + 1) };
+  const next = { ...base, ...(changes.dice && { timeline: book(base.timeline ?? [], base.dice, changes.dice) }), ...changes, changedAt: Math.max(Date.now(), base.changedAt + 1) };
   calculateCharacter(next);
   await db.write(['characters', 'backups'], async tx => {
     const stored = await unchanged(tx, base);
@@ -213,14 +223,49 @@ export function upgradeCharacter(base, die = rollDie) {
 export const applyReroll = (base, { dice, results, sentences, origin }, reason = 'reroll') => update(base, { dice, results, sentences, origin }, reason);
 
 /** Übernimmt eine erweiterte oder umgestellte Figur, `reason` ist extend oder method. Der bisherige Stand bleibt als früherer Stand erhalten. */
-export const applyNext = (base, { next }, reason) => update(base, next, reason);
+export const applyNext = (base, { next: { timeline, ...next } }, reason) => update(base, next, reason);
 
-export async function deleteCharacter(base) {
-  await db.write(['characters', 'backups'], async tx => {
+/** Die Figur, wie sie nach den ersten `n` Ereignissen war, 0 ist das Ausgangsprofil. Nur zum Ansehen und Vergleichen. */
+export const characterAt = (base, n) => ({ ...base, ...recalculate(base, getMethod(base.methodVersion), base.instruments, statesOf(base)[n]), origin: {}, timeline: base.timeline.slice(0, n) });
+
+/** Eigenschaften, deren Würfel das Ereignis an Platz `i` geändert hat, mit Stufe und Summe davor und danach. */
+export const eventChanges = (base, i) => changesOf(characterAt(base, i), getMethod(base.methodVersion), Object.keys(base.timeline[i].dice ?? {}), characterAt(base, i + 1).results);
+
+/** Plant eine Änderung am Verlauf, ohne zu speichern. `change` bekommt die Ereignisse mit ihren gesetzten Würfeln (`sets`) und gibt die neuen zurück. Das Ausgangsprofil bleibt immer gleich. */
+export function planTimeline(base, change) {
+  const { dice, timeline } = replay(statesOf(base)[0], change(stepsOf(base)));
+  return { ...setDice(base, dice), timeline };
+}
+
+/** Übernimmt einen geänderten Verlauf. Der bisherige Stand bleibt als früherer Stand erhalten. */
+export const applyTimeline = (base, { dice, results, sentences, origin, timeline }) => update(base, { dice, results, sentences, origin, timeline }, 'timeline');
+
+/** Hängt ein Ereignis an den Verlauf jeder genannten Figur. Danach ist es je Figur eigenständig. Alles oder nichts. */
+export const addEvent = (ids, event) => db.write('characters', async tx => {
+  const store = tx.objectStore('characters');
+  for (const id of ids) {
+    const stored = await result(store.get(id));
+    if (!stored) fail('error.character.changed', id);
+    store.put({ ...stored, timeline: [...(stored.timeline ?? []), { id: crypto.randomUUID(), ...event }], changedAt: Math.max(Date.now(), stored.changedAt + 1) });
+  }
+});
+
+/** Speichert eine unabhängige Kopie, die ihr Original kennt, und gibt sie zurück. */
+export async function duplicateCharacter(base, suffix) {
+  const createdAt = Date.now(), copy = { ...base, id: crypto.randomUUID(), name: base.name.slice(0, NAME_MAX - suffix.length) + suffix, createdAt, changedAt: createdAt, copyOf: { id: base.id, name: base.name } };
+  await saveNewCharacter(copy);
+  return copy;
+}
+
+/** Legt Figuren in den Papierkorb. Alles oder nichts. */
+export const deleteCharacters = list => db.write(['characters', 'backups'], async tx => {
+  for (const base of list) {
     keep(tx, await unchanged(tx, base), 'delete');
     tx.objectStore('characters').delete(base.id);
-  });
-}
+  }
+});
+
+export const deleteCharacter = base => deleteCharacters([base]);
 
 /** Jede Kennung im Index einmal. */
 const distinct = index => new Promise((resolve, reject) => {
@@ -243,10 +288,18 @@ export const listBackups = (max = Infinity) => db.read(['characters', 'backups']
   return { trash, states, total: rest.length };
 });
 
-/** Entfernt gelöschte Figuren endgültig, mit allen ihren Ständen. Inzwischen wiederhergestellte bleiben. */
-export const emptyTrash = ids => db.write(['characters', 'backups'], async tx => {
+/** Aufgehobene Stände einer Figur mit ihrem Schlüssel, neueste zuerst. */
+export const listStates = id => db.read('backups', async tx => {
+  const index = tx.objectStore('backups').index('character'), [keys, states] = await Promise.all([result(index.getAllKeys(id)), result(index.getAll(id))]);
+  return states.map((state, i) => ({ ...state, key: keys[i] })).reverse();
+});
+
+/** Entfernt gelöschte Figuren endgültig, mit allen ihren Ständen und aus allen Sammlungen. Inzwischen wiederhergestellte bleiben. */
+export const emptyTrash = ids => db.write(['characters', 'backups', 'collections'], async tx => {
   const store = tx.objectStore('backups'), living = new Set(await result(tx.objectStore('characters').getAllKeys()));
-  for (const id of ids.filter(id => !living.has(id))) for (const key of await result(store.index('character').getAllKeys(id))) store.delete(key);
+  const gone = ids.filter(id => !living.has(id)), collections = tx.objectStore('collections');
+  for (const id of gone) for (const key of await result(store.index('character').getAllKeys(id))) store.delete(key);
+  for (const c of await result(collections.getAll())) if (c.members.some(id => gone.includes(id))) collections.put({ ...c, members: c.members.filter(id => !gone.includes(id)) });
 });
 
 /** Schreibt geprüfte Figuren und hebt dabei jeden ersetzten Stand auf. Alles oder nichts. */
@@ -259,4 +312,6 @@ export const putCharacters = (characters, reason) => db.write(['characters', 'ba
   }
 });
 
-export const restoreBackup = async ({ character }) => putCharacters([checkCharacter(character)], 'restore');
+/** Stellt aufgehobene Stände wieder her. Alles oder nichts. */
+export const restoreCharacters = async list => putCharacters(list.map(checkCharacter), 'restore');
+export const restoreBackup = ({ character }) => restoreCharacters([character]);

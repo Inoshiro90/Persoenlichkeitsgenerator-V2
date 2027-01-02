@@ -31,6 +31,7 @@ m3e-card { display: block; }
 .stack { width: 100%; }
 .field { display: grid; gap: 4px; justify-items: start; }
 .stack > .field { max-width: 100%; }
+m3e-card > div > .field:has(> select) { width: 100%; }
 .empty { padding: 48px 0; text-align: center; color: var(--md-sys-color-on-surface-variant); }
 .plain { padding: 0; list-style: none; width: 100%; }
 summary { min-height: 44px; padding: 10px 0; cursor: pointer; overflow-wrap: anywhere; }
@@ -118,6 +119,13 @@ a { color: var(--md-sys-color-primary); }
 select { width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--md-sys-color-outline); border-radius: 8px; font: inherit; color: inherit; background: var(--md-sys-color-surface); }
 m3e-search-bar { width: 100%; }
 
+.event { display: grid; gap: 4px; padding: 12px 0; }
+.event + .event { border-top: 1px solid var(--md-sys-color-outline-variant); }
+.sides { display: grid; gap: 16px; width: 100%; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+fieldset { display: grid; gap: 12px; min-width: 0; margin: 0; padding: 0; border: 0; }
+legend { padding: 0; font-weight: 500; }
+fieldset .field { min-width: 0; }
+
 /* Figur gezielt formen */
 .ways, .counts { display: grid; gap: 12px; width: 100%; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
 .counts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); }
@@ -186,6 +194,7 @@ m3e-search-bar { width: 100%; }
 .chart svg { display: block; width: 100%; max-width: 20rem; margin: 0 auto; }
 .chart .grid { fill: none; stroke: var(--md-sys-color-outline-variant); }
 .chart .middle { fill: none; stroke: var(--md-sys-color-outline); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.chart .was { fill: none; stroke: var(--md-sys-color-tertiary); stroke-width: 2; stroke-dasharray: 2 3; stroke-linejoin: round; }
 .chart .reached { fill: var(--md-sys-color-primary); fill-opacity: .25; stroke: var(--md-sys-color-primary); stroke-width: 2; stroke-linejoin: round; }
 .chart circle { fill: var(--md-sys-color-primary); stroke: var(--md-sys-color-surface); stroke-width: 1.5; }
 .chart text { font-size: 11px; text-anchor: middle; dominant-baseline: central; fill: var(--md-sys-color-on-surface); }

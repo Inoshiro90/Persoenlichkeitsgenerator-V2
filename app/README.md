@@ -1,6 +1,6 @@
 # Persönlichkeitsgenerator – App
 
-Statische Web-App ohne Build-Schritt. Stand: Phase D, Gezielt erschaffen.
+Statische Web-App ohne Build-Schritt. Stand: Phase E, Runden und Verlauf.
 
 **Starten:** im Ordner `app` `python3 -m http.server 8000` ausführen und `http://localhost:8000` öffnen. Direkt als Datei geöffnet läuft die App nicht, weil Browser Module dann blockieren.
 
@@ -14,7 +14,7 @@ Statische Web-App ohne Build-Schritt. Stand: Phase D, Gezielt erschaffen.
 
 **Mittlere Beschreibungen ändern:** je Stufe ein fester Satz in `pipeline/mittlere_saetze/`, danach exportieren wie bei den Kernsätzen.
 
-**Gespeicherte Daten:** Datenbank 6, JSON-Format 6. Migrationen in `src/infrastructure/db.js` nur anhängen.
+**Gespeicherte Daten:** Datenbank 7, JSON-Format 7. Migrationen in `src/infrastructure/db.js` nur anhängen.
 
 **Kernsätze ändern:** Figuren merken sich nur die Nummer ihres Satzes. Wortkorrekturen sind erlaubt, neue Sätze kommen in `pipeline/` ans Ende der Liste einer Seite. Für das Repository danach `pruefung/auszug.py` ausführen, es schreibt den Ordner `methode`. Das Exportskript lehnt Umsortieren, Entfernen und Austauschen ab. Mit der Zahl der Sätze ändert sich auch die Prüfsumme 2588 in `../pruefung/pruefe_methode.py`. `src/domain/sentence-counts.js` und `tests/sentences-before.json` bleiben für immer, wie sie sind.
 

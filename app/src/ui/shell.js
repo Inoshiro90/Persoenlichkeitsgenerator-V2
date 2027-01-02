@@ -7,6 +7,7 @@ import { getSettings } from '../infrastructure/settings.js';
 import { h } from './dom.js';
 import { icon } from './icons.js';
 import { renderAbout } from './views/about.js';
+import { renderCompare } from './views/compare.js';
 import { renderConfigure } from './views/configure.js';
 import { renderCreate } from './views/create.js';
 import { renderFigure } from './views/figure.js';
@@ -19,6 +20,7 @@ const AREAS = [
   { id: 'shape', parent: 'create', render: renderShape },
   { id: 'manage', icon: 'users', render: renderManage },
   { id: 'figure', parent: 'manage', render: renderFigure },
+  { id: 'compare', parent: 'manage', render: renderCompare },
   { id: 'configure', icon: 'settings', render: renderConfigure },
   { id: 'about', parent: 'configure', render: renderAbout },
 ];

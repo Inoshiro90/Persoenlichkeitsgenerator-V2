@@ -23,6 +23,7 @@ export function documentText({ character, calculated }, settings, markdown) {
   const plain = text => (markdown ? text.replace(/[\\`*_<>#[\]]/g, '\\$&') : text).replace(/\s+/g, ' ');
   const blocks = [heading(plain(name), 1)];
   for (const key of Object.keys(NOTES).filter(key => character.notes?.[key])) blocks.push(heading(t(`notes.${key}`), 2), key === 'text' ? character.notes[key].split('\n').map(plain).join('\n') : plain(character.notes[key]));
+  if (character.timeline?.length) blocks.push(heading(t('timeline.title'), 2), character.timeline.map(e => `- ${[e.when, e.title].filter(Boolean).map(plain).join(': ')}${e.text && `\n  ${plain(e.text)}`}`).join('\n'));
   if (adjectives.length) blocks.push(heading(t('figure.adjectives') + (settings.adjectives === '123' ? '' : ` (${[...settings.adjectives].map(s => t(`look.${s}`).toLowerCase()).join(', ')})`), 2), adjectives.join(', '));
   for (const area of getMethod(methodVersion).instruments.filter(i => instruments.includes(i.id))) {
     blocks.push(heading(capitalize(area.subject), 2), area.traits.map(trait => {

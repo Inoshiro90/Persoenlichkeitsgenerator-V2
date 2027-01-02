@@ -67,7 +67,7 @@ for (const from of [1, 2, 3, 4]) test(`Migration von Version ${from} auf 6 hält
       damaged: await c.loadCharacter('kaputt').catch(e => e.key),
     };
   }, { from, version, figures });
-  assert.deepEqual(out, { version: 6, figures: expected, broken: null, states: from > 1 ? expected : null, same: true, checked: true, damaged: 'error.character.damaged' });
+  assert.deepEqual(out, { version: 7, figures: expected, broken: null, states: from > 1 ? expected : null, same: true, checked: true, damaged: 'error.character.damaged' });
 });
 
 test('Vor Migrationen bleiben die letzten drei Kopien', async t => {
